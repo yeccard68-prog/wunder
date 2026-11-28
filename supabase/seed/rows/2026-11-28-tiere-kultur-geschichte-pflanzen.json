@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "ti219",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Wie wehrt sich der Bombardierkäfer, wenn ihn ein Feind bedroht?",
+    "options": [
+      "Er leuchtet plötzlich grell und hell auf",
+      "Er rollt sich zu einer harten Kugel ein",
+      "Er bläst ätzendes Gas mit einem Knall aus",
+      "Er stößt ein Bein ab und flüchtet dann"
+    ],
+    "correct_index": 2,
+    "explanation": "Werden Bombardierkäfer bedroht, blasen sie dem Angreifer ätzende und übelriechende Gase direkt entgegen – mit einem deutlichen Explosionsknall. Den „Sprengstoff“ mischen sie erst unmittelbar vorher aus zwei sehr reaktiven Chemikalien: Hydrochinon und Wasserstoffperoxid.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Insekten",
+      "Verteidigung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bombardierkäfer",
+    "source_url": "https://de.wikipedia.org/wiki/Bombardierkäfer",
+    "created_at": "2026-11-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How does the bombardier beetle defend itself when an enemy threatens it?",
+        "options": [
+          "It suddenly lights up very brightly",
+          "It rolls itself up into a hard ball",
+          "It blasts out caustic gas with a bang",
+          "It sheds one of its legs and flees"
+        ],
+        "explanation": "When threatened, bombardier beetles blast caustic, foul-smelling gases straight at the attacker – with a clearly audible bang. They mix the ‘explosive’ only just before firing, from two highly reactive chemicals: hydroquinone and hydrogen peroxide."
+      }
+    }
+  },
+  {
+    "id": "ti220",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Fregattvögel können wochenlang in der Luft bleiben, ohne zu landen. Was tun sie dabei sogar im Flug?",
+    "options": [
+      "Sie schlafen zwischendurch",
+      "Sie brüten ihre Eier aus",
+      "Sie ruhen auf den Wellen",
+      "Sie tauchen nach Muscheln"
+    ],
+    "correct_index": 0,
+    "explanation": "Fregattvögel können wochenlang in der Luft bleiben, ohne einmal zu landen, und schlafen auch währenddessen. Pro Tag legen sie bis über 400 km zurück. Landen auf dem Wasser wäre ohnehin schwierig: Ihre stark verkürzten Beine machen ihnen Gehen und Schwimmen nahezu unmöglich.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Vögel",
+      "Fliegen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fregattvögel",
+    "source_url": "https://de.wikipedia.org/wiki/Fregattvögel",
+    "created_at": "2026-11-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Frigatebirds can stay in the air for weeks without landing. What do they even do while flying?",
+        "options": [
+          "They sleep now and then",
+          "They incubate their eggs",
+          "They rest on the waves",
+          "They dive for mussels"
+        ],
+        "explanation": "Frigatebirds can stay aloft for weeks without landing once, and they sleep while doing so. They can cover more than 400 km a day. Landing on water would be tricky anyway: their very short legs make walking or swimming almost impossible."
+      }
+    }
+  },
+  {
+    "id": "ti221",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Was ist am Blut der Krokodileisfische aus dem Südpolarmeer so besonders?",
+    "options": [
+      "Es ist leuchtend blau",
+      "Es ist fast farblos",
+      "Es ist grün wie Gras",
+      "Es ist schwarz wie Tinte"
+    ],
+    "correct_index": 1,
+    "explanation": "Ihr Blut und die Kiemen sind fast farblos: Den Krokodileisfischen fehlen die roten Blutkörperchen und damit das Hämoglobin. Sie sind die derzeit einzige bekannte Familie von Wirbeltieren mit dieser Eigenschaft. Den Sauerstoff transportiert das Blutplasma – möglich, weil das extrem kalte Wasser sehr sauerstoffreich ist.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Fische",
+      "Antarktis"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Krokodileisfische",
+    "source_url": "https://de.wikipedia.org/wiki/Krokodileisfische",
+    "created_at": "2026-11-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is so special about the blood of crocodile icefish from the Southern Ocean?",
+        "options": [
+          "It is bright blue",
+          "It is almost colourless",
+          "It is green like grass",
+          "It is black like ink"
+        ],
+        "explanation": "Their blood and gills are almost colourless: crocodile icefish lack red blood cells and therefore haemoglobin. They are the only known family of vertebrates with this trait. Oxygen is carried dissolved in the blood plasma – possible because the extremely cold water is very rich in oxygen."
+      }
+    }
+  },
+  {
+    "id": "ti222",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Womit „nähen“ Weberameisen die Blätter für ihr Nest zusammen?",
+    "options": [
+      "Mit klebrigem Harz von Bäumen",
+      "Mit Spinnfäden aus ihrem Hinterleib",
+      "Mit Seidenfäden ihrer Larven",
+      "Mit Speichel und feuchter Erde"
+    ],
+    "correct_index": 2,
+    "explanation": "Weberameisen bauen ein Seidennest: ein Freinest aus Blättern, die mit Seidenfäden „zusammengewoben“ werden. Die Fäden stammen von den Larven der Ameisen. Diese Bauweise ist charakteristisch und namensgebend für die Gattung.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Insekten",
+      "Nestbau"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Weberameisen",
+    "source_url": "https://de.wikipedia.org/wiki/Weberameisen",
+    "created_at": "2026-11-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do weaver ants use to ‘sew’ leaves together for their nest?",
+        "options": [
+          "Sticky resin taken from trees",
+          "Threads spun from their own abdomen",
+          "Silk threads from their larvae",
+          "Saliva mixed with damp soil"
+        ],
+        "explanation": "Weaver ants build silk nests: free-hanging nests made of leaves that are ‘woven together’ with silk threads. The threads come from the ants’ larvae. This way of building is characteristic of the genus and gave it its name."
+      }
+    }
+  },
+  {
+    "id": "ti223",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "In manchen Seegurken lebt ein Untermieter, der seinen Wirt sogar durch den After verlassen kann. Was ist das?",
+    "options": [
+      "Eine winzige Seeschlange",
+      "Ein kleiner Tintenfisch",
+      "Ein junges Seepferdchen",
+      "Ein durchsichtiger Fisch"
+    ],
+    "correct_index": 3,
+    "explanation": "Seegurken atmen über Wasserlungen, Ausstülpungen des Enddarms. Darin findet sich regelmäßig ein transparenter Fisch, der den Wirt über den Anus verlassen kann – im Mittelmeer etwa der Eingeweidefisch in der Königsseegurke.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Meer",
+      "Symbiose"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Seegurken",
+    "source_url": "https://de.wikipedia.org/wiki/Seegurken",
+    "created_at": "2026-11-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some sea cucumbers host a lodger that can even leave its host through the anus. What is it?",
+        "options": [
+          "A tiny sea snake",
+          "A tiny young squid",
+          "A baby seahorse",
+          "A see-through fish"
+        ],
+        "explanation": "Sea cucumbers breathe through ‘water lungs’, outpouchings of the hindgut. A transparent fish regularly lives inside them and can leave its host via the anus – in the Mediterranean, for example, the pearlfish in the royal sea cucumber."
+      }
+    }
+  },
+  {
+    "id": "ti224",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Rüsselspringer sehen aus wie Mäuse mit Rüssel. Mit welchen Tieren sind sie verwandt?",
+    "options": [
+      "Mit Elefanten und Erdferkeln",
+      "Mit Spitzmäusen und Igeln",
+      "Mit Hamstern und Rennmäusen",
+      "Mit Kängurus und Beutelratten"
+    ],
+    "correct_index": 0,
+    "explanation": "Wegen ihres Aussehens wurden Rüsselspringer lange mit Spitzmäusen verglichen. Analysen zeigten aber eine nähere Beziehung zu anderen originär afrikanischen Tiergruppen wie Tenreks, Goldmullen und dem Erdferkel – und eine mögliche nähere Verwandtschaft zu Elefanten und Schliefern. Sie gehören zur Überordnung Afrotheria.",
+    "difficulty": 3,
+    "tags": [
+      "Tiere",
+      "Säugetiere",
+      "Verwandtschaft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rüsselspringer",
+    "source_url": "https://de.wikipedia.org/wiki/Rüsselspringer",
+    "created_at": "2026-11-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Elephant shrews look like mice with a trunk. Which animals are they related to?",
+        "options": [
+          "Elephants and aardvarks",
+          "Shrews and hedgehogs",
+          "Hamsters and gerbils",
+          "Kangaroos and opossums"
+        ],
+        "explanation": "Because of their looks, elephant shrews were long compared with true shrews. Studies, however, showed a closer link to other originally African animal groups such as tenrecs, golden moles and the aardvark – and a likely closer kinship with elephants and hyraxes. They belong to the superorder Afrotheria."
+      }
+    }
+  },
+  {
+    "id": "ti225",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Die australische Kragenechse kann einen großen Hautkragen wie einen Schirm aufspannen. Wozu dient das vor allem?",
+    "options": [
+      "Sie gleitet damit von Baum zu Baum",
+      "Sie wirkt größer und schreckt Feinde ab",
+      "Sie fängt damit Regentropfen zum Trinken",
+      "Sie fängt damit Insekten aus der Luft"
+    ],
+    "correct_index": 1,
+    "explanation": "Der „Kragen“ ist eine große Hautmembran, die von Knorpelstäben gestützt wird. Spannt die Echse ihn plötzlich auf, wirkt sie größer und schreckt Feinde ab; er spielt aber auch bei der Verständigung mit Artgenossen eine Rolle. Auf dem Boden kann die Kragenechse sehr schnell aufrecht auf den Hinterbeinen rennen.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Reptilien",
+      "Verteidigung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kragenechse",
+    "source_url": "https://de.wikipedia.org/wiki/Kragenechse",
+    "created_at": "2026-11-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Australian frilled lizard can open up a large frill of skin like an umbrella. What is it mainly for?",
+        "options": [
+          "It uses it to glide from tree to tree",
+          "It looks bigger and scares off enemies",
+          "It uses it to catch raindrops to drink",
+          "It uses it to catch insects in mid-air"
+        ],
+        "explanation": "The ‘frill’ is a large membrane of skin supported by rods of cartilage. When the lizard suddenly spreads it, it looks bigger and scares off enemies; it also plays a role in communicating with other frilled lizards. On the ground the frilled lizard can run very fast, upright on its hind legs."
+      }
+    }
+  },
+  {
+    "id": "ti226",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Präriehunde sind Nagetiere. Woher haben sie ihren Namen „Hund“?",
+    "options": [
+      "Sie bewachen die Herden der Farmer",
+      "Sie jagen im Rudel wie die Wölfe",
+      "Ihr Warnruf klingt wie Hundegebell",
+      "Sie vergraben Knochen in ihrem Bau"
+    ],
+    "correct_index": 2,
+    "explanation": "Präriehunde sind nach ihrem Lebensraum benannt und nach ihrem Warnruf, der dem Bellen eines Hundes ähnelt. Forschende fanden heraus, dass sie unterschiedliche Warnrufe äußern – je nachdem, ob sich ein Falke, ein Haushund, ein Kojote oder ein Mensch nähert.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Säugetiere",
+      "Kommunikation"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Präriehunde",
+    "source_url": "https://de.wikipedia.org/wiki/Präriehunde",
+    "created_at": "2026-11-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Prairie dogs are rodents. Why are they called ‘dogs’?",
+        "options": [
+          "They guard the herds of the farmers",
+          "They hunt in packs, just like wolves",
+          "Their alarm call sounds like barking",
+          "They bury bones inside their burrows"
+        ],
+        "explanation": "Prairie dogs are named after their habitat and their alarm call, which sounds like a dog’s bark. Researchers found that they give different alarm calls depending on whether a falcon, a dog, a coyote or a human is approaching."
+      }
+    }
+  },
+  {
+    "id": "ti227",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Schlammspringer sind Fische – und doch verbringen sie die meiste Zeit …?",
+    "options": [
+      "In Gebirgsbächen",
+      "Am Grund der Tiefsee",
+      "Unter dem Packeis",
+      "Außerhalb des Wassers"
+    ],
+    "correct_index": 3,
+    "explanation": "Schlammspringer sind amphibisch lebende Fische und verbringen die meiste Zeit außerhalb des Wassers. Mit ihren Brustflossen, die an einem langen muskulösen Lobus sitzen, hüpfen sie über Land. Ihre hochstehenden Augen befeuchten sie regelmäßig mit einem gefalteten unteren Augenlid.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Fische",
+      "Anpassung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schlammspringer",
+    "source_url": "https://de.wikipedia.org/wiki/Schlammspringer",
+    "created_at": "2026-11-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Mudskippers are fish – and yet they spend most of their time …?",
+        "options": [
+          "In mountain streams",
+          "On the deep-sea floor",
+          "Under the pack ice",
+          "Out of the water"
+        ],
+        "explanation": "Mudskippers are amphibious fish and spend most of their time out of the water. They hop across land on their pectoral fins, which sit on a long, muscular lobe. They regularly moisten their raised eyes with a folded lower eyelid."
+      }
+    }
+  },
+  {
+    "id": "ti228",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Wie bringen Baumsteigerfrösche ihre Kaulquappen in kleine Wasserpfützen auf Pflanzen?",
+    "options": [
+      "Huckepack auf dem Rücken",
+      "Vorsichtig im Maul",
+      "In einer Hautfalte am Bauch",
+      "Eingerollt in einem Blatt"
+    ],
+    "correct_index": 0,
+    "explanation": "Die frisch geschlüpften Kaulquappen klettern auf den Rücken des Männchens und werden so in kleinste Wasseransammlungen auf Pflanzen gebracht, etwa in mit Wasser gefüllte Blattachseln. Dort sind sie nicht den Fressfeinden in Flüssen und Teichen ausgeliefert. Bei manchen Arten füttern die Weibchen die Kaulquappen später mit unbefruchteten Nähreiern.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Frösche",
+      "Brutpflege"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Baumsteigerfrösche",
+    "source_url": "https://de.wikipedia.org/wiki/Baumsteigerfrösche",
+    "created_at": "2026-11-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do poison dart frogs move their tadpoles to tiny pools of water on plants?",
+        "options": [
+          "Piggyback, on their back",
+          "Carefully, in their mouth",
+          "In a skin fold on the belly",
+          "Rolled up inside a leaf"
+        ],
+        "explanation": "The freshly hatched tadpoles climb onto the male’s back and are carried to tiny pools on plants, such as water-filled leaf axils. There they are safe from the predators of rivers and ponds. In some species the females later feed the tadpoles with unfertilised ‘food eggs’."
+      }
+    }
+  },
+  {
+    "id": "cu132",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was passiert am Ende des Feuerfests Up Helly Aa auf den Shetland-Inseln?",
+    "options": [
+      "Ein Eisblock wird zum Hafen gerollt",
+      "Ein Strohwal wird ins Meer gezogen",
+      "Alle Lichter der Stadt gehen aus",
+      "Ein Wikingerschiff wird verbrannt"
+    ],
+    "correct_index": 3,
+    "explanation": "Am letzten Dienstag im Januar feiert man auf den Shetland-Inseln Up Helly Aa. In monatelanger Vorarbeit wird ein prachtvolles Wikinger-Langschiff nachgebaut – das von vornherein dazu bestimmt ist, nach einem großen Fackelumzug den Flammen geopfert zu werden. Das Fest erinnert an weltweit verbreitete Bräuche zur Winteraustreibung.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Feste",
+      "Schottland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Up Helly Aa",
+    "source_url": "https://de.wikipedia.org/wiki/Up Helly Aa",
+    "created_at": "2026-11-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens at the end of the Up Helly Aa fire festival in Shetland?",
+        "options": [
+          "A block of ice is rolled to the harbour",
+          "A straw whale is dragged to sea",
+          "All the town’s lights go out",
+          "A Viking ship is set on fire"
+        ],
+        "explanation": "Shetland celebrates Up Helly Aa on the last Tuesday in January. Over months of preparation a splendid Viking longship is built – destined from the start to be given to the flames after a big torchlight procession. The festival recalls customs found worldwide for driving out winter."
+      }
+    }
+  },
+  {
+    "id": "cu133",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was bringen die Dabbawalas in Mumbai jeden Tag zu Büroangestellten an den Arbeitsplatz?",
+    "options": [
+      "Mittagessen in Metalldosen",
+      "Frisch gewaschene Hemden",
+      "Die neueste Tageszeitung",
+      "Briefe und kleine Pakete"
+    ],
+    "correct_index": 0,
+    "explanation": "Dabbawalas bringen Büroangestellten das Mittagessen von zu Hause oder aus einer Großküche an den Arbeitsplatz – in mehrteiligen Metallbehältern. Die Essensboxen sind mit Farben, Buchstaben und Ziffern kodiert, sodass trotz mehrfacher Übergaben fast nichts falsch ankommt. In Mumbai gibt es etwa 5000 Dabbawalas.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Indien",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dabbawala",
+    "source_url": "https://de.wikipedia.org/wiki/Dabbawala",
+    "created_at": "2026-11-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do Mumbai’s dabbawalas bring to office workers at their desks every day?",
+        "options": [
+          "Lunch in metal tins",
+          "Freshly washed shirts",
+          "The latest newspaper",
+          "Letters and small parcels"
+        ],
+        "explanation": "Dabbawalas bring office workers their lunch from home or a central kitchen – in stacked metal containers. The lunchboxes are coded with colours, letters and numbers, so despite being handed on several times along the way almost nothing goes astray. There are about 5000 dabbawalas in Mumbai."
+      }
+    }
+  },
+  {
+    "id": "cu134",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was macht man in Japan mit einer Daruma-Figur, wenn sich der eigene Wunsch erfüllt hat?",
+    "options": [
+      "Man setzt ihr einen kleinen Hut auf",
+      "Man malt ihr das zweite Auge aus",
+      "Man vergräbt sie unter einem Baum",
+      "Man stellt sie mit dem Gesicht zur Wand"
+    ],
+    "correct_index": 1,
+    "explanation": "Daruma gilt als Helfer bei der Erfüllung von Wünschen. Zuerst malt man eines der beiden Augen aus und stellt die Figur an einen Ort, an dem man möglichst jeden Tag vorbeikommt. Ist der Wunsch in Erfüllung gegangen, wird das andere Auge ausgemalt. Die Figur stellt den Mönch Bodhidharma dar.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Japan",
+      "Glücksbringer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Daruma",
+    "source_url": "https://de.wikipedia.org/wiki/Daruma",
+    "created_at": "2026-11-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Japan, what do you do with a Daruma doll once your wish has come true?",
+        "options": [
+          "Put a little hat on its head",
+          "Paint in its second eye",
+          "Bury it under a tree",
+          "Turn it to face the wall"
+        ],
+        "explanation": "Daruma is believed to help wishes come true. First you paint in one of its two eyes and place the figure somewhere you pass by every day. Once the wish has been fulfilled, the other eye is painted in. The figure depicts the monk Bodhidharma."
+      }
+    }
+  },
+  {
+    "id": "cu135",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was ist in Japan Brauch, wenn ein Omikuji-Orakelzettel Unglück vorhersagt?",
+    "options": [
+      "Man verbrennt ihn im Feuer",
+      "Man wirft ihn in einen Fluss",
+      "Man knotet ihn an einen Baum",
+      "Man vergräbt ihn unter dem Tor"
+    ],
+    "correct_index": 2,
+    "explanation": "Sagt das Omikuji Schlechtes voraus, faltet man es zusammen und verknotet es an einer Kiefer in der Nähe des Tempels oder Schreins. Eine Erklärung: Die japanischen Wörter für Kiefer und für „warten“ klingen gleich (matsu) – das Unglück soll am Baum verweilen, statt sich an die Person zu heften. Gute Omikuji behält man meist.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Japan",
+      "Brauch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Omikuji",
+    "source_url": "https://de.wikipedia.org/wiki/Omikuji",
+    "created_at": "2026-11-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Japan, what is the custom when an omikuji fortune slip predicts bad luck?",
+        "options": [
+          "Burn it in a fire",
+          "Throw it into a river",
+          "Tie it to a tree",
+          "Bury it under the gate"
+        ],
+        "explanation": "If the omikuji predicts bad things, you fold it up and tie it to a pine tree near the temple or shrine. One explanation: the Japanese words for ‘pine’ and ‘to wait’ sound the same (matsu) – the bad luck is meant to stay at the tree instead of clinging to the person. Good fortunes are usually kept."
+      }
+    }
+  },
+  {
+    "id": "cu136",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Wer im Dreikönigskuchen am 6. Januar die eingebackene Bohne findet, …?",
+    "options": [
+      "darf nicht mehr mitessen",
+      "muss ein Gedicht aufsagen",
+      "hat ein Jahr lang Pech",
+      "wird zum Bohnenkönig"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Dreikönigskuchen wird zum 6. Januar gebacken, dem Festtag der Heiligen Drei Könige. In ihn wird eine Bohne oder Münze eingebacken – mit seiner Hilfe wird der Bohnenkönig gelost. Erstmals schriftlich erwähnt wurde der Brauch 1561, und 1625 hieß es: Wer die Bohne bekommt, „der wirdt für den König gehalten“.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Feste",
+      "Backen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dreikönigskuchen",
+    "source_url": "https://de.wikipedia.org/wiki/Dreikönigskuchen",
+    "created_at": "2026-11-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Whoever finds the baked-in bean in the Epiphany cake on 6 January …?",
+        "options": [
+          "may not eat any more",
+          "must recite a poem",
+          "has bad luck for a year",
+          "becomes the bean king"
+        ],
+        "explanation": "The king cake is baked for 6 January, the feast of the Three Kings. A bean or coin is baked into it – and that is how the bean king is chosen. The custom was first mentioned in writing in 1561, and a source from 1625 says that whoever gets the bean ‘is taken for the king’."
+      }
+    }
+  },
+  {
+    "id": "cu137",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Das Wort „Mate“ stammt aus der Sprache Quechua. Was bezeichnete es ursprünglich?",
+    "options": [
+      "Ein Trinkgefäß aus Kürbis",
+      "Einen immergrünen Strauch",
+      "Ein Fest unter Freunden",
+      "Einen heißen Wasserkessel"
+    ],
+    "correct_index": 0,
+    "explanation": "Mate geht auf das Quechua-Wort mati zurück: eine ausgehöhlte Kalebasse als Trinkgefäß – also den Behälter, in dem die Blätter aufgegossen werden. Traditionell trinkt man Mate bis heute aus dem Stielende eines ausgehöhlten Flaschenkürbisses.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Sprache",
+      "Getränke"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mate-Tee",
+    "source_url": "https://de.wikipedia.org/wiki/Mate-Tee",
+    "created_at": "2026-11-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘mate’ comes from the Quechua language. What did it originally mean?",
+        "options": [
+          "A drinking gourd",
+          "An evergreen shrub",
+          "A party among friends",
+          "A hot-water kettle"
+        ],
+        "explanation": "Mate goes back to the Quechua word mati: a hollowed-out calabash used as a drinking vessel – the container in which the leaves are steeped. Traditionally, mate is still drunk today from the stem end of a hollowed bottle gourd."
+      }
+    }
+  },
+  {
+    "id": "cu138",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Wie lange wird Pumpernickel in spezialisierten Bäckereien mindestens gebacken?",
+    "options": [
+      "8 Stunden",
+      "16 Stunden",
+      "36 Stunden",
+      "72 Stunden"
+    ],
+    "correct_index": 1,
+    "explanation": "In spezialisierten Betrieben kommt Pumpernickel in geschlossenen Kästen in Dampfbackkammern und wird durch Wasserdampf bei etwa 100 °C mindestens 16 Stunden lang gebacken. Er besteht aus Roggenschrot und ganzen Roggenkörnern, die vorher über Nacht oder einige Stunden in Wasser quellen. Das Brot stammt ursprünglich aus der westfälischen Küche.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Brot",
+      "Westfalen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pumpernickel",
+    "source_url": "https://de.wikipedia.org/wiki/Pumpernickel",
+    "created_at": "2026-11-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In specialist bakeries, how long is pumpernickel baked at the very least?",
+        "options": [
+          "8 hours",
+          "16 hours",
+          "36 hours",
+          "72 hours"
+        ],
+        "explanation": "Specialist bakeries put pumpernickel in closed tins into steam chambers and bake it with steam at about 100 °C for at least 16 hours. It is made from coarse rye meal and whole rye grains, soaked beforehand overnight or for a few hours. The bread originally comes from Westphalian cooking."
+      }
+    }
+  },
+  {
+    "id": "cu139",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Woher hat das Käsegericht Raclette seinen Namen?",
+    "options": [
+      "Vom Wort für „Feuerglut“",
+      "Von einem Walliser Bergdorf",
+      "Von einem Wort für „schaben“",
+      "Von der Form des Käselaibs"
+    ],
+    "correct_index": 2,
+    "explanation": "„Raclette“ kommt vom Walliser Dialektwort racler, das „schaben“ heißt: Die an der Feuerglut geschmolzene obere Schicht des halben Käselaibs wurde mit einem Messer auf einen Teller oder ein Stück Brot abgeschabt. Ab 1874 wurde der entsprechende Käse im Kanton Wallis offiziell so benannt.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Schweiz",
+      "Essen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Raclette",
+    "source_url": "https://de.wikipedia.org/wiki/Raclette",
+    "created_at": "2026-11-11T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Where does the cheese dish raclette get its name from?",
+        "options": [
+          "A word for ‘embers’",
+          "A mountain village in Valais",
+          "A word meaning ‘to scrape’",
+          "The shape of the cheese wheel"
+        ],
+        "explanation": "‘Raclette’ comes from the Valais dialect word racler, meaning ‘to scrape’: the top layer of half a cheese wheel, melted by the embers, was scraped off with a knife onto a plate or a piece of bread. From 1874 the cheese was officially given this name in the Swiss canton of Valais."
+      }
+    }
+  },
+  {
+    "id": "cu140",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was ist der neapolitanische Brauch des „Caffè sospeso“?",
+    "options": [
+      "Ein bezahlter Kaffee für Bedürftige",
+      "Ein Kaffee, der im Stehen getrunken wird",
+      "Ein Kaffee, den man für morgen bestellt",
+      "Ein Kaffee, der über Nacht gezogen hat"
+    ],
+    "correct_index": 0,
+    "explanation": "Caffè sospeso heißt „schwebender“ oder „aufgeschobener Kaffee“. In vielen Bars Neapels bezahlt man außer dem eigenen Kaffee noch einen weiteren. Der Barista notiert ihn und schenkt ihn auf Nachfrage an einen Bedürftigen aus. Der Brauch etablierte sich um die Wende zum 20. Jahrhundert.",
+    "difficulty": 2,
+    "tags": [
+      "Kultur",
+      "Italien",
+      "Kaffee"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Caffè sospeso",
+    "source_url": "https://de.wikipedia.org/wiki/Caffè sospeso",
+    "created_at": "2026-11-10T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the Neapolitan custom of ‘caffè sospeso’?",
+        "options": [
+          "A coffee paid for someone in need",
+          "A coffee that is drunk standing up",
+          "A coffee ordered for the next day",
+          "A coffee left to steep overnight"
+        ],
+        "explanation": "Caffè sospeso means ‘suspended’ or ‘postponed coffee’. In many bars in Naples, people pay for a second coffee on top of their own. The barista notes it down and serves it to someone in need who asks for it. The custom took hold around the turn of the 20th century."
+      }
+    }
+  },
+  {
+    "id": "cu141",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Wie kommen die Bilder auf den Spekulatius?",
+    "options": [
+      "Mit Zuckerguss von Hand aufgemalt",
+      "Mit einer Form aus Holz oder Metall",
+      "Mit Lebensmittelfarbe aufgedruckt",
+      "Nach dem Backen mit Messern geschnitzt"
+    ],
+    "correct_index": 1,
+    "explanation": "Spekulatius ist ein flaches Formgebäck aus gewürztem Mürbeteig. Der Teig wird vor dem Backen durch eine Form, den Model, aus Holz oder Metall mit einem Motiv versehen. Die Bilder erzählen traditionell die Nikolausgeschichte. In den Niederlanden und Belgien isst man Spekulatius traditionell am Nikolaustag.",
+    "difficulty": 1,
+    "tags": [
+      "Kultur",
+      "Backen",
+      "Weihnachten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spekulatius",
+    "source_url": "https://de.wikipedia.org/wiki/Spekulatius",
+    "created_at": "2026-11-09T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do the pictures get onto speculaas biscuits?",
+        "options": [
+          "Piped on by hand in icing",
+          "With a wooden or metal mould",
+          "Printed on with food colouring",
+          "Carved with knives after baking"
+        ],
+        "explanation": "Speculaas is a flat moulded biscuit made from spiced shortcrust pastry. Before baking, the dough is given a motif with a mould made of wood or metal. Traditionally the pictures tell the story of St Nicholas. In the Netherlands and Belgium speculaas is traditionally eaten on St Nicholas’ Day."
+      }
+    }
+  },
+  {
+    "id": "hg96",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Was macht das Voynich-Manuskript aus dem Mittelalter so rätselhaft?",
+    "options": [
+      "Es ist aus Seiten von Baumrinde gebunden",
+      "Es wurde mit unsichtbarer Tinte geschrieben",
+      "Seine Seiten sind aus purem Gold",
+      "Seine Schrift ist bis heute nicht entziffert"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Voynich-Manuskript ist in einer unbekannten Schrift verfasst. Es gab viele Versuche, es zu entschlüsseln – bislang hat aber keiner einer fachlichen Untersuchung standgehalten. Unklar ist sogar, ob der Text überhaupt einen sinnvollen Inhalt hat. Eine Radiokarbonanalyse datierte das Pergament auf die Zeit zwischen 1404 und 1438.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Rätsel",
+      "Schrift"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Voynich-Manuskript",
+    "source_url": "https://de.wikipedia.org/wiki/Voynich-Manuskript",
+    "created_at": "2026-11-08T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What makes the medieval Voynich manuscript so mysterious?",
+        "options": [
+          "It is bound from sheets of tree bark",
+          "It was written in invisible ink",
+          "Its pages are made of pure gold",
+          "Its script has never been deciphered"
+        ],
+        "explanation": "The Voynich manuscript is written in an unknown script. There have been many attempts to decode it – but so far none has stood up to expert scrutiny. It is not even clear whether the text has any meaningful content. Radiocarbon dating placed its parchment between 1404 and 1438."
+      }
+    }
+  },
+  {
+    "id": "hg97",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Wofür setzten Forschende früher Flaschenposten im Meer aus?",
+    "options": [
+      "Um Meeresströmungen zu erforschen",
+      "Um die Wassertemperatur zu messen",
+      "Um den Salzgehalt zu bestimmen",
+      "Um Fische anzulocken und zu zählen"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Flaschenpost hat wesentlich zur Erforschung von Richtung und Geschwindigkeit der Meeresströmungen beigetragen – erstmals 1802 beim Golfstrom. Aus Aussetz- und Fundort ließ sich berechnen, wie weit eine Flasche pro Tag getrieben war. Heute übernehmen Treibbojen diese Aufgabe; 2008 waren etwa 3000 davon auf den Weltmeeren ausgesetzt.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Meer",
+      "Forschung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Flaschenpost",
+    "source_url": "https://de.wikipedia.org/wiki/Flaschenpost",
+    "created_at": "2026-11-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did researchers once release messages in bottles into the sea for?",
+        "options": [
+          "To study ocean currents",
+          "To measure the water temperature",
+          "To determine how salty it is",
+          "To lure fish in and count them"
+        ],
+        "explanation": "Messages in bottles contributed greatly to research into the direction and speed of ocean currents – first in 1802, to explore the Gulf Stream. From where a bottle was released and where it was found, one could work out how far it drifted each day. Today drifting buoys do the job; in 2008 about 3000 of them were out on the world’s oceans."
+      }
+    }
+  },
+  {
+    "id": "hg98",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Das Xylospongium aus der Antike gilt als Vorläufer der Toilettenbürste. Woraus bestand es?",
+    "options": [
+      "Aus einem Bündel Reisig",
+      "Aus einem Holzstock mit Schwamm",
+      "Aus Pferdehaar an einem Griff",
+      "Aus einem Tonstab mit Federn"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Xylospongium (auch Tersorium) bestand aus einem hölzernen Stock, an dessen Ende ein Schwamm befestigt war – daher der Name aus griechisch xylon ‚Holz‘ und spongos ‚Schwamm‘. Auf einem Fresko in den Thermen von Ostia wurden Besucher schon im 2. Jahrhundert aufgefordert, es zu benutzen.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Antike",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Xylospongium",
+    "source_url": "https://de.wikipedia.org/wiki/Xylospongium",
+    "created_at": "2026-11-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ancient xylospongium is considered the forerunner of the toilet brush. What was it made of?",
+        "options": [
+          "A bundle of brushwood twigs",
+          "A wooden stick with a sponge",
+          "Horsehair fixed to a handle",
+          "A clay rod with feathers"
+        ],
+        "explanation": "The xylospongium (also called tersorium) was a wooden stick with a sponge attached to its end – hence the name, from Greek xylon ‘wood’ and spongos ‘sponge’. A fresco in the baths of Ostia was already urging visitors to use it in the 2nd century."
+      }
+    }
+  },
+  {
+    "id": "hg99",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Garum war das Standardgewürz der antiken römischen Küche. Woraus wurde diese Würzsoße hergestellt?",
+    "options": [
+      "Aus Honig",
+      "Aus Oliven",
+      "Aus Fisch",
+      "Aus Pilzen"
+    ],
+    "correct_index": 2,
+    "explanation": "Garum war das Standardgewürz der antiken römischen Küche und wurde für salzige und süße Speisen verwendet – etwa so häufig wie heute Fischsoße und Sojasauce in asiatischen Küchen. Schon der römische Gelehrte Plinius schrieb, Garum sei einst aus einem Fisch hergestellt worden, den die Griechen garon nannten.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Antike",
+      "Essen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Garum",
+    "source_url": "https://de.wikipedia.org/wiki/Garum",
+    "created_at": "2026-11-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Garum was the standard seasoning of ancient Roman cooking. What was this sauce made from?",
+        "options": [
+          "Honey",
+          "Olives",
+          "Fish",
+          "Mushrooms"
+        ],
+        "explanation": "Garum was the standard seasoning of ancient Roman cooking, used in savoury and sweet dishes – about as often as fish sauce and soy sauce are used in Asian cooking today. The Roman scholar Pliny wrote that garum was once made from a fish the Greeks called garon."
+      }
+    }
+  },
+  {
+    "id": "hg100",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Warum nennt man Großsteingräber in Norddeutschland auch „Hünengräber“?",
+    "options": [
+      "Dort liegen Hunnen begraben",
+      "„Hüne“ bedeutet Hügel",
+      "„Hüne“ heißt großer Stein",
+      "„Hüne“ bedeutet Riese"
+    ],
+    "correct_index": 3,
+    "explanation": "Die volkstümliche Bezeichnung „Hünengrab“ kommt von „Hüne“, mittelhochdeutsch „hiune“, mit der Bedeutung „Riese“. Noch im 17. Jahrhundert war die Ansicht verbreitet, es handele sich um „Gräber für Riesen“. Tatsächlich wurden die meisten Großsteingräber Norddeutschlands in der späten Jungsteinzeit angelegt.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Steinzeit",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Großsteingrab",
+    "source_url": "https://de.wikipedia.org/wiki/Großsteingrab",
+    "created_at": "2026-11-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why are megalithic tombs in northern Germany also called ‘Hünengräber’?",
+        "options": [
+          "Huns are buried there",
+          "‘Hüne’ means hill",
+          "‘Hüne’ means big stone",
+          "‘Hüne’ means giant"
+        ],
+        "explanation": "The folk name ‘Hünengrab’ comes from ‘Hüne’, Middle High German ‘hiune’, meaning ‘giant’. As late as the 17th century it was widely believed that these were ‘graves for giants’. In fact, most megalithic tombs in northern Germany were built in the late Neolithic."
+      }
+    }
+  },
+  {
+    "id": "hg101",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Beim Scherbengericht im antiken Athen ritzten die Bürger Namen in Tonscherben. Was geschah mit dem Meistgenannten?",
+    "options": [
+      "Er wurde für zehn Jahre verbannt",
+      "Er wurde zum Anführer gewählt",
+      "Er musste ein Fest ausrichten",
+      "Er bekam einen Ehrenplatz im Theater"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Name kommt von Ostrakon, „Tonscherbe“: Bruchstücke von Tongefäßen dienten als Stimmzettel. Wer am häufigsten genannt wurde, wurde für zehn Jahre verbannt. Seinen Besitz durfte er behalten, und nach seiner Rückkehr konnte er sein Bürgerrecht wieder ausüben. So sollten zu mächtige Bürger aus dem politischen Leben entfernt werden.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Antike",
+      "Demokratie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Scherbengericht",
+    "source_url": "https://de.wikipedia.org/wiki/Scherbengericht",
+    "created_at": "2026-11-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In ostracism in ancient Athens, citizens scratched names onto pottery shards. What happened to the person named most often?",
+        "options": [
+          "He was exiled for ten years",
+          "He was elected as leader",
+          "He had to throw a big feast",
+          "He got a seat of honour at the theatre"
+        ],
+        "explanation": "The name comes from ostrakon, ‘potsherd’: broken pieces of pottery served as ballots. Whoever was named most often was banished for ten years. He was allowed to keep his property, and on his return could exercise his civic rights again. The aim was to remove citizens who had become too powerful from political life."
+      }
+    }
+  },
+  {
+    "id": "hg102",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Wozu standen bei Pferdestraßenbahnen an Steigungen sogenannte Trambahnreiter bereit?",
+    "options": [
+      "Um die Fahrkarten zu kontrollieren",
+      "Um zusätzliche Pferde anzuspannen",
+      "Um die Bahn mit Sand zu bremsen",
+      "Um vorauszureiten und zu warnen"
+    ],
+    "correct_index": 1,
+    "explanation": "An Steigungen hielten sich Trambahnreiter bereit, die zusätzliche Pferde anspannten, damit der Wagen die Rampe schaffte. Pferdebahnen liefen auf Schienen; Pferde, seltener Maultiere oder Ochsen, dienten als Zugtiere. In Deutschland nahm 1865 in Berlin die erste Pferdestraßenbahn ihren Betrieb auf.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Verkehr",
+      "Pferde"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pferdebahn",
+    "source_url": "https://de.wikipedia.org/wiki/Pferdebahn",
+    "created_at": "2026-11-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On horse-drawn trams, what were the so-called tram riders waiting at steep sections for?",
+        "options": [
+          "To check passengers’ tickets",
+          "To hitch on extra horses",
+          "To brake the tram with sand",
+          "To ride ahead as a warning"
+        ],
+        "explanation": "Tram riders waited at inclines to hitch extra horses to the car so it could make it up the ramp. Horse trams ran on rails, pulled by horses – or, more rarely, mules or oxen. Germany’s first horse-drawn street tramway opened in Berlin in 1865."
+      }
+    }
+  },
+  {
+    "id": "hg103",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Wie alt ist der Einbaum von Pesse in den Niederlanden, eines der ältesten bekannten Boote?",
+    "options": [
+      "Etwa 800 Jahre",
+      "Etwa 3000 Jahre",
+      "Etwa 8000 Jahre",
+      "Etwa 80.000 Jahre"
+    ],
+    "correct_index": 2,
+    "explanation": "Beim Einbaum ist der Rumpf aus einem einzigen Baumstamm gefertigt – er ist eine der Urformen des Bootes. Zu den ältesten archäologischen Belegen gehört der etwa 8000 Jahre alte Einbaum von Pesse in der Provinz Drenthe. In der Steinzeit wurden die Stämme vermutlich mit Steinbeilen und Dechseln ausgehöhlt.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Steinzeit",
+      "Boote"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Einbaum",
+    "source_url": "https://de.wikipedia.org/wiki/Einbaum",
+    "created_at": "2026-11-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How old is the Pesse canoe from the Netherlands, one of the oldest known boats?",
+        "options": [
+          "About 800 years",
+          "About 3000 years",
+          "About 8000 years",
+          "About 80,000 years"
+        ],
+        "explanation": "In a dugout the hull is made from a single tree trunk – it is one of the earliest forms of boat. Among the oldest archaeological examples is the roughly 8000-year-old Pesse canoe from the province of Drenthe. In the Stone Age the trunks were probably hollowed out with stone axes and adzes."
+      }
+    }
+  },
+  {
+    "id": "hg104",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Das Laibacher Moor in Slowenien ist bei Archäologen vor allem durch einen Fund bekannt. Welchen?",
+    "options": [
+      "Eine Figur aus Elfenbein",
+      "Eine bronzene Himmelsscheibe",
+      "Eine Gletschermumie",
+      "Ein Rad mit Achse"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Laibacher Moor ist vor allem durch den Radfund von Stare gmajne bekannt: ein feuergehärtetes Rad-Bruchstück mit Achse aus der Zeit zwischen 3328 und 3116 v. Chr. Es gehört zu den ältesten Rädern im Alpenraum und stammt von einer örtlichen Gruppe der Badener Kultur.",
+    "difficulty": 3,
+    "tags": [
+      "Geschichte",
+      "Erfindungen",
+      "Archäologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Laibacher Moor",
+    "source_url": "https://de.wikipedia.org/wiki/Laibacher Moor",
+    "created_at": "2026-11-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Ljubljana Marsh in Slovenia is known among archaeologists above all for one find. Which?",
+        "options": [
+          "A carved ivory figurine",
+          "A bronze disc of the sky",
+          "A mummy frozen in ice",
+          "A wheel with an axle"
+        ],
+        "explanation": "The Ljubljana Marsh is famous above all for the wheel found at Stare gmajne: a fire-hardened wheel fragment with its axle, dating from between 3328 and 3116 BC. It is among the oldest wheels in the Alpine region and comes from a local group of the Baden culture."
+      }
+    }
+  },
+  {
+    "id": "hg105",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Auf Weltkarten in Mercator-Projektion wirkt Grönland fast so groß wie …?",
+    "options": [
+      "Afrika",
+      "Australien",
+      "Europa",
+      "Südamerika"
+    ],
+    "correct_index": 0,
+    "explanation": "Je näher ein Gebiet an einem Pol liegt, desto stärker wird es in der Mercator-Projektion vergrößert. Deshalb erscheint Grönland (2,2 Mio. km²) fast so groß wie Afrika (30,3 Mio. km²). Gerhard Mercator veröffentlichte 1569 eine solche Karte für die Seefahrt: Auf ihr ließ sich ein gesteuerter Kurs erstmals als gerade Linie einzeichnen.",
+    "difficulty": 2,
+    "tags": [
+      "Geschichte",
+      "Karten",
+      "Geografie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mercator-Projektion",
+    "source_url": "https://de.wikipedia.org/wiki/Mercator-Projektion",
+    "created_at": "2026-11-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On world maps using the Mercator projection, Greenland looks almost as big as …?",
+        "options": [
+          "Africa",
+          "Australia",
+          "Europe",
+          "South America"
+        ],
+        "explanation": "The closer a region lies to a pole, the more the Mercator projection enlarges it. That is why Greenland (2.2 million km²) appears almost as large as Africa (30.3 million km²). Gerardus Mercator published such a map for navigation in 1569: on it, a steered course could for the first time be drawn as a straight line."
+      }
+    }
+  },
+  {
+    "id": "eg145",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Die Welwitschie aus der Wüste Namib wird mehrere hundert Jahre alt. Wie viele Laubblätter hat sie in ihrem ganzen Leben?",
+    "options": [
+      "Jedes Jahr neue",
+      "Nur zwei",
+      "Mehrere Tausend",
+      "Gar keine"
+    ],
+    "correct_index": 1,
+    "explanation": "Obwohl die Welwitschie mehrere hundert Jahre alt wird, besitzt sie nur ein einziges Blattpaar: zwei Laubblätter, die die Keimblätter ersetzen. An ihren Enden sterben die Blätter ab und verwittern, die ältesten lebenden Teile können aber 10 Jahre alt werden. Die Pflanze wächst nur in der Wüste Namib im südlichen Afrika.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Wüste",
+      "Namibia"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Welwitschie",
+    "source_url": "https://de.wikipedia.org/wiki/Welwitschie",
+    "created_at": "2026-11-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The welwitschia of the Namib Desert lives for several hundred years. How many leaves does it have in its whole life?",
+        "options": [
+          "New ones every year",
+          "Only two",
+          "Several thousand",
+          "None at all"
+        ],
+        "explanation": "Although welwitschia lives for several hundred years, it has only a single pair of leaves: two foliage leaves that replace the seed leaves. They die off and weather away at their tips, while the oldest living parts can be 10 years old. The plant grows only in the Namib Desert in southern Africa."
+      }
+    }
+  },
+  {
+    "id": "eg146",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Rafflesien bilden riesige Blüten. Was fehlt diesen Pflanzen dafür völlig?",
+    "options": [
+      "Samen und Früchte",
+      "Farbe und Geruch",
+      "Wurzeln und Blätter",
+      "Pollen und Staubgefäße"
+    ],
+    "correct_index": 2,
+    "explanation": "Rafflesien bilden weder Wurzeln noch Sprosse noch Laubblätter aus. Als Wirtspflanzen dienen ihnen Lianen der Gattung Tetrastigma aus der Familie der Weinrebengewächse. Ihre Blüten ahmen in Farbe und stinkendem Geruch Aas nach und locken so vor allem Fliegen zur Bestäubung an. Je nach Art messen sie 13 Zentimeter bis knapp einen Meter.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Regenwald",
+      "Parasiten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rafflesien",
+    "source_url": "https://de.wikipedia.org/wiki/Rafflesien",
+    "created_at": "2026-11-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Rafflesias produce huge flowers. What do these plants lack completely?",
+        "options": [
+          "Seeds and fruits",
+          "Colour and smell",
+          "Roots and leaves",
+          "Pollen and stamens"
+        ],
+        "explanation": "Rafflesias form no roots, no shoots and no leaves. Their hosts are vines of the genus Tetrastigma in the grape family. Their flowers mimic carrion in colour and stench, attracting mainly flies for pollination. Depending on the species they measure from 13 centimetres to almost a metre across."
+      }
+    }
+  },
+  {
+    "id": "eg147",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Der riesige Blütenstand der Titanenwurz lockt Käfer nicht nur mit Aasgeruch an. Womit noch?",
+    "options": [
+      "Mit lauten Knackgeräuschen",
+      "Mit leuchtendem Licht",
+      "Mit süßem Nektar",
+      "Mit selbst erzeugter Wärme"
+    ],
+    "correct_index": 3,
+    "explanation": "Die bis über drei Meter hohe Blume riecht nach Aas und produziert Wärme – bis zu 37 °C. So lockt sie Käfer an, die sie bestäuben. Die Titanenwurz bringt den größten unverzweigten Blütenstand im Pflanzenreich hervor und kommt nur auf Sumatra vor.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Regenwald",
+      "Bestäubung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Titanenwurz",
+    "source_url": "https://de.wikipedia.org/wiki/Titanenwurz",
+    "created_at": "2026-11-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The giant flower spike of the titan arum attracts beetles not only with a smell of carrion. What else does it use?",
+        "options": [
+          "Loud cracking noises",
+          "A bright glowing light",
+          "Sweet, sticky nectar",
+          "Heat it makes itself"
+        ],
+        "explanation": "The flower, which can grow over three metres tall, smells of carrion and produces heat – up to 37 °C. That is how it lures the beetles that pollinate it. The titan arum has the largest unbranched flower spike in the plant kingdom and is found only on Sumatra."
+      }
+    }
+  },
+  {
+    "id": "eg148",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Was macht eine Mimose, wenn man ihre Blätter berührt?",
+    "options": [
+      "Sie klappt die Blätter zusammen",
+      "Sie verströmt einen starken Duft",
+      "Sie färbt sich rot",
+      "Sie sondert klebrigen Saft ab"
+    ],
+    "correct_index": 0,
+    "explanation": "Eine Mimose reagiert auf einen mechanischen Reiz, indem sie ihre Blätter einklappt. Nach einigen Minuten strecken sich die eingezogenen Zweige und Blätter wieder aus. Auch nachts ziehen sich die Blätter zusammen – in die sogenannte Schlafstellung.",
+    "difficulty": 1,
+    "tags": [
+      "Pflanzen",
+      "Bewegung",
+      "Reiz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mimose",
+    "source_url": "https://de.wikipedia.org/wiki/Mimose",
+    "created_at": "2026-11-16T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does a mimosa (sensitive plant) do when you touch its leaves?",
+        "options": [
+          "It folds its leaves up",
+          "It gives off a strong scent",
+          "It turns bright red",
+          "It oozes sticky sap"
+        ],
+        "explanation": "A mimosa responds to a mechanical stimulus by folding up its leaves. After a few minutes the drawn-in twigs and leaves stretch out again. At night, too, the leaves fold together – into the so-called sleep position."
+      }
+    }
+  },
+  {
+    "id": "eg149",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Warum nennt man das Harz des Kanarischen Drachenbaums „Drachenblut“?",
+    "options": [
+      "Es leuchtet nachts im Dunkeln",
+      "Es wird an der Luft dunkelrot",
+      "Es ist heiß wie Feuer",
+      "Es riecht nach Schwefel"
+    ],
+    "correct_index": 1,
+    "explanation": "Wird der Stamm verletzt, tritt zunächst ein farbloser Saft aus, der an der Luft zu einem dunkelroten Harz gerinnt – dem „Drachenblut“. Einer der bekanntesten Drachenbäume steht auf Teneriffa und wird oft als 1000-jähriger Drachenbaum bezeichnet; tatsächlich ist er wohl nur etwa 400 Jahre alt.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Bäume",
+      "Kanaren"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kanarischer Drachenbaum",
+    "source_url": "https://de.wikipedia.org/wiki/Kanarischer Drachenbaum",
+    "created_at": "2026-11-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why is the resin of the Canary Islands dragon tree called ‘dragon’s blood’?",
+        "options": [
+          "It glows in the dark at night",
+          "It turns dark red in the air",
+          "It is as hot as fire",
+          "It smells of sulphur"
+        ],
+        "explanation": "When the trunk is wounded, a colourless sap seeps out and sets in the air into a dark red resin – the ‘dragon’s blood’. One of the best-known dragon trees grows on Tenerife and is often called the 1000-year-old dragon tree; in fact it is probably only about 400 years old."
+      }
+    }
+  },
+  {
+    "id": "eg150",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Klappt eine Kannenpflanze ihren Deckel zu, wenn ein Insekt in die Kanne fällt?",
+    "options": [
+      "Ja, blitzschnell, wie eine Falle",
+      "Ja, aber erst nach ein paar Stunden",
+      "Nur wenn große Beute hineinfällt",
+      "Nein, der Deckel bewegt sich nicht"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Kannen sind aus Blättern entwickelte passive Fallgruben, der Deckel ist feststehend. Beute rutscht hinein und landet in einer sehr sauren Verdauungsflüssigkeit (pH-Wert 3) voller Enzyme – weichhäutige Tiere sind schon nach zwei Tagen verdaut.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Fleischfressende Pflanzen",
+      "Fallen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kannenpflanzen",
+    "source_url": "https://de.wikipedia.org/wiki/Kannenpflanzen",
+    "created_at": "2026-11-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Does a pitcher plant snap its lid shut when an insect falls into the pitcher?",
+        "options": [
+          "Yes, instantly, like a trap",
+          "Yes, but only after a few hours",
+          "Only when big prey falls in",
+          "No, the lid does not move"
+        ],
+        "explanation": "The pitchers are passive pitfall traps that developed from leaves, and the lid is fixed. Prey slips in and lands in a very acidic digestive fluid (pH 3) full of enzymes – soft-bodied animals can be digested within two days."
+      }
+    }
+  },
+  {
+    "id": "eg151",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Was passiert, wenn man die reife Fruchtkapsel eines Springkrauts berührt?",
+    "options": [
+      "Sie springt auf und schleudert Samen",
+      "Sie verwelkt sofort und fällt herab",
+      "Sie gibt einen leisen Pfeifton von sich",
+      "Sie brennt auf der Haut wie Nesseln"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Kapselfrüchte stehen durch den Druck ihres Zellsafts unter Spannung. Bei Berührung reißen sie an vorgebildeten Nähten explosionsartig auf und schleudern die Samen in die Umgebung. Botaniker nennen sie deshalb Saftdruckstreuer.",
+    "difficulty": 1,
+    "tags": [
+      "Pflanzen",
+      "Samen",
+      "Verbreitung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Springkräuter",
+    "source_url": "https://de.wikipedia.org/wiki/Springkräuter",
+    "created_at": "2026-11-13T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens when you touch the ripe seed capsule of a touch-me-not (balsam)?",
+        "options": [
+          "It bursts open, flinging seeds",
+          "It wilts at once and drops off",
+          "It makes a quiet whistling sound",
+          "It stings the skin like a nettle"
+        ],
+        "explanation": "The seed capsules are kept under tension by the pressure of their cell sap. When touched, they tear open explosively along pre-formed seams and fling the seeds into the surroundings. Botanists therefore call them sap-pressure dispersers."
+      }
+    }
+  },
+  {
+    "id": "eg152",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Wann öffnen sich die Blüten des Saguaro-Kaktus in der Sonora-Wüste?",
+    "options": [
+      "Kurz vor Sonnenaufgang am frühen Morgen",
+      "Etwa zwei Stunden nach Sonnenuntergang",
+      "Genau zur heißen Mittagszeit des Tages",
+      "Nur in Nächten mit hellem Vollmond"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Blüten öffnen sich etwa zwei Stunden nach Sonnenuntergang und bleiben bis zum Mittag des nächsten Tages offen. Bestäubt werden sie von Insekten, einer Blütenfledermaus und verschiedenen Vögeln. Ein Saguaro wird im Durchschnitt etwa 85 Jahre alt, einzelne Exemplare über 200 Jahre.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Wüste",
+      "Kakteen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Carnegiea gigantea",
+    "source_url": "https://de.wikipedia.org/wiki/Carnegiea gigantea",
+    "created_at": "2026-11-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "When do the flowers of the saguaro cactus in the Sonoran Desert open?",
+        "options": [
+          "Shortly before sunrise each morning",
+          "About two hours after sunset",
+          "Exactly at the hottest time of noon",
+          "Only on nights with a bright full moon"
+        ],
+        "explanation": "The flowers open about two hours after sunset and stay open until noon the next day. They are pollinated by insects, a nectar-feeding bat and various birds. A saguaro lives about 85 years on average, and some individuals reach more than 200."
+      }
+    }
+  },
+  {
+    "id": "eg153",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Warum sind alte Würgefeigen innen oft hohl?",
+    "options": [
+      "Blitze brennen den Stamm hohl",
+      "Termiten fressen das Holz von innen",
+      "Der umschlossene Baum starb ab",
+      "Sie speichern darin Regenwasser"
+    ],
+    "correct_index": 2,
+    "explanation": "Würgefeigen wachsen zunächst als Aufsitzerpflanzen (Epiphyten) auf einem anderen Baum. Allmählich umschließen sie ihren Trag- oder Wirtsbaum, der schließlich abstirbt – so entsteht im Inneren der Würgefeige ein Hohlraum. Die Feige profitiert zusätzlich von den Nährstoffen, die bei der Zersetzung des abgestorbenen Baums frei werden.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Regenwald",
+      "Bäume"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Feigen",
+    "source_url": "https://de.wikipedia.org/wiki/Feigen",
+    "created_at": "2026-11-11T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why are old strangler figs often hollow inside?",
+        "options": [
+          "Lightning burns the trunk hollow",
+          "Termites eat the wood from inside",
+          "The tree they enclosed died",
+          "They store rainwater in there"
+        ],
+        "explanation": "Strangler figs start out as epiphytes growing on another tree. Gradually they enclose their host tree, which eventually dies – leaving a hollow space inside the strangler fig. The fig also benefits from the nutrients released as the dead host decomposes."
+      }
+    }
+  },
+  {
+    "id": "eg154",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Wie gelangen die Samen der Mistel auf die Äste anderer Bäume?",
+    "options": [
+      "Fledermäuse tragen sie in ihrem Fell",
+      "Der Wind weht die leichten Samen hoch",
+      "Die Samen wachsen aus den Baumwurzeln",
+      "Vögel scheiden die klebrigen Samen aus"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Samen der Mistel sind von einem zähen, klebrigen Fruchtfleisch umgeben, das die Ausbreitung durch Vögel ermöglicht: Misteldrosseln und Seidenschwänze fressen die Beeren und scheiden die Samen samt Klebschleimhülle nach recht kurzer Darmpassage wieder aus. Die Mistel ist ein Halbschmarotzer: Sie entzieht ihrem Wirtsbaum Wasser und darin gelöste Mineralsalze.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Vögel",
+      "Samen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Weißbeerige Mistel",
+    "source_url": "https://de.wikipedia.org/wiki/Weißbeerige Mistel",
+    "created_at": "2026-11-10T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do mistletoe seeds get onto the branches of other trees?",
+        "options": [
+          "Bats carry them in their fur",
+          "The wind blows the light seeds up",
+          "They grow up from the tree’s roots",
+          "Birds excrete the sticky seeds"
+        ],
+        "explanation": "Mistletoe seeds are surrounded by tough, sticky pulp that allows birds to spread them: mistle thrushes and waxwings eat the berries and excrete the seeds, still in their sticky coating, after a fairly short passage through the gut. Mistletoe is a hemiparasite: it takes water and dissolved mineral salts from its host tree."
+      }
+    }
+  }
+]
