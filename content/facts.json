@@ -20,7 +20,8 @@
         "text": "An octopus has three hearts.",
         "detail": "Two gill hearts pump the blood through the gills, where it takes up oxygen. A main heart then supplies the rest of the body."
       }
-    }
+    },
+    "quiz": "truth"
   },
   {
     "id": "f-wombat",
@@ -923,8 +924,14 @@
     "translations": {
       "en": {
         "text": "A sheet of paper folded 42 times would be thicker than the distance to the Moon.",
-        "detail": "Each fold doubles the thickness. At 0.1 millimetres, 42 doublings make about 440,000 kilometres – the Moon is on average about 384,400 kilometres away. In reality paper can only be folded a few times."
+        "detail": "Each fold doubles the thickness. At 0.1 millimetres, 42 doublings make about 440,000 kilometres – the Moon is on average about 384,400 kilometres away. In reality paper can only be folded a few times.",
+        "figureSuffix": " folds"
       }
+    },
+    "quiz": "truth",
+    "figure": {
+      "value": 42,
+      "suffix": "-mal falten"
     }
   },
   {
@@ -1235,7 +1242,8 @@
         "text": "The world's first webcam showed a coffee machine.",
         "detail": "In 1991 researchers in Cambridge pointed a camera at the pot in the corridor – so they could see from their desks whether there was any coffee left."
       }
-    }
+    },
+    "quiz": "truth"
   },
   {
     "id": "f-roemer-beton",
@@ -1279,8 +1287,13 @@
     "translations": {
       "en": {
         "text": "There were Olympic Games more than 2,700 years ago.",
-        "detail": "By the official count they were held at Olympia in the Peloponnese from 776 BC to AD 393. Contests there are confirmed by archaeology from about 700 BC."
+        "detail": "By the official count they were held at Olympia in the Peloponnese from 776 BC to AD 393. Contests there are confirmed by archaeology from about 700 BC.",
+        "figureSuffix": " years"
       }
+    },
+    "figure": {
+      "value": 2700,
+      "suffix": " Jahre"
     }
   },
   {
@@ -1422,7 +1435,8 @@
         "text": "Algae grow in sloths' fur – they give it a greenish tint.",
         "detail": "The algae live in the hair and act as camouflage: among the leaves the animal looks shimmering green, especially in the rainy season."
       }
-    }
+    },
+    "quiz": "truth"
   },
   {
     "id": "f-seepferdchen",
@@ -1548,7 +1562,8 @@
         "text": "Tardigrades survived ten days unprotected in space.",
         "detail": "In 2007 ESA exposed them to the vacuum, cold and UV radiation of space on the FOTON-M3 satellite. After their return there were survivors – even among those exposed to the harshest conditions."
       }
-    }
+    },
+    "quiz": "truth"
   },
   {
     "id": "f-venus-rueckwaerts",
@@ -5833,6 +5848,121 @@
       "en": {
         "text": "Netflix began as an online video store that sent films out on DVD.",
         "detail": "The company was founded in 1997 in Los Gatos, California. In 2007 it entered the video-on-demand business and made content available by streaming."
+      }
+    }
+  },
+  {
+    "id": "f-gruenland",
+    "category_id": "earth",
+    "area": "nature",
+    "min_age": 10,
+    "text": "Grönland heißt wörtlich „Grünland“ – dabei ist das Innere der Insel von einem Eisschild bedeckt.",
+    "detail": "Der Eisschild macht vier Fünftel der Landesfläche aus. Den Namen gab Erik der Rote dem Land im späten 10. Jahrhundert.",
+    "sources": [
+      {
+        "name": "Wikipedia: Grönland",
+        "url": "https://de.wikipedia.org/wiki/Grönland"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-11-28T12:00:00Z",
+    "translations": {
+      "en": {
+        "text": "Greenland literally means “Green Land” – yet the interior of the island is covered by an ice sheet.",
+        "detail": "The ice sheet makes up four fifths of the country's area. Erik the Red gave the land its name in the late 10th century."
+      }
+    }
+  },
+  {
+    "id": "f-island-wald",
+    "category_id": "earth",
+    "area": "nature",
+    "min_age": 10,
+    "text": "Island war einmal viel grüner: Zur Zeit der Besiedlung waren etwa 20 % des Landes bewaldet.",
+    "detail": "Es waren vor allem ausgedehnte Birkenwälder. Rodungen für Weideland, Brennholz und Holzkohle ließen sie verschwinden. Heute fällt Besuchern aus Mitteleuropa der Mangel an Wäldern auf.",
+    "sources": [
+      {
+        "name": "Wikipedia: Island",
+        "url": "https://de.wikipedia.org/wiki/Island"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-11-28T11:50:00Z",
+    "translations": {
+      "en": {
+        "text": "Iceland used to be much greener: when people settled there, about 20% of the land was forested.",
+        "detail": "They were mainly extensive birch forests. Clearing for pasture, firewood and charcoal made them disappear. Today visitors from central Europe notice the lack of forests."
+      }
+    }
+  },
+  {
+    "id": "f-drais-schreibmaschine",
+    "category_id": "technology",
+    "area": "tech",
+    "min_age": 10,
+    "text": "Der Erfinder Karl Drais baute 1825 eine „Schnellschreibmaschine“ mit nur vier mal vier Tasten.",
+    "detail": "Drais tüftelte an vielen Dingen: 1833 entwarf er zum Beispiel einen „Holzsparherd“.",
+    "sources": [
+      {
+        "name": "Wikipedia: Karl Drais",
+        "url": "https://de.wikipedia.org/wiki/Karl_Drais"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-11-28T11:40:00Z",
+    "translations": {
+      "en": {
+        "text": "The inventor Karl Drais built a “high-speed typewriter” with only four times four keys in 1825.",
+        "detail": "Drais tinkered with many things: in 1833, for example, he designed a “wood-saving stove”."
+      }
+    }
+  },
+  {
+    "id": "f-kompass-sued",
+    "category_id": "technology",
+    "area": "tech",
+    "min_age": 10,
+    "text": "Auf chinesischen Kompassen ist nicht Norden, sondern Süden die Hauptrichtung.",
+    "detail": "Seit dem 11. Jahrhundert nutzten Chinesen eine schwimmende, nasse Kompassnadel, die Südweiser hieß.",
+    "sources": [
+      {
+        "name": "Wikipedia: Kompass",
+        "url": "https://de.wikipedia.org/wiki/Kompass"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-11-28T11:30:00Z",
+    "translations": {
+      "en": {
+        "text": "On Chinese compasses the main direction is not north but south.",
+        "detail": "Since the 11th century the Chinese used a floating, wet compass needle called the “south pointer”."
+      }
+    }
+  },
+  {
+    "id": "f-telefon-reis",
+    "category_id": "technology",
+    "area": "language",
+    "min_age": 10,
+    "text": "Das Wort „Telefon“ hat Philipp Reis geprägt.",
+    "detail": "Es stammt aus dem Altgriechischen und setzt sich zusammen aus „fern“ und „Laut, Ton, Stimme“.",
+    "sources": [
+      {
+        "name": "Wikipedia: Telefon",
+        "url": "https://de.wikipedia.org/wiki/Telefon"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-11-28T11:20:00Z",
+    "translations": {
+      "en": {
+        "text": "The word “telephone” was coined by Philipp Reis.",
+        "detail": "It comes from ancient Greek and combines “far” with “sound, tone, voice”."
       }
     }
   }
