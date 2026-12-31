@@ -1,8 +1,8 @@
 # Hinweise an die Redaktion: selbstständig bearbeiten (seit 22.10.2026)
 
 Wunsch des Betreibers (22.10.2026): Hinweise aus der App („Hinweis an die Redaktion“) gehen zuerst an Claude. Claude
-versucht, jeden Hinweis selbst zu lösen. Nur wenn das nicht geht, bekommt der Betreiber eine Mail an
-y.eccard68@gmail.com. Die geplante Aufgabe `wunder-hinweise` läuft täglich und folgt diesem Ablauf.
+versucht, jeden Hinweis selbst zu lösen. Nur wenn das nicht geht, bekommt der Betreiber eine Mail (die
+Adresse steht nur im Auftrag der Aufgabe, nicht hier: Das Repository ist öffentlich). Die geplante Aufgabe `wunder-hinweise` läuft täglich und folgt diesem Ablauf.
 
 ## Regeln (gelten immer)
 
@@ -40,7 +40,7 @@ y.eccard68@gmail.com. Die geplante Aufgabe `wunder-hinweise` läuft täglich und
    - **bleibt** – Inhalt stimmt laut Quelle. `resolution = 'kept'`.
    - **braucht den Betreiber** – z. B. Quelle widerspricht sich, rechtliche Frage (Urheberrecht, Persönlichkeitsrecht),
      Beschwerde über Personen, Hinweis auf Missbrauch, oder eine Änderung wäre größer als ein Textfix. Hinweis offen lassen
-     und **eine** Mail senden (Gmail, an y.eccard68@gmail.com, Betreff „Wunder: Hinweis braucht deine Entscheidung“):
+     und **eine** Mail senden (Gmail, an die Adresse aus dem Auftrag, Betreff „Wunder: Hinweis braucht deine Entscheidung“):
      welcher Inhalt, was gemeldet wurde (kurz), was Claude geprüft hat, welche Optionen es gibt, Empfehlung.
      Pro Hinweis höchstens eine Mail – im Protokoll vermerken, damit der nächste Lauf nicht erneut mailt.
 5. Protokoll: eine Zeile pro Hinweis in `docs/HINTS-LOG.md` (neueste oben): Datum · Hinweis-ID · Inhalt · Grund ·

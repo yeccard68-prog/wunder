@@ -8,8 +8,8 @@
 // largest item at most 25 times the smallest (area) or 6 times (height) – otherwise the small one would vanish.
 import fs from "node:fs";
 import { rng } from "./lib-rng.mjs";
+import { UA } from "../client-name.mjs";
 
-const UA = "wunder-content/1.0 (learning app; y.eccard68@gmail.com)";
 async function sparql(query) {
   for (let attempt = 1; ; attempt++) {
     try {

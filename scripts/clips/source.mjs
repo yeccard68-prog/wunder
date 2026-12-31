@@ -3,10 +3,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { UA } from "../client-name.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const CACHE = path.join(here, ".cache");
-export const USER_AGENT = "WunderLearningApp/0.1 (educational clips; contact: https://github.com/yeccard68-prog/wunder)";
+export const USER_AGENT = UA;
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const MAX = 300e6;
 

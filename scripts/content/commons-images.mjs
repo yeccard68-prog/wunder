@@ -10,11 +10,11 @@
 // unless the photographer released it (CC0 / CC licence).
 import fs from "node:fs";
 import sharp from "sharp";
+import { UA } from "../client-name.mjs";
 
 sharp.cache(false);
 const PROP = { flags: "P41" }; // which Wikidata property holds the picture (default: P18 image)
 
-const UA = "wunder-content/1.0 (learning app; y.eccard68@gmail.com)";
 const WIDTH = 480;
 const wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
 async function json(url, body) {

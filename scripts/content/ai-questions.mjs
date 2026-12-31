@@ -6,11 +6,11 @@
 // Output: content/_ai/<run>.json (kept questions + rejected ones with the reason) – reviewed before any import.
 import fs from "node:fs";
 import Anthropic from "@anthropic-ai/sdk";
+import { UA } from "../client-name.mjs";
 
 const MODEL = "claude-opus-5-5";
 const PRICE = { input: 4, output: 20, cacheRead: 0.2, cacheWrite: 5 }; // $ per million tokens (Claude Opus 5.5, standard API)
 const PER_ARTICLE = 5;
-const UA = "wunder-content/1.0 (learning app; y.eccard68@gmail.com)";
 
 // probe: 40 articles across all topics – no medicine/health, no wars, rulers or living people (content rules of the app)
 const PROBE = [

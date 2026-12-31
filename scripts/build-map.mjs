@@ -4,6 +4,7 @@
 //   node scripts/build-map.mjs
 import fs from "node:fs";
 import { feature } from "topojson-client";
+import { UA } from "./client-name.mjs";
 
 const W = 1000, TOP = 84, BOTTOM = -58; // equirectangular, without Antarctica
 const H = Math.round((W * (TOP - BOTTOM)) / 360);
@@ -14,7 +15,7 @@ const topo = JSON.parse(fs.readFileSync("node_modules/world-atlas/countries-110m
 const world = feature(topo, topo.objects.countries);
 
 async function sparql(query) {
-  const r = await fetch("https://query.wikidata.org/sparql", { method: "POST", headers: { "user-agent": "wunder-content/1.0", accept: "application/sparql-results+json", "content-type": "application/x-www-form-urlencoded" }, body: "query=" + encodeURIComponent(query) });
+  const r = await fetch("https://query.wikidata.org/sparql", { method: "POST", headers: { "user-agent": UA, accept: "application/sparql-results+json", "content-type": "application/x-www-form-urlencoded" }, body: "query=" + encodeURIComponent(query) });
   if (!r.ok) throw new Error(`Wikidata ${r.status}`);
   return (await r.json()).results.bindings;
 }

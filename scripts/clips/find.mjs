@@ -3,10 +3,11 @@
 //   node scripts/clips/find.mjs nasa "perseverance landing"
 //   node scripts/clips/find.mjs archive "assembly line" [collection]
 // Only public-domain and CC0 / CC BY / CC BY-SA material may be used (no NC, no ND).
+import { UA } from "../client-name.mjs";
 const [source, query, extra] = process.argv.slice(2);
-const UA = { "User-Agent": "WunderLearningApp/0.1 (content research; contact: https://github.com/yeccard68-prog/wunder)" };
+const HEADERS = { "User-Agent": UA };
 const strip = (s) => (s ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
-const get = async (url) => (await fetch(url, { headers: UA })).json();
+const get = async (url) => (await fetch(url, { headers: HEADERS })).json();
 
 if (source === "commons") {
   const api = "https://commons.wikimedia.org/w/api.php?format=json&origin=*";

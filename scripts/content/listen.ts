@@ -6,6 +6,7 @@
 //   npx tsx scripts/content/listen.ts --check    → re-read the stored revisions and compare (no write)
 import fs from "node:fs";
 import { parseScore, type Note } from "../../lib/lilypond";
+import { UA } from "../client-name.mjs";
 
 type Spec = { id: string; title: string; score: number; from?: number; beats?: number; composer: string; died: number };
 
@@ -30,7 +31,7 @@ async function wikitext(title: string, revid?: number): Promise<{ revid: number;
   const q = revid ? `revids=${revid}` : `titles=${encodeURIComponent(title)}`;
   let body = "";
   for (let attempt = 0; attempt < 4; attempt++) {
-    const r = await fetch(`${API}?action=query&prop=revisions&rvprop=ids|content&rvslots=main&format=json&formatversion=2&${q}`, { headers: { "User-Agent": "wunder-content-build" } });
+    const r = await fetch(`${API}?action=query&prop=revisions&rvprop=ids|content&rvslots=main&format=json&formatversion=2&${q}`, { headers: { "User-Agent": UA } });
     body = await r.text();
     if (r.ok && body.startsWith("{")) break;
     await new Promise((res) => setTimeout(res, 15000 * (attempt + 1))); // rate limited: wait and try again
