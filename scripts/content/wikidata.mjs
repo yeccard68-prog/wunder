@@ -11,7 +11,8 @@
 import fs from "node:fs";
 import { rng } from "./lib-rng.mjs";
 
-const UA = "wunder-content/1.0 (learning app; y.eccard68@gmail.com)";
+// no personal contact in the code: set WIKIDATA_UA yourself to send one (Wikimedia asks for a contact in the user agent)
+const UA = process.env.WIKIDATA_UA || "wunder-content/1.0 (learning app)";
 async function sparql(query) {
   for (let attempt = 1; ; attempt++) {
     try {
