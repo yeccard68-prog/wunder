@@ -3430,8 +3430,13 @@
     "translations": {
       "en": {
         "text": "The first human in space orbited the Earth in only 108 minutes, officially.",
-        "detail": "Yuri Gagarin flew once around the Earth aboard Vostok 1 on 12 April 1961. By a more precise count it was actually 106 minutes. He landed in the Volga region."
+        "detail": "Yuri Gagarin flew once around the Earth aboard Vostok 1 on 12 April 1961. By a more precise count it was actually 106 minutes. He landed in the Volga region.",
+        "figureSuffix": " minutes"
       }
+    },
+    "figure": {
+      "value": 108,
+      "suffix": " Minuten"
     }
   },
   {
@@ -3478,7 +3483,8 @@
         "text": "At the 1900 Olympics in Paris, some athletes never learned that they had competed at the Olympic Games.",
         "detail": "In Paris, women were allowed to take part for the first time, for example in golf. The competitions were spread all over the city. The IOC counts at least 89 events, 2 of them for women only."
       }
-    }
+    },
+    "quiz": "truth"
   },
   {
     "id": "f-tour-1903",
@@ -3844,8 +3850,13 @@
     "translations": {
       "en": {
         "text": "More than 800 languages are spoken in Papua New Guinea.",
-        "detail": "There are 839 languages and dialects – depending on the source, 11 to 25 per cent of all living languages in the world."
+        "detail": "There are 839 languages and dialects – depending on the source, 11 to 25 per cent of all living languages in the world.",
+        "figureSuffix": " languages"
       }
+    },
+    "figure": {
+      "value": 800,
+      "suffix": " Sprachen"
     }
   },
   {
@@ -4291,8 +4302,14 @@
     "translations": {
       "en": {
         "text": "A piano piece by Erik Satie is meant to be played 840 times in a row.",
-        "detail": "The instruction is in a short text on the score of 'Vexations'. Whether Satie meant the number seriously is uncertain. The piece was only printed in 1949, long after his death."
+        "detail": "The instruction is in a short text on the score of 'Vexations'. Whether Satie meant the number seriously is uncertain. The piece was only printed in 1949, long after his death.",
+        "figureSuffix": " times"
       }
+    },
+    "quiz": "truth",
+    "figure": {
+      "value": 840,
+      "suffix": " Mal"
     }
   },
   {
@@ -4406,8 +4423,13 @@
     "translations": {
       "en": {
         "text": "Vincent van Gogh left more than 900 paintings – he painted most of them in the last ten years of his life.",
-        "detail": "He lived to be only 37. On top of that there are more than 1,000 drawings and a large correspondence, above all with his brother Theo, who dealt in his pictures."
+        "detail": "He lived to be only 37. On top of that there are more than 1,000 drawings and a large correspondence, above all with his brother Theo, who dealt in his pictures.",
+        "figureSuffix": " paintings"
       }
+    },
+    "figure": {
+      "value": 900,
+      "suffix": " Gemälde"
     }
   },
   {
@@ -4523,7 +4545,8 @@
         "text": "Rembrandt's 'Night Watch' was cut down in 1715 – three figures disappeared.",
         "detail": "Two soldiers and a child were lost on the left edge. An old copy, which now also hangs in the Rijksmuseum in Amsterdam, shows what the picture looked like before."
       }
-    }
+    },
+    "quiz": "truth"
   },
   {
     "id": "f-hokusai-siebzig",
@@ -5963,6 +5986,121 @@
       "en": {
         "text": "The word “telephone” was coined by Philipp Reis.",
         "detail": "It comes from ancient Greek and combines “far” with “sound, tone, voice”."
+      }
+    }
+  },
+  {
+    "id": "f-solmisation",
+    "category_id": "music",
+    "area": "language",
+    "min_age": 10,
+    "text": "Das „Do“ in „Do-Re-Mi“ hieß ursprünglich „Ut“.",
+    "detail": "Guido von Arezzo (geboren etwa 992) ordnete sechs Tonstufen sechs Silben zu: ut, re, mi, fa, sol, la. Er nahm sie aus einem lateinischen Johannes-Hymnus. Später kam eine siebte Silbe dazu, und „do“ ersetzte das unsangliche „ut“.",
+    "sources": [
+      {
+        "name": "Wikipedia: Solmisation",
+        "url": "https://de.wikipedia.org/wiki/Solmisation"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-12-31T12:00:00Z",
+    "translations": {
+      "en": {
+        "text": "The “do” in “do-re-mi” was originally called “ut”.",
+        "detail": "Guido of Arezzo (born around 992) assigned six syllables to six steps of the scale: ut, re, mi, fa, sol, la. He took them from a Latin hymn to John. Later a seventh syllable was added, and “do” replaced the unsingable “ut”."
+      }
+    }
+  },
+  {
+    "id": "f-bayeux-komet",
+    "category_id": "art",
+    "area": "history",
+    "min_age": 10,
+    "text": "Der Teppich von Bayeux ist rund 68 Meter lang – und zeigt den Halleyschen Kometen.",
+    "detail": "Die Stickarbeit entstand in der zweiten Hälfte des 11. Jahrhunderts und erzählt in 58 Einzelszenen die Eroberung Englands. Sie enthält die erste bekannte bildliche Darstellung des Halleyschen Kometen. 2007 wurde sie ins UNESCO-Weltdokumentenerbe aufgenommen.",
+    "sources": [
+      {
+        "name": "Wikipedia: Teppich von Bayeux",
+        "url": "https://de.wikipedia.org/wiki/Teppich_von_Bayeux"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-12-31T11:50:00Z",
+    "translations": {
+      "en": {
+        "text": "The Bayeux Tapestry is about 68 metres long – and shows Halley's Comet.",
+        "detail": "The embroidery was made in the second half of the 11th century and tells the conquest of England in 58 scenes. It contains the first known picture of Halley's Comet. In 2007 it was added to UNESCO's Memory of the World."
+      }
+    }
+  },
+  {
+    "id": "f-orgel-dichte",
+    "category_id": "music",
+    "area": "culture",
+    "min_age": 10,
+    "text": "Deutschland hat rund 50.000 Orgeln – so viele Pfeifenorgeln auf seine Fläche wie kein anderes Land.",
+    "detail": "Nach Fläche und Einwohnerzahl ist die Dichte weltweit am höchsten. Bekannt sind Orgeln übrigens schon seit der Antike.",
+    "sources": [
+      {
+        "name": "Wikipedia: Orgel",
+        "url": "https://de.wikipedia.org/wiki/Orgel"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-12-31T11:40:00Z",
+    "translations": {
+      "en": {
+        "text": "Germany has around 50,000 organs – the highest density of pipe organs of any country.",
+        "detail": "Measured by area and population, the density is the highest in the world. Organs, by the way, have been known since antiquity."
+      }
+    }
+  },
+  {
+    "id": "f-didgeridoo",
+    "category_id": "music",
+    "area": "history",
+    "min_age": 10,
+    "text": "Die ältesten bekannten Hinweise auf das Didgeridoo sind etwa 2500 bis 3500 Jahre alte Felsmalereien.",
+    "detail": "Man geht heute davon aus, dass das Instrument zunächst nur im äußersten Norden Australiens gespielt wurde, in Arnhemland.",
+    "sources": [
+      {
+        "name": "Wikipedia: Didgeridoo",
+        "url": "https://de.wikipedia.org/wiki/Didgeridoo"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-12-31T11:30:00Z",
+    "translations": {
+      "en": {
+        "text": "The oldest known evidence of the didgeridoo is rock paintings about 2,500 to 3,500 years old.",
+        "detail": "Today it is thought that the instrument was at first played only in the far north of Australia, in Arnhem Land."
+      }
+    }
+  },
+  {
+    "id": "f-kuckucksuhr",
+    "category_id": "culture",
+    "area": "curious",
+    "min_age": 10,
+    "text": "Das Gehäuse einer Kuckucksuhr ist meist einem Bahnwärterhäuschen nachempfunden.",
+    "detail": "Diese Grundform mit Schrägdach hat sich seit der Mitte des 19. Jahrhunderts durchgesetzt. Gefertigt werden Kuckucksuhren traditionell vor allem im Schwarzwald.",
+    "sources": [
+      {
+        "name": "Wikipedia: Kuckucksuhr",
+        "url": "https://de.wikipedia.org/wiki/Kuckucksuhr"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2026-12-31T11:20:00Z",
+    "translations": {
+      "en": {
+        "text": "The case of a cuckoo clock is usually modelled on a railway guard's hut.",
+        "detail": "This basic shape with a sloping roof has been the norm since the mid-19th century. Cuckoo clocks are traditionally made mainly in the Black Forest."
       }
     }
   }
