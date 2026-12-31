@@ -6,7 +6,7 @@
 // Output: content/_ai/<run>.json (kept questions + rejected ones with the reason) – reviewed before any import.
 import fs from "node:fs";
 import Anthropic from "@anthropic-ai/sdk";
-import { UA } from "../client-name.mjs";
+import { politeFetch } from "../polite-fetch.mjs";
 
 const MODEL = "claude-opus-5-5";
 const PRICE = { input: 4, output: 20, cacheRead: 0.2, cacheWrite: 5 }; // $ per million tokens (Claude Opus 5.5, standard API)
@@ -68,7 +68,7 @@ const SCHEMA = {
 };
 
 async function article(title) {
-  const r = await fetch(`https://de.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=${encodeURIComponent(title)}`, { headers: { "user-agent": UA } });
+  const r = await politeFetch(`https://de.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=${encodeURIComponent(title)}`);
   const page = Object.values((await r.json()).query.pages)[0];
   // the first ~12 000 characters: enough for five questions, keeps the cost per article bounded
   return { title: page.title, text: (page.extract ?? "").slice(0, 12000) };

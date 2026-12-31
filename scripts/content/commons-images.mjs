@@ -10,7 +10,7 @@
 // unless the photographer released it (CC0 / CC licence).
 import fs from "node:fs";
 import sharp from "sharp";
-import { UA } from "../client-name.mjs";
+import { politeFetch, UA } from "../polite-fetch.mjs";
 
 sharp.cache(false);
 const PROP = { flags: "P41" }; // which Wikidata property holds the picture (default: P18 image)
@@ -20,7 +20,7 @@ const wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
 async function json(url, body) {
   for (let attempt = 1; ; attempt++) {
     try {
-      const r = await fetch(url, body ? { method: "POST", headers: { "user-agent": UA, "content-type": "application/x-www-form-urlencoded", accept: "application/json" }, body } : { headers: { "user-agent": UA } });
+      const r = await politeFetch(url, body ? { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded", accept: "application/json" }, body } : {});
       if (!r.ok) throw new Error(`${r.status} ${url.slice(0, 60)}`);
       return await r.json();
     } catch (e) {

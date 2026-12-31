@@ -6,10 +6,10 @@
 // Studies without a free lead image keep none (a drawn sketch can be added by hand later).
 import fs from "node:fs";
 import sharp from "sharp";
-import { UA } from "../client-name.mjs";
+import { politeFetch, UA } from "../polite-fetch.mjs";
 
 sharp.cache(false);
-const api = async (params) => (await (await fetch(`https://de.wikipedia.org/w/api.php?format=json&${params}`, { headers: { "user-agent": UA } })).json()).query;
+const api = async (params) => (await (await politeFetch(`https://de.wikipedia.org/w/api.php?format=json&${params}`)).json()).query;
 const strip = (html) => (html ?? "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const FREE = /^(CC0|CC BY(-SA)? \d\.\d|public domain|gemeinfrei)/i;
 

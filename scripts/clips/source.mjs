@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { UA } from "../client-name.mjs";
+import { UA } from "../polite-fetch.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const CACHE = path.join(here, ".cache");

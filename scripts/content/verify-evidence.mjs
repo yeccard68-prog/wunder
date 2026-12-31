@@ -5,7 +5,7 @@
 // Exit code 1 if anything is missing or not found – then the batch must not be merged.
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { UA } from "../client-name.mjs";
+import { politeFetch } from "../polite-fetch.mjs";
 
 const file = process.argv[2];
 if (!file) throw new Error("usage: node scripts/content/verify-evidence.mjs <batch.mjs>");
@@ -15,25 +15,17 @@ const evidence = batch.evidence ?? {};
 
 const norm = (s) => s.normalize("NFC").replace(/[„“”"«»]/g, '"').replace(/[‚‘’']/g, "'").replace(/[–—]/g, "-").replace(/\s+/g, " ").trim().toLowerCase();
 const cache = new Map();
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function article(lang, title) {
   const key = `${lang}|${title}`;
   if (cache.has(key)) return cache.get(key);
   const url = `https://${lang}.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${encodeURIComponent(title)}`;
-  for (let attempt = 0; attempt < 3; attempt++) {
-    const res = await fetch(url, { headers: { "User-Agent": UA } });
-    if (res.ok) {
-      const page = Object.values((await res.json()).query.pages)[0];
-      const text = page.extract ? norm(page.extract) : null;
-      cache.set(key, text);
-      await sleep(1200); // be gentle with the API
-      return text;
-    }
-    await sleep(3000 * (attempt + 1));
-  }
-  cache.set(key, null);
-  return null;
+  const res = await politeFetch(url);
+  if (!res.ok) throw new Error(`Wikipedia answers ${res.status} for ${key} – the check is not finished, run it again later`);
+  const page = Object.values((await res.json()).query.pages)[0];
+  const text = page.extract ? norm(page.extract) : null;
+  cache.set(key, text);
+  return text;
 }
 
 // structure: the right field order, known area and topic, a new id, every text in both languages

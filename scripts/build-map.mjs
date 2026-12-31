@@ -4,7 +4,7 @@
 //   node scripts/build-map.mjs
 import fs from "node:fs";
 import { feature } from "topojson-client";
-import { UA } from "./client-name.mjs";
+import { UA } from "./polite-fetch.mjs";
 
 const W = 1000, TOP = 84, BOTTOM = -58; // equirectangular, without Antarctica
 const H = Math.round((W * (TOP - BOTTOM)) / 360);
