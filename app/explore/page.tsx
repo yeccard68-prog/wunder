@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState, type ReactNode } from "react";
-import { ArrowRight, BookOpen, Clapperboard, FlaskConical, Lightbulb, Play, Puzzle, Search, Shapes, Swords, Users, X, Zap } from "lucide-react";
+import { ArrowRight, BookOpen, Clapperboard, FlaskConical, Gamepad2, Lightbulb, Play, Puzzle, Search, Shapes, Swords, Users, X, Zap } from "lucide-react";
 import Feed from "@/components/Feed";
 import { BookCover } from "@/components/books/InsightCard";
 import { Empty, Ring } from "@/components/ui";
@@ -82,6 +82,7 @@ export default function ExplorePage() {
     ...(child ? [] : [{ href: "/duel/", Icon: Swords, title: t("Duell"), text: t("Freunde, Zufall oder Computer"), color: "var(--accent)" }]),
     { href: "/quiz/", Icon: Zap, title: t("Quiz"), text: t("Üben und Wiederholen"), color: "var(--tech)" },
     { href: "/riddles/", Icon: Puzzle, title: t("Rätsel"), text: t("Gitterrätsel, Logik-Aufgaben, Rechenübungen und {n} Knobelaufgaben", { n: items.filter((i) => i.hints?.length).length }), color: "var(--math)" },
+    { href: "/games/", Icon: Gamepad2, title: t("Minispiele"), text: t("Tempo, Geschick und Gedächtnis"), color: "var(--sport)" },
   ];
   const featured = picks.animations[0];
 
@@ -137,9 +138,9 @@ export default function ExplorePage() {
           {/* ways to play */}
           <section>
             <h2 className="mb-2 font-display text-xl font-semibold">{t("Spielen")}</h2>
-            <div className="grid grid-cols-3 gap-2.5">
+            <div className={`grid gap-2.5 ${play.length === 4 ? "grid-cols-2" : "grid-cols-3"}`}>
               {play.map(({ href, Icon, title, text, color }) => (
-                <Link key={href} href={href} className="press flex aspect-[4/5] flex-col justify-between rounded-3xl p-3.5 text-white" style={{ background: tint(color) }}>
+                <Link key={href} href={href} className={`press flex flex-col justify-between rounded-3xl p-3.5 text-white ${play.length === 4 ? "aspect-[4/3]" : "aspect-[4/5]"}`} style={{ background: tint(color) }}>
                   <Icon size={26} />
                   <span>
                     <span className="block font-display text-lg font-semibold leading-tight">{title}</span>

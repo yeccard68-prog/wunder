@@ -13,6 +13,7 @@
 | Fakten („Wusstest du?“) | 199 | im Feed und unter Entdecken → Fakten, je mit Quelle |
 | Themen | 14 | |
 | Rätsel und Übungen | „Rätsel des Tages“: täglich drei Aufgaben in wechselnder Mischung (Logikfrage, Knobelei, Gitterrätsel); 27 Übungsarten, 7 Gitterrätsel-Arten, 63 Knobelaufgaben mit Tipps | werden auf dem Gerät erzeugt und vor dem Zeigen gelöst; Stufe 1–5 je Art passt sich an (`docs/BACKEND.md` Abschnitt 98) |
+| Minispiele | sechs kurze Spiele unter Entdecken: Blitzstart (Reaktion), Zahlenjagd (Tempo), Farbfalle (Konzentration), Glühwürmchen (Geschick), Merkfeld (Gedächtnis), Sortierblitz (Kopfrechnen); täglich eins als „Spiel des Tages“ | laufen ganz auf dem Gerät, Bestwerte bleiben dort, keine Ranglisten; drei Schwierigkeitsstufen nach Alter (`docs/BACKEND.md` Abschnitt 143) |
 | Duelle | drei Runden à drei Fragen, gegen Freunde (Link/Code), Zufallsgegner oder den Computer (drei Stufen); im Demo-Modus gegen einen Übungsgegner | Regeln, Zeitlimit und Antworten auf dem Server; Melden und Sperren eingebaut |
 | Gruppen und Chat | Gruppen per Code, Gruppenrunden (6 Fragen, 3 Tage, Rangliste); Chat in Duellen und Gruppen nur ab 16 | Filter, Melden, Blockieren, Prüfbildschirm, Löschung nach 90 Tagen; Nutzungsbedingungen und Meldestelle fehlen noch (`docs/LEGAL.md` Punkt 4) |
 

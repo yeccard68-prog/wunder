@@ -7,7 +7,7 @@ const base = (process.argv[2] ?? "https://wunder-one.vercel.app").replace(/\/$/,
 const videos = JSON.parse(fs.readFileSync("content/videos.json", "utf8")).filter((v) => v.status === "published");
 const problems = [];
 
-for (const page of ["/", "/clips/", "/quiz/", "/profile/", "/social/", "/explain/", "/explore/", "/library/", "/books/", "/legal/", "/lab/", "/riddles/", "/duel/", "/facts/"]) {
+for (const page of ["/", "/clips/", "/quiz/", "/profile/", "/social/", "/explain/", "/explore/", "/library/", "/books/", "/legal/", "/lab/", "/riddles/", "/duel/", "/facts/", "/games/"]) {
   const r = await fetch(base + page, { redirect: "manual" });
   if (r.status !== 200) problems.push(`${page}: HTTP ${r.status}${r.status === 302 || r.status === 401 ? " (login required – deployment protection?)" : ""}`);
 }
