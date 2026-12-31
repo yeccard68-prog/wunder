@@ -80,7 +80,7 @@ export default function ExplorePage() {
     ...(child ? [] : [{ href: "/duel/", Icon: Swords, title: t("Duell"), text: t("Freunde, Zufall oder Computer"), color: "var(--accent)" }]),
     { href: "/quiz/", Icon: Zap, title: t("Quiz"), text: t("Üben und Wiederholen"), color: "var(--tech)" },
     { href: "/riddles/", Icon: Puzzle, title: t("Rätsel"), text: t("Gitterrätsel, Logik-Aufgaben, Rechenübungen und {n} Knobelaufgaben", { n: items.filter((i) => i.hints?.length).length }), color: "var(--math)" },
-    { href: "/games/", Icon: Gamepad2, title: t("Minispiele"), text: t("Tempo, Geschick und Gedächtnis"), color: "var(--sport)" },
+    { href: "/games/", Icon: Gamepad2, title: t("Minispiele"), text: t("Tempo, Gespür, Köpfchen und Wissen"), color: "var(--sport)" },
   ];
   const featured = picks.animations[0];
 

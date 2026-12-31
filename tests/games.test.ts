@@ -2,12 +2,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  BALLOONS, BALLOON_BURST, BALLOON_START, CLOCK_ROUNDS, CLOCK_SHOWN_MS, GAMES, GAME_SECONDS, HUES, LINE_ROUNDS, PICTURES, RULES, SHIP_Y,
+  BALLOONS, BALLOON_BURST, BALLOON_START, CLOCK_ROUNDS, CLOCK_SHOWN_MS, GAMES, GROUPS, GAME_SECONDS, HUES, LINE_ROUNDS, PICTURES, RULES, SHIP_Y,
   arrowAnswer, arrowCards, average, balloonPoints, balloonSize, balloons, clockTargets, colorTrials, feedGames, fireflies, fireflyLife, flightHits,
   flightThings, flightY, formatScore, gameById, gameEntryId, gameOfDay, gameState, huesFor, huntGrid, huntSize, isPrime, levelOf, linePlace, linePoints,
   lineTasks, lineText, lowerIsBetter, makeMaze, mazeFollow, mazeOpen, mazeSizes, mazeWay, memoryCells, memoryMax, memoryShowMs, memorySize, memoryStart,
   oddBoards, oddMax, pairCards, pairCount, reactionDelays, recordResult, resultKey, sortRun, swipeDir, tally, todaysBest, type Level,
 } from "../lib/games";
+import { VIEW_NAME } from "../lib/games-world";
 import { minGap } from "../lib/rotation";
 import en from "../lib/locales/en.json";
 import { readFileSync, readdirSync } from "node:fs";
@@ -15,9 +16,10 @@ import { readFileSync, readdirSync } from "node:fs";
 const LEVELS: Level[] = [0, 1, 2];
 const addDays = (date: string, n: number) => new Date(Date.parse(`${date}T00:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10);
 
-test("fourteen games with distinct ids, names and colours, a rule each and a word for the points", () => {
-  assert.equal(GAMES.length, 14);
-  for (const key of ["id", "name", "color", "goal"] as const) assert.equal(new Set(GAMES.map((g) => g[key])).size, GAMES.length, key);
+test("twenty games with distinct ids and names, a rule each and a word for the points; neighbours differ in colour", () => {
+  assert.equal(GAMES.length, 20);
+  GAMES.forEach((g, i) => { for (const next of GAMES.slice(i + 1, i + 3)) assert.notEqual(g.color, next.color, `${g.id} and ${next.id}`); });
+  for (const key of ["id", "name", "skill", "goal"] as const) assert.equal(new Set(GAMES.map((g) => g[key])).size, GAMES.length, key);
   for (const g of GAMES) {
     assert.ok(g.name && g.skill && g.goal.length > 20, g.id);
     assert.equal(gameById(g.id), g);
@@ -379,8 +381,13 @@ test("Augenmaß: eight numbers, each on its line, none twice, written the way th
   assert.equal(linePoints(0.4), 0);
 });
 
+test("the overview has four groups, none of them (nearly) empty", () => {
+  for (const [id, name] of GROUPS) assert.ok(GAMES.filter((g) => g.group === id).length >= 4, name);
+});
+
 test("every text of the minigames has an English version", () => {
   for (const g of GAMES) for (const text of [g.name, g.skill, g.goal, ...(g.count ?? [])]) assert.ok(text in en, text);
+  for (const text of [...GROUPS.map(([, name]) => name), ...Object.values(VIEW_NAME)]) assert.ok(text in en, text);
   // … and so has every text in the components: t("…") with a fixed string, and the names of the pictures and arrows
   const dir = new URL("../components/games/", import.meta.url);
   for (const file of readdirSync(dir)) {

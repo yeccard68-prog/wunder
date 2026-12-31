@@ -1,8 +1,12 @@
+import { readFileSync } from "node:fs";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import {
-  BALLOON_BURST, GAMES, SHIP_Y, arrowAnswer, arrowCards, balloonSize, balloons, clockTargets, flightThings, gameOfDay, linePlace, lineTasks, lineText, makeMaze,
-  mazeSizes, mazeWay, oddBoards, pairCards, type Dir, type GameId,
+  BALLOON_BURST, BEATS_GIVEN, BEAT_TAPS, GAMES, GROUPS, SHIP_Y, arrowAnswer, arrowCards, balloonSize, balloons, beatTempos, clockTargets, flightThings, gameOfDay,
+  linePlace, lineTasks, lineText, makeMaze, mazeSizes, mazeWay, oddBoards, pairCards, turnCards, type Dir, type GameId,
 } from "../lib/games";
+import { earlier, timePairs, yearText } from "../lib/games-time";
+import { saladTasks } from "../lib/games-words";
+import { flagRounds, kmTo, ringsOf, spotPoints, spotTasks, viewOf, within, type Country, type RegionMap, type ViewId } from "../lib/games-world";
 
 // Minispiele: the overview (/games/), each game played to its result on the device, and a game played in its card in
 // the feed. The clock is faked so the waits and the 30 seconds of the timed games pass at once.
@@ -45,13 +49,14 @@ async function settled(at: Locator) {
   return (await at.boundingBox())!;
 }
 
-test("Explore leads to the minigames: the game of the day on top, all of them below", async ({ page }) => {
+test("Explore leads to the minigames: the game of the day on top, all of them below in four groups", async ({ page }) => {
   await signIn(page);
   await page.goto("/explore/");
   await page.getByRole("link", { name: /Minispiele/ }).click();
   await expect(page.getByRole("heading", { name: "Minispiele", exact: true })).toBeVisible();
   await expect(page.getByTestId("game-row")).toHaveCount(GAMES.length);
   await expect(page.getByTestId("game-row").first()).toContainText("Noch nicht gespielt");
+  await expect(page.getByTestId("game-group").getByRole("heading")).toHaveText(GROUPS.map(([, name]) => name));
   await page.getByTestId("game-of-the-day").click();
   await expect(page.getByTestId("game")).toBeVisible();
   await expect(page.getByTestId("game")).toContainText("Spiel des Tages");
@@ -74,8 +79,9 @@ test("Zahlenjagd: 1 to 25 in order, a wrong tap costs a second, the result becom
   await expect(result(page)).toContainText("1 falscher Tipp (+1 s)");
   await expect(page.getByTestId("game-best")).toHaveText("Dein erster Bestwert");
   await page.getByRole("button", { name: "Anderes Spiel" }).click();
-  await expect(page.getByTestId("game-row").last()).toContainText("Zahlenjagd"); // what is still new comes first
-  await expect(page.getByTestId("game-row").last()).toContainText(/Bestwert \d+,\d s/);
+  const row = page.getByTestId("game-group").first().getByTestId("game-row").last(); // what is still new comes first in its group
+  await expect(row).toContainText("Zahlenjagd");
+  await expect(row).toContainText(/Bestwert \d+,\d s/);
 });
 
 test("Blitzstart: a tap before “Jetzt!” is too early, then five reactions give the average", async ({ page }) => {
@@ -329,10 +335,162 @@ test("Augenmaß: slide to the spot and let go – the closer, the more", async (
     await page.mouse.move(line.x + line.width * place, line.y - 30, { steps: 4 });
     await expect(page.getByTestId("line-word")).toHaveText("Tippe auf die Linie, schieb, lass los."); // nothing is fixed yet
     await page.mouse.up();
-    await expect(page.getByTestId("line-word")).toHaveText(i ? /^Perfekt! (9[7-9]|100)\s%$/ : /^Knapp daneben (59|60|61)\s%$/);
+    await expect(page.getByTestId("line-word")).toHaveText(i ? /^Perfekt! (9[7-9]|100)\s%$/ : /^Etwas daneben (59|60|61)\s%$/);
     await page.clock.runFor(1300);
   }
   await expect(score(page)).toHaveText(/^9[2-5] % genau$/);
+});
+
+test("Flaggenparade: a wrong flag says whose it is, the right one leads on, and after 30 seconds the points are in", async ({ page }) => {
+  const rounds = flagRounds(2, await openStill(page, "flaggenparade"));
+  const country = page.getByTestId("flag-country"), flag = (c: Country) => page.locator(`[data-testid="flag-option"][data-iso="${c.iso}"]`);
+  await expect(country).toHaveText(rounds[0].answer.de);
+  const wrong = rounds[0].options.find((c) => c !== rounds[0].answer)!;
+  await flag(wrong).click();
+  await expect(flag(wrong)).toHaveText(wrong.de);
+  await flag(wrong).click(); // once is enough
+  for (const { answer } of rounds.slice(0, 5)) {
+    await expect(country).toHaveText(answer.de);
+    await flag(answer).click();
+  }
+  await expect(country).toHaveText(rounds[5].answer.de);
+  await page.clock.runFor(30_000);
+  await expect(score(page)).toHaveText("4 Punkte");
+  await expect(result(page)).toContainText("5 richtig · 1 falsch");
+});
+
+/** Where to tap for a country, from 0 to 1 across the map: well inside its biggest part. */
+const regions = JSON.parse(readFileSync("public/map/regions.json", "utf8")) as RegionMap;
+function middleOf(iso: string, view: ViewId): [number, number] {
+  const v = viewOf(view), rings = ringsOf(regions.shapes[iso]), all = rings.flat().filter(([x, y]) => x * v.k > v.x && x * v.k < v.x + v.size && y > v.y && y < v.y + v.size);
+  let best: [number, number] = [0, 0], room = -1;
+  for (let i = 1; i < 40; i++)
+    for (let k = 1; k < 40; k++) {
+      const [x0, x1, y0, y1] = [Math.min(...all.map((p) => p[0])), Math.max(...all.map((p) => p[0])), Math.min(...all.map((p) => p[1])), Math.max(...all.map((p) => p[1]))];
+      const x = x0 + ((x1 - x0) * i) / 40, y = y0 + ((y1 - y0) * k) / 40;
+      if (!within(rings, x, y)) continue;
+      const d = Math.min(...all.map((p) => Math.hypot((p[0] - x) * v.k, p[1] - y)));
+      if (d > room) [best, room] = [[(x * v.k - v.x) / v.size, (y - v.y) / v.size], d];
+    }
+  return best;
+}
+
+test("Punktlandung: let go on the country, and how far off a miss was", async ({ page }) => {
+  const tasks = spotTasks(2, await openStill(page, "punktlandung")), points: number[] = [];
+  for (const [i, { country, view }] of tasks.entries()) {
+    await expect(page.getByTestId("spot-status")).toHaveText(`Land ${i + 1} von 8`);
+    await expect(page.getByTestId("spot-country")).toHaveText(country.de);
+    const v = viewOf(view), rings = ringsOf(regions.shapes[country.iso]), off = ([a, b]: [number, number]) => kmTo(rings, (v.x + a * v.size) / v.k, v.y + b * v.size);
+    // the first one in the corner of the map that is farthest from the country, the others right on it
+    const at = i ? middleOf(country.iso, view) : ([[0.03, 0.03], [0.97, 0.03], [0.03, 0.97], [0.97, 0.97]] as [number, number][]).sort((a, b) => off(b) - off(a))[0];
+    const map = (await page.getByTestId("spot-map").boundingBox())!;
+    await page.mouse.move(map.x + map.width / 2, map.y + map.height / 2);
+    await page.mouse.down();
+    await page.mouse.move(map.x + map.width * at[0], map.y + map.height * at[1], { steps: 4 });
+    if (i) await expect(page.getByTestId("spot-over")).toHaveAttribute("data-iso", country.iso); // the country under the pointer is lit, without its name
+    await expect(page.getByTestId("spot-word")).toHaveText("");
+    await page.mouse.up();
+    points.push(spotPoints(off(at), v));
+    await expect(page.getByTestId("spot-word")).toHaveText(i ? "Punktlandung!" : /Rund [\d.]+ km daneben · \d+\s%$/);
+    await page.clock.runFor(2700);
+  }
+  await expect(score(page)).toHaveText(`${Math.round(points.reduce((a, b) => a + b, 0) / 8)} % genau`);
+});
+
+test("Punktlandung: a lens shows what the finger hides", async ({ page }, info) => {
+  test.skip(info.project.name !== "phone", "needs a touch screen");
+  const [{ country, view }] = spotTasks(2, await openStill(page, "punktlandung")), [a, b] = middleOf(country.iso, view);
+  const map = (await page.getByTestId("spot-map").boundingBox())!, cdp = await page.context().newCDPSession(page);
+  const touch = (type: "touchStart" | "touchMove" | "touchEnd", x = 0, y = 0) => cdp.send("Input.dispatchTouchEvent", { type, touchPoints: type === "touchEnd" ? [] : [{ x, y }] });
+  await expect(page.getByTestId("spot-word")).toHaveText("Fahr über die Karte und lass los.");
+  await touch("touchStart", map.x + map.width * 0.5, map.y + map.height * 0.5);
+  await touch("touchMove", map.x + map.width * a, map.y + map.height * b);
+  const lens = page.getByTestId("spot-lens");
+  await expect(lens).toBeVisible();
+  const box = (await lens.boundingBox())!, finger = map.y + map.height * b;
+  expect(finger < box.y - 20 || finger > box.y + box.height + 20).toBe(true); // not under the finger
+  await touch("touchEnd");
+  await expect(lens).toBeHidden();
+  await expect(page.getByTestId("spot-word")).toHaveText("Punktlandung!");
+});
+
+test("Punktlandung: without a connection the game says so and starts once the map is there", async ({ page }) => {
+  await page.route("**/map/regions.json", (r) => r.abort());
+  await openStill(page, "punktlandung");
+  await expect(page.getByTestId("game-waiting")).toContainText("Das Spiel konnte nicht geladen werden. Bist du online?");
+  await page.unroute("**/map/regions.json");
+  await page.getByRole("button", { name: "Nochmal versuchen" }).click();
+  await expect(page.getByTestId("spot-country")).toBeVisible();
+});
+
+test("Zeitreise: the earlier event, then both years; ten pairs", async ({ page }) => {
+  const pairs = timePairs(2, await openStill(page, "zeitreise")), event = page.getByTestId("time-event");
+  for (const [i, pair] of pairs.entries()) {
+    await expect(page.getByTestId("time-pair")).toHaveText(`Paar ${i + 1} von 10`);
+    await expect(event).toContainText(pair.map((e) => e.de));
+    const first = earlier(pair);
+    await event.nth(i === 1 ? 1 - first : first).click(); // the second one wrong
+    await expect(page.getByTestId("time-year")).toHaveText(pair.map((e) => yearText(e, "de")));
+    await expect(page.getByTestId("time-right")).toHaveText(`${i === 0 ? 1 : i} richtig`);
+    if (i % 2) await page.clock.runFor(3100); // it goes on by itself …
+    else {
+      await page.clock.runFor(500);
+      await event.first().click(); // … or with a tap
+    }
+  }
+  await expect(score(page)).toHaveText("9 von 10");
+  await expect(result(page)).toContainText(/Kleinster erkannter Abstand: \d+ Jahre/);
+});
+
+test("Drehwurm: only turned or mirrored as well, by button or arrow key", async ({ page }) => {
+  const cards = turnCards(2, await openStill(page, "drehwurm"), 60);
+  await page.getByTestId(cards[0].mirrored ? "turn-turned" : "turn-mirrored").click();
+  for (const [i, c] of cards.slice(1, 9).entries())
+    if (i % 2) await page.keyboard.press(c.mirrored ? "ArrowRight" : "ArrowLeft");
+    else await page.getByTestId(c.mirrored ? "turn-mirrored" : "turn-turned").click();
+  await expect(page.getByTestId("game-field")).toContainText("8 richtig · 1 falsch");
+  await page.clock.runFor(30_000);
+  await expect(score(page)).toHaveText("7 Punkte");
+});
+
+test("Taktgefühl: four beats to watch, then eight taps in the same tempo", async ({ page }) => {
+  const tempos = beatTempos(2, await openStill(page, "taktgefuehl")), pad = page.getByTestId("beat-pad");
+  for (const [i, beat] of tempos.entries()) {
+    await expect(page.getByTestId("beat-status")).toHaveText(`Tempo ${i + 1} von 3`);
+    await pad.click(); // too early: nothing counts yet
+    await expect(pad).toHaveAttribute("data-step", "watch");
+    await page.clock.runFor(700 + beat * BEATS_GIVEN);
+    await expect(pad).toHaveAttribute("data-step", "tap");
+    for (let k = 0; k < BEAT_TAPS; k++) {
+      if (k) await page.clock.runFor(i ? beat : beat + 30); // the first tempo a little too slow
+      await pad.click();
+    }
+    await expect(pad).toContainText(i ? "0 ms daneben" : "30 ms daneben");
+    await expect(pad).toContainText(i ? "Genau im Tempo" : "Etwas zu langsam");
+    await page.clock.runFor(2300);
+  }
+  await expect(score(page)).toHaveText("10 ms");
+  await expect(result(page)).toContainText("30 ms · 0 ms · 0 ms");
+});
+
+test("Wortsalat: the letters in the right order, by tap or on the keyboard; a wrong one costs a second", async ({ page }) => {
+  const tasks = saladTasks(2, await openStill(page, "wortsalat"), "de"), tile = page.getByTestId("salad-tile");
+  await tile.nth(tasks[0].tiles.findIndex((c) => c !== tasks[0].word[0])).click();
+  await expect(page.getByTestId("game-field")).toContainText("(+1 s)");
+  for (const [i, { word, clue, tiles }] of tasks.entries()) {
+    await expect(page.getByTestId("salad-status")).toHaveText(`Wort ${i + 1} von 5`);
+    await expect(page.getByTestId("salad-clue")).toHaveText(clue);
+    if (i) await expect(page.getByTestId("salad-last")).toHaveText(tasks[i - 1].word);
+    const used: number[] = [];
+    for (const c of word) {
+      const k = tiles.findIndex((x, j) => x === c && !used.includes(j));
+      used.push(k);
+      if (i === 1 && /[A-Z]/.test(c)) await page.keyboard.press(c.toLowerCase());
+      else await tile.nth(k).click();
+    }
+  }
+  await expect(score(page)).toHaveText("1,0 s");
+  await expect(result(page)).toContainText("1 falscher Tipp (+1 s)");
 });
 
 /** The feed at a card with this game. It comes first on a day on which it is the game of the day, and someone who swipes
@@ -388,6 +546,19 @@ test("Feed: a minigame is played in its card – the card stays where it is, and
   await feed.evaluate((el) => el.scrollBy(0, el.clientHeight * 2));
   await expect(card).toHaveAttribute("data-phase", "intro");
   await expect(card).toContainText(/Dein Bestwert: \d+,\d s/);
+});
+
+test("Feed: a game with pictures of its own loads them in the card, and its clock waits for them", async ({ page }) => {
+  const { card, shift } = await feedCard(page, "flaggenparade");
+  let let_go = () => {};
+  const held = new Promise<void>((done) => (let_go = done));
+  await page.route("**/img/gen/wd-flag-*", async (r) => { await held; await r.continue(); });
+  await card.getByTestId("game-start").click();
+  await expect(card.getByTestId("game-waiting")).toBeVisible();
+  await expect(card.getByTestId("flag-option")).toHaveCount(0);
+  let_go();
+  await expect(card.getByTestId("flag-option")).toHaveCount(4);
+  expect(await shift()).toBe(0);
 });
 
 test("Feed: on a touch screen a swipe in the game plays it, and only there – elsewhere it swipes the feed on", async ({ page }, info) => {

@@ -5,7 +5,8 @@
 // Leaving the app during a run (another app, screen off) voids it – the clock would have run on.
 import { useEffect, useRef, useState, type ComponentType, type CSSProperties, type ReactNode } from "react";
 import {
-  Balloon, Calculator, Copy, Grid3x3, Hash, Move, Palette, Rocket, RotateCcw, Route, Ruler, ScanSearch, Sparkles, Timer, Trophy, Zap,
+  Balloon, Calculator, Copy, Flag, FlipHorizontal2, Grid3x3, Hash, History, MapPin, Metronome, Move, Palette, Rocket, RotateCcw, Route, Ruler, Salad, ScanSearch,
+  Sparkles, Timer, Trophy, Zap,
   type LucideIcon,
 } from "lucide-react";
 import { Button, tint } from "@/components/ui";
@@ -15,10 +16,12 @@ import { useStore, useT } from "@/lib/store";
 import { scoreText, type PlayProps } from "./common";
 import ArrowSwipe from "./ArrowSwipe";
 import BalloonPuff from "./BalloonPuff";
+import BeatKeeper from "./BeatKeeper";
 import ColorTrap from "./ColorTrap";
 import Fireflies from "./Fireflies";
 import LineSense from "./LineSense";
 import MazeRun from "./MazeRun";
+import MirrorTurn from "./MirrorTurn";
 import Memory from "./Memory";
 import NumberHunt from "./NumberHunt";
 import OddOne from "./OddOne";
@@ -27,16 +30,19 @@ import Reaction from "./Reaction";
 import SortBlitz from "./SortBlitz";
 import StarFlight from "./StarFlight";
 import TimeSense from "./TimeSense";
+import { later } from "./later";
 
-const PLAY: Record<GameId, ComponentType<PlayProps>> = {
+const PLAY: Record<GameId, ComponentType<PlayProps> & { preload?: () => void }> = {
   blitzstart: Reaction, zahlenjagd: NumberHunt, farbfalle: ColorTrap, gluehwuermchen: Fireflies, merkfeld: Memory, sortierblitz: SortBlitz,
   sternenflug: StarFlight, irrgarten: MazeRun, ausreisser: OddOne, pfeilwirbel: ArrowSwipe, ballonpuste: BalloonPuff, zeitgefuehl: TimeSense,
-  doppelgaenger: Pairs, augenmass: LineSense,
+  doppelgaenger: Pairs, augenmass: LineSense, drehwurm: MirrorTurn, taktgefuehl: BeatKeeper,
+  flaggenparade: later(() => import("./FlagParade")), punktlandung: later(() => import("./SpotOn")), zeitreise: later(() => import("./TimeTravel")), wortsalat: later(() => import("./WordSalad")),
 };
 export const GAME_ICON: Record<GameId, LucideIcon> = {
   blitzstart: Zap, zahlenjagd: Hash, farbfalle: Palette, gluehwuermchen: Sparkles, merkfeld: Grid3x3, sortierblitz: Calculator,
   sternenflug: Rocket, irrgarten: Route, ausreisser: ScanSearch, pfeilwirbel: Move, ballonpuste: Balloon, zeitgefuehl: Timer,
-  doppelgaenger: Copy, augenmass: Ruler,
+  doppelgaenger: Copy, augenmass: Ruler, drehwurm: FlipHorizontal2, taktgefuehl: Metronome,
+  flaggenparade: Flag, punktlandung: MapPin, zeitreise: History, wortsalat: Salad,
 };
 
 type Phase = "intro" | "countdown" | "play" | "result" | "paused";
@@ -117,6 +123,9 @@ export function Stage({ game, run: { phase, count, run, seed, level, result, arm
   const locale = useStore().state.settings.locale;
   const t = useT();
   const Play = PLAY[game.id];
+  useEffect(() => {
+    if (phase === "countdown") Play.preload?.();
+  }, [phase, Play]);
   return (
     <>
       {phase === "countdown" && (
@@ -167,6 +176,7 @@ export default function GameShell({ game, onClose }: { game: Game; onClose: () =
   const t = useT();
   const run = useRun(game);
   const Icon = GAME_ICON[game.id];
+  const { state } = useStore();
   return (
     <div className="space-y-5" data-testid="game" data-game={game.id} style={FIT}>
       <header className="flex items-center gap-3">
@@ -177,7 +187,7 @@ export default function GameShell({ game, onClose }: { game: Game; onClose: () =
           <h1 className="font-display text-2xl font-semibold leading-tight">{t(game.name)}</h1>
           <p className="text-sm text-muted">
             {t(game.skill)}
-            {gameOfDay(today()).id === game.id && <> · {t("Spiel des Tages")}</>}
+            {gameOfDay(today(), levelOf(state.ageBand)).id === game.id && <> · {t("Spiel des Tages")}</>}
           </p>
         </div>
       </header>

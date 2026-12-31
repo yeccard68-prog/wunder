@@ -33,7 +33,7 @@ export default function ColorTrap({ level, seed, onEnd }: PlayProps) {
       <TimeBar left={left} total={GAME_SECONDS * 1000} color="var(--art)" />
       <div
         key={missAt === i ? `miss-${i}` : "card"}
-        className={`flex h-[min(11rem,18dvh)] items-center justify-center rounded-3xl ${missAt === i ? "shake" : ""}`}
+        className={`flex h-[min(11rem,17dvh)] items-center justify-center rounded-3xl ${missAt === i ? "shake" : ""}`}
         style={{ background: "#1a1714" }}
       >
         <span data-testid="color-word" data-ink={card.ink} className="font-display text-6xl font-semibold" style={{ color: hue(card.ink).color }}>
@@ -43,7 +43,7 @@ export default function ColorTrap({ level, seed, onEnd }: PlayProps) {
       <p className="text-center text-sm text-muted">{t("In welcher Farbe ist das Wort geschrieben?")}</p>
       <div className={`grid gap-2.5 ${hues.length === 3 ? "grid-cols-3" : "grid-cols-2"}`}>
         {hues.map((h) => (
-          <button key={h.id} {...tap(() => answer(h.id))} data-testid={`color-${h.id}`} className="card h-[min(4rem,9dvh)] touch-manipulation select-none text-lg font-semibold">
+          <button key={h.id} {...tap(() => answer(h.id))} data-testid={`color-${h.id}`} className="card h-[min(4rem,8.5dvh)] touch-manipulation select-none text-lg font-semibold">
             {t(h.name)}
           </button>
         ))}

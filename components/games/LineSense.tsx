@@ -92,7 +92,7 @@ export default function LineSense({ level, seed, onEnd }: PlayProps) {
           </div>
         </div>
         <p className="tnum min-h-6 text-center font-semibold" data-testid="line-word" aria-live="polite">
-          {shown ? `${last >= 95 ? t("Perfekt!") : last >= 80 ? t("Fast genau!") : last >= 40 ? t("Knapp daneben") : t("Weit daneben")} ${percent(last, locale)}` : <span className="text-sm text-muted">{t("Tippe auf die Linie, schieb, lass los.")}</span>}
+          {shown ? `${last >= 95 ? t("Perfekt!") : last >= 80 ? t("Fast genau!") : last >= 40 ? t("Etwas daneben") : t("Weit daneben")} ${percent(last, locale)}` : <span className="text-sm text-muted">{t("Tippe auf die Linie, schieb, lass los.")}</span>}
         </p>
       </div>
     </div>

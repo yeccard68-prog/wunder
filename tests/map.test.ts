@@ -22,3 +22,23 @@ test("map: shapes across the date line are drawn whole, not left out (hint #34: 
     }
   }
 });
+
+test("map: no holes that look like sea, and Crimea is drawn as part of Ukraine", () => {
+  // territories and disputed places too, although the map quiz doesn't ask for them
+  for (const iso of ["DK", "GL", "EH", "XK", "PR", "NC", "FK"]) assert.ok(world.paths[iso], iso);
+  const inside = (iso: string, lon: number, lat: number) => {
+    const x = ((lon + 180) / 360) * world.width, y = ((84 - lat) / 142) * world.height;
+    let hit = false;
+    for (const part of world.paths[iso].split(/(?=M)/)) {
+      const r = [...part.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)].map((m) => [+m[1], +m[2]]);
+      r.forEach(([ax, ay], i) => {
+        const [bx, by] = r[(i + 1) % r.length];
+        if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) hit = !hit;
+      });
+    }
+    return hit;
+  };
+  assert.ok(inside("UA", 34.3, 45.3) && !inside("RU", 34.3, 45.3));
+  assert.ok(inside("SO", 46, 9.5)); // Somaliland
+  assert.ok(inside("DK", 9.3, 56));
+});

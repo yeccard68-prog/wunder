@@ -8,14 +8,19 @@ import type { AgeBand, UserState } from "./types";
 
 export type GameId =
   | "blitzstart" | "zahlenjagd" | "farbfalle" | "gluehwuermchen" | "merkfeld" | "sortierblitz"
-  | "sternenflug" | "irrgarten" | "ausreisser" | "pfeilwirbel" | "ballonpuste" | "zeitgefuehl" | "doppelgaenger" | "augenmass";
+  | "sternenflug" | "irrgarten" | "ausreisser" | "pfeilwirbel" | "ballonpuste" | "zeitgefuehl" | "doppelgaenger" | "augenmass"
+  | "flaggenparade" | "punktlandung" | "zeitreise" | "drehwurm" | "taktgefuehl" | "wortsalat";
 /** 0 = 6–9 years, 1 = 10–12, 2 = from 13: bigger grids, shorter glow, harder rules. The same bands as lib/exercises.ts,
  * repeated here so that the games page does not load the exercise pools. */
 export type Level = 0 | 1 | 2;
 export const levelOf = (band: AgeBand | null): Level => (band === "6-9" ? 0 : band === "10-12" ? 1 : 2);
 
+/** What it is mostly about; the overview (app/games) lists the games under these headings. */
+export const GROUPS = [["fast", "Schnelle Finger"], ["feel", "Feines Gespür"], ["mind", "Kluger Kopf"], ["know", "Gut gewusst"]] as const;
+
 export interface Game {
   id: GameId;
+  group: (typeof GROUPS)[number][0];
   name: string; // German texts, shown through t()
   skill: string; // what it trains
   goal: string; // the rule in a sentence or two
@@ -24,26 +29,35 @@ export interface Game {
   /** for points: how a result reads, singular and plural */
   count?: [string, string];
   color: string;
+  from?: Level; // only from this level on
 }
 
-export const GAME_SECONDS = 30; // the timed games: Farbfalle, Glühwürmchen, Sortierblitz, Sternenflug, Ausreißer, Pfeilwirbel
+export const GAME_SECONDS = 30; // the timed games: Farbfalle, Glühwürmchen, Sortierblitz, Sternenflug, Ausreißer, Pfeilwirbel, Flaggenparade, Drehwurm
 
 export const GAMES: Game[] = [
-  { id: "blitzstart", name: "Blitzstart", skill: "Reaktion", goal: "Warte, bis das Feld „Jetzt!“ zeigt – dann tippe so schnell du kannst. Fünf Versuche.", unit: "ms", color: "var(--accent)" },
-  { id: "zahlenjagd", name: "Zahlenjagd", skill: "Tempo", goal: "Tippe die Zahlen der Reihe nach an, von 1 bis zur letzten. Jeder falsche Tipp kostet eine Sekunde.", unit: "s", color: "var(--tech)" },
-  { id: "farbfalle", name: "Farbfalle", skill: "Konzentration", goal: "Tippe die Farbe, in der das Wort geschrieben ist – nicht die, die dasteht. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--art)" },
-  { id: "gluehwuermchen", name: "Glühwürmchen", skill: "Geschick", goal: "Tippe die Glühwürmchen an, bevor ihr Licht ausgeht. 30 Sekunden.", unit: "points", count: ["{n} gefangen", "{n} gefangen"], color: "var(--earth)" },
-  { id: "merkfeld", name: "Merkfeld", skill: "Gedächtnis", goal: "Merk dir, welche Felder kurz aufleuchten, und tippe sie danach an. Jede Runde kommt eins dazu.", unit: "points", count: ["{n} Feld", "{n} Felder"], color: "var(--space)" },
-  { id: "sortierblitz", name: "Sortierblitz", skill: "Kopfrechnen", goal: "Passt die Zahl zur Regel? Ja oder Nein – so viele wie möglich in 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--math)" },
-  { id: "sternenflug", name: "Sternenflug", skill: "Lenken", goal: "Zieh deine Rakete hin und her: Fang die Sterne und weich den Felsbrocken aus. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--economy)" },
-  { id: "irrgarten", name: "Irrgarten", skill: "Orientierung", goal: "Zieh eine Linie vom Punkt bis zur Flagge – durch drei Irrgärten, so schnell du kannst.", unit: "s", color: "var(--history)" },
-  { id: "ausreisser", name: "Ausreißer", skill: "Genau hinsehen", goal: "Ein Feld ist anders als alle anderen: heller, kleiner oder gedreht. Finde es! 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--science)" },
-  { id: "pfeilwirbel", name: "Pfeilwirbel", skill: "Umdenken", goal: "Wisch in die Richtung, in die der Pfeil zeigt. Steht „Andersrum!“ dabei, genau in die Gegenrichtung. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--sport)" },
-  { id: "ballonpuste", name: "Ballonpuste", skill: "Feingefühl", goal: "Halte gedrückt, bis der Ballon den Ring genau ausfüllt – dann lass los. Fünf Ballons.", unit: "points", count: ["{n} % genau", "{n} % genau"], color: "var(--music)" },
-  { id: "zeitgefuehl", name: "Zeitgefühl", skill: "Innere Uhr", goal: "Stoppe die Uhr genau im richtigen Moment. Nach einer Sekunde verschwindet sie, dann zählt dein Gefühl. Drei Runden.", unit: "ms", color: "var(--language)" },
-  { id: "doppelgaenger", name: "Doppelgänger", skill: "Bildgedächtnis", goal: "Unter den Karten steckt jedes Bild zweimal. Finde alle Paare, so schnell du kannst.", unit: "s", color: "var(--culture)" },
-  { id: "augenmass", name: "Augenmaß", skill: "Schätzen", goal: "Wo auf der Linie liegt die Zahl? Tippe auf die richtige Stelle. Acht Zahlen.", unit: "points", count: ["{n} % genau", "{n} % genau"], color: "var(--animals)" },
+  { id: "blitzstart", group: "fast", name: "Blitzstart", skill: "Reaktion", goal: "Warte, bis das Feld „Jetzt!“ zeigt – dann tippe so schnell du kannst. Fünf Versuche.", unit: "ms", color: "var(--accent)" },
+  { id: "zahlenjagd", group: "fast", name: "Zahlenjagd", skill: "Tempo", goal: "Tippe die Zahlen der Reihe nach an, von 1 bis zur letzten. Jeder falsche Tipp kostet eine Sekunde.", unit: "s", color: "var(--tech)" },
+  { id: "farbfalle", group: "fast", name: "Farbfalle", skill: "Konzentration", goal: "Tippe die Farbe, in der das Wort geschrieben ist – nicht die, die dasteht. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--art)" },
+  { id: "gluehwuermchen", group: "fast", name: "Glühwürmchen", skill: "Geschick", goal: "Tippe die Glühwürmchen an, bevor ihr Licht ausgeht. 30 Sekunden.", unit: "points", count: ["{n} gefangen", "{n} gefangen"], color: "var(--earth)" },
+  { id: "merkfeld", group: "mind", name: "Merkfeld", skill: "Gedächtnis", goal: "Merk dir, welche Felder kurz aufleuchten, und tippe sie danach an. Jede Runde kommt eins dazu.", unit: "points", count: ["{n} Feld", "{n} Felder"], color: "var(--space)" },
+  { id: "sortierblitz", group: "fast", name: "Sortierblitz", skill: "Kopfrechnen", goal: "Passt die Zahl zur Regel? Ja oder Nein – so viele wie möglich in 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--math)" },
+  { id: "sternenflug", group: "feel", name: "Sternenflug", skill: "Lenken", goal: "Zieh deine Rakete hin und her: Fang die Sterne und weich den Felsbrocken aus. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--economy)" },
+  { id: "irrgarten", group: "mind", name: "Irrgarten", skill: "Orientierung", goal: "Zieh eine Linie vom Punkt bis zur Flagge – durch drei Irrgärten, so schnell du kannst.", unit: "s", color: "var(--history)" },
+  { id: "ausreisser", group: "mind", name: "Ausreißer", skill: "Genau hinsehen", goal: "Ein Feld ist anders als alle anderen: heller, kleiner oder gedreht. Finde es! 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--science)" },
+  { id: "pfeilwirbel", group: "fast", name: "Pfeilwirbel", skill: "Umdenken", goal: "Wisch in die Richtung, in die der Pfeil zeigt. Steht „Andersrum!“ dabei, genau in die Gegenrichtung. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--sport)" },
+  { id: "ballonpuste", group: "feel", name: "Ballonpuste", skill: "Feingefühl", goal: "Halte gedrückt, bis der Ballon den Ring genau ausfüllt – dann lass los. Fünf Ballons.", unit: "points", count: ["{n} % genau", "{n} % genau"], color: "var(--music)" },
+  { id: "zeitgefuehl", group: "feel", name: "Zeitgefühl", skill: "Innere Uhr", goal: "Stoppe die Uhr genau im richtigen Moment. Nach einer Sekunde verschwindet sie, dann zählt dein Gefühl. Drei Runden.", unit: "ms", color: "var(--language)" },
+  { id: "doppelgaenger", group: "mind", name: "Doppelgänger", skill: "Bildgedächtnis", goal: "Unter den Karten steckt jedes Bild zweimal. Finde alle Paare, so schnell du kannst.", unit: "s", color: "var(--culture)" },
+  { id: "augenmass", group: "feel", name: "Augenmaß", skill: "Schätzen", goal: "Wo auf der Linie liegt die Zahl? Tippe auf die richtige Stelle. Acht Zahlen.", unit: "points", count: ["{n} % genau", "{n} % genau"], color: "var(--animals)" },
+  { id: "flaggenparade", group: "know", name: "Flaggenparade", skill: "Länderkunde", goal: "Welche Flagge gehört zum Land? Tippe so viele richtige an, wie du kannst. Jede falsche kostet einen Punkt. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--business)" },
+  { id: "punktlandung", group: "know", name: "Punktlandung", skill: "Erdkunde", goal: "Wo liegt das Land? Fahr mit dem Finger über die Karte und lass an der richtigen Stelle los. Acht Länder.", unit: "points", count: ["{n} % genau", "{n} % genau"], color: "var(--earth)" },
+  { id: "zeitreise", group: "know", name: "Zeitreise", skill: "Geschichte", goal: "Was war zuerst? Tippe das frühere der beiden Ereignisse an. Zehn Paare, und sie liegen immer dichter beieinander.", unit: "points", count: ["{n} von 10", "{n} von 10"], color: "var(--history)", from: 1 },
+  { id: "drehwurm", group: "mind", name: "Drehwurm", skill: "Vorstellungskraft", goal: "Ist die zweite Figur nur gedreht oder auch gespiegelt? Dreh sie im Kopf. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--tech)" },
+  { id: "taktgefuehl", group: "feel", name: "Taktgefühl", skill: "Rhythmus", goal: "Vier Schläge geben das Tempo vor, dann tippst du allein weiter, so gleichmäßig du kannst. Drei Tempos.", unit: "ms", color: "var(--music)" },
+  { id: "wortsalat", group: "know", name: "Wortsalat", skill: "Wortschatz", goal: "Bring die Buchstaben in die richtige Reihenfolge, der Hinweis hilft dir. Fünf Wörter. Jeder falsche Buchstabe kostet eine Sekunde.", unit: "s", color: "var(--language)" },
 ];
+/** The games for a level: all of them, but for the ones that ask for more than the youngest know. */
+export const gamesFor = (level: Level): Game[] => GAMES.filter((g) => (g.from ?? 0) <= level);
 export const gameById = (id: string | null | undefined) => GAMES.find((g) => g.id === id);
 export const lowerIsBetter = (g: Game) => g.unit !== "points";
 /** A time for display ("312 ms", "12,4 s"); points come back as the bare number – the screen adds the word. */
@@ -53,8 +67,8 @@ export function formatScore(g: Game, score: number, locale: string): string {
   return String(score);
 }
 
-/** The same game for everyone on a day; all of them take turns, none again within a few days (lib/rotation.ts `turn`). */
-export const gameOfDay = (date: string): Game => turn(GAMES, dayNumber(date), "minispiel");
+/** The same game for everyone (from ten years on) on a day; all of them take turns, none again within a few days (lib/rotation.ts `turn`). */
+export const gameOfDay = (date: string, level: Level = 2): Game => turn(gamesFor(level), dayNumber(date), "minispiel");
 
 /** Id of a game as a feed entry (lib/feed.ts) – and in the list of what was on screen (lib/seen.ts). */
 export const gameEntryId = (g: Game) => `minispiel-${g.id}`;
@@ -62,9 +76,9 @@ export const gameEntryId = (g: Game) => `minispiel-${g.id}`;
  * The games for one visit of the feed, each once: today's first, until it was on screen today; then as everywhere in the
  * feed – never seen (in a drawn order) before seen longest ago.
  */
-export function feedGames(state: Pick<UserState, "seen">, date: string, seed: string): Game[] {
-  const daily = gameOfDay(date), at = lastSeen(state, gameEntryId(daily));
-  const list = freshFirst(shuffle([...GAMES], rng(`spiele-${seed}`)), gameEntryId, state);
+export function feedGames(state: Pick<UserState, "seen"> & { ageBand?: AgeBand | null }, date: string, seed: string): Game[] {
+  const level = levelOf(state.ageBand ?? null), daily = gameOfDay(date, level), at = lastSeen(state, gameEntryId(daily));
+  const list = freshFirst(shuffle([...gamesFor(level)], rng(`spiele-${seed}`)), gameEntryId, state);
   const seenToday = at !== null && new Date(at * 1000).toLocaleDateString("sv") === date;
   return seenToday ? list : [daily, ...list.filter((g) => g !== daily)];
 }
@@ -443,3 +457,57 @@ export function lineText(value: number, t: LineTask, locale: string): string {
 }
 /** How exactly a place was hit: 100 at the very spot, four less for each percent of the line beside it. */
 export const linePoints = (off: number) => Math.max(0, Math.round(100 - 400 * Math.abs(off)));
+
+// ---------- Drehwurm ----------
+export type Cell = [number, number];
+const placed = (cells: Cell[]) => {
+  const x0 = Math.min(...cells.map(([x]) => x)), y0 = Math.min(...cells.map(([, y]) => y));
+  return cells.map(([x, y]) => `${x - x0},${y - y0}`).sort().join(" ");
+};
+export const mirrorCells = (cells: Cell[]): Cell[] => cells.map(([x, y]) => [-x, y]);
+/** Whether a figure and its mirror image stay different however they are turned – only such a figure makes a fair question. */
+export function oneSided(cells: Cell[]): boolean {
+  let image = mirrorCells(cells);
+  for (let i = 0; i < 4; i++) {
+    if (placed(image) === placed(cells)) return false;
+    image = image.map(([x, y]) => [-y, x]);
+  }
+  return true;
+}
+export interface TurnCard {
+  cells: Cell[]; // the figure, as squares
+  angle: number; // how far the second one is turned, in degrees
+  mirrored: boolean; // and whether it is mirrored first
+}
+/** Figures of four to six squares; up to nine years turned by a quarter or half, later by any angle. The same answer never
+ * comes more than three times in a row, the same figure never twice. */
+export function turnCards(level: Level, seed: string, n: number): TurnCard[] {
+  const r = rng(`dreh-${seed}`), out: TurnCard[] = [], sizes = [[4, 5], [5], [5, 6]][level];
+  while (out.length < n) {
+    const cells: Cell[] = [[0, 0]], size = sizes[Math.floor(r() * sizes.length)];
+    while (cells.length < size) {
+      const [x, y] = cells[Math.floor(r() * cells.length)], [dx, dy] = [[1, 0], [-1, 0], [0, 1], [0, -1]][Math.floor(r() * 4)];
+      if (!cells.some(([a, b]) => a === x + dx && b === y + dy)) cells.push([x + dx, y + dy]);
+    }
+    const wide = Math.max(...cells.map(([x]) => x)) - Math.min(...cells.map(([x]) => x)), high = Math.max(...cells.map(([, y]) => y)) - Math.min(...cells.map(([, y]) => y));
+    if (wide > 3 || high > 3 || !oneSided(cells) || (out.length && placed(out[out.length - 1].cells) === placed(cells))) continue;
+    const angle = level === 0 ? 90 * (1 + Math.floor(r() * 3)) : level === 1 ? 45 * (1 + Math.floor(r() * 7)) : 45 + 15 * Math.floor(r() * 19);
+    const last = out.slice(-3), same = last.length === 3 && last.every((c) => c.mirrored === last[0].mirrored);
+    out.push({ cells, angle, mirrored: same ? !last[0].mirrored : r() < 0.5 });
+  }
+  return out;
+}
+
+// ---------- Taktgefühl ----------
+export const BEATS_GIVEN = 4; // so many beats set the tempo …
+export const BEAT_TAPS = 8; // … and so many taps follow
+/** Milliseconds from beat to beat: a quick, a medium and a slow tempo, in a drawn order. */
+export function beatTempos(level: Level, seed: string): number[] {
+  const r = rng(`takt-${seed}`);
+  return shuffle((level === 0 ? [560, 700, 860] : [430, 620, 840]).map((ms) => Math.round(ms + r() * 110)), r);
+}
+/** From the moments of the taps: how far their gaps were from the beat, on average, and whether they ran ahead (−) or behind (+). */
+export function beatResult(taps: number[], beat: number): { off: number; drift: number } {
+  const gaps = taps.slice(1).map((at, i) => at - taps[i]);
+  return { off: average(gaps.map((g) => Math.abs(g - beat))), drift: Math.round(gaps.reduce((a, g) => a + g, 0) / Math.max(1, gaps.length) - beat) };
+}

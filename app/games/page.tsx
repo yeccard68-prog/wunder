@@ -7,10 +7,10 @@ import GameShell, { GAME_ICON } from "@/components/games/GameShell";
 import { scoreText } from "@/components/games/common";
 import { tint } from "@/components/ui";
 import { today } from "@/lib/gamification";
-import { GAMES, gameById, gameOfDay, gameState, levelOf, resultKey, todaysBest, type Game, type GameId } from "@/lib/games";
+import { GROUPS, gameById, gameOfDay, gamesFor, gameState, levelOf, resultKey, todaysBest, type Game, type GameId } from "@/lib/games";
 import { useStore, useT } from "@/lib/store";
 
-/** "Minispiele": short games of speed, skill, memory and judgement, the game of the day on top. `?g=<id>` opens a game. */
+/** "Minispiele": short games of speed, feel, thinking and knowledge, the game of the day on top. `?g=<id>` opens a game. */
 export default function GamesPage() {
   const { state } = useStore();
   const t = useT();
@@ -26,7 +26,7 @@ export default function GamesPage() {
     window.history.replaceState(null, "", id ? `?g=${id}` : window.location.pathname);
     window.scrollTo(0, 0);
   };
-  const game = gameById(openId);
+  const games = gamesFor(level), game = games.find((g) => g.id === openId);
   if (game)
     return (
       <div className="space-y-4">
@@ -37,11 +37,10 @@ export default function GamesPage() {
       </div>
     );
 
-  const st = gameState(state), date = today(), daily = gameOfDay(date);
+  const st = gameState(state), date = today(), daily = gameOfDay(date, level);
   const DailyIcon = GAME_ICON[daily.id];
   const dailyToday = todaysBest(st, daily.id, level, date);
   const played = (g: Game) => st.best[resultKey(g.id, level)] !== undefined;
-  const list = [...GAMES.filter((g) => !played(g)), ...GAMES.filter(played)]; // what is still new to you comes first
   return (
     <div className="space-y-4">
       <Link href="/explore/" className="press -ml-1 flex items-center gap-1.5 text-sm font-semibold text-muted">
@@ -49,7 +48,7 @@ export default function GamesPage() {
       </Link>
       <header>
         <h1 className="font-display text-3xl font-semibold leading-tight">{t("Minispiele")}</h1>
-        <p className="text-sm text-muted">{t("{n} kurze Spiele für zwischendurch, jedes in etwa einer Minute vorbei.", { n: GAMES.length })}</p>
+        <p className="text-sm text-muted">{t("{n} kurze Spiele für zwischendurch, jedes in etwa einer Minute vorbei.", { n: games.length })}</p>
       </header>
 
       <button
@@ -69,27 +68,44 @@ export default function GamesPage() {
         <ChevronRight className="shrink-0" />
       </button>
 
-      <ul className="grid grid-cols-2 gap-2.5">
-        {list.map((g) => {
-          const Icon = GAME_ICON[g.id], best = st.best[resultKey(g.id, level)];
-          return (
-            <li key={g.id}>
-              <button onClick={() => open(g.id)} data-testid="game-row" className="press card flex h-full w-full flex-col items-start gap-3 p-4 text-left">
-                <span className="flex h-12 w-12 items-center justify-center rounded-2xl text-white" style={{ background: tint(g.color) }}>
-                  <Icon size={24} />
-                </span>
-                <span className="block w-full min-w-0">
-                  <span className="block font-semibold leading-tight">{t(g.name)}</span>
-                  <span className="block text-sm text-muted">{t(g.skill)}</span>
-                  <span className={`tnum mt-1.5 flex items-center gap-1 text-xs font-semibold ${best === undefined ? "text-muted" : ""}`}>
-                    {best === undefined ? t("Noch nicht gespielt") : <><Trophy size={13} className="shrink-0 text-accent" aria-hidden /> {t("Bestwert {s}", { s: scoreText(g, best, t, locale) })}</>}
-                  </span>
-                </span>
-              </button>
-            </li>
-          );
-        })}
-      </ul>
+      {GROUPS.map(([id, name]) => {
+        const own = games.filter((g) => g.group === id);
+        return (
+          <section key={id} className="space-y-2" data-testid="game-group">
+            <h2 className="font-display text-xl font-semibold">{t(name)}</h2>
+            <ul className="card divide-y divide-line overflow-hidden">
+              {/* what is still new to you comes first */}
+              {[...own.filter((g) => !played(g)), ...own.filter(played)].map((g) => {
+                const Icon = GAME_ICON[g.id], best = st.best[resultKey(g.id, level)];
+                return (
+                  <li key={g.id}>
+                    <button onClick={() => open(g.id)} data-testid="game-row" className="press flex w-full items-center gap-3 px-3.5 py-3 text-left">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl text-white" style={{ background: tint(g.color) }}>
+                        <Icon size={22} aria-hidden />
+                      </span>
+                      {/* on a very narrow screen the best result moves under the name */}
+                      <span className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                        <span>
+                          <span className="block font-semibold leading-tight">{t(g.name)}</span>
+                          <span className="block text-sm text-muted">{t(g.skill)}</span>
+                        </span>
+                        {best === undefined ? <span className="sr-only">{t("Noch nicht gespielt")}</span> : (
+                          <span className="tnum flex items-center gap-1 text-sm font-semibold">
+                            <Trophy size={14} className="text-accent" aria-hidden />
+                            <span className="sr-only">{t("Bestwert {s}", { s: scoreText(g, best, t, locale) })}</span>
+                            <span aria-hidden>{scoreText(g, best, t, locale)}</span>
+                          </span>
+                        )}
+                      </span>
+                      <ChevronRight size={18} className="shrink-0 text-muted" aria-hidden />
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })}
       <p className="text-center text-xs text-muted">{t("Deine Ergebnisse bleiben auf diesem Gerät.")}</p>
     </div>
   );

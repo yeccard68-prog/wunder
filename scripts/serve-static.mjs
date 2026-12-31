@@ -33,4 +33,7 @@ const server = http.createServer((req, res) => {
   send(file, {}, res);
 });
 server.keepAliveTimeout = 0; // the browser decides how long a connection is kept, so it needs fewer new ones
+// Once the browser has closed a connection it is dropped at once instead of being closed politely: Windows keeps politely
+// closed ones for a while, and many test runs in a row use up the 16,384 ports that all programs on the computer share.
+server.on("connection", (socket) => socket.prependListener("end", () => socket.resetAndDestroy()));
 server.listen(port, "127.0.0.1", () => console.log(`serving ${root} on http://127.0.0.1:${port}`));
