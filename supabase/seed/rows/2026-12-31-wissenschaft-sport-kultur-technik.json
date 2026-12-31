@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "ns121",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Das Prinzip „Ockhams Rasiermesser“ besagt: Von mehreren Erklärungen ist die einfachste vorzuziehen. Warum heißt es „Rasiermesser“?",
+    "options": [
+      "Es schneidet Überflüssiges aus einer Erklärung weg wie überstehendes Haar",
+      "Ockham arbeitete im Kloster als Barbier",
+      "Es wurde zuerst in einem Streit über Bärte formuliert",
+      "Es ist so scharf, dass es jede Theorie widerlegt"
+    ],
+    "correct_index": 0,
+    "explanation": "Das nach Wilhelm von Ockham (1288–1347) benannte Prinzip besagt vereinfacht: Von mehreren möglichen hinreichenden Erklärungen für denselben Sachverhalt ist die einfachste vorzuziehen. Das Bild vom Rasiermesser: Überflüssige Teile einer Erklärung werden – wie überstehendes Haar – einfach und auf einmal entfernt.",
+    "difficulty": 2,
+    "tags": [
+      "Philosophie",
+      "Denken",
+      "Wissenschaft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ockhams Rasiermesser",
+    "source_url": "https://de.wikipedia.org/wiki/Ockhams Rasiermesser",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The principle known as ‘Ockham’s razor’ says that of several explanations, the simplest should be preferred. Why is it called a ‘razor’?",
+        "options": [
+          "It cuts superfluous parts out of an explanation, like stray hair",
+          "Ockham worked as a barber in the monastery",
+          "It was first stated in an argument about beards",
+          "It is so sharp that it refutes every theory"
+        ],
+        "explanation": "The principle, named after William of Ockham (1288–1347), says in simple terms: of several possible sufficient explanations for the same thing, the simplest should be preferred. The image of the razor: superfluous parts of an explanation are removed simply and in one go – like stray hair."
+      }
+    }
+  },
+  {
+    "id": "ns122",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Wenn Ultraschall in einer Flüssigkeit winzige Hohlräume entstehen und zusammenfallen lässt, kann etwas Erstaunliches passieren. Was?",
+    "options": [
+      "Die Flüssigkeit gefriert schlagartig",
+      "Es entstehen ultrakurze Lichtblitze",
+      "Die Flüssigkeit wird magnetisch",
+      "Die Flüssigkeit färbt sich dauerhaft blau"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Phänomen heißt Sonolumineszenz (lateinisch sonare „tönen“, lumen „Licht“): Eine Flüssigkeit sendet unter starken Druckschwankungen ultrakurze, hochenergetische Lichtblitze aus. Auslöser ist Kavitation – Hohlräume dehnen sich schnell aus und implodieren dann. Warum dabei Licht entsteht, ist bis heute nicht geklärt. Ein sehr ähnliches Phänomen tritt beim Schnappen der Schere von Knallkrebsen auf.",
+    "difficulty": 3,
+    "tags": [
+      "Physik",
+      "Licht",
+      "Schall"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sonolumineszenz",
+    "source_url": "https://de.wikipedia.org/wiki/Sonolumineszenz",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "When ultrasound makes tiny cavities form and collapse in a liquid, something astonishing can happen. What?",
+        "options": [
+          "The liquid freezes instantly",
+          "Ultra-short flashes of light appear",
+          "The liquid becomes magnetic",
+          "The liquid turns permanently blue"
+        ],
+        "explanation": "The phenomenon is called sonoluminescence (Latin sonare ‘to sound’, lumen ‘light’): under strong pressure fluctuations, a liquid emits ultra-short, high-energy flashes of light. It is caused by cavitation – cavities expand quickly and then implode. Why light is produced is still not understood. A very similar phenomenon occurs when snapping shrimp snap their claws shut."
+      }
+    }
+  },
+  {
+    "id": "ns123",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Was passiert mit einem Dauermagneten, wenn man ihn über seine Curie-Temperatur erhitzt?",
+    "options": [
+      "Er stößt plötzlich alle Metalle ab",
+      "Er wird doppelt so stark magnetisch",
+      "Er verliert seinen Magnetismus",
+      "Er zieht dann auch Holz und Glas an"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Curie-Temperatur, benannt nach Pierre Curie, ist die Temperatur, bei der die ferromagnetischen Eigenschaften eines Materials vollständig verschwunden sind; darüber ist es nur noch paramagnetisch. Das betrifft Dauermagnete ebenso wie weichmagnetische Werkstoffe wie Eisen oder Ferrite. Welche Temperatur das ist, hängt vom Material ab.",
+    "difficulty": 2,
+    "tags": [
+      "Physik",
+      "Magnetismus",
+      "Wärme"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Curie-Temperatur",
+    "source_url": "https://de.wikipedia.org/wiki/Curie-Temperatur",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens to a permanent magnet when it is heated above its Curie temperature?",
+        "options": [
+          "It suddenly repels all metals",
+          "It becomes twice as strongly magnetic",
+          "It loses its magnetism",
+          "It then attracts wood and glass too"
+        ],
+        "explanation": "The Curie temperature, named after Pierre Curie, is the temperature at which a material’s ferromagnetic properties have completely disappeared; above it, the material is only paramagnetic. This applies to permanent magnets as well as to soft magnetic materials such as iron or ferrites. The exact temperature depends on the material."
+      }
+    }
+  },
+  {
+    "id": "ns124",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Streut man Sand auf eine dünne Metallplatte und streicht sie mit einem Geigenbogen an, entstehen Muster. Wo sammelt sich der Sand?",
+    "options": [
+      "Gleichmäßig verteilt auf der ganzen Platte",
+      "Dort, wo die Platte am stärksten schwingt",
+      "Immer genau in der Mitte der Platte",
+      "Dort, wo die Platte kaum oder gar nicht schwingt"
+    ],
+    "correct_index": 3,
+    "explanation": "Diese Muster heißen Chladnische Klangfiguren. Streicht man die Platte an einer Kante mit einem Geigenbogen an, schwingt sie in einer ihrer Eigenmoden. Von den vibrierenden Stellen wird der Sand weggeschleudert und wandert zu den Stellen, an denen keine oder nur schwächere Schwingung auftritt. So werden die ruhenden Linien als Muster sichtbar.",
+    "difficulty": 2,
+    "tags": [
+      "Physik",
+      "Schall",
+      "Experimente"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Chladnische Klangfigur",
+    "source_url": "https://de.wikipedia.org/wiki/Chladnische Klangfigur",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "If you sprinkle sand on a thin metal plate and stroke it with a violin bow, patterns appear. Where does the sand collect?",
+        "options": [
+          "Spread evenly over the whole plate",
+          "Where the plate vibrates most strongly",
+          "Always exactly in the middle of the plate",
+          "Where the plate hardly vibrates or not at all"
+        ],
+        "explanation": "These patterns are called Chladni figures. When the plate is stroked at one edge with a violin bow, it vibrates in one of its natural modes. The sand is thrown off the vibrating parts and moves to the places where there is no vibration or only weaker vibration. That is how the resting lines become visible as a pattern."
+      }
+    }
+  },
+  {
+    "id": "ns125",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Ein Wärmekissen mit Natriumacetat wird warm, wenn man ein kleines Metallplättchen darin knickt. Was löst das Knicken aus?",
+    "options": [
+      "Die Kristallisation der unterkühlten, flüssigen Salzschmelze",
+      "Eine kleine Batterie, die einen Draht erhitzt",
+      "Eine Verbrennung mit dem Sauerstoff der Luft",
+      "Das Mischen zweier Flüssigkeiten aus getrennten Kammern"
+    ],
+    "correct_index": 0,
+    "explanation": "In Wärmekissen steckt häufig Natriumacetat-Trihydrat. Es wird bei 58 °C flüssig – meist, indem man das Kissen in kochendes Wasser legt. Danach bleibt es auch weit unterhalb des Schmelzpunkts als unterkühlte Schmelze flüssig. Drückt man das Metallplättchen, löst das die Kristallisation aus, und das Kissen erwärmt sich – höchstens bis auf die Schmelztemperatur.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Wärme",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Latentwärmespeicher",
+    "source_url": "https://de.wikipedia.org/wiki/Latentwärmespeicher",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A heat pad containing sodium acetate gets warm when you click a small metal disc inside it. What does the click set off?",
+        "options": [
+          "The crystallisation of the supercooled, liquid salt melt",
+          "A small battery that heats a wire",
+          "Burning with the oxygen in the air",
+          "Mixing two liquids from separate chambers"
+        ],
+        "explanation": "Heat pads often contain sodium acetate trihydrate. It melts at 58 °C – usually by putting the pad in boiling water. Afterwards it stays liquid as a supercooled melt even far below its melting point. Pressing the metal disc sets off crystallisation, and the pad warms up – at most to the melting temperature."
+      }
+    }
+  },
+  {
+    "id": "ns126",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Der Chemiker August Kekulé erzählte, die Idee für den ringförmigen Aufbau des Benzols sei ihm im Traum gekommen. Wovon träumte er der Legende nach?",
+    "options": [
+      "Von einem Rad, das von allein rollte",
+      "Von einer Schlange, die sich selbst in den Schwanz biss",
+      "Von einer Uhr ohne Zeiger",
+      "Von einem Bienenstock mit sechseckigen Waben"
+    ],
+    "correct_index": 1,
+    "explanation": "Einer Legende nach kam Kekulé der Einfall im Traum: Er träumte von einer Schlange, die sich selbst in den Schwanz biss. Seine Theorie besagte, dass das Benzolmolekül aus einem Ring von sechs Kohlenstoffatomen besteht. Den Traum beschrieb Kekulé in seiner Rede zum 25-jährigen Jubiläum des Benzolrings 1890.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Moleküle",
+      "Entdeckungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Benzol",
+    "source_url": "https://de.wikipedia.org/wiki/Benzol",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The chemist August Kekulé said that the idea of benzene’s ring-shaped structure came to him in a dream. According to legend, what did he dream of?",
+        "options": [
+          "A wheel that rolled by itself",
+          "A snake biting its own tail",
+          "A clock without hands",
+          "A beehive with hexagonal cells"
+        ],
+        "explanation": "According to legend, the idea came to Kekulé in a dream: he dreamt of a snake biting its own tail. His theory stated that the benzene molecule consists of a ring of six carbon atoms. Kekulé described the dream in his speech for the 25th anniversary of the benzene ring in 1890."
+      }
+    }
+  },
+  {
+    "id": "ns127",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Der Meteorologe Edward N. Lorenz gab dem „Schmetterlingseffekt“ seinen Namen. Welches Tier kam in seiner ursprünglichen Form des Bildes vor?",
+    "options": [
+      "Eine Fledermaus",
+      "Eine Biene",
+      "Eine Möwe",
+      "Ein Kolibri"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Schmetterlingseffekt beschreibt, dass in bestimmten Systemen beliebig kleine Änderungen der Anfangsbedingungen die langfristige Entwicklung unvorhersehbar machen. Die bekannte Veranschaulichung soll von Lorenz stammen: „Kann der Flügelschlag eines Schmetterlings in Brasilien einen Tornado in Texas auslösen?“ In seiner ursprünglichen Form sprach er allerdings von einer Möwe.",
+    "difficulty": 2,
+    "tags": [
+      "Physik",
+      "Wetter",
+      "Chaos"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schmetterlingseffekt",
+    "source_url": "https://de.wikipedia.org/wiki/Schmetterlingseffekt",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The meteorologist Edward N. Lorenz gave the ‘butterfly effect’ its name. Which animal appeared in his original version of the image?",
+        "options": [
+          "A bat",
+          "A bee",
+          "A seagull",
+          "A hummingbird"
+        ],
+        "explanation": "The butterfly effect describes how, in certain systems, arbitrarily small changes in the starting conditions make the long-term development unpredictable. The well-known illustration is said to come from Lorenz: ‘Does the flap of a butterfly’s wings in Brazil set off a tornado in Texas?’ In his original version, however, he spoke of a seagull."
+      }
+    }
+  },
+  {
+    "id": "ns128",
+    "kind": "question",
+    "category_id": "science",
+    "question": "An welchem Kristall entdeckte Erasmus Bartholin 1669 die Doppelbrechung des Lichts?",
+    "options": [
+      "Steinsalz",
+      "Bergkristall",
+      "Diamant",
+      "Calcit (Kalkspat)"
+    ],
+    "correct_index": 3,
+    "explanation": "Doppelbrechung ist die Fähigkeit optisch anisotroper Stoffe, ein Lichtbündel in zwei senkrecht zueinander polarisierte Teilbündel zu trennen, den ordentlichen und den außerordentlichen Strahl. Bartholin entdeckte sie 1669 am Calcit, der auch Kalkspat oder Doppelspat genannt wird.",
+    "difficulty": 3,
+    "tags": [
+      "Physik",
+      "Licht",
+      "Kristalle"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Doppelbrechung",
+    "source_url": "https://de.wikipedia.org/wiki/Doppelbrechung",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On which crystal did Erasmus Bartholin discover the double refraction of light in 1669?",
+        "options": [
+          "Rock salt",
+          "Rock crystal",
+          "Diamond",
+          "Calcite (Iceland spar)"
+        ],
+        "explanation": "Double refraction (birefringence) is the ability of optically anisotropic materials to split a beam of light into two partial beams polarised at right angles to each other, the ordinary and the extraordinary ray. Bartholin discovered it in 1669 on calcite, which in German is also called Kalkspat or Doppelspat."
+      }
+    }
+  },
+  {
+    "id": "ns129",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Am Tag leuchtet eine rote Geranie kräftiger als ihre grünen Blätter. Was ändert sich in der Dämmerung?",
+    "options": [
+      "Das Rot wirkt matt, Blau- und Grüntöne wirken vergleichsweise hell",
+      "Das Rot leuchtet noch stärker als am Tag",
+      "Alle Farben wirken genau gleich hell",
+      "Die Blätter erscheinen plötzlich rot"
+    ],
+    "correct_index": 0,
+    "explanation": "Das ist der Purkinje-Effekt, benannt nach Jan Evangelista Purkinje: Farben werden bei Tag und Nacht unterschiedlich hell empfunden. Am Tag sind im Auge vor allem die Zapfen aktiv, in der Nacht vor allem die Stäbchen. Die Stäbchen reagieren besonders stark auf blaugrünes Licht – deshalb kehrt sich der Kontrast bei dunklerem Licht um.",
+    "difficulty": 2,
+    "tags": [
+      "Sehen",
+      "Farben",
+      "Licht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Purkinje-Effekt",
+    "source_url": "https://de.wikipedia.org/wiki/Purkinje-Effekt",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In daylight, a red geranium looks brighter than its green leaves. What changes at dusk?",
+        "options": [
+          "The red looks dull, while blue and green tones look comparatively bright",
+          "The red glows even more strongly than by day",
+          "All colours look exactly equally bright",
+          "The leaves suddenly look red"
+        ],
+        "explanation": "This is the Purkinje effect, named after Jan Evangelista Purkinje: colours are perceived as differently bright by day and by night. By day, the cones in the eye are mainly active; at night, mainly the rods. The rods react particularly strongly to blue-green light – which is why the contrast is reversed in dimmer light."
+      }
+    }
+  },
+  {
+    "id": "ns130",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Im Fernsehen flimmert ein fein gestreiftes Hemd manchmal in seltsamen Mustern, die es in Wirklichkeit gar nicht hat. Wie heißt dieser Effekt?",
+    "options": [
+      "Tyndall-Effekt",
+      "Doppler-Effekt",
+      "Moiré-Effekt",
+      "Magnus-Effekt"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Moiré-Effekt entsteht, wenn sich regelmäßige Raster überlagern: Es bildet sich ein neues Muster, das in keinem der Einzelmuster vorhanden ist. Beim Fernsehen, Drucken oder Scannen tritt er auf, wenn das Objekt selbst fein gerastert ist – etwa Kleidungsstoffe. Der Name kommt vom französischen moiré, „moiriert, marmoriert“.",
+    "difficulty": 1,
+    "tags": [
+      "Physik",
+      "Muster",
+      "Fernsehen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Moiré-Effekt",
+    "source_url": "https://de.wikipedia.org/wiki/Moiré-Effekt",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On television, a finely striped shirt sometimes shimmers with strange patterns that it doesn’t really have. What is this effect called?",
+        "options": [
+          "Tyndall effect",
+          "Doppler effect",
+          "Moiré effect",
+          "Magnus effect"
+        ],
+        "explanation": "The moiré effect appears when regular grids overlap: a new pattern forms that is not present in any of the individual patterns. In television, printing or scanning, it occurs when the object itself has a fine grid – such as fabrics. The name comes from the French moiré, ‘watered, marbled’."
+      }
+    }
+  },
+  {
+    "id": "sp201",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Vor einem Sumō-Kampf werfen die Ringer Salz in den Ring. Wozu?",
+    "options": [
+      "Um den Ring für den Kampf zu vermessen",
+      "Damit der Boden weniger rutschig ist",
+      "Um die Zuschauer zu begrüßen",
+      "Zur symbolischen Reinigung des Rings"
+    ],
+    "correct_index": 3,
+    "explanation": "Das auffällige Werfen von Salz dient der symbolischen Reinigung des Dohyō, des Kampfrings. Zu den Ritualen gehört auch, dass sich die Kämpfer vor dem Kampf den Mund mit Chikara-mizu („Kraftwasser“) ausspülen – ähnlich wie vor dem Betreten eines Shintō-Heiligtums.",
+    "difficulty": 1,
+    "tags": [
+      "Kampfsport",
+      "Japan",
+      "Rituale"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sumō",
+    "source_url": "https://de.wikipedia.org/wiki/Sumō",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Before a sumo bout, the wrestlers throw salt into the ring. What for?",
+        "options": [
+          "To measure out the ring for the bout",
+          "To make the floor less slippery",
+          "To greet the spectators",
+          "To purify the ring symbolically"
+        ],
+        "explanation": "The striking throwing of salt serves to purify the dohyō, the fighting ring, symbolically. The rituals also include the wrestlers rinsing their mouths with chikara-mizu (‘power water’) before the bout – similar to the ritual before entering a Shinto shrine."
+      }
+    }
+  },
+  {
+    "id": "sp202",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Telemarken, einer Skitechnik aus Norwegen, ist der Skischuh anders befestigt als bei einer üblichen Abfahrtsbindung. Wie?",
+    "options": [
+      "Nur die Schuhspitze ist fixiert, die Ferse bleibt frei",
+      "Der Schuh ist gar nicht am Ski befestigt",
+      "Der Schuh ist rückwärts auf dem Ski montiert",
+      "Beide Schuhe stehen auf demselben Ski"
+    ],
+    "correct_index": 0,
+    "explanation": "Beim Telemarken sind nur die Spitzen der Skischuhe durch die Bindung fixiert. In der Kurve kniet der Fahrer auf dem bergseitigen Ski, hebt die Ferse des hinteren Fußes und schiebt den Talski nach vorn. Als Wettkampftechnik führte sie der Norweger Sondre Norheim bei einem Skisprungwettbewerb ein; der Begriff „Telemarken“ bildete sich 1888 bei einem Wettbewerb heraus.",
+    "difficulty": 2,
+    "tags": [
+      "Wintersport",
+      "Ski",
+      "Norwegen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Telemarken",
+    "source_url": "https://de.wikipedia.org/wiki/Telemarken",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In telemark skiing, a technique from Norway, the ski boot is attached differently from a normal downhill binding. How?",
+        "options": [
+          "Only the toe of the boot is fixed, the heel stays free",
+          "The boot isn’t attached to the ski at all",
+          "The boot is mounted backwards on the ski",
+          "Both boots stand on the same ski"
+        ],
+        "explanation": "In telemark skiing, only the toes of the boots are fixed by the binding. In a turn, the skier kneels on the uphill ski, lifts the heel of the rear foot and pushes the downhill ski forward. The Norwegian Sondre Norheim introduced it as a competition technique at a ski jumping contest; the term ‘telemark’ for the technique arose at a competition in 1888."
+      }
+    }
+  },
+  {
+    "id": "sp203",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "„Catenaccio“ heißt ein sehr defensives Spielsystem im Fußball. Was bedeutet das italienische Wort?",
+    "options": [
+      "Kettenhund",
+      "Türriegel",
+      "Mauerwerk",
+      "Schutzschild"
+    ],
+    "correct_index": 1,
+    "explanation": "Catenaccio kommt vom italienischen Wort für „Türriegel“. Als Urvater gilt der österreichische Trainer Karl Rappan mit seinem defensiven System „Verrou“ – französisch für Riegel –, das später auch als Schweizer Riegel bekannt wurde. Es beruhte auf einem 5-2-3 beziehungsweise einem 1-3-1-2-3 mit Libero.",
+    "difficulty": 2,
+    "tags": [
+      "Fußball",
+      "Taktik",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Catenaccio",
+    "source_url": "https://de.wikipedia.org/wiki/Catenaccio",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Catenaccio’ is the name of a very defensive system of play in football. What does the Italian word mean?",
+        "options": [
+          "Chained dog",
+          "Door bolt",
+          "Masonry",
+          "Protective shield"
+        ],
+        "explanation": "Catenaccio comes from the Italian word for ‘door bolt’. Its founding father is considered to be the Austrian coach Karl Rappan with his defensive system ‘Verrou’ – French for bolt – later also known as the Swiss bolt. It was based on a 5-2-3 or a 1-3-1-2-3 with a sweeper."
+      }
+    }
+  },
+  {
+    "id": "sp204",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Wozu dient das Netz am Fußballtor?",
+    "options": [
+      "Es soll den Ball schneller zurück ins Spielfeld federn",
+      "Es macht das Tor für den Torwart kleiner",
+      "Man sieht leichter, ob der Ball ins Tor oder daneben ging",
+      "Es ist nur Schmuck und hat keinen Zweck"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Netz hilft dem Schiedsrichter und allen anderen Beteiligten zu erkennen, ob ein Schuss in oder neben das Tor ging. Erstmals verwendet wurde ein Fußballtor mit Netz 1891 in Nottingham in England.",
+    "difficulty": 1,
+    "tags": [
+      "Fußball",
+      "Regeln",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tor (Fußball)",
+    "source_url": "https://de.wikipedia.org/wiki/Tor (Fußball)",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the net on a football goal for?",
+        "options": [
+          "It is meant to bounce the ball back onto the pitch faster",
+          "It makes the goal smaller for the goalkeeper",
+          "It makes it easier to see whether the ball went in or wide",
+          "It is only decoration and has no purpose"
+        ],
+        "explanation": "The net helps the referee and everyone else involved to see whether a shot went into the goal or past it. A football goal with a net was first used in 1891 in Nottingham, England."
+      }
+    }
+  },
+  {
+    "id": "sp205",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Im Radsport fahren Fahrer oft dicht hintereinander. Spart dabei auch der vorderste Fahrer Kraft?",
+    "options": [
+      "Nein, nur die Fahrer dahinter sparen Kraft",
+      "Ja, auch vorne ist der Luftwiderstand etwas geringer",
+      "Nein, vorne braucht man sogar mehr Kraft als allein",
+      "Ja, der Vorderste spart sogar am meisten"
+    ],
+    "correct_index": 1,
+    "explanation": "Überraschenderweise ja: Auch der führende Fahrer erfährt eine Minderung der Luftwiderstandskraft – anders als beim Segeln, wo man dem anderen „den Wind aus den Segeln nimmt“. Im flachen Gelände ist ab etwa 15 km/h der Luftwiderstand größer als der Rollwiderstand, deshalb spielt der Windschatten im Radsport eine so wichtige Rolle.",
+    "difficulty": 2,
+    "tags": [
+      "Radsport",
+      "Physik",
+      "Luftwiderstand"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Windschatten",
+    "source_url": "https://de.wikipedia.org/wiki/Windschatten",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In cycling, riders often ride close behind one another. Does the rider at the front save energy too?",
+        "options": [
+          "No, only the riders behind save energy",
+          "Yes, the air resistance is slightly lower at the front too",
+          "No, at the front you even need more effort than alone",
+          "Yes, the front rider actually saves the most"
+        ],
+        "explanation": "Surprisingly, yes: the leading rider also experiences reduced air resistance – unlike in sailing, where you ‘take the wind out of the other’s sails’. On flat ground, air resistance is greater than rolling resistance from about 15 km/h, which is why slipstreaming plays such an important role in cycling."
+      }
+    }
+  },
+  {
+    "id": "sp206",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Auf der Insel Pentecost in Vanuatu stürzen sich die Lianenspringer jedes Jahr von hohen Türmen, nur durch Lianen gesichert. Als indirekte Erfinder welcher modernen Sportart gelten sie?",
+    "options": [
+      "Bungee-Springen",
+      "Fallschirmspringen",
+      "Turmspringen im Schwimmbad",
+      "Klettern"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Lianenspringer von Pentecost gehören zum Volk der Sa. Jedes Jahr zwischen April und Juni stürzen sie sich von hohen Sprungtürmen in die Tiefe, nur gesichert durch Lianen. Das Springen ist heute als „Naghol“ bekannt, und die Springer gelten als indirekte Erfinder des modernen Bungee-Springens.",
+    "difficulty": 1,
+    "tags": [
+      "Bräuche",
+      "Ozeanien",
+      "Extremsport"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lianenspringer von Pentecost",
+    "source_url": "https://de.wikipedia.org/wiki/Lianenspringer von Pentecost",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On the island of Pentecost in Vanuatu, the land divers leap from tall towers every year, secured only by vines. They are considered the indirect inventors of which modern sport?",
+        "options": [
+          "Bungee jumping",
+          "Skydiving",
+          "Platform diving in a pool",
+          "Climbing"
+        ],
+        "explanation": "The land divers of Pentecost belong to the Sa people. Every year between April and June, they leap from tall jumping towers, secured only by vines. Today the jumping is known as ‘Naghol’, and the jumpers are considered the indirect inventors of modern bungee jumping."
+      }
+    }
+  },
+  {
+    "id": "sp207",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim japanischen Ballspiel Kemari spielen meist keine Mannschaften gegeneinander. Worum geht es stattdessen?",
+    "options": [
+      "Den Ball möglichst weit zu schießen",
+      "Den Ball gemeinsam mit dem Fuß möglichst lange und schön in der Luft zu halten",
+      "Den Ball mit einem Stock in ein Loch zu treiben",
+      "Den Ball über eine hohe Mauer zu werfen"
+    ],
+    "correct_index": 1,
+    "explanation": "Kemari lässt sich etwa mit „Kickball“ übersetzen und ist eher ein elegantes Geschicklichkeitsspiel. Eine Gruppe aus sechs bis acht Personen hält einen luftgefüllten Ball aus Hirschleder mit dem Fußspann möglichst lange und dabei möglichst ästhetisch in der Luft.",
+    "difficulty": 2,
+    "tags": [
+      "Ballspiele",
+      "Japan",
+      "Geschicklichkeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kemari (Japanischer Ballsport)",
+    "source_url": "https://de.wikipedia.org/wiki/Kemari (Japanischer Ballsport)",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the Japanese ball game kemari, teams usually don’t play against each other. What is it about instead?",
+        "options": [
+          "Kicking the ball as far as possible",
+          "Keeping the ball in the air together with the feet for as long and as gracefully as possible",
+          "Driving the ball into a hole with a stick",
+          "Throwing the ball over a high wall"
+        ],
+        "explanation": "Kemari translates roughly as ‘kickball’ and is more of an elegant game of skill. A group of six to eight people keeps an air-filled deerskin ball in the air with the instep for as long and as gracefully as possible."
+      }
+    }
+  },
+  {
+    "id": "sp208",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim indischen Fangspiel Kho-Kho sitzen acht Verfolger in einer Reihe, nur einer jagt. Wie übergibt der Jäger die Verfolgung an einen sitzenden Mitspieler?",
+    "options": [
+      "Er pfeift auf einer Trillerpfeife",
+      "Er wirft ihm einen Ball zu",
+      "Er klopft ihm auf den Rücken und ruft laut „kho“",
+      "Er reicht ihm ein Tuch weiter"
+    ],
+    "correct_index": 2,
+    "explanation": "Kho-Kho ist ein traditionelles indisches Fangspiel; jedes Team besteht aus neun Spielern. Acht Spieler der jagenden Mannschaft sitzen in einer Reihe und blicken abwechselnd in entgegengesetzte Richtungen, nur der neunte jagt die Läufer und muss sie mit der Handfläche abklatschen. Klopft er einem Sitzenden mit der Handfläche auf den Rücken und ruft laut „kho“, übernimmt dieser die Verfolgung. So sind schnelle Richtungswechsel möglich, und die Jagd läuft wie ein Staffellauf weiter.",
+    "difficulty": 2,
+    "tags": [
+      "Fangspiele",
+      "Indien",
+      "Mannschaftssport"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kho-Kho",
+    "source_url": "https://de.wikipedia.org/wiki/Kho-Kho",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the Indian tag game kho-kho, eight chasers sit in a row and only one chases. How does the chaser hand the chase over to a seated teammate?",
+        "options": [
+          "By blowing a whistle",
+          "By throwing them a ball",
+          "By tapping them on the back and shouting ‘kho’",
+          "By passing them a cloth"
+        ],
+        "explanation": "Kho-kho is a traditional Indian tag game; each team consists of nine players. Eight players of the chasing team sit in a row, facing alternately in opposite directions, while only the ninth chases the runners and must tag them with the palm of the hand. If the chaser taps a seated player on the back with the palm and shouts ‘kho’ loudly, that player takes over the chase. This allows quick changes of direction, and the chase carries on like a relay race."
+      }
+    }
+  },
+  {
+    "id": "sp209",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Im Tennis heißt der Gewinn aller vier großen Turniere in einem Kalenderjahr „Grand Slam“. Woher stammt der Begriff?",
+    "options": [
+      "Aus dem Boxen, wo er einen Sieg durch K. o. bedeutet",
+      "Aus dem Schach, wo er ein Matt in einem Zug bedeutet",
+      "Aus dem Pferderennen, wo er einen Sieg mit großem Abstand bedeutet",
+      "Aus dem Kartenspiel Bridge, wo er den Gewinn aller Stiche bedeutet"
+    ],
+    "correct_index": 3,
+    "explanation": "Grand Slam bedeutet im Tennis den Gewinn aller vier Grand-Slam-Turniere innerhalb eines Kalenderjahres. Der Begriff wurde 1933 in den Tennissport eingeführt. Er stammt aus dem englischen Kartenspiel Whist beziehungsweise dem daraus entstandenen Bridge: Dort bedeutet ein Grand Slam (deutsch: Großschlemm) den Gewinn aller Stiche für eine Partei.",
+    "difficulty": 2,
+    "tags": [
+      "Tennis",
+      "Wortherkunft",
+      "Kartenspiele"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Grand Slam (Tennis)",
+    "source_url": "https://de.wikipedia.org/wiki/Grand Slam (Tennis)",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In tennis, winning all four major tournaments in one calendar year is called a ‘Grand Slam’. Where does the term come from?",
+        "options": [
+          "From boxing, where it means winning by knockout",
+          "From chess, where it means checkmate in one move",
+          "From horse racing, where it means winning by a wide margin",
+          "From the card game bridge, where it means winning all the tricks"
+        ],
+        "explanation": "In tennis, a Grand Slam means winning all four Grand Slam tournaments within one calendar year. The term was introduced to tennis in 1933. It comes from the English card game whist and the game that developed from it, bridge: there, a grand slam means one side winning all the tricks."
+      }
+    }
+  },
+  {
+    "id": "sp210",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Woraus bestanden die ältesten bekannten Schlittschuhe?",
+    "options": [
+      "Aus Bronze",
+      "Aus Tierknochen",
+      "Aus Hartholz mit Kufen aus Stein",
+      "Aus gehärtetem Leder"
+    ],
+    "correct_index": 1,
+    "explanation": "Die ältesten Funde, die sich mit größerer Sicherheit als Schlittschuhe erkennen lassen, stammen etwa aus der Zeit um 3000 v. Chr. Sie waren aus Unterschenkelknochen verschiedener Tiere gefertigt: Pferde-, Rinder- oder Rentierknochen wurden gespalten, flachgeschliffen, durchbohrt und an den Sandalen befestigt. Solche Knochenschlittschuhe fand man unter anderem in Skandinavien, Großbritannien, Deutschland und der Schweiz.",
+    "difficulty": 1,
+    "tags": [
+      "Wintersport",
+      "Eislauf",
+      "Frühgeschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schlittschuh",
+    "source_url": "https://de.wikipedia.org/wiki/Schlittschuh",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What were the oldest known ice skates made of?",
+        "options": [
+          "Bronze",
+          "Animal bones",
+          "Hardwood with stone runners",
+          "Hardened leather"
+        ],
+        "explanation": "The oldest finds that can be identified as skates with greater certainty date from around 3000 BC. They were made from the shin bones of various animals: horse, cattle or reindeer bones were split, ground flat, drilled and tied to sandals. Bone skates like these have been found in Scandinavia, Great Britain, Germany and Switzerland, among other places."
+      }
+    }
+  },
+  {
+    "id": "t159",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Josef Ressel war einer der Erfinder der Schiffsschraube. Welchen Beruf übte er aus?",
+    "options": [
+      "Forstbeamter",
+      "Schiffskapitän",
+      "Uhrmacher",
+      "Bäcker"
+    ],
+    "correct_index": 0,
+    "explanation": "Ressel war ein österreichischer Forstbeamter und Erfinder; sich selbst nannte er einen „Förster ohne Wald“. Er ließ beim Mechaniker Hermann eine Schiffsschraube mit einem halben Meter Durchmesser bauen. Die Versuche mit der von einer Handkurbel angetriebenen Schraube verliefen erfolgreich. Wegen der Ähnlichkeit mit der Archimedischen Schraube sprach man schon damals von einer Schiffsschraube.",
+    "difficulty": 2,
+    "tags": [
+      "Erfinder",
+      "Schifffahrt",
+      "Österreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Josef Ressel",
+    "source_url": "https://de.wikipedia.org/wiki/Josef Ressel",
+    "created_at": "2026-12-11T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Josef Ressel was one of the inventors of the ship’s propeller. What was his profession?",
+        "options": [
+          "Forestry official",
+          "Ship’s captain",
+          "Watchmaker",
+          "Baker"
+        ],
+        "explanation": "Ressel was an Austrian forestry official and inventor; he called himself a ‘forester without a forest’. He had the mechanic Hermann build a ship’s propeller half a metre across. The trials with the hand-cranked propeller were successful. Because it looked like the Archimedean screw, it was already called a ship’s screw back then."
+      }
+    }
+  },
+  {
+    "id": "t160",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Wozu diente der Phonautograph von 1857?",
+    "options": [
+      "Er übertrug Gespräche über eine Leitung",
+      "Er nahm Musik auf und spielte sie wieder ab",
+      "Er machte Schall als Linie sichtbar – abspielen konnte man ihn nicht",
+      "Er maß die Lautstärke in Zahlen"
+    ],
+    "correct_index": 2,
+    "explanation": "Édouard-Léon Scott de Martinville baute den ersten Phonautographen 1857. Eine an einer Membran befestigte Schweinsborste zeichnete den Schall auf einen rußgeschwärzten Glaszylinder, der mit einer Handkurbel gedreht wurde. An eine Wiedergabe war nicht gedacht – man wollte nur die Zusammensetzung des Schalls sehen. Erst 2008 wurde eine seiner Aufzeichnungen von 1860 hörbar gemacht; sie gilt als älteste bekannte Tonaufnahme.",
+    "difficulty": 2,
+    "tags": [
+      "Erfindungen",
+      "Schall",
+      "Aufnahme"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Phonautograph",
+    "source_url": "https://de.wikipedia.org/wiki/Phonautograph",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was the phonautograph of 1857 for?",
+        "options": [
+          "It transmitted conversations over a wire",
+          "It recorded music and played it back",
+          "It made sound visible as a line – it couldn’t play anything back",
+          "It measured loudness in numbers"
+        ],
+        "explanation": "Édouard-Léon Scott de Martinville built the first phonautograph in 1857. A bristle attached to a membrane traced the sound onto a soot-blackened glass cylinder turned by a hand crank. Playback was never intended – the aim was only to see how sound is made up. Only in 2008 was one of his recordings from 1860 made audible; it is considered the oldest known sound recording."
+      }
+    }
+  },
+  {
+    "id": "t161",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Nach dem Untergang der Titanic 1912 wollte Alexander Behm Eisberge mit Schall orten. Was entstand stattdessen aus seiner Arbeit?",
+    "options": [
+      "Das Radar",
+      "Das Nebelhorn",
+      "Der Kreiselkompass",
+      "Das Echolot, das die Wassertiefe misst"
+    ],
+    "correct_index": 3,
+    "explanation": "Nach dem Untergang der Titanic am 15. April 1912 versuchte Behm, Eisberge mittels reflektierter Schallwellen zu orten. Für Eisberge bewährte sich das nicht – aber der Meeresboden ließ sich über die Reflexion der Schallwellen erfassen. Deshalb gilt Behm als der deutsche Erfinder des Echolots. Erste Versuche machte er in einem acht Liter fassenden Goldfischaquarium.",
+    "difficulty": 2,
+    "tags": [
+      "Erfinder",
+      "Schall",
+      "Meer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Alexander Behm",
+    "source_url": "https://de.wikipedia.org/wiki/Alexander Behm",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "After the Titanic sank in 1912, Alexander Behm wanted to locate icebergs with sound. What came out of his work instead?",
+        "options": [
+          "Radar",
+          "The foghorn",
+          "The gyrocompass",
+          "The echo sounder, which measures water depth"
+        ],
+        "explanation": "After the Titanic sank on 15 April 1912, Behm tried to locate icebergs using reflected sound waves. That didn’t work for icebergs – but the seabed could be detected from the reflection of the sound waves. That is why Behm is regarded as the German inventor of the echo sounder. He did his first experiments in an eight-litre goldfish tank."
+      }
+    }
+  },
+  {
+    "id": "t162",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Ein Hodometer zählt mechanisch, wie weit ein Wagen gefahren ist. Seit wann gibt es solche Geräte?",
+    "options": [
+      "Schon in der Antike, vor rund 2000 Jahren",
+      "Erst seit der Erfindung des Autos",
+      "Seit den ersten Eisenbahnen",
+      "Seit dem späten Mittelalter"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Name bedeutet „Wegmesser“. Die ersten Beschreibungen finden sich beim römischen Ingenieur Vitruv im 1. Jahrhundert v. Chr. und bei Heron von Alexandria im 1. Jahrhundert n. Chr.: Wie bei einem mechanischen Kilometerzähler überträgt ein Messrad seine schnelle Drehung auf immer langsamer werdende Zahnräder. Die genau vermessenen Römerstraßen lassen darauf schließen, dass solche Geräte schon vor 2000 Jahren als amtliche Entfernungsmesser dienten.",
+    "difficulty": 2,
+    "tags": [
+      "Antike",
+      "Messen",
+      "Mechanik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hodometer",
+    "source_url": "https://de.wikipedia.org/wiki/Hodometer",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A hodometer (odometer) mechanically counts how far a cart has travelled. Since when have such devices existed?",
+        "options": [
+          "Since antiquity, around 2000 years ago",
+          "Only since the invention of the car",
+          "Since the first railways",
+          "Since the late Middle Ages"
+        ],
+        "explanation": "The name means ‘way measurer’. The first descriptions are found in the Roman engineer Vitruvius in the 1st century BC and in Hero of Alexandria in the 1st century AD: as in a mechanical mileage counter, a measuring wheel passes its fast rotation on to ever slower gear wheels. The precisely measured Roman roads suggest that such devices were already used as official distance meters 2000 years ago."
+      }
+    }
+  },
+  {
+    "id": "t163",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Ferdinand Braun entwickelte 1897 die Braunsche Röhre. Was hielt er von dem Vorschlag, sie für das Fernsehen zu nutzen?",
+    "options": [
+      "Er hatte die Idee selbst und baute sofort einen Fernseher",
+      "Er tat ihn als Unsinn ab",
+      "Er ließ sich die Idee sofort patentieren",
+      "Er verkaufte die Idee an eine Zeitung"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Kathodenstrahlröhre mit Ablenkung des Strahls in beide Richtungen entwickelte Braun 1897, deshalb heißt sie Braunsche Röhre. Max Dieckmann schlug schon 1906 vor, sie für das Fernsehen zu verwenden – Braun tat das als „Unsinn wie das Perpetuum mobile“ ab. Später wurde ausgerechnet die Bildröhre in Fernsehgeräten ihre bekannteste Anwendung.",
+    "difficulty": 2,
+    "tags": [
+      "Erfinder",
+      "Fernsehen",
+      "Elektronik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kathodenstrahlröhre",
+    "source_url": "https://de.wikipedia.org/wiki/Kathodenstrahlröhre",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Ferdinand Braun developed the Braun tube in 1897. What did he think of the suggestion to use it for television?",
+        "options": [
+          "He had the idea himself and built a television at once",
+          "He dismissed it as nonsense",
+          "He patented the idea immediately",
+          "He sold the idea to a newspaper"
+        ],
+        "explanation": "Braun developed the cathode ray tube with the beam deflected in both directions in 1897, which is why it is called the Braun tube. Max Dieckmann suggested as early as 1906 using it for television – Braun dismissed this as ‘nonsense like perpetual motion’. Later, of all things, the picture tube in television sets became its best-known use."
+      }
+    }
+  },
+  {
+    "id": "t164",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Viele Funkuhren in Europa stellen sich von selbst. Woher bekommen sie die genaue Zeit?",
+    "options": [
+      "Von einem Sender auf dem Gipfel der Zugspitze",
+      "Von einer kleinen Atomuhr in jeder Funkuhr",
+      "Von einem Langwellensender bei Frankfurt am Main",
+      "Von einem Leuchtturm an der Nordsee"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Zeitzeichensender DCF77 steht in Mainflingen, etwa 26 km ostsüdöstlich von Frankfurt am Main. Er versorgt die meisten funkgesteuerten Uhren im westlichen Europa mit der in Deutschland geltenden gesetzlichen Zeit; seine Frequenz beträgt 77,5 kHz. Innerhalb einer Minute überträgt er die mitteleuropäische Zeit oder die Sommerzeit. Es sind sogar Fälle bekannt, in denen sich Uhren in Kanada und auf den Malediven damit synchronisierten.",
+    "difficulty": 2,
+    "tags": [
+      "Zeit",
+      "Funk",
+      "Uhren"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: DCF77",
+    "source_url": "https://de.wikipedia.org/wiki/DCF77",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many radio-controlled clocks in Europe set themselves. Where do they get the exact time from?",
+        "options": [
+          "From a transmitter on the summit of the Zugspitze",
+          "From a small atomic clock inside each radio clock",
+          "From a longwave transmitter near Frankfurt am Main",
+          "From a lighthouse on the North Sea"
+        ],
+        "explanation": "The time signal transmitter DCF77 is in Mainflingen, about 26 km east-southeast of Frankfurt am Main. It supplies most radio-controlled clocks in western Europe with Germany’s official legal time; its frequency is 77.5 kHz. Within one minute it transmits Central European Time or summer time. There are even known cases of clocks in Canada and the Maldives synchronising with it."
+      }
+    }
+  },
+  {
+    "id": "t165",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der Uhrmacher Pierre Jaquet-Droz (1721–1790) baute eine Figur namens „Der Schreiber“, die mit Feder und Tinte schreibt. Warum sehen manche darin einen Vorläufer des Computers?",
+    "options": [
+      "Sie versteht gesprochene Befehle",
+      "Sie rechnet mit elektrischem Strom",
+      "Sie hat einen kleinen Bildschirm im Kopf",
+      "Sie hat ein Programm und einen Speicher: Scheiben mit auswechselbaren Nocken"
+    ],
+    "correct_index": 3,
+    "explanation": "Wird der Schreiber in Gang gesetzt, taucht er die Feder in die Tinte, schüttelt sie leicht ab und schreibt einen beliebigen Text mit bis zu 40 Zeichen. Der Text wird auf einer Scheibe mit auswechselbaren Nocken eingegeben. Deshalb sehen einige Autoren darin einen Vorläufer des Computers: Die Scheibe ist das Programm, die Nockenscheiben für die einzelnen Buchstaben sind der Speicher.",
+    "difficulty": 2,
+    "tags": [
+      "Automaten",
+      "Uhrmacher",
+      "Computer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pierre Jaquet-Droz",
+    "source_url": "https://de.wikipedia.org/wiki/Pierre Jaquet-Droz",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The watchmaker Pierre Jaquet-Droz (1721–1790) built a figure called ‘The Writer’ that writes with pen and ink. Why do some people see it as a forerunner of the computer?",
+        "options": [
+          "It understands spoken commands",
+          "It calculates using electricity",
+          "It has a small screen in its head",
+          "It has a program and a memory: discs with interchangeable cams"
+        ],
+        "explanation": "When the Writer is set in motion, it dips the pen in the ink, shakes it lightly and writes any text of up to 40 characters. The text is entered on a disc with interchangeable cams. That is why some authors see it as a forerunner of the computer: the disc is the program, and the cam discs for the individual letters are the memory."
+      }
+    }
+  },
+  {
+    "id": "t166",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Was war eine „Edmondsonsche Fahrkarte“?",
+    "options": [
+      "Eine kleine Fahrkarte aus Pappe, gedruckt, nummeriert und mit Datum versehen",
+      "Eine Fahrkarte aus Metall zum Umhängen",
+      "Ein Papierstreifen, den der Schaffner von einer Rolle abriss",
+      "Eine Holzmarke für die Postkutsche"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Edmondsonsche Fahrkarte, auch Pappfahrkarte genannt, war von den 1840er- bis in die 1980er-Jahre weltweit verbreitet; erfunden hat sie Thomas Edmondson. Er baute dazu eine Maschine, die kleine Kartonstreifen bedrucken und nummerieren konnte, und eine Datumspresse zur Datierung der Tickets. Heute verwenden fast nur noch Museumsbahnen solche Fahrkarten.",
+    "difficulty": 1,
+    "tags": [
+      "Eisenbahn",
+      "Erfindungen",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Edmondsonsche Fahrkarte",
+    "source_url": "https://de.wikipedia.org/wiki/Edmondsonsche Fahrkarte",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was an ‘Edmondson ticket’?",
+        "options": [
+          "A small cardboard ticket, printed, numbered and dated",
+          "A metal ticket worn round the neck",
+          "A paper strip the conductor tore off a roll",
+          "A wooden token for the stagecoach"
+        ],
+        "explanation": "The Edmondson ticket, also called a cardboard ticket, was used all over the world from the 1840s to the 1980s; it was invented by Thomas Edmondson. He built a machine that could print and number small strips of card, and a dating press to date the tickets. Today such tickets are used almost only by heritage railways."
+      }
+    }
+  },
+  {
+    "id": "t167",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der Zeichencode ASCII ordnet jedem Zeichen ein Bitmuster aus 7 Bit zu. Wie viele Zeichen definiert er?",
+    "options": [
+      "32",
+      "64",
+      "128",
+      "256"
+    ],
+    "correct_index": 2,
+    "explanation": "ASCII definiert 128 Zeichen: 33 nicht druckbare Steuerzeichen und 95 druckbare Zeichen, beginnend mit dem Leerzeichen. Jedem Zeichen ist ein Bitmuster aus 7 Bit zugeordnet – und mit 7 Bit lassen sich genau 128 verschiedene Muster bilden.",
+    "difficulty": 2,
+    "tags": [
+      "Computer",
+      "Codes",
+      "Zahlen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: American Standard Code for Information Interchange",
+    "source_url": "https://de.wikipedia.org/wiki/American Standard Code for Information Interchange",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The character code ASCII assigns each character a bit pattern of 7 bits. How many characters does it define?",
+        "options": [
+          "32",
+          "64",
+          "128",
+          "256"
+        ],
+        "explanation": "ASCII defines 128 characters: 33 non-printable control characters and 95 printable characters, starting with the space. Each character is assigned a bit pattern of 7 bits – and with 7 bits you can form exactly 128 different patterns."
+      }
+    }
+  },
+  {
+    "id": "t168",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Was bewirkt ein „Wagenrücklauf“ an einer Schreibmaschine?",
+    "options": [
+      "Der zuletzt getippte Buchstabe wird gelöscht",
+      "Das Papier wird aus der Maschine geworfen",
+      "Die Schreibstelle springt zurück an den Anfang der Zeile",
+      "Die Maschine schreibt nur noch Großbuchstaben"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Wagenrücklauf ist auf Ausgabegeräten für Text die Anweisung, den Anfang der Zeile anzusteuern. Bei Schreibmaschinen ist er meist mit dem Zeilenvorschub verbunden: Bei mechanischen Maschinen bewirkt ein Druck auf den Zeilenschalthebel beides. Am Computer lebt die Funktion im Steuerzeichen Carriage Return, kurz CR, weiter.",
+    "difficulty": 1,
+    "tags": [
+      "Schreibmaschine",
+      "Computer",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wagenrücklauf",
+    "source_url": "https://de.wikipedia.org/wiki/Wagenrücklauf",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does a ‘carriage return’ do on a typewriter?",
+        "options": [
+          "The last typed letter is deleted",
+          "The paper is ejected from the machine",
+          "The typing position jumps back to the start of the line",
+          "The machine types only capital letters"
+        ],
+        "explanation": "On text output devices, the carriage return is the instruction to go to the start of the line. On typewriters it is usually combined with the line feed: on mechanical machines, pushing the line-space lever does both. On computers, the function lives on in the control character carriage return, CR for short."
+      }
+    }
+  },
+  {
+    "id": "cu142",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Zum japanischen Fest Tanabata hängt man Zettel an Bambuszweige. Was steht darauf?",
+    "options": [
+      "Kochrezepte",
+      "Einkaufslisten",
+      "Wünsche",
+      "Schulnoten"
+    ],
+    "correct_index": 2,
+    "explanation": "Am Abend vor dem 7. Juli werden Bambusbäume aufgestellt, an die man Zettel mit Wünschen hängt, die tanzaku – in der Hoffnung, dass sie sich erfüllen. Je nach Art des Wunsches haben die Zettel fünf verschiedene Farben. Der Legende nach sind die Sterne Wega und Altair ein Liebespaar, das das ganze Jahr durch die Milchstraße getrennt ist und sich nur an diesem Tag treffen darf.",
+    "difficulty": 1,
+    "tags": [
+      "Feste",
+      "Japan",
+      "Sterne"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tanabata",
+    "source_url": "https://de.wikipedia.org/wiki/Tanabata",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "For the Japanese festival of Tanabata, people hang slips of paper on bamboo branches. What is written on them?",
+        "options": [
+          "Recipes",
+          "Shopping lists",
+          "Wishes",
+          "School marks"
+        ],
+        "explanation": "On the evening before 7 July, bamboo trees are set up and slips of paper with wishes, called tanzaku, are hung on them in the hope that the wishes will come true. Depending on the kind of wish, the slips come in five different colours. According to legend, the stars Vega and Altair are a pair of lovers separated by the Milky Way all year who may meet only on this day."
+      }
+    }
+  },
+  {
+    "id": "cu143",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Zum japanischen Fest Setsubun wirft man geröstete Sojabohnen. Was ruft man dabei?",
+    "options": [
+      "„Ernte, wachse schnell!“",
+      "„Frohes neues Jahr!“",
+      "„Regen, komm herbei!“",
+      "„Dämonen hinaus! Glück herein!“"
+    ],
+    "correct_index": 3,
+    "explanation": "Die gerösteten Sojabohnen werden auf einen als Oni, also Dämon, verkleideten Menschen oder im Haus in bestimmte Richtungen geworfen; dazu ruft man „Oni wa soto! Fuku wa uchi!“ – „Dämonen hinaus! Glück herein!“. Besonderes Glück soll es bringen, wenn die Zahl der Bohnen dem eigenen Alter plus eins entspricht.",
+    "difficulty": 2,
+    "tags": [
+      "Feste",
+      "Japan",
+      "Bräuche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Setsubun",
+    "source_url": "https://de.wikipedia.org/wiki/Setsubun",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At the Japanese festival of Setsubun, people throw roasted soybeans. What do they shout?",
+        "options": [
+          "‘Harvest, grow fast!’",
+          "‘Happy New Year!’",
+          "‘Rain, come here!’",
+          "‘Demons out! Luck in!’"
+        ],
+        "explanation": "The roasted soybeans are thrown at a person dressed up as an oni, a demon, or in certain directions inside the house, while people shout ‘Oni wa soto! Fuku wa uchi!’ – ‘Demons out! Luck in!’. It is said to bring special luck if the number of beans equals your age plus one."
+      }
+    }
+  },
+  {
+    "id": "cu144",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Am 2. Februar wird in Nordamerika ein Murmeltier aus seinem Bau gelockt. Was bedeutet es der Überlieferung nach, wenn es „seinen Schatten sieht“?",
+    "options": [
+      "Der Winter dauert noch sechs Wochen",
+      "Der Frühling beginnt am nächsten Tag",
+      "Es wird ein besonders heißer Sommer",
+      "Die Ernte wird besonders gut"
+    ],
+    "correct_index": 0,
+    "explanation": "Am Groundhog Day werden Waldmurmeltiere zum ersten Mal im Jahr aus ihrem Bau gelockt. Sieht das Tier seinen Schatten, scheint also die Sonne, soll der Winter noch weitere sechs Wochen dauern. Die längste Tradition hat der Brauch in Punxsutawney in Pennsylvania. Auch alte Bauernregeln zu Lichtmess kennen das Bild: „Wenn der Bär auf Lichtmess seinen Schatten sieht, kriecht er wieder auf vierzig Tage in die Höhle.“",
+    "difficulty": 1,
+    "tags": [
+      "Bräuche",
+      "Nordamerika",
+      "Wetter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Groundhog Day",
+    "source_url": "https://de.wikipedia.org/wiki/Groundhog Day",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On 2 February in North America, a groundhog is coaxed out of its burrow. According to tradition, what does it mean if it ‘sees its shadow’?",
+        "options": [
+          "Winter will last six more weeks",
+          "Spring begins the next day",
+          "There will be a particularly hot summer",
+          "The harvest will be particularly good"
+        ],
+        "explanation": "On Groundhog Day, groundhogs are coaxed out of their burrows for the first time in the year. If the animal sees its shadow – that is, if the sun is shining – winter is supposed to last another six weeks. The custom has the longest tradition in Punxsutawney, Pennsylvania. Old German weather sayings for Candlemas use the same image: ‘If the bear sees its shadow at Candlemas, it crawls back into its den for forty days.’"
+      }
+    }
+  },
+  {
+    "id": "cu145",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Wie begrüßen sich Māori in Neuseeland beim traditionellen Hongi?",
+    "options": [
+      "Sie verbeugen sich dreimal",
+      "Sie drücken die Nasen aneinander",
+      "Sie klatschen sich gegenseitig in die Hände",
+      "Sie tauschen kleine Steine aus"
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Hongi – Māori für „riechen, schnüffeln“ – werden die Nasen aneinandergedrückt, um den Atem des anderen zu spüren. Der Hongi symbolisiert den ersten Lebensatem zwischen zwei Menschen, die sich begegnen. Gerieben werden die Nasen dabei nicht, wie manchmal fälschlich erklärt wird.",
+    "difficulty": 1,
+    "tags": [
+      "Begrüßung",
+      "Neuseeland",
+      "Bräuche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hongi",
+    "source_url": "https://de.wikipedia.org/wiki/Hongi",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do Māori in New Zealand greet each other in the traditional hongi?",
+        "options": [
+          "They bow three times",
+          "They press their noses together",
+          "They clap each other’s hands",
+          "They exchange small stones"
+        ],
+        "explanation": "In the hongi – Māori for ‘to smell, to sniff’ – noses are pressed together to feel the other person’s breath. The hongi symbolises the first breath of life between two people who meet. The noses are not rubbed against each other, as is sometimes wrongly explained."
+      }
+    }
+  },
+  {
+    "id": "cu146",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was bedeutet das russische Wort „Samowar“?",
+    "options": [
+      "Wasserturm",
+      "Teekanne",
+      "Selbstkocher",
+      "Feuertopf"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Samowar, wörtlich „Selbstkocher“, ist ein ursprünglich russischer Wasserkocher oder Heißwasserbereiter speziell für Tee. Ein Zentrum der russischen Samowarproduktion ist die Stadt Tula.",
+    "difficulty": 2,
+    "tags": [
+      "Tee",
+      "Wortherkunft",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Samowar",
+    "source_url": "https://de.wikipedia.org/wiki/Samowar",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the Russian word ‘samovar’ mean?",
+        "options": [
+          "Water tower",
+          "Teapot",
+          "Self-boiler",
+          "Fire pot"
+        ],
+        "explanation": "The samovar, literally ‘self-boiler’, is a kettle or water heater originally from Russia, made especially for tea. One centre of Russian samovar production is the city of Tula."
+      }
+    }
+  },
+  {
+    "id": "cu147",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Zürich feiert jedes Frühjahr das „Sechseläuten“. Woher hat das Fest seinen Namen?",
+    "options": [
+      "Zum Fest läuten sechs Kirchen um Mitternacht",
+      "Sechs Zünfte läuteten gleichzeitig ihre Glocken",
+      "Das Fest dauert genau sechs Tage",
+      "Eine Glocke läutete im Sommerhalbjahr um sechs Uhr den Feierabend ein"
+    ],
+    "correct_index": 3,
+    "explanation": "Im 16. Jahrhundert verkündete die zweitgrößte Glocke des Grossmünsters ab dem ersten Montag nach der Tagundnachtgleiche um sechs Uhr den Feierabend, der im Sommerhalbjahr galt; im Winterhalbjahr war um fünf Uhr Arbeitsschluss. Bekannt ist das Fest heute für den Böögg, einen mit Holzwolle gestopften Schneemann voller Knallkörper, der verbrannt wird: Je schneller sein Kopf explodiert, desto schöner soll der Sommer werden.",
+    "difficulty": 2,
+    "tags": [
+      "Feste",
+      "Schweiz",
+      "Frühling"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sechseläuten",
+    "source_url": "https://de.wikipedia.org/wiki/Sechseläuten",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Every spring, Zurich celebrates the ‘Sechseläuten’ (six o’clock ringing). Where does the festival get its name?",
+        "options": [
+          "Six churches ring at midnight for the festival",
+          "Six guilds rang their bells at the same time",
+          "The festival lasts exactly six days",
+          "A bell rang in the end of the working day at six o’clock in the summer half-year"
+        ],
+        "explanation": "In the 16th century, the second-largest bell of the Grossmünster announced the end of the working day at six o’clock, valid in the summer half-year, from the first Monday after the equinox; in the winter half-year, work ended at five. Today the festival is known for the Böögg, a snowman stuffed with wood wool and full of firecrackers that is burnt: the faster its head explodes, the finer the summer is supposed to be."
+      }
+    }
+  },
+  {
+    "id": "cu148",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Beim Frühlingsfest Fallas in Valencia werden kunstvolle Figuren verbrannt. Wie soll der Brauch einer gängigen These nach entstanden sein?",
+    "options": [
+      "Zimmerleute verbrannten ihre nicht mehr gebrauchten Holzgestelle für Lampen",
+      "Bauern verbrannten Vogelscheuchen nach der Ernte",
+      "Fischer verbrannten alte Boote zum Jahresende",
+      "Bäcker verbrannten missratene Brote"
+    ],
+    "correct_index": 0,
+    "explanation": "Eine gängige These: Die Zimmerleute verbrannten am Ende der kalten Jahreszeit ihre Holzgestelle für Lampen und Kerzen, weil sie diese im Frühjahr nicht mehr brauchten. Später bauten die Handwerker eines Viertels für diesen Tag kleine Kunstwerke aus mehreren Figuren, heute oft aus Pappmaché. Ihren Höhepunkt finden die Feierlichkeiten am Abend des Josefstags, dem 19. März.",
+    "difficulty": 2,
+    "tags": [
+      "Feste",
+      "Spanien",
+      "Frühling"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fallas",
+    "source_url": "https://de.wikipedia.org/wiki/Fallas",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At the spring festival of Fallas in Valencia, elaborate figures are burnt. According to a common theory, how did the custom begin?",
+        "options": [
+          "Carpenters burnt their wooden lamp frames they no longer needed",
+          "Farmers burnt scarecrows after the harvest",
+          "Fishermen burnt old boats at the end of the year",
+          "Bakers burnt failed loaves"
+        ],
+        "explanation": "A common theory: at the end of the cold season, carpenters burnt their wooden frames for lamps and candles because they no longer needed them in spring. Later, the craftsmen of a neighbourhood built small works of art made of several figures for this day, today often of papier-mâché. The celebrations reach their climax on the evening of St Joseph’s Day, 19 March."
+      }
+    }
+  },
+  {
+    "id": "cu149",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Beim Wichteln wird gelost, wer wen beschenkt. Wie wahrscheinlich ist es bei mehr als vier Personen, dass mindestens eine Person ihr eigenes Geschenk zieht?",
+    "options": [
+      "Etwa 5 Prozent",
+      "Etwa 20 Prozent",
+      "Etwa 40 Prozent",
+      "Etwa 63 Prozent"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Wahrscheinlichkeit, dass beim Wichteln mit mehr als 4 Personen mindestens eine Person das eigene Geschenk erhält, liegt bei 63 %. Den Fall, dass niemand sein eigenes Geschenk bekommt, nennt man in der Mathematik eine fixpunktfreie Permutation. In Norddeutschland und Skandinavien heißt das Wichteln auch Julklapp – das ist reguläres Schwedisch für Weihnachtsgeschenk.",
+    "difficulty": 3,
+    "tags": [
+      "Weihnachten",
+      "Wahrscheinlichkeit",
+      "Bräuche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wichteln",
+    "source_url": "https://de.wikipedia.org/wiki/Wichteln",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Secret Santa, names are drawn to decide who gives a present to whom. With more than four people, how likely is it that at least one person draws their own present?",
+        "options": [
+          "About 5 per cent",
+          "About 20 per cent",
+          "About 40 per cent",
+          "About 63 per cent"
+        ],
+        "explanation": "With more than 4 people, the probability that at least one person receives their own present is 63 %. In mathematics, the case where nobody gets their own present is called a derangement, a permutation without fixed points. In northern Germany and Scandinavia, Secret Santa is also called Julklapp – ordinary Swedish for Christmas present."
+      }
+    }
+  },
+  {
+    "id": "cu150",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Viele US-Amerikaner halten die „Weihnachtsgurke“ – Baumschmuck in Gurkenform, der im Weihnachtsbaum versteckt wird – für einen deutschen Brauch. Wie bekannt ist er in Deutschland?",
+    "options": [
+      "Er wird nur noch in Kirchen gepflegt",
+      "In fast jeder Familie üblich",
+      "Vor allem in Norddeutschland verbreitet",
+      "Weitgehend unbekannt"
+    ],
+    "correct_index": 3,
+    "explanation": "Bei dem Brauch wird ein Weihnachtsbaumschmuck in Form einer Gewürzgurke im Baum versteckt; wer ihn zuerst findet, bekommt ein zusätzliches Geschenk oder soll im kommenden Jahr besonderes Glück haben. In den USA nimmt man oft einen deutschen Ursprung an – in Deutschland ist der Brauch aber weitgehend unbekannt. Verbreitet ist er vor allem im Mittleren Westen der USA, wo viele Familien mit deutschen Vorfahren leben.",
+    "difficulty": 1,
+    "tags": [
+      "Weihnachten",
+      "USA",
+      "Bräuche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Weihnachtsgurke",
+    "source_url": "https://de.wikipedia.org/wiki/Weihnachtsgurke",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many Americans think the ‘Christmas pickle’ – a pickle-shaped ornament hidden in the Christmas tree – is a German custom. How well known is it in Germany?",
+        "options": [
+          "Only kept up in churches",
+          "Usual in almost every family",
+          "Widespread mainly in northern Germany",
+          "Largely unknown"
+        ],
+        "explanation": "In this custom, a Christmas tree ornament shaped like a pickled gherkin is hidden in the tree; whoever finds it first gets an extra present or is supposed to have special luck in the coming year. In the USA, a German origin is often assumed – but in Germany the custom is largely unknown. It is widespread mainly in the American Midwest, where many families have German ancestors."
+      }
+    }
+  },
+  {
+    "id": "cu151",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "In Taiwan gibt es seit 1999 besondere Fußgängerampeln. Was macht das grüne Ampelmännchen dort?",
+    "options": [
+      "Es läuft – und gegen Ende der Grünphase immer schneller",
+      "Es winkt den Autofahrern zu",
+      "Es hält ein Stoppschild hoch",
+      "Es wechselt jede Sekunde die Farbe"
+    ],
+    "correct_index": 0,
+    "explanation": "In Taiwan gibt es seit 1999 animierte, laufende Ampelmännchen. Die LED-Anzeige zeigt einen Mann mit Hut, der über sieben Einzelbilder so animiert wird, als würde er laufen; zum Ende der Grünphase läuft er durch veränderte Bildwechselzeiten schneller. Auch in Spanien und der Türkei gibt es laufende Ampelmännchen.",
+    "difficulty": 1,
+    "tags": [
+      "Verkehr",
+      "Taiwan",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ampelmännchen",
+    "source_url": "https://de.wikipedia.org/wiki/Ampelmännchen",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Since 1999, Taiwan has had special pedestrian lights. What does the little green man do there?",
+        "options": [
+          "He walks – and faster and faster towards the end of the green phase",
+          "He waves to the drivers",
+          "He holds up a stop sign",
+          "He changes colour every second"
+        ],
+        "explanation": "Since 1999, Taiwan has had animated, walking green men. The LED display shows a man in a hat who is animated through seven individual frames so that he seems to walk; towards the end of the green phase he walks faster because the frame timing changes. Walking green men can also be seen in Spain and Turkey."
+      }
+    }
+  }
+]
