@@ -1,7 +1,7 @@
 "use client";
 
-// What the six minigames share: the props a game gets, the countdown of the timed ones, the time bar, taps that react
-// on touch-down, and how a result reads.
+// What the minigames share: the props a game gets, the countdown of the timed ones, the time bar, taps that react on
+// touch-down, keys, frames for what moves, and how a result reads.
 import { useEffect, useEffectEvent, useState, type MouseEvent, type PointerEvent } from "react";
 import { formatScore, type Game, type Level } from "@/lib/games";
 
@@ -42,6 +42,36 @@ export function useStopwatch(): [number, () => number] {
   return [now, () => performance.now() - start];
 }
 
+/** "87 %" in German, "87%" in English. */
+export const percent = (n: number, locale: string) => (n / 100).toLocaleString(locale, { style: "percent" });
+
+/** Runs before every frame while the game is on screen, with the milliseconds since it started. */
+export function useFrames(onFrame: (ms: number) => void) {
+  const frame = useEffectEvent(onFrame);
+  useEffect(() => {
+    const start = performance.now();
+    let id = requestAnimationFrame(function next() {
+      frame(performance.now() - start);
+      id = requestAnimationFrame(next);
+    });
+    return () => cancelAnimationFrame(id);
+  }, []);
+}
+
+/** Keys while the game is on screen. `onKey` says whether the key was meant for the game – then it does not scroll the page.
+ * Enter on a focused button or link stays with that one. */
+export function useKeys(onKey: (key: string) => boolean) {
+  const handle = useEffectEvent(onKey);
+  useEffect(() => {
+    const down = (e: KeyboardEvent) => {
+      const elsewhere = e.ctrlKey || e.metaKey || e.altKey || (e.key === "Enter" && e.target instanceof Element && e.target.closest("button, a"));
+      if (!elsewhere && handle(e.key)) e.preventDefault();
+    };
+    window.addEventListener("keydown", down);
+    return () => window.removeEventListener("keydown", down);
+  }, []);
+}
+
 export function TimeBar({ left, total, color }: { left: number; total: number; color: string }) {
   return (
     <div className="flex items-center gap-3" aria-hidden>
@@ -57,7 +87,8 @@ let lastDown: { el: EventTarget | null; at: number } = { el: null, at: -Infinity
 /**
  * Handlers for a game button: it reacts the moment the finger touches (the click comes only when it lifts, a tenth
  * of a second later – too slow for a reaction game) and still works with the keyboard and with screen readers, which
- * send only a click. The click that follows a touch is not counted twice.
+ * send only a click. The click that follows a touch is not counted twice – also when it lands on another button,
+ * because the first tap has already changed what is under the finger (`detail` is 0 for a click without a pointer).
  */
 export function tap(fn: () => void) {
   return {
@@ -67,7 +98,7 @@ export function tap(fn: () => void) {
       fn();
     },
     onClick: (e: MouseEvent) => {
-      if (lastDown.el === e.currentTarget && e.timeStamp - lastDown.at < 1500) return;
+      if (e.timeStamp - lastDown.at < 1500 && (lastDown.el === e.currentTarget || e.detail > 0)) return;
       fn();
     },
   };

@@ -2,18 +2,22 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  GAMES, GAME_SECONDS, HUES, RULES, average, colorTrials, feedGames, fireflies, fireflyLife, formatScore, gameById, gameEntryId, gameOfDay, gameState,
-  huesFor, huntGrid, huntSize, isPrime, levelOf, lowerIsBetter, memoryCells, memoryMax, memoryShowMs, memorySize, memoryStart,
-  reactionDelays, recordResult, resultKey, sortRun, tally, todaysBest, type Level,
+  BALLOONS, BALLOON_BURST, BALLOON_START, CLOCK_ROUNDS, CLOCK_SHOWN_MS, GAMES, GAME_SECONDS, HUES, LINE_ROUNDS, PICTURES, RULES, SHIP_Y,
+  arrowAnswer, arrowCards, average, balloonPoints, balloonSize, balloons, clockTargets, colorTrials, feedGames, fireflies, fireflyLife, flightHits,
+  flightThings, flightY, formatScore, gameById, gameEntryId, gameOfDay, gameState, huesFor, huntGrid, huntSize, isPrime, levelOf, linePlace, linePoints,
+  lineTasks, lineText, lowerIsBetter, makeMaze, mazeFollow, mazeOpen, mazeSizes, mazeWay, memoryCells, memoryMax, memoryShowMs, memorySize, memoryStart,
+  oddBoards, oddMax, pairCards, pairCount, reactionDelays, recordResult, resultKey, sortRun, swipeDir, tally, todaysBest, type Level,
 } from "../lib/games";
 import { minGap } from "../lib/rotation";
+import en from "../lib/locales/en.json";
+import { readFileSync, readdirSync } from "node:fs";
 
 const LEVELS: Level[] = [0, 1, 2];
 const addDays = (date: string, n: number) => new Date(Date.parse(`${date}T00:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10);
 
-test("six games with distinct ids, a rule each and a word for the points", () => {
-  assert.equal(GAMES.length, 6);
-  assert.equal(new Set(GAMES.map((g) => g.id)).size, 6);
+test("fourteen games with distinct ids, names and colours, a rule each and a word for the points", () => {
+  assert.equal(GAMES.length, 14);
+  for (const key of ["id", "name", "color", "goal"] as const) assert.equal(new Set(GAMES.map((g) => g[key])).size, GAMES.length, key);
   for (const g of GAMES) {
     assert.ok(g.name && g.skill && g.goal.length > 20, g.id);
     assert.equal(gameById(g.id), g);
@@ -31,12 +35,12 @@ test("the age band sets the level", () => {
   assert.equal(levelOf(null), 2);
 });
 
-test("the game of the day is the same for everyone, all six take turns and none comes back within three days", () => {
+test("the game of the day is the same for everyone, all take turns and none comes back within a few days", () => {
   assert.equal(gameOfDay("2026-12-31").id, gameOfDay("2026-12-31").id);
   const days = Array.from({ length: 120 }, (_, i) => gameOfDay(addDays("2026-12-01", i)).id);
-  assert.equal(new Set(days).size, 6);
+  assert.equal(new Set(days).size, GAMES.length);
   const gap = minGap(GAMES.length);
-  assert.ok(gap >= 3);
+  assert.ok(gap >= 5);
   days.forEach((id, i) => {
     for (let k = 1; k < gap && i + k < days.length; k++) assert.notEqual(days[i + k], id, `day ${i} and ${i + k}`);
   });
@@ -46,9 +50,9 @@ test("the games for the feed: today's first until it was on screen today, then n
   const date = "2026-12-31", daily = gameOfDay(date), others = GAMES.filter((g) => g !== daily);
   const at = (day: string, hour: number) => Math.round(new Date(`${day}T${String(hour).padStart(2, "0")}:00:00`).getTime() / 1000); // local time, as the app counts days
   const ids = (seen: Record<string, number> | undefined, seed: string) => feedGames({ seen }, date, seed).map((g) => g.id);
-  // nothing seen yet: today's game, then the other five, each once – in an order drawn per visit
+  // nothing seen yet: today's game, then the others, each once – in an order drawn per visit
   assert.equal(ids(undefined, "a")[0], daily.id);
-  assert.equal(new Set(ids(undefined, "a")).size, 6);
+  assert.equal(new Set(ids(undefined, "a")).size, GAMES.length);
   assert.deepEqual(ids(undefined, "a"), ids(undefined, "a"));
   assert.ok(new Set(["a", "b", "c", "d", "e", "f"].map((s) => ids(undefined, s).join())).size > 1);
   // today's game was on screen yesterday: it is still first; seen today it goes behind the ones never seen
@@ -205,5 +209,184 @@ test("Sortierblitz: every rule has numbers that fit and numbers that don't; the 
       assert.ok(share > 0.3 && share < 0.7, `${rule.id}: ${share}`);
     }
     assert.equal(seen.size, RULES[level].length); // every rule comes up
+  }
+});
+
+test("Sternenflug: a star first, neighbours apart, everything reaches the rocket in time, denser from level to level", () => {
+  const counts = LEVELS.map((level) => {
+    for (let k = 0; k < 20; k++) {
+      const list = flightThings(level, `f-${level}-${k}`);
+      assert.equal(list[0].kind, "star");
+      list.forEach((o, i) => {
+        assert.equal(o.id, i);
+        assert.ok(o.x >= 10 && o.x <= 90);
+        if (i) {
+          assert.ok(o.at > list[i - 1].at);
+          assert.ok(o.fall <= list[i - 1].fall); // it gets faster
+          for (const p of list.slice(Math.max(0, i - 2), i)) assert.ok(Math.abs(o.x - p.x) > 18, `${o.id} next to ${p.id}`);
+        }
+        const there = o.at + (o.fall * (SHIP_Y + 5)) / 110;
+        assert.ok(there < GAME_SECONDS * 1000, "arrives after the end");
+        assert.ok(Math.abs(flightY(o, there) - SHIP_Y) < 0.01);
+        assert.ok(flightHits(o, there, o.x) && !flightHits(o, there, o.x + 15) && !flightHits(o, o.at, o.x)); // met on the spot, not beside it, not at the top
+      });
+      const stars = list.filter((o) => o.kind === "star").length / list.length;
+      assert.ok(stars > 0.25 && stars < 0.95, `${stars} stars`);
+    }
+    return flightThings(level, "n").length;
+  });
+  assert.ok(counts[0] < counts[1] && counts[1] < counts[2], counts.join());
+  assert.deepEqual(flightThings(1, "same"), flightThings(1, "same"));
+});
+
+test("Irrgarten: every square can be reached, one way leads to the flag, and the line follows only open ways", () => {
+  for (const level of LEVELS) {
+    mazeSizes(level).forEach((n, i) => {
+      for (let k = 0; k < 6; k++) {
+        const m = makeMaze(n, `m-${level}-${i}-${k}`, i), way = mazeWay(m);
+        // no loops and nothing cut off: n² squares joined by exactly n² − 1 openings, and all of them within reach
+        assert.equal(m.open.reduce((sum, o) => sum + (o & 1) + ((o & 2) >> 1), 0), n * n - 1);
+        const seen = new Set([m.start]);
+        for (const c of seen) for (const d of [c - n, c - 1, c + 1, c + n]) if (mazeOpen(m, c, d)) seen.add(d);
+        assert.equal(seen.size, n * n);
+        assert.equal(way[0], m.start);
+        assert.equal(way[way.length - 1], m.goal);
+        assert.ok(way.length >= 2 * n - 1); // from corner to corner
+        way.forEach((c, j) => j && assert.ok(mazeOpen(m, way[j - 1], c) && mazeOpen(m, c, way[j - 1])));
+        // the finger walks the way square by square: the line ends at the flag
+        let line = [m.start];
+        for (const c of way) line = mazeFollow(m, line, c);
+        assert.deepEqual(line, way);
+        // back to a square on the line: what lies behind it is gone
+        assert.deepEqual(mazeFollow(m, line, way[2]), way.slice(0, 3));
+        // straight for the flag: walls hold, whatever the finger does
+        for (let to = 0; to < n * n; to++) {
+          const jump = mazeFollow(m, [m.start], to);
+          assert.equal(new Set(jump).size, jump.length);
+          jump.forEach((c, j) => j && assert.ok(mazeOpen(m, jump[j - 1], c)));
+        }
+      }
+    });
+  }
+  // squares at the right and left edge are no neighbours, although their numbers follow each other
+  const m = makeMaze(5, "edge");
+  assert.ok(!mazeOpen(m, 4, 5) && !mazeOpen(m, 0, -1) && !mazeOpen(m, 24, 25) && !mazeOpen(m, 0, 6));
+  assert.deepEqual([0, 1, 2, 3].map((c) => makeMaze(4, "c", c).start), [0, 3, 15, 12]);
+});
+
+test("Ausreißer: more fields and a smaller difference each time, all three kinds, the odd one inside the board", () => {
+  for (const level of LEVELS) {
+    const boards = oddBoards(level, `o-${level}`, 90);
+    boards.forEach((b, i) => {
+      assert.ok(b.odd >= 0 && b.odd < b.n * b.n);
+      assert.ok(b.n >= 2 && b.n <= oddMax(level));
+      if (i) assert.ok(b.n >= boards[i - 1].n && b.by <= boards[i - 1].by);
+    });
+    assert.equal(boards[0].n, 2);
+    assert.equal(boards[89].n, oddMax(level));
+    assert.equal(boards[0].by, 1);
+    assert.equal(new Set(boards.map((b) => b.kind)).size, 3);
+  }
+  assert.ok(oddBoards(0, "x", 90)[89].by > oddBoards(1, "x", 90)[89].by && oddBoards(1, "x", 90)[89].by > oddBoards(2, "x", 90)[89].by);
+});
+
+test("Pfeilwirbel: all directions, more reversed arrows from level to level, and what a swipe means", () => {
+  const share = LEVELS.map((level) => {
+    const cards = arrowCards(level, `p-${level}`, 400);
+    assert.equal(new Set(cards.map((c) => c.dir)).size, 4);
+    cards.forEach((c, i) => i && assert.ok(c.dir !== cards[i - 1].dir || c.reverse !== cards[i - 1].reverse, `card ${i}`));
+    return cards.filter((c) => c.reverse).length / cards.length;
+  });
+  assert.ok(share[0] > 0.1 && share[0] < share[1] && share[1] < share[2] && share[2] < 0.6, share.join());
+  assert.equal(arrowAnswer({ dir: "up", reverse: false }), "up");
+  assert.deepEqual((["up", "right", "down", "left"] as const).map((dir) => arrowAnswer({ dir, reverse: true })), ["down", "left", "up", "right"]);
+  assert.equal(swipeDir(40, 10), "right");
+  assert.equal(swipeDir(-40, 10), "left");
+  assert.equal(swipeDir(10, 40), "down");
+  assert.equal(swipeDir(-5, -40), "up");
+  assert.equal(swipeDir(12, -15), null); // too short to tell
+});
+
+test("Ballonpuste: the balloon reaches the ring in its time, a perfect fit is 100 %, a fifth too big bursts", () => {
+  for (const level of LEVELS) {
+    for (let k = 0; k < 20; k++) {
+      const list = balloons(level, `b-${level}-${k}`);
+      assert.equal(list.length, BALLOONS);
+      for (const b of list) {
+        assert.ok(b.ring >= 46 && b.ring <= 80 && b.ring * BALLOON_BURST <= 96.1); // even the biggest bursts inside the field
+        assert.ok(b.ms >= 1000 && b.ms <= 3500);
+        assert.equal(balloonSize(b, 0), BALLOON_START);
+        assert.ok(Math.abs(balloonSize(b, b.ms) - b.ring) < 1e-9);
+        assert.ok(balloonSize(b, b.ms * 0.5) < b.ring && balloonSize(b, b.ms * 1.2) > b.ring);
+      }
+      if (level === 0) assert.ok(list.every((b) => b.bend === 1)); // for the youngest it grows evenly
+    }
+  }
+  const b = { ring: 60, ms: 2000, bend: 1 };
+  assert.equal(balloonPoints(b, 60), 100);
+  assert.equal(balloonPoints(b, 57), 75);
+  assert.equal(balloonPoints(b, 63), 75);
+  assert.equal(balloonPoints(b, 60 * BALLOON_BURST), 0);
+  assert.equal(balloonPoints(b, 10), 0);
+});
+
+test("Zeitgefühl: three different whole seconds, longer for older players, always after the clock has hidden", () => {
+  for (const level of LEVELS) {
+    for (let k = 0; k < 20; k++) {
+      const list = clockTargets(level, `z-${level}-${k}`);
+      assert.equal(list.length, CLOCK_ROUNDS);
+      assert.equal(new Set(list).size, CLOCK_ROUNDS);
+      assert.ok(list.every((n) => Number.isInteger(n) && n * 1000 >= CLOCK_SHOWN_MS * 3 && n <= 9));
+    }
+  }
+  assert.equal(Math.max(...clockTargets(0, "a")), 5);
+});
+
+test("Doppelgänger: every picture exactly twice, more pairs from level to level", () => {
+  for (const level of LEVELS) {
+    const cards = pairCards(level, `d-${level}`), count = new Map<number, number>();
+    for (const c of cards) count.set(c, (count.get(c) ?? 0) + 1);
+    assert.equal(cards.length, pairCount(level) * 2);
+    assert.equal(count.size, pairCount(level));
+    assert.ok([...count.values()].every((n) => n === 2));
+    assert.ok(cards.every((c) => c >= 0 && c < PICTURES));
+    assert.notDeepEqual(cards, pairCards(level, "other"));
+  }
+  assert.deepEqual(LEVELS.map(pairCount), [6, 8, 10]);
+});
+
+test("Augenmaß: eight numbers, each on its line, none twice, written the way they are meant", () => {
+  for (const level of LEVELS) {
+    for (let k = 0; k < 30; k++) {
+      const tasks = lineTasks(level, `l-${level}-${k}`);
+      assert.equal(tasks.length, LINE_ROUNDS);
+      tasks.forEach((t, i) => {
+        assert.ok(linePlace(t) > 0 && linePlace(t) < 1);
+        tasks.slice(0, i).forEach((o) => assert.ok(Math.abs(linePlace(o) - linePlace(t)) > 0.03));
+        assert.match(lineText(t.value, t, "de"), t.form === "fraction" ? /^\d\/\d$/ : t.form === "percent" ? /^\d+\s%$/ : /^-?[\d.,]+$/);
+      });
+      if (level < 2) assert.ok(tasks.every((t) => t.form === "number" && Number.isInteger(t.value) && t.from === 0));
+      if (level === 0) assert.ok(tasks.every((t) => t.to <= 20));
+    }
+  }
+  const half = { from: 0, to: 1, value: 0.35 } as const;
+  assert.equal(lineText(0.35, { ...half, form: "number" }, "de"), "0,35");
+  assert.equal(lineText(0.35, { ...half, form: "percent" }, "de").replace(/\s/, " "), "35 %");
+  assert.equal(lineText(0.375, { from: 0, to: 1, value: 0.375, form: "fraction", den: 8 }, "de"), "3/8");
+  assert.equal(lineText(1, { from: 0, to: 1, value: 0.375, form: "fraction", den: 8 }, "de"), "1"); // the end of the line, not "8/8"
+  assert.equal(linePoints(0), 100);
+  assert.equal(linePoints(-0.05), 80);
+  assert.equal(linePoints(0.4), 0);
+});
+
+test("every text of the minigames has an English version", () => {
+  for (const g of GAMES) for (const text of [g.name, g.skill, g.goal, ...(g.count ?? [])]) assert.ok(text in en, text);
+  // … and so has every text in the components: t("…") with a fixed string, and the names of the pictures and arrows
+  const dir = new URL("../components/games/", import.meta.url);
+  for (const file of readdirSync(dir)) {
+    const code = readFileSync(new URL(file, dir), "utf8");
+    for (const [, text] of code.matchAll(/\bt\((?:[^()"]*\? )?"([^"]+)"/g)) assert.ok(text in en, `${file}: ${text}`);
+    for (const [, a, b] of code.matchAll(/\bt\([^()"]*\? "([^"]+)" : "([^"]+)"/g)) assert.ok(a in en && b in en, `${file}: ${a} / ${b}`);
+    for (const [, text] of code.matchAll(/\[[A-Z]\w+, "([^"]+)", "#|: "(Pfeil [^"]+)"/g)) if (text) assert.ok(text in en, `${file}: ${text}`);
   }
 });

@@ -6,7 +6,9 @@ import { rng } from "./gamification";
 import { freshFirst, lastSeen } from "./seen";
 import type { AgeBand, UserState } from "./types";
 
-export type GameId = "blitzstart" | "zahlenjagd" | "farbfalle" | "gluehwuermchen" | "merkfeld" | "sortierblitz";
+export type GameId =
+  | "blitzstart" | "zahlenjagd" | "farbfalle" | "gluehwuermchen" | "merkfeld" | "sortierblitz"
+  | "sternenflug" | "irrgarten" | "ausreisser" | "pfeilwirbel" | "ballonpuste" | "zeitgefuehl" | "doppelgaenger" | "augenmass";
 /** 0 = 6–9 years, 1 = 10–12, 2 = from 13: bigger grids, shorter glow, harder rules. The same bands as lib/exercises.ts,
  * repeated here so that the games page does not load the exercise pools. */
 export type Level = 0 | 1 | 2;
@@ -24,7 +26,7 @@ export interface Game {
   color: string;
 }
 
-export const GAME_SECONDS = 30; // the timed games: Farbfalle, Glühwürmchen, Sortierblitz
+export const GAME_SECONDS = 30; // the timed games: Farbfalle, Glühwürmchen, Sortierblitz, Sternenflug, Ausreißer, Pfeilwirbel
 
 export const GAMES: Game[] = [
   { id: "blitzstart", name: "Blitzstart", skill: "Reaktion", goal: "Warte, bis das Feld „Jetzt!“ zeigt – dann tippe so schnell du kannst. Fünf Versuche.", unit: "ms", color: "var(--accent)" },
@@ -33,6 +35,14 @@ export const GAMES: Game[] = [
   { id: "gluehwuermchen", name: "Glühwürmchen", skill: "Geschick", goal: "Tippe die Glühwürmchen an, bevor ihr Licht ausgeht. 30 Sekunden.", unit: "points", count: ["{n} gefangen", "{n} gefangen"], color: "var(--earth)" },
   { id: "merkfeld", name: "Merkfeld", skill: "Gedächtnis", goal: "Merk dir, welche Felder kurz aufleuchten, und tippe sie danach an. Jede Runde kommt eins dazu.", unit: "points", count: ["{n} Feld", "{n} Felder"], color: "var(--space)" },
   { id: "sortierblitz", name: "Sortierblitz", skill: "Kopfrechnen", goal: "Passt die Zahl zur Regel? Ja oder Nein – so viele wie möglich in 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--math)" },
+  { id: "sternenflug", name: "Sternenflug", skill: "Lenken", goal: "Zieh deine Rakete hin und her: Fang die Sterne und weich den Felsbrocken aus. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--economy)" },
+  { id: "irrgarten", name: "Irrgarten", skill: "Orientierung", goal: "Zieh eine Linie vom Punkt bis zur Flagge – durch drei Irrgärten, so schnell du kannst.", unit: "s", color: "var(--history)" },
+  { id: "ausreisser", name: "Ausreißer", skill: "Genau hinsehen", goal: "Ein Feld ist anders als alle anderen: heller, kleiner oder gedreht. Finde es! 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--science)" },
+  { id: "pfeilwirbel", name: "Pfeilwirbel", skill: "Umdenken", goal: "Wisch in die Richtung, in die der Pfeil zeigt. Steht „Andersrum!“ dabei, genau in die Gegenrichtung. 30 Sekunden.", unit: "points", count: ["{n} Punkt", "{n} Punkte"], color: "var(--sport)" },
+  { id: "ballonpuste", name: "Ballonpuste", skill: "Feingefühl", goal: "Halte gedrückt, bis der Ballon den Ring genau ausfüllt – dann lass los. Fünf Ballons.", unit: "points", count: ["{n} % genau", "{n} % genau"], color: "var(--music)" },
+  { id: "zeitgefuehl", name: "Zeitgefühl", skill: "Innere Uhr", goal: "Stoppe die Uhr genau im richtigen Moment. Nach einer Sekunde verschwindet sie, dann zählt dein Gefühl. Drei Runden.", unit: "ms", color: "var(--language)" },
+  { id: "doppelgaenger", name: "Doppelgänger", skill: "Bildgedächtnis", goal: "Unter den Karten steckt jedes Bild zweimal. Finde alle Paare, so schnell du kannst.", unit: "s", color: "var(--culture)" },
+  { id: "augenmass", name: "Augenmaß", skill: "Schätzen", goal: "Wo auf der Linie liegt die Zahl? Tippe auf die richtige Stelle. Acht Zahlen.", unit: "points", count: ["{n} % genau", "{n} % genau"], color: "var(--animals)" },
 ];
 export const gameById = (id: string | null | undefined) => GAMES.find((g) => g.id === id);
 export const lowerIsBetter = (g: Game) => g.unit !== "points";
@@ -43,7 +53,7 @@ export function formatScore(g: Game, score: number, locale: string): string {
   return String(score);
 }
 
-/** The same game for everyone on a day; all six take turns, none again after a day or two (lib/daily.ts `turn`). */
+/** The same game for everyone on a day; all of them take turns, none again within a few days (lib/rotation.ts `turn`). */
 export const gameOfDay = (date: string): Game => turn(GAMES, dayNumber(date), "minispiel");
 
 /** Id of a game as a feed entry (lib/feed.ts) – and in the list of what was on screen (lib/seen.ts). */
@@ -226,3 +236,210 @@ export function sortRun(level: Level, seed: string, count: number): { rule: Rule
   }
   return { rule, cards };
 }
+
+// ---------- Sternenflug ----------
+export interface FlightThing {
+  id: number;
+  kind: "star" | "rock";
+  x: number; // in percent of the field
+  at: number; // comes in at the top this many milliseconds after the start …
+  fall: number; // … and takes this long to the bottom
+}
+export const SHIP_Y = 84; // how far down the rocket flies, in percent
+/** What comes toward the rocket: denser and faster from level to level, and faster toward the end of a run. A star comes
+ * first, neighbours keep apart (so a star is never stuck to a rock), and nothing starts that could not arrive in time. */
+export function flightThings(level: Level, seed: string, ms = GAME_SECONDS * 1000): FlightThing[] {
+  const r = rng(`flug-${seed}`), gap = [850, 680, 540][level], slow = [3200, 2700, 2300][level], rocks = [0.3, 0.42, 0.5][level], out: FlightThing[] = [];
+  for (let at = 500, id = 0; ; id++) {
+    const pace = 1 - 0.3 * (at / ms), fall = Math.round(slow * pace);
+    if (at + fall * 0.9 > ms) return out;
+    const free = Array.from({ length: 81 }, (_, i) => 10 + i).filter((x) => out.slice(-2).every((o) => Math.abs(o.x - x) > 18)), x = free[Math.floor(r() * free.length)];
+    out.push({ id, kind: id > 0 && r() < rocks ? "rock" : "star", x, at, fall });
+    at += Math.round(gap * pace * (0.75 + r() * 0.5));
+  }
+}
+/** How far down a thing is, in percent: it comes in just above the field and leaves just below it. */
+export const flightY = (o: FlightThing, ms: number) => ((ms - o.at) / o.fall) * 110 - 5;
+/** Does the rocket at `ship` touch it now? Generous with the stars, a little lenient with the rocks. */
+export const flightHits = (o: FlightThing, ms: number, ship: number) =>
+  Math.abs(flightY(o, ms) - SHIP_Y) <= 6 && Math.abs(o.x - ship) <= (o.kind === "star" ? 11 : 8);
+
+// ---------- Irrgarten ----------
+export interface Maze {
+  n: number; // n × n squares, counted row by row
+  start: number;
+  goal: number; // the corner across from the start
+  open: number[]; // the open sides of a square: 1 = to the right, 2 = downwards
+}
+export const mazeSizes = (level: Level) => [[4, 5, 6], [6, 7, 8], [7, 9, 11]][level];
+const around = (n: number, c: number) => [c % n < n - 1 ? c + 1 : -1, c + n < n * n ? c + n : -1, c % n > 0 ? c - 1 : -1, c - n].filter((x) => x >= 0);
+/** Can one step from square a straight into its neighbour b? */
+export function mazeOpen(m: Maze, a: number, b: number): boolean {
+  const lo = Math.min(a, b), hi = Math.max(a, b);
+  if (lo < 0 || hi >= m.n * m.n) return false;
+  if (hi - lo === m.n) return (m.open[lo] & 2) > 0;
+  return hi - lo === 1 && hi % m.n > 0 && (m.open[lo] & 1) > 0;
+}
+/** The way from the start to the goal; there is exactly one, because the maze has no loops. */
+export function mazeWay(m: Maze): number[] {
+  const from = new Map([[m.start, -1]]), queue = [m.start], way: number[] = [];
+  for (const c of queue) for (const d of around(m.n, c)) if (!from.has(d) && mazeOpen(m, c, d)) { from.set(d, c); queue.push(d); }
+  for (let c = m.goal; c >= 0; c = from.get(c) ?? -1) way.unshift(c);
+  return way;
+}
+/** A maze without loops, carved by a random walk that turns back at dead ends; the longer way of two draws.
+ * `corner` says in which corner it starts (0–3, clockwise from the top left). */
+export function makeMaze(n: number, seed: string, corner = 0): Maze {
+  const corners = [0, n - 1, n * n - 1, n * (n - 1)], start = corners[corner % 4], goal = corners[(corner + 2) % 4];
+  const [a, b] = ["a", "b"].map((k): Maze => {
+    const r = rng(`irr-${seed}-${k}`), open = Array<number>(n * n).fill(0), seen = new Set([start]), stack = [start];
+    while (stack.length) {
+      const c = stack[stack.length - 1], next = around(n, c).filter((d) => !seen.has(d));
+      if (!next.length) { stack.pop(); continue; }
+      const d = next[Math.floor(r() * next.length)];
+      open[Math.min(c, d)] |= Math.abs(c - d) === 1 ? 1 : 2;
+      seen.add(d);
+      stack.push(d);
+    }
+    return { n, start, goal, open };
+  });
+  return mazeWay(b).length > mazeWay(a).length ? b : a;
+}
+/** The line after the finger has moved to square `to`: back to there if the line already passes it, otherwise step by step
+ * toward the finger as long as the way is open. Walls stop it, and at the goal it ends. */
+export function mazeFollow(m: Maze, line: number[], to: number): number[] {
+  const on = line.indexOf(to);
+  if (on >= 0) return line.slice(0, on + 1);
+  let out = [...line];
+  while (out[out.length - 1] !== to && out[out.length - 1] !== m.goal) {
+    const head = out[out.length - 1], dx = (to % m.n) - (head % m.n), dy = Math.floor(to / m.n) - Math.floor(head / m.n);
+    const steps = [Math.sign(dx), Math.sign(dy) * m.n];
+    if (Math.abs(dy) > Math.abs(dx)) steps.reverse();
+    const step = steps.find((d) => d !== 0 && mazeOpen(m, head, head + d));
+    if (step === undefined) break;
+    const back = out.indexOf(head + step);
+    out = back >= 0 ? out.slice(0, back + 1) : [...out, head + step];
+  }
+  return out;
+}
+
+// ---------- Ausreißer ----------
+export interface OddBoard {
+  n: number; // n × n fields
+  odd: number; // the one that is different
+  kind: "shade" | "size" | "tilt"; // lighter, smaller or turned – never another colour, so colour blindness does not matter
+  by: number; // how plainly: from 1 down to 0
+  hue: number;
+}
+export const oddMax = (level: Level) => [4, 5, 6][level];
+/** Board after board: more fields and a smaller difference each time. */
+export function oddBoards(level: Level, seed: string, count: number): OddBoard[] {
+  const r = rng(`aus-${seed}`), kinds = ["shade", "size", "tilt"] as const;
+  return Array.from({ length: count }, (_, i) => {
+    const n = Math.min(oddMax(level), 2 + Math.floor((i + 1) / 2));
+    return { n, odd: Math.floor(r() * n * n), kind: kinds[Math.floor(r() * 3)], by: Math.max([0.4, 0.2, 0][level], 1 - i * 0.07), hue: Math.floor(r() * 360) };
+  });
+}
+
+// ---------- Pfeilwirbel ----------
+export type Dir = "up" | "right" | "down" | "left";
+const DIRS: Dir[] = ["up", "right", "down", "left"];
+export interface ArrowCard {
+  dir: Dir; // where the arrow points
+  reverse: boolean; // "Andersrum!": the other way counts
+}
+/** The swipe a card asks for. */
+export const arrowAnswer = (c: ArrowCard): Dir => (c.reverse ? DIRS[(DIRS.indexOf(c.dir) + 2) % 4] : c.dir);
+/** Arrows in all directions, some of them reversed (more from level to level), never the same card twice in a row. */
+export function arrowCards(level: Level, seed: string, count: number): ArrowCard[] {
+  const r = rng(`pfeil-${seed}`), share = [0.2, 0.35, 0.45][level], out: ArrowCard[] = [];
+  while (out.length < count) {
+    const card = { dir: DIRS[Math.floor(r() * 4)], reverse: r() < share }, last = out[out.length - 1];
+    if (last && last.dir === card.dir && last.reverse === card.reverse) continue;
+    out.push(card);
+  }
+  return out;
+}
+/** The direction of a swipe, once it is long enough to tell. */
+export function swipeDir(dx: number, dy: number, min = 26): Dir | null {
+  if (Math.max(Math.abs(dx), Math.abs(dy)) < min) return null;
+  return Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "right" : "left") : dy > 0 ? "down" : "up";
+}
+
+// ---------- Ballonpuste ----------
+export interface Balloon {
+  ring: number; // the size to reach, in percent of the field
+  ms: number; // how long one has to blow for it
+  bend: number; // 1 = grows evenly, above = faster and faster, below = slower and slower
+}
+export const BALLOONS = 5;
+export const BALLOON_START = 10; // the size before the first puff
+export const BALLOON_BURST = 1.2; // a fifth bigger than the ring, and it bursts
+/** Five balloons with rings of different sizes; from level to level they grow faster and less evenly. */
+export function balloons(level: Level, seed: string): Balloon[] {
+  const r = rng(`ballon-${seed}`), base = [2500, 2100, 1700][level], uneven = [0, 0.3, 0.6][level];
+  return Array.from({ length: BALLOONS }, () => {
+    const bend = 1 + r() * uneven;
+    return { ring: Math.round(46 + r() * 34), ms: Math.round(base * (0.75 + r() * 0.6)), bend: r() < 0.5 ? bend : 1 / bend };
+  });
+}
+export const balloonSize = (b: Balloon, ms: number) => BALLOON_START + (b.ring - BALLOON_START) * (ms / b.ms) ** b.bend;
+/** How exactly it fills the ring: 100 for a perfect fit, five less for each percent too small or too big, 0 when it burst. */
+export const balloonPoints = (b: Balloon, size: number) => Math.max(0, Math.round(100 - 500 * Math.abs(size / b.ring - 1)));
+
+// ---------- Zeitgefühl ----------
+export const CLOCK_ROUNDS = 3;
+export const CLOCK_SHOWN_MS = 1000; // then the clock hides
+/** When to stop the clock, in whole seconds: three different times per run. */
+export const clockTargets = (level: Level, seed: string) => shuffle([[3, 4, 5], [4, 5, 6, 7], [5, 6, 7, 8, 9]][level], rng(`zeit-${seed}`)).slice(0, CLOCK_ROUNDS);
+
+// ---------- Doppelgänger ----------
+export const PICTURES = 18; // how many pictures there are (components/games/Pairs.tsx)
+export const pairCount = (level: Level) => [6, 8, 10][level];
+/** The picture under each card: every one twice, shuffled. */
+export function pairCards(level: Level, seed: string): number[] {
+  const r = rng(`paar-${seed}`), pictures = shuffle(Array.from({ length: PICTURES }, (_, i) => i), r).slice(0, pairCount(level));
+  return shuffle([...pictures, ...pictures], r);
+}
+
+// ---------- Augenmaß ----------
+export interface LineTask {
+  from: number; // the ends of the line
+  to: number;
+  value: number; // the number to place on it
+  form: "number" | "percent" | "fraction"; // how it is written
+  den?: number; // for fractions: the lower number
+}
+export const LINE_ROUNDS = 8;
+export const linePlace = (t: LineTask) => (t.value - t.from) / (t.to - t.from);
+/** Eight numbers for eight lines: up to 20 for the youngest, up to 1,000 from ten, from 13 also fractions, decimals,
+ * percentages and negative numbers. No two at (nearly) the same place. */
+export function lineTasks(level: Level, seed: string): LineTask[] {
+  const r = rng(`linie-${seed}`), int = (a: number, b: number) => a + Math.floor(r() * (b - a + 1));
+  const whole = (from: number, to: number, value: number): LineTask => ({ from, to, value, form: "number" });
+  const kinds: (() => LineTask)[] = [
+    [() => whole(0, 10, int(1, 9)), () => whole(0, 20, int(1, 19))],
+    [() => whole(0, 100, int(3, 97)), () => whole(0, 1000, 10 * int(3, 97)), () => whole(0, 50, int(2, 48))],
+    [
+      () => { const den = [3, 4, 5, 6, 8][int(0, 4)]; return { from: 0, to: 1, value: int(1, den - 1) / den, form: "fraction", den }; },
+      () => whole(0, 1000, int(20, 980)),
+      () => whole(0, 1, int(3, 97) / 100),
+      () => whole(-50, 50, int(-46, 46)),
+      () => ({ from: 0, to: 1, value: int(3, 97) / 100, form: "percent" }),
+    ],
+  ][level] as (() => LineTask)[];
+  const out: LineTask[] = [];
+  while (out.length < LINE_ROUNDS) {
+    const task = kinds[out.length % kinds.length]();
+    if (out.every((o) => Math.abs(linePlace(o) - linePlace(task)) > 0.03)) out.push(task);
+  }
+  return out;
+}
+/** A number of the line as it is written: "3/8", "35 %", "0,35". */
+export function lineText(value: number, t: LineTask, locale: string): string {
+  if (t.form === "percent") return value.toLocaleString(locale, { style: "percent" });
+  if (t.form === "fraction" && value > t.from && value < t.to) return `${Math.round(value * t.den!)}/${t.den}`;
+  return value.toLocaleString(locale);
+}
+/** How exactly a place was hit: 100 at the very spot, four less for each percent of the line beside it. */
+export const linePoints = (off: number) => Math.max(0, Math.round(100 - 400 * Math.abs(off)));

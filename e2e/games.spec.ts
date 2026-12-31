@@ -1,5 +1,8 @@
-import { expect, test, type Page } from "@playwright/test";
-import { gameOfDay } from "../lib/games";
+import { expect, test, type Locator, type Page } from "@playwright/test";
+import {
+  BALLOON_BURST, GAMES, SHIP_Y, arrowAnswer, arrowCards, balloonSize, balloons, clockTargets, flightThings, gameOfDay, linePlace, lineTasks, lineText, makeMaze,
+  mazeSizes, mazeWay, oddBoards, pairCards, type Dir, type GameId,
+} from "../lib/games";
 
 // Minispiele: the overview (/games/), each game played to its result on the device, and a game played in its card in
 // the feed. The clock is faked so the waits and the 30 seconds of the timed games pass at once.
@@ -19,19 +22,41 @@ async function openGame(page: Page, id: string) {
   await expect(page.getByTestId("game-countdown")).toBeHidden(); // 3 – 2 – 1
 }
 const result = (page: Page) => page.getByTestId("game-result");
+const score = (page: Page) => page.getByTestId("game-score");
 
-test("Explore leads to the minigames: the game of the day on top, all six below", async ({ page }) => {
+/** Starts a game with the clock standing still: only `page.clock.runFor` moves the time from here on. Returns the seed
+ * of the run – with it the test knows the maze, the pairs, the targets as the game does (lib/games.ts). */
+async function openStill(page: Page, id: GameId) {
+  await page.clock.install();
+  await signIn(page);
+  await page.goto(`/games/?g=${id}`);
+  await expect(page.getByTestId("game")).toHaveAttribute("data-game", id);
+  await page.clock.pauseAt(Date.now() + 3_600_000);
+  await page.getByTestId("game-start").click();
+  for (const n of ["3", "2", "1"]) {
+    await expect(page.getByTestId("game-countdown")).toHaveText(n);
+    await page.clock.runFor(600);
+  }
+  return (await page.getByTestId("game-field").getAttribute("data-seed"))!;
+}
+/** Where something is once it has stopped moving in. */
+async function settled(at: Locator) {
+  await at.evaluate((el) => Promise.all(el.getAnimations().map((a) => a.finished)));
+  return (await at.boundingBox())!;
+}
+
+test("Explore leads to the minigames: the game of the day on top, all of them below", async ({ page }) => {
   await signIn(page);
   await page.goto("/explore/");
   await page.getByRole("link", { name: /Minispiele/ }).click();
   await expect(page.getByRole("heading", { name: "Minispiele", exact: true })).toBeVisible();
-  await expect(page.getByTestId("game-row")).toHaveCount(6);
+  await expect(page.getByTestId("game-row")).toHaveCount(GAMES.length);
   await expect(page.getByTestId("game-row").first()).toContainText("Noch nicht gespielt");
   await page.getByTestId("game-of-the-day").click();
   await expect(page.getByTestId("game")).toBeVisible();
   await expect(page.getByTestId("game")).toContainText("Spiel des Tages");
   await page.getByRole("button", { name: "Alle Minispiele" }).click();
-  await expect(page.getByTestId("game-row")).toHaveCount(6);
+  await expect(page.getByTestId("game-row")).toHaveCount(GAMES.length);
 });
 
 test("Zahlenjagd: 1 to 25 in order, a wrong tap costs a second, the result becomes the best", async ({ page }) => {
@@ -49,7 +74,8 @@ test("Zahlenjagd: 1 to 25 in order, a wrong tap costs a second, the result becom
   await expect(result(page)).toContainText("1 falscher Tipp (+1 s)");
   await expect(page.getByTestId("game-best")).toHaveText("Dein erster Bestwert");
   await page.getByRole("button", { name: "Anderes Spiel" }).click();
-  await expect(page.getByTestId("game-row").filter({ hasText: "Zahlenjagd" })).toContainText(/Bestwert \d+,\d s/);
+  await expect(page.getByTestId("game-row").last()).toContainText("Zahlenjagd"); // what is still new comes first
+  await expect(page.getByTestId("game-row").last()).toContainText(/Bestwert \d+,\d s/);
 });
 
 test("Blitzstart: a tap before “Jetzt!” is too early, then five reactions give the average", async ({ page }) => {
@@ -147,32 +173,199 @@ test("Merkfeld: remember the squares, one more each round, three misses end the 
   await expect(page.getByTestId("game-score")).toHaveText("3 Felder");
 });
 
-test("Feed: a minigame is played in its card – the card stays where it is, and leaving it ends the run", async ({ page }) => {
-  // a day on which Zahlenjagd is today's game: that one comes first. Someone who swipes everything but games away gets it early
-  const days = Array.from({ length: 28 }, (_, i) => `2027-01-${String(i + 1).padStart(2, "0")}`);
-  const day = days.find((d) => gameOfDay(d).id === "zahlenjagd")!;
+test("Sternenflug: the rocket follows the finger – onto a star, onto a rock", async ({ page }) => {
+  const things = flightThings(2, await openStill(page, "sternenflug"));
+  const field = await settled(page.getByTestId("flight-field")), game = page.getByTestId("game");
+  const steer = (x: number) => page.mouse.move(field.x + (field.width * x) / 100, field.y + field.height * 0.9);
+  const meets = (o: (typeof things)[number]) => Math.round(o.at + (o.fall * (SHIP_Y + 5)) / 110);
+  const star = things[0], rock = things.find((o) => o.kind === "rock")!;
+  await steer(star.x);
+  await page.clock.runFor(meets(star));
+  await expect(game).toContainText("Sterne: 1 · Zusammenstöße: 0");
+  await steer(rock.x);
+  await page.clock.runFor(meets(rock) - meets(star));
+  await expect(game).toContainText("Zusammenstöße: 1");
+  await page.clock.fastForward(31_000);
+  await expect(result(page)).toBeVisible();
+  const [, stars, bumps] = (await result(page).textContent())!.match(/Sterne: (\d+) · Zusammenstöße: (\d+)/)!.map(Number);
+  const points = Math.max(0, stars - bumps);
+  await expect(score(page)).toHaveText(`${points} ${points === 1 ? "Punkt" : "Punkte"}`);
+});
+
+test("Irrgarten: the line follows the finger to the flag, through three mazes; the arrow keys work too", async ({ page }) => {
+  const seed = await openStill(page, "irrgarten");
+  for (const [i, n] of mazeSizes(2).entries()) {
+    await expect(page.getByTestId("maze-status")).toHaveText(`Irrgarten ${i + 1} von 3`);
+    const way = mazeWay(makeMaze(n, `${seed}-${i}`, i)), maze = await settled(page.getByTestId("maze")), square = maze.width / (n + 0.3);
+    await page.clock.runFor(4000);
+    if (i < 2) {
+      const go = (c: number) => page.mouse.move(maze.x + ((c % n) + 0.65) * square, maze.y + (Math.floor(c / n) + 0.65) * square);
+      await go(way[0]);
+      await page.mouse.down();
+      for (const c of way) await go(c);
+      await page.mouse.up();
+    } else {
+      const key = new Map([[1, "ArrowRight"], [-1, "ArrowLeft"], [n, "ArrowDown"], [-n, "ArrowUp"]]);
+      for (let k = 1; k < way.length; k++) await page.keyboard.press(key.get(way[k] - way[k - 1])!);
+    }
+  }
+  await expect(score(page)).toHaveText("12,0 s");
+  await expect(result(page)).toContainText("4,0 · 4,0 · 4,0 s");
+});
+
+test("Ausreißer: the field that differs counts, any other costs a point", async ({ page }) => {
+  const boards = oddBoards(2, await openStill(page, "ausreisser"), 90), fields = page.getByTestId("odd-field"), game = page.getByTestId("game");
+  for (let i = 0; i < 5; i++) {
+    const { n, odd } = boards[i];
+    await expect(fields).toHaveCount(n * n);
+    if (i === 3) {
+      await fields.nth((odd + 1) % (n * n)).click();
+      await expect(game).toContainText("3 richtig · 1 falsch");
+    }
+    await fields.nth(odd).click();
+    await expect(game).toContainText(`${i + 1} richtig · ${i < 3 ? 0 : 1} falsch`);
+  }
+  await page.clock.fastForward(31_000);
+  await expect(score(page)).toHaveText("4 Punkte");
+});
+
+test("Pfeilwirbel: swipe with the arrow – and against it when it says “Andersrum!”", async ({ page }) => {
+  const cards = arrowCards(2, await openStill(page, "pfeilwirbel"), 300), pad = page.getByTestId("arrow-pad"), game = page.getByTestId("game");
+  const box = await settled(pad), x = box.x + box.width / 2, y = box.y + box.height / 2;
+  const by: Record<Dir, [number, number]> = { up: [0, -70], right: [70, 0], down: [0, 70], left: [-70, 0] };
+  const key: Record<Dir, string> = { up: "ArrowUp", right: "ArrowRight", down: "ArrowDown", left: "ArrowLeft" };
+  const swipes = Math.max(4, cards.findIndex((c) => c.reverse) + 1); // at least one of them reversed
+  for (let i = 0; i < swipes; i++) {
+    await expect(pad).toHaveAttribute("aria-label", cards[i].reverse ? /– Andersrum!$/ : /^Pfeil nach \S+$/);
+    const [dx, dy] = by[arrowAnswer(cards[i])];
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    await page.mouse.move(x + dx, y + dy, { steps: 5 });
+    await page.mouse.up();
+    await expect(game).toContainText(`${i + 1} richtig · 0 falsch`); // one swipe, one answer
+  }
+  await page.keyboard.press(key[arrowAnswer(cards[swipes])]);
+  await expect(game).toContainText(`${swipes + 1} richtig · 0 falsch`);
+  const next = cards[swipes + 1];
+  await page.keyboard.press(key[arrowAnswer({ ...next, reverse: !next.reverse })]);
+  await expect(game).toContainText(`${swipes + 1} richtig · 1 falsch`);
+  await page.clock.fastForward(31_000);
+  await expect(score(page)).toHaveText(`${swipes} Punkte`);
+});
+
+test("Ballonpuste: letting go at the ring is a perfect fit, blowing on too long bursts the balloon", async ({ page }) => {
+  const list = balloons(2, await openStill(page, "ballonpuste")), pad = page.getByTestId("balloon-pad"), word = page.getByTestId("balloon-word");
+  const box = await settled(pad);
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  for (const [i, b] of list.entries()) {
+    await expect(page.getByTestId("balloon-status")).toHaveText(`Ballon ${i + 1} von 5`);
+    await expect(pad).toHaveAttribute("data-step", "ready");
+    await page.mouse.down();
+    await expect(pad).toHaveAttribute("data-step", "blow");
+    let ms = b.ms;
+    if (i === 1) while (balloonSize(b, ms) <= b.ring * BALLOON_BURST) ms++; // the second one is held until it bursts …
+    await page.clock.runFor(i === 1 ? ms + 40 : ms);
+    if (i === 1) await expect(word).toHaveText("Geplatzt! 0 %"); // … by itself, with the finger still down
+    await page.mouse.up();
+    await expect(word).toHaveText(i === 1 ? "Geplatzt! 0 %" : "Perfekt! 100 %");
+    await page.clock.runFor(1000);
+  }
+  await expect(score(page)).toHaveText("80 % genau");
+  await expect(result(page)).toContainText("100 % · 0 % · 100 % · 100 % · 100 %");
+});
+
+test("Zeitgefühl: the clock hides after a second, and the score is how far off the three stops were", async ({ page }) => {
+  const targets = clockTargets(2, await openStill(page, "zeitgefuehl")), pad = page.getByTestId("time-pad"), clock = page.getByTestId("time-clock");
+  await expect(pad).toContainText(`Stoppe bei ${targets[0]} Sekunden`);
+  await pad.click();
+  await page.clock.runFor(500);
+  await expect(clock).toHaveText("0,5");
+  await page.clock.runFor(600);
+  await expect(clock).toHaveText("?");
+  await page.clock.runFor(targets[0] * 1000 - 1100);
+  await pad.click();
+  await expect(pad).toContainText("Genau getroffen!");
+  for (const [round, off, says] of [[1, -300, "0,30 s zu früh"], [2, 600, "0,60 s zu spät"]] as const) {
+    await expect(pad).toContainText(`bis ${targets[round]} Sekunden`);
+    await pad.click();
+    await expect(pad).toHaveAttribute("data-step", "run");
+    await page.clock.runFor(targets[round] * 1000 + off);
+    await pad.click();
+    await expect(pad).toContainText(says);
+  }
+  await page.clock.runFor(1500);
+  await expect(score(page)).toHaveText("300 ms");
+  await expect(result(page)).toContainText(`Deine Zeiten: ${targets[0]},00`);
+});
+
+test("Doppelgänger: two different cards turn back, and with the last pair the game is over", async ({ page }) => {
+  const cards = pairCards(2, await openStill(page, "doppelgaenger")), card = page.getByTestId("pair-card");
+  await expect(card).toHaveCount(20);
+  const other = cards.findIndex((c) => c !== cards[0]);
+  for (const i of [0, other]) {
+    await card.nth(i).click();
+    await expect(card.nth(i)).toHaveAttribute("data-up", "true");
+  }
+  await page.clock.runFor(900);
+  for (const i of [0, other]) await expect(card.nth(i)).toHaveAttribute("data-up", "false");
+  for (const [i, picture] of [...new Set(cards)].entries()) {
+    if (i) await expect(page.getByTestId("pairs-status")).toHaveText(`${i} von 10 Paaren`);
+    await card.nth(cards.indexOf(picture)).click();
+    await card.nth(cards.lastIndexOf(picture)).click();
+  }
+  await expect(score(page)).toHaveText("0,9 s");
+  await expect(result(page)).toContainText("11 Versuche für 10 Paare");
+});
+
+test("Augenmaß: slide to the spot and let go – the closer, the more", async ({ page }) => {
+  const tasks = lineTasks(2, await openStill(page, "augenmass"));
+  for (const [i, task] of tasks.entries()) {
+    await expect(page.getByTestId("line-status")).toHaveText(`Zahl ${i + 1} von 8`);
+    await expect(page.getByTestId("line-number")).toHaveText(lineText(task.value, task, "de"));
+    const line = await settled(page.getByTestId("line-ends")), right = linePlace(task);
+    const place = i ? right : right + (right < 0.5 ? 0.1 : -0.1); // the first one a tenth of the line beside it
+    await page.mouse.move(line.x + line.width / 2, line.y - 30);
+    await page.mouse.down();
+    await page.mouse.move(line.x + line.width * place, line.y - 30, { steps: 4 });
+    await expect(page.getByTestId("line-word")).toHaveText("Tippe auf die Linie, schieb, lass los."); // nothing is fixed yet
+    await page.mouse.up();
+    await expect(page.getByTestId("line-word")).toHaveText(i ? /^Perfekt! (9[7-9]|100)\s%$/ : /^Knapp daneben (59|60|61)\s%$/);
+    await page.clock.runFor(1300);
+  }
+  await expect(score(page)).toHaveText(/^9[2-5] % genau$/);
+});
+
+/** The feed at a card with this game. It comes first on a day on which it is the game of the day, and someone who swipes
+ * everything but games away gets it early. */
+async function feedCard(page: Page, id: GameId) {
+  const days = Array.from({ length: 60 }, (_, i) => new Date(Date.UTC(2027, 0, 1 + i)).toISOString().slice(0, 10));
   const others = ["item", "round", "fact", "clip", "animation", "insight", "visual", "study", "puzzle", "exercise", "day"];
   const kind = { game: { views: 6, dwell: 360, skips: 0 }, ...Object.fromEntries(others.map((k) => [k, { views: 6, dwell: 3, skips: 6 }])) };
-  await page.clock.setFixedTime(new Date(`${day}T10:00:00`));
+  await page.clock.setFixedTime(new Date(`${days.find((d) => gameOfDay(d).id === id)!}T10:00:00`));
   await signIn(page, { signals: { cat: {}, kind } });
   await page.goto("/");
-  const feed = page.getByTestId("snap-feed"), entries = feed.locator("section[data-feed-entry]"), card = page.getByTestId("feed-game").first();
-  await expect(entries.first()).toBeVisible();
+  const feed = page.getByTestId("snap-feed"), card = page.getByTestId("feed-game").first();
+  await expect(feed.locator("section[data-feed-entry]").first()).toBeVisible();
   for (let i = 0; i < 40 && !(await card.count()); i++) {
     await feed.evaluate((el) => el.scrollBy(0, el.clientHeight));
     await page.waitForTimeout(50);
   }
-  await expect(card).toHaveAttribute("data-game", "zahlenjagd");
+  await expect(card).toHaveAttribute("data-game", id);
   await card.evaluate((el) => el.closest("section")!.scrollIntoView({ block: "start" }));
-  await expect(card).toContainText("Spiel des Tages");
-  await expect(card).toContainText("Noch nicht gespielt");
-
   const shift = () => card.evaluate((el) => Math.abs(Math.round(el.closest("section")!.getBoundingClientRect().top - el.closest("[data-testid=snap-feed]")!.getBoundingClientRect().top)));
   const start = async () => {
     await card.getByTestId("game-start").click();
     await expect(card).toHaveAttribute("data-phase", "play");
   };
   await expect.poll(shift).toBe(0);
+  return { feed, card, shift, start };
+}
+
+test("Feed: a minigame is played in its card – the card stays where it is, and leaving it ends the run", async ({ page }) => {
+  const { feed, card, shift, start } = await feedCard(page, "zahlenjagd");
+  await expect(card).toContainText("Spiel des Tages");
+  await expect(card).toContainText("Noch nicht gespielt");
+
   await start();
   expect(await shift()).toBe(0); // the feed has not moved under the finger
   await expect(card.getByTestId("game-stage")).toHaveCSS("touch-action", "none"); // a tap that slips does not swipe on
@@ -195,4 +388,28 @@ test("Feed: a minigame is played in its card – the card stays where it is, and
   await feed.evaluate((el) => el.scrollBy(0, el.clientHeight * 2));
   await expect(card).toHaveAttribute("data-phase", "intro");
   await expect(card).toContainText(/Dein Bestwert: \d+,\d s/);
+});
+
+test("Feed: on a touch screen a swipe in the game plays it, and only there – elsewhere it swipes the feed on", async ({ page }, info) => {
+  test.skip(info.project.name !== "phone", "needs a touch screen");
+  const { card, shift, start } = await feedCard(page, "pfeilwirbel");
+  const cdp = await page.context().newCDPSession(page);
+  const swipeUp = async (on: Locator) => {
+    const box = await settled(on), x = Math.round(box.x + box.width / 2), y = Math.round(box.y + box.height * 0.8);
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+    for (let k = 1; k <= 10; k++) await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x, y: y - k * 15 }] });
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  };
+  const points = card.getByText(/richtig · \d+ falsch$/);
+  await start();
+  for (let i = 1; i <= 3; i++) {
+    await swipeUp(card.getByTestId("arrow-pad"));
+    await expect.poll(async () => (await points.textContent())!.match(/\d+/g)!.reduce((a, b) => a + Number(b), 0)).toBe(i); // one swipe, one answer
+  }
+  await page.waitForTimeout(400);
+  expect(await shift()).toBe(0);
+  await card.getByRole("button", { name: "Abbrechen" }).click();
+  await expect(card).toHaveAttribute("data-phase", "intro");
+  await swipeUp(card);
+  await expect.poll(shift).toBeGreaterThan(300); // the same swipe on the card at rest leads on to the next entry
 });

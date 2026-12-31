@@ -158,6 +158,9 @@ button:disabled {
   20%, 60% { transform: translateX(-4px); }
   40%, 80% { transform: translateX(4px); }
 }
+@keyframes fly { /* off in the direction the element is turned to (Pfeilwirbel) */
+  to { transform: translateY(-45vh) scale(0.7); opacity: 0; }
+}
 @keyframes sheet {
   from { transform: translateY(100%); }
   to { transform: none; }
@@ -169,6 +172,7 @@ button:disabled {
 .rise { animation: rise 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .pop { animation: pop 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .shake { animation: shake 0.35s ease; }
+.fly { animation: fly 0.35s ease-in both; }
 .sheet { animation: sheet 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .fade { animation: fade 0.2s ease both; }
 

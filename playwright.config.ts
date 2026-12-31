@@ -3,7 +3,7 @@ import { defineConfig } from "@playwright/test";
 // Browser tests run against the real static export (demo variant, no backend needed).
 // An installed Chrome/Edge is used because the Chromium bundled with Playwright cannot decode H.264.
 const channel = process.env.PW_CHANNEL ?? (process.platform === "win32" ? "msedge" : "chrome");
-const PORT = 4173;
+const PORT = Number(process.env.E2E_PORT ?? 4173); // another one if this port is taken or Windows still holds old connections to it (new ones then get no answer)
 
 export default defineConfig({
   testDir: "e2e",

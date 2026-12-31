@@ -1,8 +1,18 @@
+import fs from "node:fs";
 import { expect, test } from "@playwright/test";
 
 // Listening cards ("Hörproben"): the theme only plays after a tap, the app makes the sound itself (Web Audio),
 // and the progress bar runs while it plays. The test records which notes get scheduled instead of listening.
-const seed = { state: { onboarded: true, username: "Test", interests: ["music"], ageBand: "16+", settings: { theme: "system", privateProfile: false, muted: true, captions: true, locale: "de" } } };
+// The quiz asks new questions first, easy ones before hard ones: all other music questions count as answered here, so a
+// listening card is in the first round. (Going through round after round took longer with every new question.)
+const read = <T,>(file: string) => JSON.parse(fs.readFileSync(file, "utf8")) as T[];
+const listening = new Set(read<{ id: string }>("content/listen.json").map((s) => s.id));
+const answers = Object.fromEntries(
+  read<{ id: string; category_id: string }>("content/questions.json")
+    .filter((q) => q.category_id === "music" && !listening.has(q.id))
+    .map((q) => [q.id, { correct: true, at: "2026-01-01T00:00:00Z", categoryId: "music", difficulty: 1 }]),
+);
+const seed = { state: { onboarded: true, username: "Test", interests: ["music"], answers, ageBand: "16+", settings: { theme: "system", privateProfile: false, muted: true, captions: true, locale: "de" } } };
 
 test("a listening card plays its theme only after a tap", async ({ page }) => {
   test.setTimeout(120_000);

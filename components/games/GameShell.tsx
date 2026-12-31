@@ -3,25 +3,40 @@
 // The course of a minigame: the rules and your best before the start, a 3-2-1 countdown, the game, the result. `useRun`
 // and `Stage` carry it, in two frames: the page of its own below (/games/) and the card in the feed (GameCard.tsx).
 // Leaving the app during a run (another app, screen off) voids it – the clock would have run on.
-import { useEffect, useRef, useState, type ComponentType, type ReactNode } from "react";
-import { Calculator, Grid3x3, Hash, Palette, RotateCcw, Sparkles, Trophy, Zap, type LucideIcon } from "lucide-react";
-import { Button } from "@/components/ui";
+import { useEffect, useRef, useState, type ComponentType, type CSSProperties, type ReactNode } from "react";
+import {
+  Balloon, Calculator, Copy, Grid3x3, Hash, Move, Palette, Rocket, RotateCcw, Route, Ruler, ScanSearch, Sparkles, Timer, Trophy, Zap,
+  type LucideIcon,
+} from "lucide-react";
+import { Button, tint } from "@/components/ui";
 import { today } from "@/lib/gamification";
 import { gameOfDay, gameState, levelOf, recordResult, resultKey, type Game, type GameId } from "@/lib/games";
 import { useStore, useT } from "@/lib/store";
 import { scoreText, type PlayProps } from "./common";
+import ArrowSwipe from "./ArrowSwipe";
+import BalloonPuff from "./BalloonPuff";
 import ColorTrap from "./ColorTrap";
 import Fireflies from "./Fireflies";
+import LineSense from "./LineSense";
+import MazeRun from "./MazeRun";
 import Memory from "./Memory";
 import NumberHunt from "./NumberHunt";
+import OddOne from "./OddOne";
+import Pairs from "./Pairs";
 import Reaction from "./Reaction";
 import SortBlitz from "./SortBlitz";
+import StarFlight from "./StarFlight";
+import TimeSense from "./TimeSense";
 
 const PLAY: Record<GameId, ComponentType<PlayProps>> = {
   blitzstart: Reaction, zahlenjagd: NumberHunt, farbfalle: ColorTrap, gluehwuermchen: Fireflies, merkfeld: Memory, sortierblitz: SortBlitz,
+  sternenflug: StarFlight, irrgarten: MazeRun, ausreisser: OddOne, pfeilwirbel: ArrowSwipe, ballonpuste: BalloonPuff, zeitgefuehl: TimeSense,
+  doppelgaenger: Pairs, augenmass: LineSense,
 };
 export const GAME_ICON: Record<GameId, LucideIcon> = {
   blitzstart: Zap, zahlenjagd: Hash, farbfalle: Palette, gluehwuermchen: Sparkles, merkfeld: Grid3x3, sortierblitz: Calculator,
+  sternenflug: Rocket, irrgarten: Route, ausreisser: ScanSearch, pfeilwirbel: Move, ballonpuste: Balloon, zeitgefuehl: Timer,
+  doppelgaenger: Copy, augenmass: Ruler,
 };
 
 type Phase = "intro" | "countdown" | "play" | "result" | "paused";
@@ -110,7 +125,11 @@ export function Stage({ game, run: { phase, count, run, seed, level, result, arm
         </div>
       )}
 
-      {phase === "play" && <Play key={run} level={level} seed={seed} onEnd={end} />}
+      {phase === "play" && (
+        <div data-testid="game-field" data-seed={seed}>
+          <Play key={run} level={level} seed={seed} onEnd={end} />
+        </div>
+      )}
 
       {phase === "paused" && (
         <section className="rise space-y-4 text-center" data-testid="game-paused">
@@ -141,15 +160,17 @@ export function Stage({ game, run: { phase, count, run, seed, level, result, arm
   );
 }
 
-/** A game on its own page. */
+/** A game on its own page. Its field is never higher than what is left between the header and the navigation, so that
+ * all of it can be seen without scrolling (`--game-w`: square fields, `--game-h`: the others). */
+const FIT = { "--game-w": "max(15rem, calc(100dvh - 19.5rem))", "--game-h": "min(50dvh, calc(100dvh - 20rem))" } as CSSProperties;
 export default function GameShell({ game, onClose }: { game: Game; onClose: () => void }) {
   const t = useT();
   const run = useRun(game);
   const Icon = GAME_ICON[game.id];
   return (
-    <div className="space-y-5" data-testid="game" data-game={game.id}>
+    <div className="space-y-5" data-testid="game" data-game={game.id} style={FIT}>
       <header className="flex items-center gap-3">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white" style={{ background: game.color }}>
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white" style={{ background: tint(game.color) }}>
           <Icon size={24} />
         </span>
         <div className="min-w-0">
