@@ -123942,5 +123942,1645 @@
         "explanation": "Mistletoe seeds are surrounded by tough, sticky pulp that allows birds to spread them: mistle thrushes and waxwings eat the berries and excrete the seeds, still in their sticky coating, after a fairly short passage through the gut. Mistletoe is a hemiparasite: it takes water and dissolved mineral salts from its host tree."
       }
     }
+  },
+  {
+    "id": "m154",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Wie viele gleich große Kugeln können eine Kugel gleichzeitig berühren, ohne sich zu überschneiden?",
+    "options": [
+      "Acht",
+      "Sechs",
+      "Zwölf",
+      "Dreizehn"
+    ],
+    "correct_index": 2,
+    "explanation": "Diese Zahl heißt Kusszahl. Zwölf Kugeln lassen sich leicht so anordnen, dass sie die mittlere Kugel berühren. Ob nicht doch eine dreizehnte passt, darüber stritten 1692 Isaac Newton und der Mathematiker David Gregory: Newton sagte zwölf, Gregory dreizehn. Nach heutigen Maßstäben wurde Newtons Antwort erst 1953 formell bewiesen.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Kugeln",
+      "Beweise"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kusszahl",
+    "source_url": "https://de.wikipedia.org/wiki/Kusszahl",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How many spheres of the same size can touch one sphere at the same time without overlapping?",
+        "options": [
+          "Eight",
+          "Six",
+          "Twelve",
+          "Thirteen"
+        ],
+        "explanation": "This number is called the kissing number. It is easy to arrange twelve spheres so that they touch the central one. Whether a thirteenth might fit after all was the subject of a famous dispute in 1692 between Isaac Newton and the mathematician David Gregory: Newton said twelve, Gregory thirteen. By today's standards, Newton's answer was only formally proved in 1953."
+      }
+    }
+  },
+  {
+    "id": "m155",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Was ist das Besondere an einem Flexagon aus gefaltetem Papier?",
+    "options": [
+      "Es faltet sich von selbst zusammen",
+      "Es lässt sich nie wieder auseinanderfalten",
+      "Es ändert bei Wärme seine Farbe",
+      "Durch Falten zeigt es mehr als nur Vorder- und Rückseite"
+    ],
+    "correct_index": 3,
+    "explanation": "Flexagone sind gelenkig verbundene Vielecke: Nach einer bestimmten Faltbewegung, dem Pinch-Flexen, zeigen sie neben Vorder- und Rückseite weitere Seiten. Das erste Modell entdeckte 1939 der britische Student Arthur H. Stone an der Princeton University. Damit sein neues Papier in seinen Ordner passte, musste er davon einen Streifen abschneiden – und aus Langeweile in den Vorlesungen faltete er diese Streifen in die verschiedensten Formen.",
+    "difficulty": 2,
+    "tags": [
+      "Papier",
+      "Falten",
+      "Geometrie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Flexagon",
+    "source_url": "https://de.wikipedia.org/wiki/Flexagon",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is special about a flexagon made of folded paper?",
+        "options": [
+          "It folds itself up on its own",
+          "It can never be unfolded again",
+          "It changes colour when it gets warm",
+          "Folding it reveals more than just a front and a back"
+        ],
+        "explanation": "Flexagons are hinged polygons: after a folding move called the pinch flex, they reveal further faces besides their front and back. The first model was discovered in 1939 by the British student Arthur H. Stone at Princeton University. To make his new paper fit his binder, he had to cut a strip off it – and, bored in lectures, he folded these strips into all sorts of shapes."
+      }
+    }
+  },
+  {
+    "id": "m156",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Was bewies Pierre Wantzel 1837 über das Dritteln eines Winkels mit Zirkel und Lineal?",
+    "options": [
+      "Dass es im Allgemeinen unmöglich ist",
+      "Dass es nur bei spitzen Winkeln geht",
+      "Dass man dafür genau sieben Schritte braucht",
+      "Dass es mit dem Lineal allein klappt"
+    ],
+    "correct_index": 0,
+    "explanation": "Wantzel bewies 1837, dass man einen Winkel im Allgemeinen nicht mit Zirkel und Lineal in drei gleiche Teile zerlegen kann – das klappt nur bei bestimmten Winkeln. Die Dreiteilung des Winkels gehört zu den drei klassischen Problemen der antiken Mathematik. Historiker bezweifeln allerdings, dass Wantzel als Erster einen Beweis kannte: Sehr wahrscheinlich hatte schon der junge Carl Friedrich Gauß einen.",
+    "difficulty": 3,
+    "tags": [
+      "Geometrie",
+      "Konstruktion",
+      "Beweise"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dreiteilung des Winkels",
+    "source_url": "https://de.wikipedia.org/wiki/Dreiteilung des Winkels",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did Pierre Wantzel prove in 1837 about trisecting an angle with a compass and straightedge?",
+        "options": [
+          "That it is impossible in general",
+          "That it only works for acute angles",
+          "That it takes exactly seven steps",
+          "That the straightedge alone is enough"
+        ],
+        "explanation": "In 1837 Wantzel proved that, in general, an angle cannot be divided into three equal parts with a compass and straightedge – it only works for certain angles. Trisecting the angle is one of the three classical problems of ancient mathematics. Historians doubt, however, that Wantzel was the first to know a proof: the young Carl Friedrich Gauss very probably already had one."
+      }
+    }
+  },
+  {
+    "id": "m157",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Was muss der Springer beim „Springerproblem“ auf einem leeren Schachbrett schaffen?",
+    "options": [
+      "In der Mitte des Brettes enden",
+      "Jedes Feld genau einmal besuchen",
+      "Nur weiße Felder betreten",
+      "Alle vier Ecken in vier Zügen erreichen"
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Springerproblem, auch Rösselsprung genannt, sucht man eine Route, auf der der Springer jedes Feld des leeren Schachbretts genau einmal besucht. Endet er einen Springerzug vom Startfeld entfernt, heißt die Tour geschlossen. Der Schweizer Mathematiker Leonhard Euler behandelte das Problem 1759 mathematisch.",
+    "difficulty": 1,
+    "tags": [
+      "Schach",
+      "Kombinatorik",
+      "Rätsel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Springerproblem",
+    "source_url": "https://de.wikipedia.org/wiki/Springerproblem",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the knight have to achieve in the ‘knight's tour’ problem on an empty chessboard?",
+        "options": [
+          "Finish in the middle of the board",
+          "Visit every square exactly once",
+          "Only step on white squares",
+          "Reach all four corners in four moves"
+        ],
+        "explanation": "In the knight's tour problem, you look for a route on which the knight visits every square of an empty chessboard exactly once. If it ends one knight's move away from its starting square, the tour is called closed. The Swiss mathematician Leonhard Euler studied the problem mathematically in 1759."
+      }
+    }
+  },
+  {
+    "id": "m158",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Multipliziert man 142857 mit 2, 3, 4, 5 oder 6, erscheinen dieselben Ziffern in gleicher Reihenfolge, nur verschoben. Was ergibt 142857 × 7?",
+    "options": [
+      "857.142",
+      "999.999",
+      "1.000.000",
+      "1.000.001"
+    ],
+    "correct_index": 1,
+    "explanation": "142857 ist die kleinste nichttriviale zyklische Zahl im Dezimalsystem: Ihre Vielfachen mit 2 bis 6 enthalten dieselben Ziffern in derselben zyklischen Reihenfolge. Die Multiplikation mit 7, ihrer „Generatorzahl“, ergibt dagegen eine Folge von Neunen: 142857 × 7 = 999999. Und der Kehrwert von 7 ist 0,142857142857… – die Ziffern wiederholen sich endlos.",
+    "difficulty": 2,
+    "tags": [
+      "Zahlen",
+      "Ziffern",
+      "Muster"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zyklische Zahl",
+    "source_url": "https://de.wikipedia.org/wiki/Zyklische Zahl",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Multiply 142857 by 2, 3, 4, 5 or 6 and the same digits appear in the same order, just shifted. What is 142857 × 7?",
+        "options": [
+          "857,142",
+          "999,999",
+          "1,000,000",
+          "1,000,001"
+        ],
+        "explanation": "142857 is the smallest non-trivial cyclic number in the decimal system: its multiples by 2 to 6 contain the same digits in the same cyclic order. Multiplying by 7, its ‘generator’, gives a row of nines instead: 142857 × 7 = 999,999. And the reciprocal of 7 is 0.142857142857… – the digits repeat for ever."
+      }
+    }
+  },
+  {
+    "id": "m159",
+    "kind": "question",
+    "category_id": "math",
+    "question": "153 hat eine seltsame Eigenschaft: 1³ + 5³ + 3³ ergibt wieder 153. Wie heißen solche Zahlen?",
+    "options": [
+      "Primzahlzwillinge",
+      "Vollkommene Zahlen",
+      "Befreundete Zahlen",
+      "Narzisstische Zahlen"
+    ],
+    "correct_index": 3,
+    "explanation": "Bei einer narzisstischen Zahl ergibt die Summe ihrer Ziffern, jeweils hoch die Stellenanzahl genommen, wieder die Zahl selbst. 153 ist die kleinste dreistellige solche Zahl, 1634 die kleinste vierstellige. In der reinen Mathematik spielen sie allerdings keine besondere Rolle, weil sie stark vom verwendeten Zahlensystem abhängen.",
+    "difficulty": 2,
+    "tags": [
+      "Zahlen",
+      "Ziffern",
+      "Potenzen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Narzisstische Zahl",
+    "source_url": "https://de.wikipedia.org/wiki/Narzisstische Zahl",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "153 has a curious property: 1³ + 5³ + 3³ gives 153 again. What are such numbers called?",
+        "options": [
+          "Twin primes",
+          "Perfect numbers",
+          "Amicable numbers",
+          "Narcissistic numbers"
+        ],
+        "explanation": "In a narcissistic number, the sum of its digits, each raised to the power of the number of digits, gives the number itself. 153 is the smallest three-digit one, 1634 the smallest four-digit one. They play no special role in pure mathematics, though, because they depend heavily on the number system used."
+      }
+    }
+  },
+  {
+    "id": "m160",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Der „Satz vom Igel“ aus der Topologie hat eine überraschende Folge für das Wetter auf der Erde. Welche?",
+    "options": [
+      "An jedem Ort weht einmal am Tag Wind",
+      "Irgendwo ist es immer windstill",
+      "Am Äquator weht immer der stärkste Wind",
+      "Der Wind dreht sich überall im Uhrzeigersinn"
+    ],
+    "correct_index": 1,
+    "explanation": "Anschaulich sagt der Satz: Jeder stetig gekämmte Igel hat mindestens einen Glatzpunkt. Auf die Erde übertragen heißt das: Es kann nicht überall zugleich Wind wehen – auf einem kugelförmigen Planeten muss es immer windstille Stellen geben. Bewiesen hat den Satz Luitzen Egbertus Jan Brouwer im Jahr 1912.",
+    "difficulty": 2,
+    "tags": [
+      "Topologie",
+      "Wetter",
+      "Wind"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Satz vom Igel",
+    "source_url": "https://de.wikipedia.org/wiki/Satz vom Igel",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘hairy ball theorem’ – in German the ‘hedgehog theorem’ – has a surprising consequence for the weather on Earth. What is it?",
+        "options": [
+          "Every place gets wind once a day",
+          "Somewhere it is always calm",
+          "The strongest wind always blows at the equator",
+          "The wind turns clockwise everywhere"
+        ],
+        "explanation": "Put simply, the theorem says: comb a hedgehog smoothly and it will always have at least one bald spot. Applied to Earth, this means the wind cannot blow everywhere at once – on a spherical planet there must always be places where it is calm. Luitzen Egbertus Jan Brouwer proved the theorem in 1912."
+      }
+    }
+  },
+  {
+    "id": "m161",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Was garantiert der Satz von Borsuk-Ulam für die Erde – zu jedem Zeitpunkt?",
+    "options": [
+      "Einen Ort, an dem es nie regnet",
+      "Zwei gegenüberliegende Punkte mit derselben Uhrzeit",
+      "Zwei gegenüberliegende Punkte mit gleicher Temperatur und gleichem Luftdruck",
+      "Einen Ort genau in der Mitte aller Kontinente"
+    ],
+    "correct_index": 2,
+    "explanation": "Aus dem Satz folgt: Zu jedem Zeitpunkt gibt es auf der Erdoberfläche zwei antipodale, also genau gegenüberliegende Punkte mit gleicher Temperatur und gleichem Luftdruck. Vorausgesetzt ist dabei, dass Temperatur und Luftdruck stetige Funktionen sind, sich also ohne Sprünge ändern. Vermutet hat den Satz Stanisław Ulam, bewiesen hat ihn Karol Borsuk 1933.",
+    "difficulty": 3,
+    "tags": [
+      "Topologie",
+      "Erde",
+      "Wetter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Satz von Borsuk-Ulam",
+    "source_url": "https://de.wikipedia.org/wiki/Satz von Borsuk-Ulam",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the Borsuk–Ulam theorem guarantee for Earth – at any moment?",
+        "options": [
+          "A place where it never rains",
+          "Two opposite points with the same clock time",
+          "Two opposite points with the same temperature and air pressure",
+          "A place exactly in the middle of all the continents"
+        ],
+        "explanation": "It follows from the theorem that at any moment there are two antipodal – that is, exactly opposite – points on Earth's surface with the same temperature and the same air pressure. This assumes that temperature and air pressure are continuous functions, changing without jumps. Stanisław Ulam conjectured the theorem, and Karol Borsuk proved it in 1933."
+      }
+    }
+  },
+  {
+    "id": "m162",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Ein Vieleck auf Karopapier hat alle Ecken auf Gitterpunkten. 40 Gitterpunkte liegen innen, 12 auf dem Rand. Wie groß ist die Fläche laut dem Satz von Pick?",
+    "options": [
+      "45 Kästchen",
+      "46 Kästchen",
+      "51 Kästchen",
+      "52 Kästchen"
+    ],
+    "correct_index": 0,
+    "explanation": "Mit dem Satz von Pick lässt sich die Fläche durch bloßes Zählen bestimmen: Fläche = Punkte innen + halbe Zahl der Randpunkte − 1. Hier also 40 + 12 : 2 − 1 = 40 + 6 − 1 = 45 Kästchen.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Flächen",
+      "Gitter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Satz von Pick",
+    "source_url": "https://de.wikipedia.org/wiki/Satz von Pick",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A polygon on squared paper has all its corners on grid points. 40 grid points lie inside it and 12 on its edge. According to Pick's theorem, what is its area?",
+        "options": [
+          "45 squares",
+          "46 squares",
+          "51 squares",
+          "52 squares"
+        ],
+        "explanation": "Pick's theorem lets you find the area just by counting: area = points inside + half the points on the edge − 1. Here that is 40 + 12 ÷ 2 − 1 = 40 + 6 − 1 = 45 squares."
+      }
+    }
+  },
+  {
+    "id": "m163",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Wie zeichnet man mit der „Gärtnerkonstruktion“ eine Ellipse, etwa für ein ovales Beet?",
+    "options": [
+      "Mit einem Faden, dessen Enden an zwei Stiften befestigt sind",
+      "Mit einem Seil, das an nur einem Pfahl festgebunden ist",
+      "Mit einem Lineal und einem Geodreieck",
+      "Mit vier Holzlatten, die man zu einem Rechteck legt"
+    ],
+    "correct_index": 0,
+    "explanation": "Bei einer Ellipse bleibt die Summe der Abstände zu zwei festen Punkten, den Brennpunkten, immer gleich. Deshalb lässt sie sich mit der Gärtnerkonstruktion besonders einfach zeichnen: Man befestigt die beiden Enden eines Fadens in den Brennpunkten, etwa mit Reißbrettstiften, und führt einen Stift am gespannten Faden entlang. Mit dieser Technik lassen sich ellipsenförmige Beete anlegen – daher der Name.",
+    "difficulty": 1,
+    "tags": [
+      "Geometrie",
+      "Ellipse",
+      "Konstruktion"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ellipse",
+    "source_url": "https://de.wikipedia.org/wiki/Ellipse",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do you draw an ellipse – for an oval flower bed, say – with the ‘gardener’s construction’?",
+        "options": [
+          "With a string whose ends are fixed to two pins",
+          "With a rope tied to just one post",
+          "With a ruler and a set square",
+          "With four wooden slats laid out as a rectangle"
+        ],
+        "explanation": "In an ellipse, the sum of the distances to two fixed points, the foci, always stays the same. That makes it especially easy to draw with the gardener’s construction: you fix the two ends of a string at the foci, for example with drawing pins, and run a pencil along the taut string. This simple technique lets you lay out elliptical flower beds – hence the name."
+      }
+    }
+  },
+  {
+    "id": "ws171",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was soll eine Raumsonde mit einem Sonnensegel antreiben?",
+    "options": [
+      "Der Strahlungsdruck des Sonnenlichts",
+      "Die Wärme der Sonne, die ein Gas ausdehnt",
+      "Kleine Raketen am Rand des Segels",
+      "Die Anziehungskraft des Mondes"
+    ],
+    "correct_index": 0,
+    "explanation": "Ein Sonnensegel soll den Strahlungsdruck des Sonnenlichts als Antrieb nutzen. Die ersten Ideen dazu stammen von Johannes Kepler: Er vermutete, dass der Strahlungsdruck die Kometenschweife ausrichtet. In den 1920er-Jahren hatten Hermann Oberth (1923) und Konstantin Ziolkowski (1924) ähnliche Ideen. Weil die Beschleunigung sehr gering ist, rechnen solche Konzepte mit Missionen von vielen Jahren.",
+    "difficulty": 2,
+    "tags": [
+      "Raumfahrt",
+      "Antrieb",
+      "Licht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sonnensegel (Raumfahrt)",
+    "source_url": "https://de.wikipedia.org/wiki/Sonnensegel (Raumfahrt)",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is supposed to propel a space probe with a solar sail?",
+        "options": [
+          "The radiation pressure of sunlight",
+          "The Sun's heat expanding a gas",
+          "Small rockets on the edge of the sail",
+          "The Moon's gravity"
+        ],
+        "explanation": "A solar sail is meant to use the radiation pressure of sunlight for propulsion. The first ideas go back to Johannes Kepler, who proposed radiation pressure as the reason comet tails point the way they do. In the 1920s, Hermann Oberth (1923) and Konstantin Tsiolkovsky (1924) had similar ideas. Because the acceleration is very small, such concepts plan for missions lasting many years."
+      }
+    }
+  },
+  {
+    "id": "ws172",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was machte ʻOumuamua, entdeckt 2017, zu einer Sensation?",
+    "options": [
+      "Es war der größte je gefundene Komet",
+      "Es war das erste beobachtete Objekt aus dem interstellaren Raum",
+      "Es war ein neu entdeckter Mond des Saturn",
+      "Es war ein abgesprengtes Stück unseres Mondes"
+    ],
+    "correct_index": 1,
+    "explanation": "ʻOumuamua ist das erste im Sonnensystem beobachtete Objekt, das als interstellar eingestuft wurde. Das Pan-STARRS-Teleskop auf Hawaii entdeckte es am 19. Oktober 2017 – da war es schon an der Sonne vorbeigeflogen und auf dem Rückweg in den interstellaren Raum. Erst hielt man es für einen Kometen, dann, weil kein Schweif zu sehen war, für einen Asteroiden. Ende Juni 2018 stufte man es nach genauer Analyse seiner Flugbahn wieder als Komet ein.",
+    "difficulty": 2,
+    "tags": [
+      "Weltraum",
+      "Kometen",
+      "Entdeckungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: 1I/ʻOumuamua",
+    "source_url": "https://de.wikipedia.org/wiki/1I/ʻOumuamua",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What made ʻOumuamua, discovered in 2017, a sensation?",
+        "options": [
+          "It was the largest comet ever found",
+          "It was the first object observed coming from interstellar space",
+          "It was a newly discovered moon of Saturn",
+          "It was a chunk blasted off our Moon"
+        ],
+        "explanation": "ʻOumuamua is the first object observed within the Solar System to be classified as interstellar. The Pan-STARRS telescope on Hawaii discovered it on 19 October 2017 – by then it had already passed the Sun and was on its way back into interstellar space. At first it was thought to be a comet, then, because no tail could be seen, an asteroid. At the end of June 2018, after a precise analysis of its trajectory, it was classified as a comet again."
+      }
+    }
+  },
+  {
+    "id": "ws173",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Zwergplanet Haumea im Kuipergürtel ist nicht kugelrund, sondern stark länglich. Woran liegt das?",
+    "options": [
+      "An der Anziehung der Sonne",
+      "An einem Zusammenstoß mit Pluto",
+      "An seiner sehr schnellen Drehung",
+      "An gefrorenen Ozeanen auf einer Seite"
+    ],
+    "correct_index": 2,
+    "explanation": "Haumea dreht sich in knapp vier Stunden einmal um die eigene Achse – schneller als jedes andere bekannte Objekt im Sonnensystem, das größer als 100 km ist. Wegen dieser schnellen Drehung hat der Zwergplanet eine stark ellipsoide Form: Sein Durchmesser am Äquator beträgt etwa 2300 km, von Pol zu Pol sind es nur etwa 1100 km. 2017 entdeckte man bei der Beobachtung einer Sternbedeckung sogar einen Ring um Haumea.",
+    "difficulty": 2,
+    "tags": [
+      "Zwergplaneten",
+      "Rotation",
+      "Kuipergürtel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (136108) Haumea",
+    "source_url": "https://de.wikipedia.org/wiki/(136108) Haumea",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The dwarf planet Haumea in the Kuiper belt is not round but strongly elongated. Why?",
+        "options": [
+          "The pull of the Sun",
+          "A collision with Pluto",
+          "Its very fast rotation",
+          "Frozen oceans on one side"
+        ],
+        "explanation": "Haumea turns once on its axis in just under four hours – faster than any other known object in the Solar System larger than 100 km. Because of this fast rotation, the dwarf planet has a strongly ellipsoidal shape: about 2300 km across at the equator, but only about 1100 km from pole to pole. In 2017, observations of Haumea passing in front of a star even revealed a ring around it."
+      }
+    }
+  },
+  {
+    "id": "ws174",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was ist am Saturnmond Iapetus so auffällig?",
+    "options": [
+      "Er umkreist Saturn rückwärts",
+      "Er leuchtet nachts von selbst",
+      "Er hat mehr Ringe als Saturn",
+      "Eine Hälfte ist viel dunkler als die andere"
+    ],
+    "correct_index": 3,
+    "explanation": "Iapetus, der drittgrößte Saturnmond, hat zwei sehr unterschiedliche Hälften: Ihre Helligkeiten stehen im Verhältnis 1:12. Giovanni Domenico Cassini entdeckte ihn 1671 – und konnte ihn mit seinem Teleskop nur auf einer Seite des Saturn sehen. Wandte der Mond der Erde seine dunkle Seite zu, blieb er für Cassini unsichtbar.",
+    "difficulty": 2,
+    "tags": [
+      "Saturn",
+      "Monde",
+      "Helligkeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Iapetus (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Iapetus (Mond)",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is so striking about Saturn's moon Iapetus?",
+        "options": [
+          "It orbits Saturn backwards",
+          "It glows by itself at night",
+          "It has more rings than Saturn",
+          "One half is much darker than the other"
+        ],
+        "explanation": "Iapetus, Saturn's third-largest moon, has two very different halves whose brightness is in a ratio of 1:12. Giovanni Domenico Cassini discovered it in 1671 – and could only see it with his telescope on one side of Saturn. Whenever the moon turned its dark side towards Earth, it stayed invisible to him."
+      }
+    }
+  },
+  {
+    "id": "ws175",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Wie sieht der Saturnmond Hyperion aus?",
+    "options": [
+      "Wie ein riesiger Schwamm",
+      "Wie eine glatte Glaskugel",
+      "Wie ein Würfel mit scharfen Kanten",
+      "Wie eine flache Scheibe"
+    ],
+    "correct_index": 0,
+    "explanation": "Hyperion besteht überwiegend aus porösem Wassereis und hat eine schwammartige Struktur. Seine Oberfläche ist mit tiefen, scharfkantigen Kratern bedeckt, die ihm das Aussehen eines riesigen Schwammes geben. Außerdem taumelt er: Seine Drehachse und seine Drehgeschwindigkeit schwanken völlig unvorhersehbar.",
+    "difficulty": 1,
+    "tags": [
+      "Saturn",
+      "Monde",
+      "Eis"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hyperion (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Hyperion (Mond)",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does Saturn's moon Hyperion look like?",
+        "options": [
+          "Like a giant sponge",
+          "Like a smooth glass ball",
+          "Like a cube with sharp edges",
+          "Like a flat disc"
+        ],
+        "explanation": "Hyperion consists mostly of porous water ice and has a spongy structure. Its surface is covered with deep, sharp-edged craters that give it the look of a giant sponge. It also tumbles: its axis of rotation and its rotation speed vary in a completely unpredictable way."
+      }
+    }
+  },
+  {
+    "id": "ws176",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Warum sind pulsierende Sterne vom Typ der Cepheiden für die Astronomie so wertvoll?",
+    "options": [
+      "Sie leuchten immer gleich hell",
+      "Mit ihnen lassen sich Entfernungen messen",
+      "Sie kündigen Sonnenfinsternisse an",
+      "Nur sie haben eigene Planeten"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei Cepheiden sind Leuchtkraft und Periodendauer durch die Perioden-Leuchtkraft-Beziehung verbunden. Aus der Periode lässt sich also die Leuchtkraft errechnen – und zusammen mit der scheinbaren Helligkeit die Entfernung des Sterns. Entdeckt hat diese Beziehung 1912 Henrietta Swan Leavitt. Sie musste dafür Fotografien auswerten, weil Frauen der Gebrauch des Teleskops verboten war.",
+    "difficulty": 3,
+    "tags": [
+      "Sterne",
+      "Entfernungen",
+      "Forscherinnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cepheiden",
+    "source_url": "https://de.wikipedia.org/wiki/Cepheiden",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why are pulsating stars of the Cepheid type so valuable to astronomy?",
+        "options": [
+          "They always shine with the same brightness",
+          "They can be used to measure distances",
+          "They announce solar eclipses",
+          "Only they have planets of their own"
+        ],
+        "explanation": "In Cepheids, luminosity and the length of the period are linked by the period–luminosity relation. So the period lets you calculate the luminosity – and, together with the apparent brightness, the star's distance. Henrietta Swan Leavitt discovered this relation in 1912. She had to work from photographs, because women were not allowed to use the telescope."
+      }
+    }
+  },
+  {
+    "id": "ws177",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Johannes Kepler schrieb 1609 „Somnium“ – den „Traum vom Mond“. Als was gilt das Buch heute?",
+    "options": [
+      "Als Bauanleitung für ein Fernrohr",
+      "Als erster Mondkalender Europas",
+      "Als eine der frühesten Science-Fiction-Erzählungen",
+      "Als Sammlung von Wiegenliedern"
+    ],
+    "correct_index": 2,
+    "explanation": "Die lateinische Kurzgeschichte beschreibt eine mögliche Zivilisation auf dem Mond aus wissenschaftlicher Sicht – deshalb gilt sie als frühe Science-Fiction. Carl Sagan und Isaac Asimov zählten sie zu den frühesten Werken des Genres. Als Buch erschien sie erst 1634, nach Keplers Tod, herausgegeben von seinem Sohn Ludwig.",
+    "difficulty": 2,
+    "tags": [
+      "Bücher",
+      "Mond",
+      "Science-Fiction"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Somnium (Kepler)",
+    "source_url": "https://de.wikipedia.org/wiki/Somnium (Kepler)",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1609 Johannes Kepler wrote ‘Somnium’ – ‘The Dream of the Moon’. How is the book regarded today?",
+        "options": [
+          "As building instructions for a telescope",
+          "As Europe's first lunar calendar",
+          "As one of the earliest science fiction stories",
+          "As a collection of lullabies"
+        ],
+        "explanation": "The short story, written in Latin, describes a possible civilisation on the Moon from a scientific point of view – which is why it counts as early science fiction. Carl Sagan and Isaac Asimov called it one of the earliest works of science fiction. It only appeared as a book in 1634, after Kepler's death, published by his son Ludwig."
+      }
+    }
+  },
+  {
+    "id": "ws178",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was gibt die Roche-Grenze um einen Planeten an?",
+    "options": [
+      "Ab welcher Entfernung Funksignale abreißen",
+      "Ab welcher Höhe der Weltraum beginnt",
+      "Bis wohin das Sonnenlicht reicht",
+      "Innerhalb welcher Entfernung seine Gezeitenkräfte einen Mond zerreißen können"
+    ],
+    "correct_index": 3,
+    "explanation": "Innerhalb der Roche-Grenze haben, so nimmt man an, die nach außen wirkenden Gezeitenkräfte die Oberhand – für Materie ist es dort schwer, eine zusammenhängende Form anzunehmen oder zu halten. Teilchen würden sich stattdessen auf ringförmigen Bahnen sammeln, ähnlich wie bei den Ringen des Saturn. Benannt ist die Grenze nach Édouard Albert Roche, der sie 1850 formulierte. In der Realität spielen allerdings noch viele weitere Faktoren eine Rolle.",
+    "difficulty": 3,
+    "tags": [
+      "Planeten",
+      "Gezeiten",
+      "Ringe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Roche-Grenze",
+    "source_url": "https://de.wikipedia.org/wiki/Roche-Grenze",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the Roche limit around a planet tell you?",
+        "options": [
+          "The distance at which radio signals break off",
+          "The height at which space begins",
+          "How far sunlight reaches",
+          "The distance within which its tidal forces can tear a moon apart"
+        ],
+        "explanation": "Within the Roche limit, the outward-acting tidal forces are assumed to win – making it hard for matter to take on or keep a cohesive shape. Instead, particles would form ring-shaped orbits, much like Saturn's rings. The limit is named after Édouard Albert Roche, who formulated it in 1850. In reality, though, many other factors play a part."
+      }
+    }
+  },
+  {
+    "id": "ws179",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Welcher Asteroid ist der einzige, den man manchmal mit bloßem Auge sehen kann?",
+    "options": [
+      "Vesta",
+      "Eros",
+      "Pallas",
+      "Juno"
+    ],
+    "correct_index": 0,
+    "explanation": "Vesta ist mit 523 km mittlerem Durchmesser der größte Asteroid im Hauptgürtel – und der einzige, der bisweilen mit bloßem Auge zu sehen ist: bei dunklem Himmel ohne Lichtverschmutzung gerade noch. Massereicher ist dort nur Ceres, die seit 2006 als Zwergplanet gilt. Heinrich Wilhelm Olbers entdeckte Vesta am 29. März 1807 als vierten Asteroiden.",
+    "difficulty": 2,
+    "tags": [
+      "Asteroiden",
+      "Himmelsbeobachtung",
+      "Entdeckungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (4) Vesta",
+    "source_url": "https://de.wikipedia.org/wiki/(4) Vesta",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which asteroid is the only one that can sometimes be seen with the naked eye?",
+        "options": [
+          "Vesta",
+          "Eros",
+          "Pallas",
+          "Juno"
+        ],
+        "explanation": "With an average diameter of 523 km, Vesta is the largest asteroid in the main belt – and the only one that sometimes becomes visible to the naked eye: just about, under a dark sky without light pollution. Only Ceres has more mass, and it has counted as a dwarf planet since 2006. Heinrich Wilhelm Olbers discovered Vesta on 29 March 1807 as the fourth asteroid ever found."
+      }
+    }
+  },
+  {
+    "id": "ws180",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was passiert bei der „Spaghettisierung“ mit einem Objekt, das einem Schwarzen Loch zu nahe kommt?",
+    "options": [
+      "Es wird plötzlich unsichtbar",
+      "Es wird zu einer Kugel gepresst",
+      "Es wird in die Länge gezogen",
+      "Es verdoppelt sich"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Anziehungskraft wird mit abnehmendem Abstand stärker. Auf der Seite, die dem Schwarzen Loch zugewandt ist, wirken deshalb stärkere Kräfte als auf der abgewandten: Das Objekt wird in die Länge gezogen und gleichzeitig seitlich gestaucht – fast wie eine Nudel. 2020 berichteten Fachleute, wie in einer 215 Millionen Lichtjahre entfernten Galaxie ein Stern mit ähnlicher Masse wie die Sonne vom supermassereichen Schwarzen Loch in ihrem Zentrum zerrissen wurde.",
+    "difficulty": 1,
+    "tags": [
+      "Schwarze Löcher",
+      "Gravitation",
+      "Sterne"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spaghettisierung",
+    "source_url": "https://de.wikipedia.org/wiki/Spaghettisierung",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens during ‘spaghettification’ to an object that gets too close to a black hole?",
+        "options": [
+          "It suddenly becomes invisible",
+          "It gets squeezed into a ball",
+          "It gets stretched out",
+          "It doubles"
+        ],
+        "explanation": "Gravity gets stronger the closer you are. So the side of the object facing the black hole feels stronger forces than the far side: the object is stretched lengthwise and squeezed from the sides at the same time – almost like a noodle. In 2020, researchers reported how a star with a mass similar to the Sun's was torn apart by the central supermassive black hole of a galaxy 215 million light years away."
+      }
+    }
+  },
+  {
+    "id": "e163",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Ungarns Währung hieß von 1927 bis 1946 „Pengő“. Was bedeutet der Name übersetzt?",
+    "options": [
+      "Klingende Münze",
+      "Goldener Taler",
+      "Kleiner Schatz",
+      "Starke Krone"
+    ],
+    "correct_index": 0,
+    "explanation": "Pengő heißt übersetzt „klingende Münze“. Die Währung galt vom 1. Januar 1927 bis zum 31. Juli 1946, ein Pengő entsprach 100 Fillér. Eingeführt wurde sie, weil die bis dahin gültige Krone durch drohende Inflation immer mehr an Wert verlor – der Pengő sollte die wirtschaftliche Stabilität wiederherstellen.",
+    "difficulty": 2,
+    "tags": [
+      "Ungarn",
+      "Währungen",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pengő",
+    "source_url": "https://de.wikipedia.org/wiki/Pengő",
+    "created_at": "2026-12-11T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "From 1927 to 1946, Hungary's currency was called the ‘pengő’. What does the name mean?",
+        "options": [
+          "Ringing coin",
+          "Golden thaler",
+          "Little treasure",
+          "Strong crown"
+        ],
+        "explanation": "Pengő translates as ‘ringing coin’. The currency was used from 1 January 1927 to 31 July 1946, and one pengő was worth 100 fillér. It was introduced because the crown (korona), the currency until then, kept losing value through looming inflation – the pengő was meant to restore economic stability."
+      }
+    }
+  },
+  {
+    "id": "e164",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Manche Regionen haben ein eigenes Regionalgeld. Was soll es vor allem bewirken?",
+    "options": [
+      "Man zahlt im Ausland günstiger",
+      "Die Kaufkraft bleibt in der Region",
+      "Es ersetzt den Euro vollständig",
+      "Banken zahlen darauf höhere Zinsen"
+    ],
+    "correct_index": 1,
+    "explanation": "Regionalgeld ist eine lokale Zusatzwährung: Verbraucher, Anbieter und Vereine nutzen es in ihrer Region zum Bezahlen, Investieren und Schenken – zum Beispiel im Wert 1 Regio = 1 Euro. Ziel ist, die regionale Wirtschaft zu fördern und zu stabilisieren. Die Kaufkraft bleibt dann in der Region, statt ins Ausland oder in Finanzmärkte abzuwandern.",
+    "difficulty": 2,
+    "tags": [
+      "Geld",
+      "Regionen",
+      "Kaufkraft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Regionalwährung",
+    "source_url": "https://de.wikipedia.org/wiki/Regionalwährung",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some regions have their own local currency. What is it mainly supposed to achieve?",
+        "options": [
+          "Paying abroad becomes cheaper",
+          "Spending power stays in the region",
+          "It completely replaces the euro",
+          "Banks pay higher interest on it"
+        ],
+        "explanation": "A regional currency is a local complementary currency: consumers, businesses and clubs use it within their region to pay, invest and give – for example at 1 Regio = 1 euro. The aim is to promote and stabilise the regional economy. Spending power then stays in the region instead of flowing abroad or into financial markets."
+      }
+    }
+  },
+  {
+    "id": "e165",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was meint man, wenn jemand „hamstert“?",
+    "options": [
+      "Waren gegen andere Waren tauschen",
+      "Das eigene Geld sofort wieder ausgeben",
+      "Vorräte über den eigenen Bedarf hinaus anlegen",
+      "Nur gebrauchte Dinge kaufen"
+    ],
+    "correct_index": 2,
+    "explanation": "Hamstern ist der umgangssprachliche Ausdruck für Hortung (von „Hort“): Man legt Nahrungsmittel, Kleidung oder andere Dinge über den eigenen Bedarf hinaus an. Einen Notvorrat in Zeiten guter Versorgung anzulegen, gilt dabei grundsätzlich als sinnvolle Vorsorge. Hamstern aber sehr viele Menschen auf einmal, kann das zu unerwünschten Folgen beitragen.",
+    "difficulty": 1,
+    "tags": [
+      "Wörter",
+      "Vorräte",
+      "Einkaufen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hortung",
+    "source_url": "https://de.wikipedia.org/wiki/Hortung",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "German has the verb ‘hamstern’ – literally ‘to hamster’. What does it mean when someone does it?",
+        "options": [
+          "Swapping goods for other goods",
+          "Spending their money straight away",
+          "Laying in supplies beyond what they need",
+          "Only buying second-hand things"
+        ],
+        "explanation": "‘Hamstern’ is the colloquial word for hoarding (German ‘Hortung’, from ‘Hort’, a hoard): laying in food, clothing or other things beyond your own needs. Building up an emergency supply at times when supplies are good is basically a sensible precaution. But when very many people hoard at once, it can contribute to unwanted consequences."
+      }
+    }
+  },
+  {
+    "id": "e166",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was misst die Preiselastizität?",
+    "options": [
+      "Wie lange ein Preis gleich bleibt",
+      "Wie schnell die Preise im Jahr steigen",
+      "Wie viel Gewinn ein Händler pro Stück macht",
+      "Wie stark Angebot oder Nachfrage auf eine Preisänderung reagieren"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Preiselastizität misst die relative Änderung von Angebot oder Nachfrage nach einer Preisänderung. Je höher ihr Wert, desto stärker reagiert die Menge auf den neuen Preis. Für einen ganzen Markt ist sie tendenziell geringer als für ein einzelnes Produkt – denn das lässt sich bei einer Preisänderung leichter gegen ein anderes austauschen.",
+    "difficulty": 2,
+    "tags": [
+      "Preise",
+      "Nachfrage",
+      "Märkte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Preiselastizität",
+    "source_url": "https://de.wikipedia.org/wiki/Preiselastizität",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does price elasticity measure?",
+        "options": [
+          "How long a price stays the same",
+          "How fast prices rise over a year",
+          "How much profit a retailer makes per item",
+          "How strongly supply or demand reacts to a price change"
+        ],
+        "explanation": "Price elasticity measures the relative change in supply or demand following a price change. The higher its value, the more strongly the quantity reacts to the new price. For a whole market it tends to be lower than for a single product – because a single product is easier to swap for another when its price changes."
+      }
+    }
+  },
+  {
+    "id": "e167",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was ist ein „Mondpreis“?",
+    "options": [
+      "Ein absichtlich stark überhöhter Preis",
+      "Ein Preis, der nachts günstiger ist",
+      "Ein Preis, der jeden Monat neu festgelegt wird",
+      "Ein Preis für Waren aus der Raumfahrt"
+    ],
+    "correct_index": 0,
+    "explanation": "So nennt man umgangssprachlich zum Beispiel eine absichtlich deutlich überhöhte unverbindliche Preisempfehlung des Herstellers: Der Handel kann sie dann stark unterbieten und so den Eindruck besonders niedriger Preise erwecken. Auch angebliche frühere Preise eines Händlers können Mondpreise sein – ebenfalls, damit ein Rabatt größer wirkt. Manchmal soll ein Mondpreis auch einfach Wert vortäuschen, etwa um ein Produkt als Luxusware darzustellen.",
+    "difficulty": 1,
+    "tags": [
+      "Preise",
+      "Werbung",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mondpreis",
+    "source_url": "https://de.wikipedia.org/wiki/Mondpreis",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is a ‘moon price’ (German ‘Mondpreis’)?",
+        "options": [
+          "A deliberately and heavily inflated price",
+          "A price that is cheaper at night",
+          "A price that is reset every month",
+          "A price for goods from space travel"
+        ],
+        "explanation": "‘Mondpreis’ is a colloquial German term, for example, for a manufacturer's recommended retail price set deliberately far too high: retailers can then undercut it heavily and create the impression of very low prices. A retailer's supposed earlier prices can be moon prices too – again to make a discount look bigger. Sometimes a moon price is also simply meant to suggest value, for instance to present a product as part of a premium or luxury segment."
+      }
+    }
+  },
+  {
+    "id": "e168",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Wie nennt man das Flaschenpfand in der Schweiz umgangssprachlich?",
+    "options": [
+      "Einsatz",
+      "Depot",
+      "Kaution",
+      "Zuschlag"
+    ],
+    "correct_index": 1,
+    "explanation": "In der Schweiz heißt das Pfand umgangssprachlich „Depot“, in Österreich auch „Einsatz“. Gemeint ist ein Geldbetrag, den man beim Kauf einer Flasche oder Dose zum Preis dazuzahlt und erst bei korrekter Rückgabe vollständig zurückbekommt. In Deutschland wurde das Einwegpfand zum 1. Januar 2003 eingeführt.",
+    "difficulty": 2,
+    "tags": [
+      "Schweiz",
+      "Pfand",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pfand auf Getränkebehälter",
+    "source_url": "https://de.wikipedia.org/wiki/Pfand auf Getränkebehälter",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the bottle deposit colloquially called in Switzerland?",
+        "options": [
+          "Einsatz",
+          "Depot",
+          "Kaution",
+          "Zuschlag"
+        ],
+        "explanation": "In Switzerland the deposit is colloquially called ‘Depot’, in Austria also ‘Einsatz’. It is an amount of money you pay on top of the price when buying a bottle or can, and only get back in full when you return it properly. In Germany, the deposit on single-use containers was introduced on 1 January 2003."
+      }
+    }
+  },
+  {
+    "id": "e169",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Das Wort „Ökonomie“ kommt aus dem Altgriechischen. Was bedeutet sein erster Teil, „oikos“?",
+    "options": [
+      "Markt, Platz",
+      "Geld, Münze",
+      "Haus, Besitz",
+      "Arbeit, Mühe"
+    ],
+    "correct_index": 2,
+    "explanation": "„Oikos“ bedeutet „Haus, Besitz“, „nomos“ heißt „Gesetz“ – zusammen also etwa „nach Gesetzen wirtschaften“. Die Wirtschaftswissenschaft untersucht, wie man vernünftig mit knappen, also nur begrenzt verfügbaren Ressourcen umgeht.",
+    "difficulty": 2,
+    "tags": [
+      "Wörter",
+      "Griechisch",
+      "Wirtschaft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wirtschaftswissenschaft",
+    "source_url": "https://de.wikipedia.org/wiki/Wirtschaftswissenschaft",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘economy’ comes from Ancient Greek. What does its first part, ‘oikos’, mean?",
+        "options": [
+          "Market, square",
+          "Money, coin",
+          "House, property",
+          "Work, effort"
+        ],
+        "explanation": "‘Oikos’ means ‘house, property’ and ‘nomos’ means ‘law’ – together roughly ‘managing according to laws’. Economics studies the rational use of scarce resources, that is, resources that are only available in limited amounts."
+      }
+    }
+  },
+  {
+    "id": "e170",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "1923 gaben neu gegründete Aluminiumwalzereien in Teningen und Singen eigenes Notgeld heraus. Woraus waren diese Scheine?",
+    "options": [
+      "Aus bedruckter Alufolie",
+      "Aus dünnem Kupferblech",
+      "Aus gepresstem Stroh",
+      "Aus bemaltem Holz"
+    ],
+    "correct_index": 0,
+    "explanation": "Notgeld ist ein Geldersatz aus Mangelzeiten: Staaten, Gemeinden oder auch private Unternehmen gaben es heraus, wenn gesetzliche Zahlungsmittel fehlten. Neben Münzen und Scheinen kamen dafür auch Ersatzmaterialien wie Porzellan, Pappe, Leder, Presskohle, Seide oder Leinen zum Einsatz. Die Aluminiumwalzereien in Teningen und Singen druckten ihre Notscheine 1923 passenderweise auf Alufolie.",
+    "difficulty": 2,
+    "tags": [
+      "Geld",
+      "Materialien",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Notgeld",
+    "source_url": "https://de.wikipedia.org/wiki/Notgeld",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1923, newly founded aluminium rolling mills in Teningen and Singen issued their own emergency money. What were these notes made of?",
+        "options": [
+          "Printed aluminium foil",
+          "Thin copper sheet",
+          "Pressed straw",
+          "Painted wood"
+        ],
+        "explanation": "Emergency money (German ‘Notgeld’) is a substitute for money that arises from shortages: states, municipalities or even private companies issued it when legal tender was lacking. Besides coins and notes, substitute materials such as porcelain, cardboard, leather, pressed coal, silk or linen were used too. Fittingly, the aluminium rolling mills in Teningen and Singen printed their emergency notes on aluminium foil in 1923."
+      }
+    }
+  },
+  {
+    "id": "e171",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Das Wort „Kredit“ stammt vom lateinischen „credere“. Was bedeutet das?",
+    "options": [
+      "Leihen, borgen",
+      "Glauben, vertrauen",
+      "Zählen, rechnen",
+      "Zahlen, begleichen"
+    ],
+    "correct_index": 1,
+    "explanation": "„Credere“ heißt „glauben, vertrauen“ – und „creditum“ ist „das auf Treu und Glauben Anvertraute“. Unter einem Kredit versteht man allgemein, dass ein Kreditgeber Bargeld, Buchgeld oder andere austauschbare Dinge für eine befristete Zeit zur Nutzung überlässt.",
+    "difficulty": 1,
+    "tags": [
+      "Wörter",
+      "Latein",
+      "Geld"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kredit",
+    "source_url": "https://de.wikipedia.org/wiki/Kredit",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘credit’ comes from the Latin ‘credere’. What does it mean?",
+        "options": [
+          "To lend, to borrow",
+          "To believe, to trust",
+          "To count, to calculate",
+          "To pay, to settle"
+        ],
+        "explanation": "‘Credere’ means ‘to believe, to trust’ – and ‘creditum’ means ‘that which is entrusted in good faith’. In general, credit means that a lender hands over cash, account money or other interchangeable goods for use over a limited period."
+      }
+    }
+  },
+  {
+    "id": "e172",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Ein Förderprogramm zahlt Geld für eine Anschaffung. Wann spricht man von einem „Mitnahmeeffekt“?",
+    "options": [
+      "Wenn ein Laden Gratisproben verteilt",
+      "Wenn Kunden Waren mitnehmen, ohne zu bezahlen",
+      "Wenn Leute die Förderung nehmen, die es auch ohne sie getan hätten",
+      "Wenn Firmen Fachleute von der Konkurrenz abwerben"
+    ],
+    "correct_index": 2,
+    "explanation": "Ein Mitnahmeeffekt liegt vor, wenn Gesetze finanzielle Anreize wie Steuervergünstigungen, Fördermittel oder Subventionen bieten – und diese auch Menschen nutzen, die sich ohne die Maßnahme genauso verhalten hätten. Meist liegt das an der allgemein gehaltenen Sprache von Gesetzen und Verwaltung: Dadurch kommt ein größerer Kreis in den Genuss staatlicher Leistungen, als der Gesetzgeber beabsichtigt hatte.",
+    "difficulty": 2,
+    "tags": [
+      "Staat",
+      "Förderung",
+      "Verhalten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mitnahmeeffekt",
+    "source_url": "https://de.wikipedia.org/wiki/Mitnahmeeffekt",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A funding scheme pays money towards a purchase. When do economists speak of a ‘deadweight effect’ (German ‘Mitnahmeeffekt’)?",
+        "options": [
+          "When a shop hands out free samples",
+          "When customers take goods without paying",
+          "When people take the funding who would have done it anyway",
+          "When companies poach experts from competitors"
+        ],
+        "explanation": "A deadweight effect occurs when laws offer financial incentives such as tax breaks, grants or subsidies – and people use them who would have behaved the same way without the measure. It is usually the result of the abstract language of laws and administration, which lets a wider group benefit from state support than lawmakers intended."
+      }
+    }
+  },
+  {
+    "id": "b188",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Hollandgänger zogen jahrhundertelang als Saisonarbeiter aus Deutschland in die Niederlande. Welche Arbeit galt dort als die schwerste – aber auch als am besten bezahlt?",
+    "options": [
+      "Windmühlen bauen",
+      "Tulpenzwiebeln sortieren",
+      "Torfstechen",
+      "Käse wenden"
+    ],
+    "correct_index": 2,
+    "explanation": "Etwa von 1650 bis in die 1930er-Jahre zogen Menschen aus wirtschaftlich schwachen Gebieten Deutschlands aus sozialer Not saisonweise in die Niederlande, vielfach als Grasmäher oder Torfstecher. Das Torfstechen galt als die schwerste Arbeit, wurde aber auch am höchsten bezahlt. Traditionell brachen die Saisonarbeiter am Johannistag auf, dem 24. Juni.",
+    "difficulty": 2,
+    "tags": [
+      "Arbeit",
+      "Niederlande",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hollandgänger",
+    "source_url": "https://de.wikipedia.org/wiki/Hollandgänger",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "For centuries, the ‘Hollandgänger’ went from Germany to the Netherlands as seasonal workers. Which job there was considered the hardest – but also the best paid?",
+        "options": [
+          "Building windmills",
+          "Sorting tulip bulbs",
+          "Peat cutting",
+          "Turning cheeses"
+        ],
+        "explanation": "From around 1650 until the 1930s, people driven by hardship went seasonally from economically weak areas of Germany to the Netherlands, many of them as grass mowers or peat cutters. Peat cutting was considered the hardest work, but it was also the best paid. The seasonal workers traditionally set off on St John's Day, 24 June."
+      }
+    }
+  },
+  {
+    "id": "b189",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Wen nannte man früher spöttisch einen „Pfeffersack“?",
+    "options": [
+      "Einen Matrosen auf einem Gewürzschiff",
+      "Einen schlechten Koch",
+      "Einen geizigen Bauern",
+      "Einen reichen Kaufmann"
+    ],
+    "correct_index": 3,
+    "explanation": "Zuerst verspottete man so Kaufleute der Hanse, später – vor allem seit dem 16. Jahrhundert – ganz allgemein reiche Kaufleute und Großhändler. Der Grund: Der Wohlstand einiger von ihnen beruhte auf dem Handel mit Gewürzen aus Übersee, und für Gewürze stand im Mittelalter zusammenfassend der Begriff „Pfeffer“.",
+    "difficulty": 1,
+    "tags": [
+      "Handel",
+      "Gewürze",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pfeffersack",
+    "source_url": "https://de.wikipedia.org/wiki/Pfeffersack",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Who was mockingly called a ‘pepper sack’ (German ‘Pfeffersack’) in the past?",
+        "options": [
+          "A sailor on a spice ship",
+          "A bad cook",
+          "A stingy farmer",
+          "A rich merchant"
+        ],
+        "explanation": "At first the nickname mocked merchants of the Hanseatic League; later – especially from the 16th century on – it was used for rich merchants and wholesalers in general. The reason: some of them owed their wealth to trading spices from overseas, and in the Middle Ages ‘pepper’ was the umbrella term for spices."
+      }
+    }
+  },
+  {
+    "id": "b190",
+    "kind": "question",
+    "category_id": "business",
+    "question": "In vielen Lagern gilt „First In – First Out“, kurz FIFO. Was bedeutet das?",
+    "options": [
+      "Die neueste Ware wird immer zuerst verkauft",
+      "Was zuerst eingelagert wurde, geht auch zuerst wieder hinaus",
+      "Wer zuerst bestellt, bekommt Rabatt",
+      "Die teuerste Ware steht immer ganz vorn"
+    ],
+    "correct_index": 1,
+    "explanation": "Nach dem FIFO-Prinzip sollen die ältesten, also zuerst gelagerten Bestände nach Möglichkeit auch zuerst verbraucht oder verkauft werden – auch, damit nichts veraltet oder verdirbt. Das verringert das Lagerrisiko. Auf Deutsch sagt man dazu „der Reihe nach“ – oder: „Wer zuerst kommt, mahlt zuerst.“",
+    "difficulty": 2,
+    "tags": [
+      "Lager",
+      "Handel",
+      "Planung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: First In – First Out",
+    "source_url": "https://de.wikipedia.org/wiki/First In – First Out",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many warehouses follow ‘first in, first out’, or FIFO for short. What does it mean?",
+        "options": [
+          "The newest goods are always sold first",
+          "What was stored first goes out first",
+          "Whoever orders first gets a discount",
+          "The most expensive goods always stand at the front"
+        ],
+        "explanation": "Under the FIFO principle, the oldest stock – the goods stored first – should be used or sold first wherever possible, partly so that nothing becomes outdated or spoils. This reduces the risk of keeping stock. In German, the idea is summed up as ‘der Reihe nach’ (‘in turn’) – or ‘Wer zuerst kommt, mahlt zuerst’, roughly ‘first come, first served’."
+      }
+    }
+  },
+  {
+    "id": "b191",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Was meint man, wenn über den „Amtsschimmel“ geschimpft wird?",
+    "options": [
+      "Einen alten Aktenschrank",
+      "Ein Pferd der Stadtverwaltung",
+      "Ein Übermaß an Bürokratie",
+      "Ein langsames Dienstauto"
+    ],
+    "correct_index": 2,
+    "explanation": "„Amtsschimmel“ ist ein kritischer Ausdruck für ein Übermaß an Bürokratie, als Redensart seit dem 19. Jahrhundert bezeugt. Woher das Wort stammt, ist strittig. Eine Erklärung führt es auf „Simile“ zurück, einen Musterentscheid in der österreichischen Monarchie (von lateinisch similis, „ähnlich“). Eine andere verweist auf die Schweiz: Dort stellten im 19. Jahrhundert berittene Amtsboten die amtlichen Akten zu.",
+    "difficulty": 1,
+    "tags": [
+      "Wörter",
+      "Behörden",
+      "Redensarten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Amtsschimmel",
+    "source_url": "https://de.wikipedia.org/wiki/Amtsschimmel",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do Germans mean when they grumble about the ‘Amtsschimmel’ (literally ‘office white horse’)?",
+        "options": [
+          "An old filing cabinet",
+          "A horse belonging to the town council",
+          "Too much bureaucracy",
+          "A slow official car"
+        ],
+        "explanation": "‘Amtsschimmel’ is a critical term for an excess of bureaucracy, attested as a figure of speech since the 19th century. Where the word comes from is disputed. One explanation traces it back to ‘Simile’, a model decision used in the Austrian monarchy (from Latin similis, ‘similar’). Another points to Switzerland, where official documents were delivered by mounted messengers in the 19th century."
+      }
+    }
+  },
+  {
+    "id": "b192",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Früher gab es den Lohn bar in der „Lohntüte“. Warum verschwand sie in der Bundesrepublik ab 1957 nach und nach?",
+    "options": [
+      "Der Lohn kam nur noch einmal im Jahr",
+      "Papiertüten wurden gesetzlich verboten",
+      "Löhne gab es nur noch in Münzen",
+      "Löhne wurden immer öfter aufs Girokonto überwiesen"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Bargeld steckte aus Sicherheitsgründen in einer Papiertüte. Auf ihrer Vorderseite war meist ein Formular für die Lohnabrechnung abgedruckt – mit Bruttolohn, Abzügen und Nettolohn –, sodass man den Inhalt sofort kontrollieren konnte. Seit 1957 verdrängte die Überweisung die Lohntüte, weil immer mehr Unternehmen und Verwaltungen Löhne und Gehälter auf Girokonten zahlten. In der DDR gab es die Lohntüte noch bis zum Beginn der 1980er-Jahre.",
+    "difficulty": 2,
+    "tags": [
+      "Arbeit",
+      "Geld",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lohntüte",
+    "source_url": "https://de.wikipedia.org/wiki/Lohntüte",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Wages used to be paid in cash in a ‘wage packet’ (German ‘Lohntüte’). Why did it gradually disappear in West Germany from 1957 onwards?",
+        "options": [
+          "Wages came only once a year",
+          "Paper bags were banned by law",
+          "Wages were only paid in coins",
+          "Wages were increasingly paid into current accounts"
+        ],
+        "explanation": "For safety reasons, the cash was packed in a paper bag. Its front usually had a printed form for the payslip – with gross wage, deductions and net wage – so the contents could be checked straight away. From 1957, transfers pushed out the wage packet, as more and more companies and local authorities paid wages and salaries into current accounts. In East Germany, the wage packet lasted until the early 1980s."
+      }
+    }
+  },
+  {
+    "id": "b193",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Nach der Lehre gehen manche Handwerksgesellen auf die „Walz“ – eine Wanderschaft, die oft mehrere Jahre dauert. Was dürfen sie in dieser Zeit meist nicht betreten?",
+    "options": [
+      "Einen Umkreis von meist 50 Kilometern um ihren Heimatort",
+      "Große Städte mit mehr als einer Million Einwohnern",
+      "Andere Länder als ihr Heimatland",
+      "Werkstätten ihres eigenen Handwerks"
+    ],
+    "correct_index": 0,
+    "explanation": "Wer auf Wanderschaft ist, darf in der Reisezeit einen Bannkreis von meist 50 km um den eigenen Heimatort nicht betreten – auch nicht im Winter oder an Feiertagen. Ein eigenes Fahrzeug ist tabu: Unterwegs sind die Gesellen zu Fuß oder per Anhalter. So sollen sie vor allem neue Arbeitsweisen, fremde Orte, Regionen und Länder kennenlernen und Lebenserfahrung sammeln.",
+    "difficulty": 2,
+    "tags": [
+      "Handwerk",
+      "Arbeit",
+      "Tradition"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wanderjahre",
+    "source_url": "https://de.wikipedia.org/wiki/Wanderjahre",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "After finishing their apprenticeship, some journeymen set off on the ‘Walz’ – traditional travels that often last several years. What are they usually not allowed to enter during that time?",
+        "options": [
+          "An area of usually 50 kilometres around their home town",
+          "Big cities with more than a million inhabitants",
+          "Countries other than their own",
+          "Workshops of their own trade"
+        ],
+        "explanation": "Anyone on these travels may not enter a zone of usually 50 km around their home town during that time – not even in winter or on holidays. Owning a vehicle is ruled out: the journeymen travel on foot or by hitchhiking. Above all, they are meant to get to know new ways of working, unfamiliar places, regions and countries, and to gain life experience."
+      }
+    }
+  },
+  {
+    "id": "b194",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Was beschreibt der „Peitscheneffekt“ in einer Lieferkette?",
+    "options": [
+      "Preise steigen sofort, wenn ein Lieferant ausfällt",
+      "Schwankungen der Bestellungen wachsen Richtung Lieferanten immer weiter an",
+      "Lieferungen kommen schneller, wenn man Druck macht",
+      "Lager werden zum Jahresende komplett geleert"
+    ],
+    "correct_index": 1,
+    "explanation": "Bestellungen beim Lieferanten neigen zu stärkeren Schwankungen als die Verkäufe an die Kunden – und diese Abweichung schaukelt sich Richtung Ursprung der Lieferkette immer weiter auf. Der Name kommt vom Bild der Peitsche: Eine relativ kleine Bewegung des Handgelenks wird zu einer weit ausladenden Schwingung der Peitschenschnur. Der Effekt zeigt, wie wichtig Abstimmung entlang der ganzen Lieferkette ist.",
+    "difficulty": 3,
+    "tags": [
+      "Lieferketten",
+      "Handel",
+      "Planung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Peitscheneffekt (Supply-Chain-Management)",
+    "source_url": "https://de.wikipedia.org/wiki/Peitscheneffekt (Supply-Chain-Management)",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the ‘bullwhip effect’ describe in a supply chain?",
+        "options": [
+          "Prices rise immediately when a supplier drops out",
+          "Swings in orders grow larger and larger towards the suppliers",
+          "Deliveries arrive faster if you put on pressure",
+          "Warehouses are completely emptied at the end of the year"
+        ],
+        "explanation": "Orders placed with suppliers tend to fluctuate more than sales to customers – and this deviation builds up further and further towards the origin of the supply chain. The name comes from the image of a whip: a relatively small movement of the wrist turns into a sweeping swing of the lash. The effect shows how important integration and coordination along the whole supply chain are."
+      }
+    }
+  },
+  {
+    "id": "b195",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Warum kosten viele Dinge 9,90 Euro statt 10 Euro?",
+    "options": [
+      "Auf runde Preise fallen höhere Steuern an",
+      "Kassen können keine runden Beträge verbuchen",
+      "Knapp unter einer runden Zahl wirkt der Preis viel günstiger",
+      "Sonst würde das Kleingeld knapp"
+    ],
+    "correct_index": 2,
+    "explanation": "Solche Preise knapp unter einer runden Zahl heißen gebrochene Preise oder Schwellenpreise. Verbraucher beurteilen zum Beispiel 19,90 Euro als wesentlich günstiger als 20,10 Euro – obwohl der Unterschied nur 0,20 Euro beträgt. Ursache ist eine Wahrnehmungsverzerrung. Preise knapp über einer runden Zahl wirken dagegen zu teuer.",
+    "difficulty": 1,
+    "tags": [
+      "Preise",
+      "Einkaufen",
+      "Psychologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gebrochener Preis",
+    "source_url": "https://de.wikipedia.org/wiki/Gebrochener Preis",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why do many things cost €9.90 instead of €10?",
+        "options": [
+          "Round prices are taxed more heavily",
+          "Tills can't handle round amounts",
+          "Just below a round number, the price seems much cheaper",
+          "Otherwise there wouldn't be enough small change"
+        ],
+        "explanation": "Prices just below a round figure are called charm prices or threshold prices. Shoppers judge €19.90, for example, as much cheaper than €20.10 – even though the difference is only €0.20. The cause is a perception bias. Prices just above a round figure, on the other hand, seem too expensive."
+      }
+    }
+  },
+  {
+    "id": "b196",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Was tun Testkäufer beim „Mystery Shopping“?",
+    "options": [
+      "Sie zählen nachts die Ware im Lager",
+      "Sie kaufen Überraschungspakete mit unbekanntem Inhalt",
+      "Sie testen neue Produkte vorab im Labor",
+      "Sie bewerten als scheinbar normale Kunden den Service"
+    ],
+    "correct_index": 3,
+    "explanation": "Geschulte Testkäufer treten wie normale Kunden auf und bewerten den Service nach einem vorher festgelegten Katalog – etwa die Freundlichkeit oder Ordnung und Sauberkeit im Laden. Die Mitarbeitenden sollen nicht merken, dass es ein Test ist: Sonst würden sie sich für den Testkäufer besonders anstrengen. Die Ergebnisse werden üblicherweise nicht veröffentlicht.",
+    "difficulty": 1,
+    "tags": [
+      "Einkaufen",
+      "Service",
+      "Tests"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mystery Shopping",
+    "source_url": "https://de.wikipedia.org/wiki/Mystery Shopping",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do test shoppers do in ‘mystery shopping’?",
+        "options": [
+          "They count the stock in the warehouse at night",
+          "They buy surprise packages with unknown contents",
+          "They test new products in a lab in advance",
+          "They pose as ordinary customers and rate the service"
+        ],
+        "explanation": "Trained test shoppers appear as normal customers and rate the service against a checklist drawn up in advance – for example friendliness, or tidiness and cleanliness in the shop. The staff should not notice that it is a test; otherwise they would make an extra effort for the test shopper. The results of a mystery shopping project are usually not published."
+      }
+    }
+  },
+  {
+    "id": "b197",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Wonach richtet sich beim Akkordlohn die Bezahlung?",
+    "options": [
+      "Nach dem erzielten Arbeitsergebnis",
+      "Nach der Zahl der Arbeitsstunden",
+      "Nach dem Alter der Beschäftigten",
+      "Nach den Jahren im Betrieb"
+    ],
+    "correct_index": 0,
+    "explanation": "Beim Akkordlohn zählt nicht die aufgewendete Arbeitszeit, sondern das erzielte Arbeitsergebnis – das Gegenteil ist der Zeitlohn. Das Risiko, weniger zu schaffen, liegt deshalb beim Arbeitnehmer. Jugendliche dürfen in Deutschland laut Jugendarbeitsschutzgesetz nicht zur Akkordarbeit herangezogen werden.",
+    "difficulty": 1,
+    "tags": [
+      "Arbeit",
+      "Lohn",
+      "Gesetze"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Akkordlohn",
+    "source_url": "https://de.wikipedia.org/wiki/Akkordlohn",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "With piece-rate pay (German ‘Akkordlohn’), what determines how much you earn?",
+        "options": [
+          "The work output achieved",
+          "The number of hours worked",
+          "The employee's age",
+          "The years with the company"
+        ],
+        "explanation": "With piece-rate pay, what counts is not the working time spent but the output achieved – the opposite is time-based pay. So the risk of producing less lies with the employee. In Germany, the Youth Employment Protection Act forbids putting young people on piece work."
+      }
+    }
   }
 ]
