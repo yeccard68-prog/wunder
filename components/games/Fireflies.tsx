@@ -21,7 +21,7 @@ export default function Fireflies({ level, seed, onEnd }: PlayProps) {
     <div className="space-y-4">
       <TimeBar left={left} total={total} color="var(--earth)" />
       <div
-        className="relative aspect-square w-full touch-manipulation select-none overflow-hidden rounded-3xl"
+        className="relative mx-auto aspect-square w-full max-w-[var(--game-w,100%)] touch-manipulation select-none overflow-hidden rounded-3xl"
         style={{ background: "radial-gradient(circle at 30% 20%, #1f3324, #0b130d 70%)" }}
         data-testid="firefly-field"
       >

@@ -4,9 +4,10 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { engagement, recordView, recentAccuracy, topicEngagement, type Signals } from "../lib/engagement";
 import { AREAS, factRows, factsFor, rankFacts } from "../lib/facts";
-import { entryTopic, mixFeed, type FeedEntry } from "../lib/feed";
+import { entryId, entryTopic, mixFeed, type FeedEntry } from "../lib/feed";
 import { forAudience } from "../lib/content";
 import { demoContent } from "../lib/demo-content";
+import { GAMES, feedGames } from "../lib/games";
 import { rankForYou, targetDifficulty } from "../lib/ranking";
 import type { UserState } from "../lib/types";
 
@@ -16,7 +17,7 @@ const blank = (patch: Partial<UserState> = {}): UserState => ({
   daily: { date: "", count: 0 }, streak: { current: 0, best: 0, lastDate: null }, dailyChallenge: { date: "", score: null }, challenges: [], achievements: [], log: [],
   settings: { theme: "system", privateProfile: false, muted: true, captions: true, locale: "de" }, ...patch,
 });
-const view = (s: Signals | undefined, cat: string, kind: "item" | "clip", seconds: number, times: number) => {
+const view = (s: Signals | undefined, cat: string, kind: "item" | "clip" | "game", seconds: number, times: number) => {
   for (let i = 0; i < times; i++) s = recordView(s, cat, kind, seconds);
   return s!;
 };
@@ -64,6 +65,29 @@ test("odds: a format someone lingers on comes up more often, one they swipe away
   const kinds = (seed: string) => mixFeed(rankForYou(items, blank(), { seed: "t" }), clips, [], blank(), [], [], [], [], [], [], seed).slice(0, 15).map((e) => e.kind).join();
   assert.notEqual(kinds("a"), kinds("b"));
   assert.equal(kinds("a"), kinds("a"));
+});
+
+test("minigames in the feed: each once per visit, at places drawn by chance, more for those who play, fewer for those who swipe on", () => {
+  const { items, clips } = forAudience(demoContent(), "de", "16+");
+  const feed = (s: UserState, seed: string) => mixFeed(rankForYou(items, s, { seed: "t" }), clips, [], s, [], [], [], [], [], [], seed, [], feedGames(s, "2026-12-31", seed));
+  const places = (s: UserState, seed: string) => feed(s, seed).flatMap((e, i) => (e.kind === "game" ? [i] : []));
+  const seeds = ["a", "b", "c", "d", "e", "f"];
+  for (const seed of seeds) {
+    const games = feed(blank(), seed).filter((e) => e.kind === "game").map(entryId);
+    assert.equal(games.length, GAMES.length);
+    assert.equal(new Set(games).size, GAMES.length);
+  }
+  assert.ok(new Set(seeds.map((seed) => places(blank(), seed)[0])).size > 3, "no fixed place");
+  const early = (s: UserState) => seeds.reduce((n, seed) => n + places(s, seed).filter((i) => i < 40).length, 0);
+  const plays = view(view(undefined, "science", "item", 6, 20), "", "game", 40, 6);
+  const skips = view(view(undefined, "science", "item", 6, 20), "", "game", 0.6, 6);
+  assert.ok(early(blank({ signals: plays })) > early(blank()), "playing brings more games");
+  assert.ok(early(blank({ signals: skips })) < early(blank()), "swiping them away brings fewer");
+  // a game has no topic: a view of one leaves what was learned about the topics as it was
+  const before = view(undefined, "history", "item", 12, 3), after = recordView(before, "", "game", 45);
+  assert.deepEqual(after.cat, before.cat);
+  assert.equal(after.kind.game!.views, 1);
+  assert.equal(entryTopic({ kind: "game", game: GAMES[0] }), "");
 });
 
 test("facts: complete in both languages, sourced, valid area and topic, no duplicates", () => {

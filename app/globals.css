@@ -40,6 +40,8 @@
   --animals: #567d0e;
   --music: #b0325a;
   --art: #9a2d8e;
+  --cover: 100%; /* share of a topic colour behind white writing (tint in ui.tsx) */
+  --cover-end: 55%;
   --shadow: 0 1px 2px rgb(26 23 20 / 0.04), 0 8px 24px -12px rgb(26 23 20 / 0.12);
 }
 
@@ -68,6 +70,8 @@
   --animals: #a8cf5a;
   --music: #f08aa8;
   --art: #e39ad8;
+  --cover: 55%;
+  --cover-end: 32%;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
 }
 @media (prefers-color-scheme: dark) {
@@ -97,6 +101,8 @@
     --animals: #a8cf5a;
     --music: #f08aa8;
     --art: #e39ad8;
+    --cover: 55%;
+    --cover-end: 32%;
     --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
   }
 }

@@ -440,7 +440,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const trackView = useCallback(
     (categoryId: string, kind: EntryKind, seconds: number, ids?: string | string[]) => {
-      if (!categoryId || seconds <= 0) return;
+      if (seconds <= 0) return;
       const list = ids === undefined ? [] : Array.isArray(ids) ? ids : [ids];
       commit((s) => ({ ...s, signals: recordView(s.signals, categoryId, kind, seconds), seen: seconds >= SEEN_MIN_SECONDS ? list.reduce((seen, id) => recordSeen(seen, id), s.seen) : s.seen }), { silent: true });
     },

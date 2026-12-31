@@ -46,7 +46,7 @@ export default function NumberHunt({ level, seed, onEnd }: PlayProps) {
           {wrong > 0 && <span className="ml-1.5 text-bad">(+{wrong} s)</span>}
         </p>
       </div>
-      <div className="grid gap-2" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
+      <div className="mx-auto grid max-w-[var(--game-w,100%)] gap-2" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
         {grid.map((k) => {
           const done = k < next;
           return (

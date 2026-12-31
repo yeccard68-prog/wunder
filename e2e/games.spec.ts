@@ -1,12 +1,13 @@
 import { expect, test, type Page } from "@playwright/test";
+import { gameOfDay } from "../lib/games";
 
-// Minispiele (/games/): the overview, and each game played to its result on the device. The clock is faked so the
-// waits and the 30 seconds of the timed games pass at once.
-const seed = { state: { onboarded: true, username: "Test", interests: ["science", "history"], ageBand: "16+", settings: { theme: "system", privateProfile: false, muted: true, captions: true, locale: "de", dailyPuzzles: false } } };
-const signIn = (page: Page) =>
+// Minispiele: the overview (/games/), each game played to its result on the device, and a game played in its card in
+// the feed. The clock is faked so the waits and the 30 seconds of the timed games pass at once.
+const seed = { onboarded: true, username: "Test", interests: ["science", "history"], ageBand: "16+", settings: { theme: "system", privateProfile: false, muted: true, captions: true, locale: "de", dailyPuzzles: false } };
+const signIn = (page: Page, more: object = {}) =>
   page.addInitScript((s) => {
     if (!localStorage.getItem("wunder.demo.state.v3")) localStorage.setItem("wunder.demo.state.v3", JSON.stringify(s));
-  }, seed);
+  }, { state: { ...seed, ...more } });
 
 async function openGame(page: Page, id: string) {
   await page.clock.install();
@@ -144,4 +145,54 @@ test("Merkfeld: remember the squares, one more each round, three misses end the 
   await page.clock.fastForward(1500);
   await expect(result(page)).toBeVisible();
   await expect(page.getByTestId("game-score")).toHaveText("3 Felder");
+});
+
+test("Feed: a minigame is played in its card – the card stays where it is, and leaving it ends the run", async ({ page }) => {
+  // a day on which Zahlenjagd is today's game: that one comes first. Someone who swipes everything but games away gets it early
+  const days = Array.from({ length: 28 }, (_, i) => `2027-01-${String(i + 1).padStart(2, "0")}`);
+  const day = days.find((d) => gameOfDay(d).id === "zahlenjagd")!;
+  const others = ["item", "round", "fact", "clip", "animation", "insight", "visual", "study", "puzzle", "exercise", "day"];
+  const kind = { game: { views: 6, dwell: 360, skips: 0 }, ...Object.fromEntries(others.map((k) => [k, { views: 6, dwell: 3, skips: 6 }])) };
+  await page.clock.setFixedTime(new Date(`${day}T10:00:00`));
+  await signIn(page, { signals: { cat: {}, kind } });
+  await page.goto("/");
+  const feed = page.getByTestId("snap-feed"), entries = feed.locator("section[data-feed-entry]"), card = page.getByTestId("feed-game").first();
+  await expect(entries.first()).toBeVisible();
+  for (let i = 0; i < 40 && !(await card.count()); i++) {
+    await feed.evaluate((el) => el.scrollBy(0, el.clientHeight));
+    await page.waitForTimeout(50);
+  }
+  await expect(card).toHaveAttribute("data-game", "zahlenjagd");
+  await card.evaluate((el) => el.closest("section")!.scrollIntoView({ block: "start" }));
+  await expect(card).toContainText("Spiel des Tages");
+  await expect(card).toContainText("Noch nicht gespielt");
+
+  const shift = () => card.evaluate((el) => Math.abs(Math.round(el.closest("section")!.getBoundingClientRect().top - el.closest("[data-testid=snap-feed]")!.getBoundingClientRect().top)));
+  const start = async () => {
+    await card.getByTestId("game-start").click();
+    await expect(card).toHaveAttribute("data-phase", "play");
+  };
+  await expect.poll(shift).toBe(0);
+  await start();
+  expect(await shift()).toBe(0); // the feed has not moved under the finger
+  await expect(card.getByTestId("game-stage")).toHaveCSS("touch-action", "none"); // a tap that slips does not swipe on
+  await card.getByRole("button", { name: "Abbrechen" }).click();
+  await expect(card).toHaveAttribute("data-phase", "intro");
+
+  await start();
+  for (let k = 1; k <= 25; k++) {
+    await expect(card.getByTestId("hunt-next")).toHaveText(String(k));
+    await card.getByRole("button", { name: String(k), exact: true }).click();
+  }
+  await expect(card.getByTestId("game-best")).toHaveText("Dein erster Bestwert");
+  await expect(card.getByRole("link", { name: "Alle Minispiele" })).toHaveAttribute("href", "/games/");
+  expect(await shift()).toBe(0);
+
+  // on to the next entries: the run is void, the best stays
+  await expect(card.getByTestId("game-again")).toBeEnabled();
+  await card.getByTestId("game-again").click();
+  await expect(card).toHaveAttribute("data-phase", "play");
+  await feed.evaluate((el) => el.scrollBy(0, el.clientHeight * 2));
+  await expect(card).toHaveAttribute("data-phase", "intro");
+  await expect(card).toContainText(/Dein Bestwert: \d+,\d s/);
 });

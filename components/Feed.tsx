@@ -16,6 +16,7 @@ import { categoryById } from "@/lib/categories";
 import { captionAt, type Clip } from "@/lib/content";
 import { entryContentIds, entryId, entryTopic, type FeedEntry } from "@/lib/feed";
 import FactCard from "./FactCard";
+import GameCard from "./games/GameCard";
 import StudyCard from "./StudyCard";
 import { titleGivesAway, useQuizView } from "@/lib/quizGate";
 import { reviewDue } from "@/lib/seen";
@@ -208,6 +209,7 @@ function Entry({ entry, fill }: { entry: FeedEntry; fill?: boolean }) {
   if (entry.kind === "puzzle") return <PuzzleCard puzzle={entry.puzzle} />;
   if (entry.kind === "exercise") return <ExerciseCard exercise={entry.exercise} />;
   if (entry.kind === "round") return <RoundCard round={entry} />;
+  if (entry.kind === "game") return <GameCard game={entry.game} />;
   if (entry.kind === "item") return <KnowledgeCard item={entry.item} reason={t(entry.reason, entry.vars)} />;
   if (entry.kind === "clip") return <ClipCard clip={entry.clip} fill={fill} />;
   if (entry.kind === "insight") return <InsightCard book={entry.book} idea={entry.idea} standalone />;

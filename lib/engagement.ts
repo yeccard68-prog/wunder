@@ -3,7 +3,7 @@
 // swiped away within a moment. Older signals fade, so the feed follows changing interests.
 import type { UserState } from "./types";
 
-export type EntryKind = "item" | "clip" | "animation" | "insight" | "visual" | "fact" | "series" | "day" | "study" | "puzzle" | "exercise" | "round";
+export type EntryKind = "item" | "clip" | "animation" | "insight" | "visual" | "fact" | "series" | "day" | "study" | "puzzle" | "exercise" | "round" | "game";
 export interface Signal { views: number; dwell: number; skips: number } // dwell in seconds
 export interface Signals { cat: Record<string, Signal>; kind: Partial<Record<EntryKind, Signal>> }
 
@@ -14,17 +14,19 @@ const MAX_DWELL = 60; // a card left open while doing something else must not co
 const empty = (): Signal => ({ views: 0, dwell: 0, skips: 0 });
 const fade = (s: Signal): Signal => ({ views: s.views * DECAY, dwell: s.dwell * DECAY, skips: s.skips * DECAY });
 
-/** Adds one view of an entry (topic and format) that stayed on screen for `seconds`. */
+/** Adds one view of an entry (topic and format) that stayed on screen for `seconds`. An entry without a topic ("", a minigame) says something about its format only. */
 export function recordView(signals: Signals | undefined, categoryId: string, kind: EntryKind, seconds: number): Signals {
   const base: Signals = signals ?? { cat: {}, kind: {} };
   const add = (s: Signal | undefined): Signal => {
     const f = fade(s ?? empty());
     return { views: f.views + 1, dwell: f.dwell + Math.min(MAX_DWELL, seconds), skips: f.skips + (seconds < SKIP_SECONDS ? 1 : 0) };
   };
+  const kinds = { ...base.kind, [kind]: add(base.kind[kind]) };
+  if (!categoryId) return { cat: base.cat, kind: kinds };
   const cat: Record<string, Signal> = {};
   for (const [k, v] of Object.entries(base.cat)) cat[k] = k === categoryId ? v : fade(v);
   cat[categoryId] = add(base.cat[categoryId]);
-  return { cat, kind: { ...base.kind, [kind]: add(base.kind[kind]) } };
+  return { cat, kind: kinds };
 }
 
 /**

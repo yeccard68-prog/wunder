@@ -1,8 +1,9 @@
 "use client";
 
-// The frame around a minigame: the rules and your best before the start, a 3-2-1 countdown, the game, the result.
+// The course of a minigame: the rules and your best before the start, a 3-2-1 countdown, the game, the result. `useRun`
+// and `Stage` carry it, in two frames: the page of its own below (/games/) and the card in the feed (GameCard.tsx).
 // Leaving the app during a run (another app, screen off) voids it – the clock would have run on.
-import { useEffect, useRef, useState, type ComponentType } from "react";
+import { useEffect, useRef, useState, type ComponentType, type ReactNode } from "react";
 import { Calculator, Grid3x3, Hash, Palette, RotateCcw, Sparkles, Trophy, Zap, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui";
 import { today } from "@/lib/gamification";
@@ -32,10 +33,9 @@ interface Result {
   best: number;
 }
 
-export default function GameShell({ game, onClose }: { game: Game; onClose: () => void }) {
+/** The course of one game, run after run. */
+export function useRun(game: Game) {
   const { state, getState, update } = useStore();
-  const t = useT();
-  const locale = state.settings.locale;
   const level = levelOf(state.ageBand);
   const [phase, setPhase] = useState<Phase>("intro");
   const [count, setCount] = useState(3);
@@ -44,8 +44,7 @@ export default function GameShell({ game, onClose }: { game: Game; onClose: () =
   const ended = useRef(0); // the last run whose result is in
   const [result, setResult] = useState<Result | null>(null);
   const [armed, setArmed] = useState(false); // the result's buttons wait a moment: a tap that ended the game must not start the next
-  const best = gameState(state).best[resultKey(game.id, level)];
-  const Icon = GAME_ICON[game.id], Play = PLAY[game.id];
+  const running = phase === "countdown" || phase === "play";
 
   const start = () => {
     setRun(run + 1);
@@ -55,17 +54,19 @@ export default function GameShell({ game, onClose }: { game: Game; onClose: () =
     setArmed(false);
     setPhase("countdown");
   };
+  /** Ends a run without a result, back to the rules. */
+  const stop = () => setPhase("intro");
   useEffect(() => {
     if (phase !== "countdown") return;
     const id = setTimeout(() => (count > 1 ? setCount(count - 1) : setPhase("play")), 600);
     return () => clearTimeout(id);
   }, [phase, count]);
   useEffect(() => {
-    if (phase !== "countdown" && phase !== "play") return;
+    if (!running) return;
     const away = () => document.visibilityState === "hidden" && setPhase("paused");
     document.addEventListener("visibilitychange", away);
     return () => document.removeEventListener("visibilitychange", away);
-  }, [phase]);
+  }, [running]);
   useEffect(() => {
     if (phase !== "result") return;
     const id = setTimeout(() => setArmed(true), 600);
@@ -80,35 +81,31 @@ export default function GameShell({ game, onClose }: { game: Game; onClose: () =
     setResult({ score, detail, record: r.record, first: r.previous === undefined, best: r.state.best[resultKey(game.id, level)] });
     setPhase("result");
   };
+  return { phase, running, count, run, seed, level, result, armed, start, stop, end };
+}
 
+/** Your best so far, or that the game is still new to you. */
+export function BestLine({ game }: { game: Game }) {
+  const { state } = useStore();
+  const t = useT();
+  const best = gameState(state).best[resultKey(game.id, levelOf(state.ageBand))];
   return (
-    <div className="space-y-5" data-testid="game" data-game={game.id}>
-      <header className="flex items-center gap-3">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white" style={{ background: game.color }}>
-          <Icon size={24} />
-        </span>
-        <div className="min-w-0">
-          <h1 className="font-display text-2xl font-semibold leading-tight">{t(game.name)}</h1>
-          <p className="text-sm text-muted">
-            {t(game.skill)}
-            {gameOfDay(today()).id === game.id && <> · {t("Spiel des Tages")}</>}
-          </p>
-        </div>
-      </header>
+    <p className="flex items-center gap-2 text-sm font-semibold text-muted">
+      <Trophy size={16} />
+      {best === undefined ? t("Noch nicht gespielt") : t("Dein Bestwert: {s}", { s: scoreText(game, best, t, state.settings.locale) })}
+    </p>
+  );
+}
 
-      {phase === "intro" && (
-        <section className="rise space-y-5">
-          <p className="leading-relaxed">{t(game.goal)}</p>
-          <p className="flex items-center gap-2 text-sm font-semibold text-muted">
-            <Trophy size={16} />
-            {best === undefined ? t("Noch nicht gespielt") : t("Dein Bestwert: {s}", { s: scoreText(game, best, t, locale) })}
-          </p>
-          <Button className="w-full" onClick={start} data-testid="game-start">{t("Los geht’s")}</Button>
-        </section>
-      )}
-
+/** Everything after the start: countdown, game, interruption, result. `other` is the way out next to "Nochmal". */
+export function Stage({ game, run: { phase, count, run, seed, level, result, armed, start, end }, other }: { game: Game; run: ReturnType<typeof useRun>; other: ReactNode }) {
+  const locale = useStore().state.settings.locale;
+  const t = useT();
+  const Play = PLAY[game.id];
+  return (
+    <>
       {phase === "countdown" && (
-        <div className="flex min-h-[50vh] items-center justify-center" aria-live="assertive">
+        <div className="flex min-h-[var(--game-h,50vh)] items-center justify-center" aria-live="assertive">
           <span key={count} className="pop tnum font-display text-8xl font-semibold" data-testid="game-countdown">{count}</span>
         </div>
       )}
@@ -135,11 +132,43 @@ export default function GameShell({ game, onClose }: { game: Game; onClose: () =
             {result.record ? t("Neuer Bestwert!") : result.first ? t("Dein erster Bestwert") : t("Dein Bestwert: {s}", { s: scoreText(game, result.best, t, locale) })}
           </p>
           <div className="grid grid-cols-2 gap-2.5">
-            <Button variant="secondary" onClick={onClose} disabled={!armed}>{t("Anderes Spiel")}</Button>
+            {other}
             <Button onClick={start} disabled={!armed} data-testid="game-again"><RotateCcw size={18} /> {t("Nochmal")}</Button>
           </div>
         </section>
       )}
+    </>
+  );
+}
+
+/** A game on its own page. */
+export default function GameShell({ game, onClose }: { game: Game; onClose: () => void }) {
+  const t = useT();
+  const run = useRun(game);
+  const Icon = GAME_ICON[game.id];
+  return (
+    <div className="space-y-5" data-testid="game" data-game={game.id}>
+      <header className="flex items-center gap-3">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white" style={{ background: game.color }}>
+          <Icon size={24} />
+        </span>
+        <div className="min-w-0">
+          <h1 className="font-display text-2xl font-semibold leading-tight">{t(game.name)}</h1>
+          <p className="text-sm text-muted">
+            {t(game.skill)}
+            {gameOfDay(today()).id === game.id && <> · {t("Spiel des Tages")}</>}
+          </p>
+        </div>
+      </header>
+
+      {run.phase === "intro" && (
+        <section className="rise space-y-5">
+          <p className="leading-relaxed">{t(game.goal)}</p>
+          <BestLine game={game} />
+          <Button className="w-full" onClick={run.start} data-testid="game-start">{t("Los geht’s")}</Button>
+        </section>
+      )}
+      <Stage game={game} run={run} other={<Button variant="secondary" onClick={onClose} disabled={!run.armed}>{t("Anderes Spiel")}</Button>} />
     </div>
   );
 }

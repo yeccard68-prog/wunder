@@ -3,7 +3,8 @@
 // (tests/games.test.ts); the screens are in components/games. Results stay on this device (UserState.games).
 import { dayNumber, turn } from "./rotation";
 import { rng } from "./gamification";
-import type { AgeBand } from "./types";
+import { freshFirst, lastSeen } from "./seen";
+import type { AgeBand, UserState } from "./types";
 
 export type GameId = "blitzstart" | "zahlenjagd" | "farbfalle" | "gluehwuermchen" | "merkfeld" | "sortierblitz";
 /** 0 = 6–9 years, 1 = 10–12, 2 = from 13: bigger grids, shorter glow, harder rules. The same bands as lib/exercises.ts,
@@ -44,6 +45,19 @@ export function formatScore(g: Game, score: number, locale: string): string {
 
 /** The same game for everyone on a day; all six take turns, none again after a day or two (lib/daily.ts `turn`). */
 export const gameOfDay = (date: string): Game => turn(GAMES, dayNumber(date), "minispiel");
+
+/** Id of a game as a feed entry (lib/feed.ts) – and in the list of what was on screen (lib/seen.ts). */
+export const gameEntryId = (g: Game) => `minispiel-${g.id}`;
+/**
+ * The games for one visit of the feed, each once: today's first, until it was on screen today; then as everywhere in the
+ * feed – never seen (in a drawn order) before seen longest ago.
+ */
+export function feedGames(state: Pick<UserState, "seen">, date: string, seed: string): Game[] {
+  const daily = gameOfDay(date), at = lastSeen(state, gameEntryId(daily));
+  const list = freshFirst(shuffle([...GAMES], rng(`spiele-${seed}`)), gameEntryId, state);
+  const seenToday = at !== null && new Date(at * 1000).toLocaleDateString("sv") === date;
+  return seenToday ? list : [daily, ...list.filter((g) => g !== daily)];
+}
 
 // ---------- results: best per game and level, today's best – on this device only ----------
 export interface GameState {

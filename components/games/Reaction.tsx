@@ -56,7 +56,7 @@ export default function Reaction({ seed, onEnd }: PlayProps) {
         {...tap(press)}
         data-testid="reaction-pad"
         data-step={step}
-        className="flex min-h-[55vh] w-full touch-manipulation select-none flex-col items-center justify-center gap-3 rounded-3xl px-6 text-center"
+        className="flex min-h-[var(--game-h,55vh)] w-full touch-manipulation select-none flex-col items-center justify-center gap-3 rounded-3xl px-6 text-center"
         style={{
           background: step === "go" ? "var(--accent)" : step === "early" ? "color-mix(in oklab, var(--bad) 22%, var(--surface))" : "var(--raised)",
           color: step === "go" ? "#fff" : "var(--ink)",

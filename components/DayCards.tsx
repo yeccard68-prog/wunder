@@ -9,6 +9,7 @@ import { AREAS, type Fact } from "@/lib/facts";
 import { useStore, useT } from "@/lib/store";
 import HintButton from "./HintButton";
 import ShareImageButton from "./ShareImageButton";
+import { tint } from "./ui";
 
 /** "Heute vor 147 Jahren": an event from this calendar day, quoted from the Wikipedia day article. */
 export function DayCard({ event }: { event: DayEvent }) {
@@ -19,7 +20,7 @@ export function DayCard({ event }: { event: DayEvent }) {
   const date = formatEventDate(event, state.settings.locale);
   return (
     <article className="card overflow-hidden" data-testid="day-card">
-      <div className="p-5 text-white" style={{ background: `linear-gradient(135deg, ${cat.color}, color-mix(in oklab, ${cat.color} 55%, #11100e))` }}>
+      <div className="p-5 text-white" style={{ background: tint(cat.color) }}>
         <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider opacity-90"><CalendarDays size={14} /> {kicker}</p>
         <p className="tnum mt-2 font-display text-4xl font-semibold leading-none">{event.year}</p>
         <p className="mt-1 text-sm opacity-85">{date}</p>

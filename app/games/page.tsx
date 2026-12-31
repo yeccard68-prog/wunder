@@ -5,11 +5,10 @@ import { useEffect, useState } from "react";
 import { ArrowLeft, ChevronRight } from "lucide-react";
 import GameShell, { GAME_ICON } from "@/components/games/GameShell";
 import { scoreText } from "@/components/games/common";
+import { tint } from "@/components/ui";
 import { today } from "@/lib/gamification";
 import { GAMES, gameById, gameOfDay, gameState, levelOf, resultKey, todaysBest, type GameId } from "@/lib/games";
 import { useStore, useT } from "@/lib/store";
-
-const tint = (color: string) => `linear-gradient(135deg, ${color}, color-mix(in oklab, ${color} 55%, #11100e))`;
 
 /** "Minispiele": six short games of speed, skill and memory, the game of the day on top. `?g=<id>` opens a game. */
 export default function GamesPage() {

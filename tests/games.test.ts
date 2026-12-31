@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  GAMES, GAME_SECONDS, HUES, RULES, average, colorTrials, fireflies, fireflyLife, formatScore, gameById, gameOfDay, gameState,
+  GAMES, GAME_SECONDS, HUES, RULES, average, colorTrials, feedGames, fireflies, fireflyLife, formatScore, gameById, gameEntryId, gameOfDay, gameState,
   huesFor, huntGrid, huntSize, isPrime, levelOf, lowerIsBetter, memoryCells, memoryMax, memoryShowMs, memorySize, memoryStart,
   reactionDelays, recordResult, resultKey, sortRun, tally, todaysBest, type Level,
 } from "../lib/games";
@@ -40,6 +40,23 @@ test("the game of the day is the same for everyone, all six take turns and none 
   days.forEach((id, i) => {
     for (let k = 1; k < gap && i + k < days.length; k++) assert.notEqual(days[i + k], id, `day ${i} and ${i + k}`);
   });
+});
+
+test("the games for the feed: today's first until it was on screen today, then never seen before seen longest ago", () => {
+  const date = "2026-12-31", daily = gameOfDay(date), others = GAMES.filter((g) => g !== daily);
+  const at = (day: string, hour: number) => Math.round(new Date(`${day}T${String(hour).padStart(2, "0")}:00:00`).getTime() / 1000); // local time, as the app counts days
+  const ids = (seen: Record<string, number> | undefined, seed: string) => feedGames({ seen }, date, seed).map((g) => g.id);
+  // nothing seen yet: today's game, then the other five, each once – in an order drawn per visit
+  assert.equal(ids(undefined, "a")[0], daily.id);
+  assert.equal(new Set(ids(undefined, "a")).size, 6);
+  assert.deepEqual(ids(undefined, "a"), ids(undefined, "a"));
+  assert.ok(new Set(["a", "b", "c", "d", "e", "f"].map((s) => ids(undefined, s).join())).size > 1);
+  // today's game was on screen yesterday: it is still first; seen today it goes behind the ones never seen
+  assert.equal(ids({ [gameEntryId(daily)]: at("2026-12-30", 20) }, "a")[0], daily.id);
+  assert.equal(ids({ [gameEntryId(daily)]: at(date, 9) }, "a").at(-1), daily.id);
+  // all seen: longest ago first
+  const seen = Object.fromEntries([daily, ...others].map((g, i) => [gameEntryId(g), at(date, 10) - i * 86_400]));
+  assert.deepEqual(ids(seen, "a"), [...others].reverse().map((g) => g.id).concat(daily.id));
 });
 
 test("scores read as milliseconds, seconds with one decimal, or plain points", () => {

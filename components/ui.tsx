@@ -5,6 +5,9 @@ import { X } from "lucide-react";
 import { BRAND } from "@/lib/brand";
 import { useT } from "@/lib/store";
 
+/** A topic colour as the background for white writing: a diagonal gradient. The dark theme's light topic colours are darkened for it (--cover). */
+export const tint = (color: string) => `linear-gradient(135deg, color-mix(in oklab, ${color} var(--cover), #11100e), color-mix(in oklab, ${color} var(--cover-end), #11100e))`;
+
 export function Wordmark({ className = "" }: { className?: string }) {
   return (
     <span className={`font-display font-semibold italic tracking-tight ${className}`}>

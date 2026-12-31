@@ -31,7 +31,7 @@ export default function SortBlitz({ level, seed, onEnd }: PlayProps) {
       <h2 className="text-center font-display text-xl font-semibold" data-testid="sort-rule">{t(rule.text)}</h2>
       <div
         key={i}
-        className={`card flex h-40 items-center justify-center ${last === false ? "shake" : ""}`}
+        className={`card flex h-[min(10rem,20dvh)] items-center justify-center ${last === false ? "shake" : ""}`}
       >
         <span className="tnum font-display text-6xl font-semibold" data-testid="sort-number">{card.n}</span>
       </div>

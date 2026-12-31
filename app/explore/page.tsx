@@ -5,7 +5,7 @@ import { useMemo, useState, type ReactNode } from "react";
 import { ArrowRight, BookOpen, Clapperboard, FlaskConical, Gamepad2, Lightbulb, Play, Puzzle, Search, Shapes, Swords, Users, X, Zap } from "lucide-react";
 import Feed from "@/components/Feed";
 import { BookCover } from "@/components/books/InsightCard";
-import { Empty, Ring } from "@/components/ui";
+import { Empty, Ring, tint } from "@/components/ui";
 import { animationsFor } from "@/lib/animations";
 import { booksFor } from "@/lib/books";
 import { CATEGORIES, categoryById } from "@/lib/categories";
@@ -19,8 +19,6 @@ import { useStore, useT } from "@/lib/store";
 
 const MAX_RESULTS = 60;
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-/** A colour as a soft diagonal gradient (for tiles in the topic colours). */
-const tint = (color: string) => `linear-gradient(135deg, ${color}, color-mix(in oklab, ${color} 55%, #11100e))`;
 
 /** A horizontal row of content with a title and a "see all" link. */
 function Row({ title, href, children }: { title: string; href: string; children: ReactNode }) {

@@ -63,7 +63,7 @@ export default function Memory({ level, seed, onEnd }: PlayProps) {
           ))}
         </span>
       </div>
-      <div className="grid gap-2" style={{ gridTemplateColumns: `repeat(${size}, minmax(0, 1fr))` }}>
+      <div className="mx-auto grid max-w-[var(--game-w,100%)] gap-2" style={{ gridTemplateColumns: `repeat(${size}, minmax(0, 1fr))` }}>
         {Array.from({ length: size * size }, (_, i) => {
           const lit = (phase === "show" && cells.includes(i)) || found.includes(i);
           const missed = phase === "miss" && cells.includes(i) && !found.includes(i);
