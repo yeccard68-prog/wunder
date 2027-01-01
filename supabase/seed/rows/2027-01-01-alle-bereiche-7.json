@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "ti286",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Erdwolf ist die kleinste Hyäne. Wovon ernährt er sich vor allem?",
+    "options": [
+      "von Termiten",
+      "von Aas",
+      "von Zebras",
+      "von Früchten"
+    ],
+    "correct_index": 0,
+    "explanation": "Darum unterscheidet er sich stark von den anderen Hyänen: Seine Backenzähne sind nur noch winzige Stifte, die weit auseinanderstehen. Er wiegt 8 bis 14 Kilogramm.",
+    "difficulty": 2,
+    "tags": [
+      "Hyänen",
+      "Insekten",
+      "Afrika"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Erdwolf",
+    "source_url": "https://de.wikipedia.org/wiki/Erdwolf",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The aardwolf is the smallest hyena. What does it mainly eat?",
+        "options": [
+          "termites",
+          "carrion",
+          "zebras",
+          "fruit"
+        ],
+        "explanation": "That is why it differs greatly from the other hyenas: its cheek teeth are just tiny pegs set far apart. It weighs 8 to 14 kilograms."
+      }
+    }
+  },
+  {
+    "id": "ti287",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Immer wieder glauben Menschen in Europa, sie hätten einen Kolibri gesehen. Was war es in Wirklichkeit oft?",
+    "options": [
+      "eine junge Meise",
+      "ein Schmetterling",
+      "eine Hornisse",
+      "eine Fledermaus"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Taubenschwänzchen schwirrt beim Fliegen wie ein Kolibri und heißt deshalb auch Kolibrischwärmer. Der Wanderfalter ist in fast ganz Europa bekannt.",
+    "difficulty": 2,
+    "tags": [
+      "Schmetterlinge",
+      "Flug",
+      "Verwechslung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Taubenschwänzchen",
+    "source_url": "https://de.wikipedia.org/wiki/Taubenschwänzchen",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "People in Europe keep thinking they have seen a hummingbird. What was it often in reality?",
+        "options": [
+          "a young tit",
+          "a moth",
+          "a hornet",
+          "a bat"
+        ],
+        "explanation": "The hummingbird hawk-moth hovers in flight just like a hummingbird, hence its name. This migratory moth is known almost everywhere in Europe."
+      }
+    }
+  },
+  {
+    "id": "ti288",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Was macht ein Igelfisch bei Gefahr?",
+    "options": [
+      "Er springt an Land.",
+      "Er vergräbt sich im Schlamm.",
+      "Er pumpt sich mit Wasser auf.",
+      "Er wirft seine Stacheln ab."
+    ],
+    "correct_index": 2,
+    "explanation": "Dann richten sich seine Stacheln auf. Sie sind aus Knochenplatten entstanden und viel größer und kräftiger als bei den Kugelfischen.",
+    "difficulty": 1,
+    "tags": [
+      "Fische",
+      "Verteidigung",
+      "Meer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Igelfische",
+    "source_url": "https://de.wikipedia.org/wiki/Igelfische",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does a porcupinefish do when it is in danger?",
+        "options": [
+          "It jumps ashore.",
+          "It buries itself in the mud.",
+          "It pumps itself up with water.",
+          "It throws off its spines."
+        ],
+        "explanation": "Then its spines stand up. They developed from bony plates and are much larger and stronger than those of pufferfish."
+      }
+    }
+  },
+  {
+    "id": "ti289",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Was können Galagos, die man auch Buschbabys nennt, mit ihren Ohren machen?",
+    "options": [
+      "sie leuchten lassen",
+      "damit Nüsse knacken",
+      "damit unter Wasser atmen",
+      "sie einzeln einklappen"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Ohren haben dafür mehrere Querrillen. „Buschbabys“ heißen die Tiere, weil ihre Schreie an Säuglinge erinnern. Damit machen sie andere auf ihr Revier aufmerksam.",
+    "difficulty": 1,
+    "tags": [
+      "Primaten",
+      "Ohren",
+      "Afrika"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Galagos",
+    "source_url": "https://de.wikipedia.org/wiki/Galagos",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What can galagos, also known as bushbabies, do with their ears?",
+        "options": [
+          "make them glow",
+          "crack nuts with them",
+          "breathe underwater with them",
+          "fold them one at a time"
+        ],
+        "explanation": "Their ears have several ridges across them for this purpose. They are called bushbabies because their cries sound like those of infants. They use them to draw attention to their territory."
+      }
+    }
+  },
+  {
+    "id": "eg224",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Was stellte man früher aus den Blütenblättern des Klatschmohns her?",
+    "options": [
+      "schwarzen Tee",
+      "weißes Papier",
+      "gelbes Garn",
+      "rote Tinte"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Farbe liefern Pflanzenfarbstoffe, die Anthocyanine. Der Klatschmohn heißt auch Mohnblume oder Klatschrose und blüht von Mai bis Juli.",
+    "difficulty": 2,
+    "tags": [
+      "Blumen",
+      "Farbstoffe",
+      "Tinte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Klatschmohn",
+    "source_url": "https://de.wikipedia.org/wiki/Klatschmohn",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was once made from the petals of the common poppy?",
+        "options": [
+          "black tea",
+          "white paper",
+          "yellow yarn",
+          "red ink"
+        ],
+        "explanation": "The colour comes from plant pigments called anthocyanins. The common poppy flowers from May to July."
+      }
+    }
+  },
+  {
+    "id": "eg225",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Wie brachte ein Abenteurer 1876 das brasilianische Monopol auf Kautschuk ins Wanken?",
+    "options": [
+      "Er schaffte heimlich Samen außer Landes.",
+      "Er erfand künstlichen Kautschuk.",
+      "Er kaufte den Regenwald auf.",
+      "Er legte den Hafen still."
+    ],
+    "correct_index": 0,
+    "explanation": "Henry Wickham brachte die Samen des Kautschukbaums im Auftrag britischer Stellen illegal hinaus. Aus dem Milchsaft des Baumes entsteht Gummi.",
+    "difficulty": 2,
+    "tags": [
+      "Bäume",
+      "Gummi",
+      "Brasilien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kautschukbaum",
+    "source_url": "https://de.wikipedia.org/wiki/Kautschukbaum",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How did an adventurer shake Brazil’s monopoly on rubber in 1876?",
+        "options": [
+          "He secretly took seeds out of the country.",
+          "He invented artificial rubber.",
+          "He bought up the rainforest.",
+          "He shut down the port."
+        ],
+        "explanation": "Henry Wickham illegally took seeds of the rubber tree abroad on behalf of British institutions. Rubber is made from the tree’s milky sap."
+      }
+    }
+  },
+  {
+    "id": "eg226",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Womit kann man Schwimmwesten und Rettungsringe füllen, ohne das Material groß zu behandeln?",
+    "options": [
+      "mit den Nadeln der Kiefer",
+      "mit den Fasern des Kapokbaums",
+      "mit der Schale der Walnuss",
+      "mit dem Harz der Fichte"
+    ],
+    "correct_index": 1,
+    "explanation": "Die flaumigen Haare liegen um die Samen und sind mit Wachs überzogen. Darum weisen sie Wasser ab, lassen sich aber schlecht verspinnen. Ein Baum liefert etwa 20 Kilogramm im Jahr.",
+    "difficulty": 2,
+    "tags": [
+      "Bäume",
+      "Fasern",
+      "Wasser"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kapokbaum",
+    "source_url": "https://de.wikipedia.org/wiki/Kapokbaum",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What can be used to fill life jackets and lifebuoys with hardly any treatment?",
+        "options": [
+          "the needles of the pine",
+          "the fibres of the kapok tree",
+          "the shell of the walnut",
+          "the resin of the spruce"
+        ],
+        "explanation": "The fluffy hairs surround the seeds and are coated with wax. That is why they repel water, but are hard to spin. One tree yields about 20 kilograms a year."
+      }
+    }
+  },
+  {
+    "id": "eg227",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Agaven heißen manchmal „Jahrhundertpflanzen“. Warum?",
+    "options": [
+      "Sie haben genau hundert Blätter.",
+      "Sie wachsen hundert Meter hoch.",
+      "Sie blühen nur ein einziges Mal.",
+      "Sie wurden vor hundert Jahren entdeckt."
+    ],
+    "correct_index": 2,
+    "explanation": "Bis sich der Blütenstand bildet, können mehrere Jahrzehnte vergehen. Agaven gehören außerdem zu den wichtigsten Lieferanten von Pflanzenfasern.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Blüte",
+      "Fasern"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Agaven",
+    "source_url": "https://de.wikipedia.org/wiki/Agaven",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Agaves are sometimes called ‘century plants’. Why?",
+        "options": [
+          "They have exactly a hundred leaves.",
+          "They grow a hundred metres tall.",
+          "They flower only once.",
+          "They were discovered a hundred years ago."
+        ],
+        "explanation": "It can take several decades for the flower stalk to form. Agaves are also among the most important sources of plant fibres."
+      }
+    }
+  },
+  {
+    "id": "eg228",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Welche stachelige Pflanze steckt im Namen Hollywood?",
+    "options": [
+      "die Brombeere",
+      "die Distel",
+      "der Kaktus",
+      "die Stechpalme"
+    ],
+    "correct_index": 3,
+    "explanation": "Auf Englisch heißt die Stechpalme „holly“. Dahinter steht ein uraltes Wort, aus dem auch das deutsche „Hülse“ für diese Pflanze und das französische „houx“ wurden.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Wortherkunft",
+      "Kalifornien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Stechpalmen",
+    "source_url": "https://de.wikipedia.org/wiki/Stechpalmen",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which prickly plant is hidden in the name Hollywood?",
+        "options": [
+          "blackberry",
+          "thistle",
+          "cactus",
+          "holly"
+        ],
+        "explanation": "The English word goes back to an ancient root, which also gave rise to the German word ‘Hülse’ for this plant and the French ‘houx’."
+      }
+    }
+  },
+  {
+    "id": "hg182",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Wie aß man im Triclinium, dem Speiseraum der alten Römer?",
+    "options": [
+      "stehend an der Theke",
+      "halb liegend auf Sofas",
+      "kniend auf Kissen",
+      "sitzend auf dem Boden"
+    ],
+    "correct_index": 1,
+    "explanation": "Drei Liegesofas standen um einen Tisch. Gegessen wurde mit den Händen oder mit einem Löffel. Auch im alten Griechenland war diese Anordnung verbreitet.",
+    "difficulty": 2,
+    "tags": [
+      "Römer",
+      "Essen",
+      "Möbel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Triclinium",
+    "source_url": "https://de.wikipedia.org/wiki/Triclinium",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How did people eat in the triclinium, the dining room of the ancient Romans?",
+        "options": [
+          "standing at a counter",
+          "half lying on couches",
+          "kneeling on cushions",
+          "sitting on the floor"
+        ],
+        "explanation": "Three couches stood around a table. People ate with their hands or with a spoon. This arrangement was also common in ancient Greece."
+      }
+    }
+  },
+  {
+    "id": "hg183",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Der Diskos von Phaistos ist eine Tonscheibe aus der Bronzezeit. Wie kamen die Zeichen darauf?",
+    "options": [
+      "Sie wurden mit Säure geätzt.",
+      "Sie wurden mit Tinte aufgemalt.",
+      "Sie wurden mit Stempeln eingedrückt.",
+      "Sie wurden aus Gold aufgeklebt."
+    ],
+    "correct_index": 2,
+    "explanation": "Es gibt 45 verschiedene Stempelmotive, darunter Menschen, Tiere und Geräte. Die Scheibe gilt deshalb als der erste bekannte „Druck mit beweglichen Lettern“. Entziffert ist der Text aus Kreta bis heute nicht.",
+    "difficulty": 3,
+    "tags": [
+      "Kreta",
+      "Schrift",
+      "Bronzezeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Diskos von Phaistos",
+    "source_url": "https://de.wikipedia.org/wiki/Diskos von Phaistos",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Phaistos Disc is a clay disc from the Bronze Age. How were the signs put on it?",
+        "options": [
+          "They were etched with acid.",
+          "They were painted on with ink.",
+          "They were pressed in with stamps.",
+          "They were made of gold and glued on."
+        ],
+        "explanation": "There are 45 different stamped motifs, including people, animals and tools. The disc is therefore regarded as the first known ‘printing with movable type’. The text from Crete has still not been deciphered."
+      }
+    }
+  },
+  {
+    "id": "hg184",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Was hielten Pfarrer in den Kirchenbüchern fest?",
+    "options": [
+      "Streit, Diebstahl und Strafen",
+      "Ernten, Wetter und Preise",
+      "Predigten, Lieder und Gebete",
+      "Taufen, Trauungen und Todesfälle"
+    ],
+    "correct_index": 3,
+    "explanation": "Meist schrieben sie alles der Reihe nach auf. Die ältesten Kirchenbücher sind nur in Bruchstücken erhalten und stammen aus dem 14. Jahrhundert, aus der Provence und aus Italien.",
+    "difficulty": 1,
+    "tags": [
+      "Kirche",
+      "Familie",
+      "Quellen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kirchenbuch",
+    "source_url": "https://de.wikipedia.org/wiki/Kirchenbuch",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did priests record in parish registers?",
+        "options": [
+          "quarrels, thefts and punishments",
+          "harvests, weather and prices",
+          "sermons, hymns and prayers",
+          "baptisms, marriages and deaths"
+        ],
+        "explanation": "They usually wrote everything down in order. The oldest parish registers survive only as fragments and date from the 14th century, from Provence and Italy."
+      }
+    }
+  },
+  {
+    "id": "hg185",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Das glänzend rote Geschirr der Römer nennt man „Terra Sigillata“. Worauf geht dieser Name zurück?",
+    "options": [
+      "auf die Stempel der Töpfer",
+      "auf eine Stadt in Spanien",
+      "auf die Farbe des Weins",
+      "auf eine römische Göttin"
+    ],
+    "correct_index": 0,
+    "explanation": "So heißt die Keramik aber erst seit dem 18. Jahrhundert. Wie die Römer sie nannten, ist nicht gesichert. Die Werkstätten stellten sie in großen Mengen her. Archäologen hilft sie heute beim Datieren.",
+    "difficulty": 3,
+    "tags": [
+      "Römer",
+      "Keramik",
+      "Archäologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Terra Sigillata",
+    "source_url": "https://de.wikipedia.org/wiki/Terra Sigillata",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The glossy red tableware of the Romans is called ‘terra sigillata’. What does the name go back to?",
+        "options": [
+          "the potters’ stamps",
+          "a town in Spain",
+          "the colour of the wine",
+          "a Roman goddess"
+        ],
+        "explanation": "The pottery has only been called this since the 18th century. What the Romans called it is not certain. Workshops produced it in large quantities. Today it helps archaeologists with dating."
+      }
+    }
+  },
+  {
+    "id": "hg186",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Mit dem Ritzpflug zogen Bauern seit der Jungsteinzeit Furchen in zwei Richtungen über den Acker. Warum?",
+    "options": [
+      "So fanden sie verlorene Münzen.",
+      "Er ritzte den Boden nur leicht auf.",
+      "Zwei Ochsen sollten sich abwechseln.",
+      "Das Muster sollte Vögel verscheuchen."
+    ],
+    "correct_index": 1,
+    "explanation": "Ein einziger Durchgang reichte deshalb nicht. Das Kreuzpflügen hielt sich stellenweise bis in die Neuzeit, vor allem am Mittelmeer. Die Holzspitze verstärkte man später mit Eisen.",
+    "difficulty": 2,
+    "tags": [
+      "Landwirtschaft",
+      "Jungsteinzeit",
+      "Werkzeug"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pflug",
+    "source_url": "https://de.wikipedia.org/wiki/Pflug",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "With the ard, a simple scratch plough, farmers had been ploughing fields in two directions since the Neolithic. Why?",
+        "options": [
+          "It helped them find lost coins.",
+          "It only scratched the soil lightly.",
+          "Two oxen were meant to take turns.",
+          "The pattern was meant to scare off birds."
+        ],
+        "explanation": "That is why a single pass was not enough. Cross-ploughing survived in places into modern times, especially around the Mediterranean. The wooden tip was later reinforced with iron."
+      }
+    }
+  },
+  {
+    "id": "kn265",
+    "kind": "question",
+    "category_id": "art",
+    "question": "An gotischen Kathedralen stehen außen hohe Pfeiler und Bögen. Wozu dienen sie?",
+    "options": [
+      "Sie spenden den Gräbern Schatten.",
+      "Sie halten die Glocken im Turm.",
+      "Sie tragen Leitern für die Maurer.",
+      "Sie leiten den Druck der Gewölbe ab."
+    ],
+    "correct_index": 3,
+    "explanation": "Dieses Strebewerk fängt auch den Winddruck ab. Entstanden ist es, als man massive Wände durch große Fensterflächen ersetzte. Neben Spitzbogen und Kreuzrippengewölbe gilt es als Merkmal der Gotik.",
+    "difficulty": 2,
+    "tags": [
+      "Gotik",
+      "Kathedralen",
+      "Statik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Strebewerk",
+    "source_url": "https://de.wikipedia.org/wiki/Strebewerk",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Tall pillars and arches stand outside Gothic cathedrals. What are they for?",
+        "options": [
+          "They give shade to the graves.",
+          "They hold the bells in the tower.",
+          "They support ladders for the masons.",
+          "They carry off the pressure of the vaults."
+        ],
+        "explanation": "These buttresses also absorb the force of the wind. They came about when solid walls were replaced by large areas of window. Along with the pointed arch and the rib vault, they are regarded as a hallmark of the Gothic style."
+      }
+    }
+  },
+  {
+    "id": "kn266",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Warum ließen Bauherren im 18. Jahrhundert in ihren Parks nagelneue Ruinen bauen?",
+    "options": [
+      "um an die Vergänglichkeit zu erinnern",
+      "um die Grundsteuer zu senken",
+      "um Baumaterial zu lagern",
+      "um Räuber zu erschrecken"
+    ],
+    "correct_index": 0,
+    "explanation": "Burgen, Türme und Tempel wurden gleich im Zustand des Verfalls gebaut. Das sollte malerisch wirken und Gefühle wie Erhabenheit und Einsamkeit wecken. Ein Beispiel ist die Römische Ruine im Schlosspark Schönbrunn.",
+    "difficulty": 2,
+    "tags": [
+      "Gartenkunst",
+      "Architektur",
+      "18. Jahrhundert"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Künstliche Ruine",
+    "source_url": "https://de.wikipedia.org/wiki/Künstliche Ruine",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why did people in the 18th century have brand-new ruins built in their parks?",
+        "options": [
+          "as a reminder that nothing lasts",
+          "to lower their property tax",
+          "to store building materials",
+          "to frighten off robbers"
+        ],
+        "explanation": "Castles, towers and temples were built in a state of decay from the start. They were meant to look picturesque and to stir feelings of grandeur and solitude. One example is the Roman Ruin in the palace park at Schönbrunn."
+      }
+    }
+  },
+  {
+    "id": "kn267",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Was bekam man im 18. Jahrhundert auf Jahrmärkten in einem Guckkasten zu sehen?",
+    "options": [
+      "lebende Insekten",
+      "Bilder, die räumlich wirkten",
+      "das eigene Skelett",
+      "eine kleine Uhrmacherwerkstatt"
+    ],
+    "correct_index": 1,
+    "explanation": "Man schaute durch eine Linse auf Ansichten berühmter Orte und ferner Länder. So machten sich viele Menschen ein Bild von der „weiten Welt“. Der Guckkasten gilt als eines der ersten Massenmedien.",
+    "difficulty": 2,
+    "tags": [
+      "Jahrmarkt",
+      "Bilder",
+      "Medien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Guckkasten",
+    "source_url": "https://de.wikipedia.org/wiki/Guckkasten",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What could people see in a peep box at fairs in the 18th century?",
+        "options": [
+          "live insects",
+          "pictures with an effect of depth",
+          "their own skeleton",
+          "a tiny watchmaker’s workshop"
+        ],
+        "explanation": "People looked through a lens at views of famous places and distant lands. This is how many of them formed a picture of the ‘wide world’. The peep box is regarded as one of the first mass media."
+      }
+    }
+  },
+  {
+    "id": "kn268",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In einem japanischen Trockengarten harkt man Wellen in den Kies. Was stellen sie dar?",
+    "options": [
+      "Haare",
+      "Wolken",
+      "Wasser",
+      "Flammen"
+    ],
+    "correct_index": 2,
+    "explanation": "Solche Gärten bestehen nur aus Kies, Steinen und Felsen. Außer Moos wachsen dort keine Pflanzen. Das Harken gilt im Zen-Buddhismus als Teil der Meditation.",
+    "difficulty": 1,
+    "tags": [
+      "Gartenkunst",
+      "Japan",
+      "Zen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kare-san-sui",
+    "source_url": "https://de.wikipedia.org/wiki/Kare-san-sui",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a Japanese dry garden, waves are raked into the gravel. What do they represent?",
+        "options": [
+          "hair",
+          "clouds",
+          "water",
+          "flames"
+        ],
+        "explanation": "Such gardens consist only of gravel, stones and rocks. Apart from moss, no plants grow there. In Zen Buddhism, the raking is regarded as part of meditation."
+      }
+    }
+  },
+  {
+    "id": "mk263",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was machten zwei Sänger beim ursprünglichen Calypso?",
+    "options": [
+      "Sie riefen die Fischer an Land.",
+      "Sie sangen Kinder in den Schlaf.",
+      "Sie verspotteten sich um die Wette.",
+      "Sie begleiteten einen Gottesdienst."
+    ],
+    "correct_index": 2,
+    "explanation": "Calypso gehört zur Musik von Trinidad und Tobago. Das Wort geht auf „kaiso“ aus der Sprache Yoruba zurück. Es bedeutet „Bravo!“ oder „Noch mal!“.",
+    "difficulty": 2,
+    "tags": [
+      "Karibik",
+      "Gesang",
+      "Wettstreit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Calypso (Musik)",
+    "source_url": "https://de.wikipedia.org/wiki/Calypso (Musik)",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did two singers do in the original form of calypso?",
+        "options": [
+          "They called the fishermen ashore.",
+          "They sang children to sleep.",
+          "They competed in mocking each other.",
+          "They accompanied a church service."
+        ],
+        "explanation": "Calypso is part of the music of Trinidad and Tobago. The word goes back to ‘kaiso’ in the Yoruba language, which means ‘bravo!’ or ‘once more!’."
+      }
+    }
+  },
+  {
+    "id": "mk264",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Bluesmusiker übertrugen ihren Stil im 19. Jahrhundert von der Gitarre auf ein anderes Instrument. Daraus wurde später der Boogie-Woogie. Welches war es?",
+    "options": [
+      "das Akkordeon",
+      "die Geige",
+      "die Trompete",
+      "das Klavier"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Vorläufer war ein einfacher, ländlicher Stil schwarzer Musiker in den USA. Der Boogie-Woogie selbst entstand im ersten Jahrzehnt des 20. Jahrhunderts und wird solo gespielt.",
+    "difficulty": 2,
+    "tags": [
+      "Blues",
+      "Klavier",
+      "USA"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Boogie-Woogie",
+    "source_url": "https://de.wikipedia.org/wiki/Boogie-Woogie",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century, blues musicians transferred their style from the guitar to another instrument. This later became boogie-woogie. Which instrument was it?",
+        "options": [
+          "the accordion",
+          "the violin",
+          "the trumpet",
+          "the piano"
+        ],
+        "explanation": "The forerunner was a simple, rural style played by Black musicians in the USA. Boogie-woogie itself emerged in the first decade of the 20th century and is played solo."
+      }
+    }
+  },
+  {
+    "id": "mk265",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Das Wort „Volkslied“ gibt es im Deutschen erst seit 1773. Wer hat es geprägt?",
+    "options": [
+      "Johann Gottfried Herder",
+      "Jacob Grimm",
+      "Johann Sebastian Bach",
+      "Friedrich Schiller"
+    ],
+    "correct_index": 0,
+    "explanation": "Er lehnte sich dabei an den englischen Ausdruck „popular song“ an. Zum ersten Mal benutzte er das Wort in einem Text über die Lieder alter Völker.",
+    "difficulty": 3,
+    "tags": [
+      "Volksmusik",
+      "Wortherkunft",
+      "18. Jahrhundert"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Volkslied",
+    "source_url": "https://de.wikipedia.org/wiki/Volkslied",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The German word ‘Volkslied’ (folk song) has only existed since 1773. Who coined it?",
+        "options": [
+          "Johann Gottfried Herder",
+          "Jacob Grimm",
+          "Johann Sebastian Bach",
+          "Friedrich Schiller"
+        ],
+        "explanation": "He modelled it on the English expression ‘popular song’. He first used the word in a text about the songs of ancient peoples."
+      }
+    }
+  },
+  {
+    "id": "mk266",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Mexikanische Mariachi-Musiker treten heute in feinen Anzügen auf. Was trugen sie bis ins 19. Jahrhundert?",
+    "options": [
+      "schwarze Umhänge",
+      "einfache Bauernkleidung",
+      "Uniformen der Eisenbahn",
+      "lange weiße Mäntel"
+    ],
+    "correct_index": 1,
+    "explanation": "Erst seit den 1940er Jahren ist der Anzug des Charro ihr Erkennungszeichen. So kleideten sich wohlhabende Gutsherren im 19. Jahrhundert.",
+    "difficulty": 2,
+    "tags": [
+      "Mexiko",
+      "Kleidung",
+      "Musiker"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mariachi",
+    "source_url": "https://de.wikipedia.org/wiki/Mariachi",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Today Mexican mariachi musicians perform in fine suits. What did they wear until the 19th century?",
+        "options": [
+          "black capes",
+          "simple farmers’ clothes",
+          "railway uniforms",
+          "long white coats"
+        ],
+        "explanation": "The suit of the charro has only been their trademark since the 1940s. This is how wealthy landowners dressed in the 19th century."
+      }
+    }
+  },
+  {
+    "id": "e259",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Verbrauchsteuern gehen in Deutschland meist an den Bund. Wer bekommt die Biersteuer?",
+    "options": [
+      "die Länder",
+      "die Brauereien",
+      "die Gaststätten",
+      "die Krankenkassen"
+    ],
+    "correct_index": 0,
+    "explanation": "Hobbybrauer zahlen für die ersten 500 Liter keine Biersteuer. In Bayern wurde die Abgabe seit 1806 in einheitlicher Form von den Brauereien erhoben.",
+    "difficulty": 2,
+    "tags": [
+      "Steuern",
+      "Deutschland",
+      "Bundesländer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Biersteuer",
+    "source_url": "https://de.wikipedia.org/wiki/Biersteuer",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany, taxes on consumer goods mostly go to the federal government. Who receives the beer tax?",
+        "options": [
+          "the federal states",
+          "the breweries",
+          "the pubs",
+          "the health insurers"
+        ],
+        "explanation": "Hobby brewers pay no beer tax on their first 500 litres. In Bavaria, the levy was collected from breweries in a uniform way from 1806."
+      }
+    }
+  },
+  {
+    "id": "e260",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Wer kauft auf einem Großmarkt ein?",
+    "options": [
+      "nur Angestellte der Stadt",
+      "vor allem Touristen",
+      "vor allem Händler und Betriebe",
+      "nur Schulklassen"
+    ],
+    "correct_index": 2,
+    "explanation": "Viele Anbieter verkaufen dort Ware in großen Mengen. Der flächenmäßig größte Großmarkt der Welt liegt im französischen Rungis. Er misst 232 Hektar.",
+    "difficulty": 1,
+    "tags": [
+      "Handel",
+      "Märkte",
+      "Lebensmittel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Großmarkt",
+    "source_url": "https://de.wikipedia.org/wiki/Großmarkt",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Who buys goods at a wholesale market?",
+        "options": [
+          "only city employees",
+          "mainly tourists",
+          "mainly traders and businesses",
+          "only school classes"
+        ],
+        "explanation": "Many suppliers sell goods there in large quantities. The largest wholesale market in the world by area is in Rungis in France. It covers 232 hectares."
+      }
+    }
+  },
+  {
+    "id": "e261",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Der deutsche Zoll verfolgte Leute, die im Internet Kaffee aus anderen EU-Staaten bestellt hatten, ohne ihn zu versteuern. Was ergab die Rechnung danach?",
+    "options": [
+      "Die Hälfte des Kaffees war verschwunden.",
+      "Der Staat verdiente Millionen daran.",
+      "Der Zoll ging leer aus, weil niemand trank.",
+      "Es kostete viel mehr, als es einbrachte."
+    ],
+    "correct_index": 3,
+    "explanation": "Laut Bundesrechnungshof kamen etwa 25.000 Euro Steuern herein. Allein das Personal des Zolls kostete 800.000 Euro. Die Kaffeesteuer ist eine nationale Steuer. Das Geld daraus geht an den Bund.",
+    "difficulty": 2,
+    "tags": [
+      "Steuern",
+      "Zoll",
+      "Kaffee"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kaffeesteuergesetz (Deutschland)",
+    "source_url": "https://de.wikipedia.org/wiki/Kaffeesteuergesetz (Deutschland)",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "German customs went after people who had ordered coffee online from other EU countries without paying tax on it. What did the sums show afterwards?",
+        "options": [
+          "Half of the coffee had vanished.",
+          "The state made millions from it.",
+          "Customs got nothing as nobody drank any.",
+          "It cost far more than it brought in."
+        ],
+        "explanation": "According to Germany’s federal audit office, about 25,000 euros in taxes came in. Customs staff alone cost 800,000 euros. The coffee tax is a national tax. The money from it goes to the federal government."
+      }
+    }
+  },
+  {
+    "id": "e262",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Autos zu teilen ist keine neue Idee. In welcher Stadt gab es dafür schon 1948 eine Genossenschaft?",
+    "options": [
+      "in Zürich",
+      "in Tokio",
+      "in New York",
+      "in Hamburg"
+    ],
+    "correct_index": 0,
+    "explanation": "Sie hieß Selbstfahrergenossenschaft und ist die erste Organisation dieser Art, die belegt ist. 1987 entstanden in der Schweiz zwei weitere Genossenschaften.",
+    "difficulty": 2,
+    "tags": [
+      "Verkehr",
+      "Genossenschaft",
+      "Schweiz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Carsharing",
+    "source_url": "https://de.wikipedia.org/wiki/Carsharing",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Sharing cars is not a new idea. In which city was there a cooperative for it as early as 1948?",
+        "options": [
+          "Zurich",
+          "Tokyo",
+          "New York",
+          "Hamburg"
+        ],
+        "explanation": "It was called the ‘self-drive cooperative’ and is the first documented organisation of its kind. In 1987, two more cooperatives were founded in Switzerland."
+      }
+    }
+  },
+  {
+    "id": "b283",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Im Wort „Butler“ steckt ein altfranzösisches Wort. Was bedeutete es?",
+    "options": [
+      "Stiefelputzer",
+      "Türöffner",
+      "Kellermeister",
+      "Kutscher"
+    ],
+    "correct_index": 2,
+    "explanation": "Noch heute ist der Butler traditionell für den Weinkeller zuständig, dazu für das Esszimmer und die Speisekammer. Er ist ein Diener mit Führungsaufgaben.",
+    "difficulty": 2,
+    "tags": [
+      "Berufe",
+      "Wortherkunft",
+      "Haushalt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Butler",
+    "source_url": "https://de.wikipedia.org/wiki/Butler",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘butler’ contains an Old French word. What did it mean?",
+        "options": [
+          "bootblack",
+          "doorkeeper",
+          "cellar master",
+          "coachman"
+        ],
+        "explanation": "To this day, the butler is traditionally in charge of the wine cellar, as well as the dining room and the pantry. A butler is a servant with managerial duties."
+      }
+    }
+  },
+  {
+    "id": "b284",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Was macht ein Ghostwriter?",
+    "options": [
+      "Er schreibt mit unsichtbarer Tinte.",
+      "Er schreibt nur Gruselgeschichten.",
+      "Er schreibt nur nachts.",
+      "Er schreibt Texte im Namen anderer."
+    ],
+    "correct_index": 3,
+    "explanation": "Wörtlich bedeutet das englische Wort „Geisterschreiber“. So entstehen zum Beispiel Lebensgeschichten von Prominenten oder Reden für die Politik.",
+    "difficulty": 1,
+    "tags": [
+      "Schreiben",
+      "Berufe",
+      "Bücher"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ghostwriter",
+    "source_url": "https://de.wikipedia.org/wiki/Ghostwriter",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does a ghostwriter do?",
+        "options": [
+          "writes in invisible ink",
+          "writes only spooky stories",
+          "writes only at night",
+          "writes texts in other people’s names"
+        ],
+        "explanation": "The German word is the same as the English one and is explained as ‘ghost writer’. Celebrities’ life stories and speeches for politicians are often written this way."
+      }
+    }
+  },
+  {
+    "id": "b285",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Ein Kürschner hieß früher auch „Grauwerker“ oder „Buntfutterer“. Was verarbeitet er?",
+    "options": [
+      "Tierfelle",
+      "Mühlsteine",
+      "Viehfutter",
+      "Wolle"
+    ],
+    "correct_index": 0,
+    "explanation": "Daraus macht er Kleidung und andere Dinge aus Pelz. Schon in der jüngeren Steinzeit hielt Pelz warm und diente zugleich als Schmuck. Weitere alte Namen für den Beruf sind Pelzer und Wildwerker.",
+    "difficulty": 2,
+    "tags": [
+      "Handwerk",
+      "Berufsnamen",
+      "Kleidung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kürschner",
+    "source_url": "https://de.wikipedia.org/wiki/Kürschner",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The German trade of ‘Kürschner’ also used to be called ‘grey worker’ or ‘colourful liner’. What does a Kürschner work with?",
+        "options": [
+          "animal skins",
+          "millstones",
+          "animal feed",
+          "wool"
+        ],
+        "explanation": "These furriers turn them into clothing and other things made of fur. As early as the Neolithic, fur kept people warm and also served as decoration. In German, the trade had several other old names."
+      }
+    }
+  },
+  {
+    "id": "b286",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Welcher Beruf hieß im Mittelalter in Norddeutschland „Knochenhauer“?",
+    "options": [
+      "Totengräber",
+      "Fleischer",
+      "Bildhauer",
+      "Arzt"
+    ],
+    "correct_index": 1,
+    "explanation": "Daran erinnern bis heute Straßennamen, etwa die Knochenhauerstraße. In Hildesheim steht das Knochenhaueramtshaus. Auch sonst hat der Beruf je nach Gegend andere Namen, zum Beispiel Fleischhauer oder Schlachter.",
+    "difficulty": 2,
+    "tags": [
+      "Handwerk",
+      "Mittelalter",
+      "Berufsnamen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fleischer",
+    "source_url": "https://de.wikipedia.org/wiki/Fleischer",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which trade was called ‘Knochenhauer’, or ‘bone cutter’, in northern Germany in the Middle Ages?",
+        "options": [
+          "gravedigger",
+          "butcher",
+          "sculptor",
+          "doctor"
+        ],
+        "explanation": "Street names such as Knochenhauerstraße still recall this today. In Hildesheim there is a guild hall named after the trade. Butchers also go by different names in other German-speaking regions."
+      }
+    }
+  },
+  {
+    "id": "b287",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Museen zeigen Tiere oft in nachgebauten Landschaften, sogenannten Dioramen. Wer gestaltet sie?",
+    "options": [
+      "Förster",
+      "Archivare",
+      "Präparatoren",
+      "Auktionatoren"
+    ],
+    "correct_index": 2,
+    "explanation": "Präparatoren machen außerdem Sammlungsstücke haltbar und helfen beim Aufbau von Ausstellungen. Dafür brauchen sie Wissen über Chemie.",
+    "difficulty": 2,
+    "tags": [
+      "Museum",
+      "Berufe",
+      "Tiere"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Präparator",
+    "source_url": "https://de.wikipedia.org/wiki/Präparator",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Museums often show animals in recreated landscapes called dioramas. Who designs them?",
+        "options": [
+          "foresters",
+          "archivists",
+          "taxidermists and preparators",
+          "auctioneers"
+        ],
+        "explanation": "Preparators also preserve items in collections and help to set up exhibitions. For this they need a knowledge of chemistry."
+      }
+    }
+  },
+  {
+    "id": "ns207",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Ein chemisches Element trägt den Namen der griechischen Mondgöttin. Welches?",
+    "options": [
+      "Titan",
+      "Selen",
+      "Neptunium",
+      "Uran"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Göttin hieß Selene. Der schwedische Chemiker Jöns Jacob Berzelius entdeckte das Element 1817. Genutzt wird es zum Beispiel in der Glasherstellung und für Photozellen.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Elemente",
+      "Mythologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Selen",
+    "source_url": "https://de.wikipedia.org/wiki/Selen",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "One chemical element bears the name of the Greek goddess of the Moon. Which one?",
+        "options": [
+          "titanium",
+          "selenium",
+          "neptunium",
+          "uranium"
+        ],
+        "explanation": "The goddess was called Selene. The Swedish chemist Jöns Jacob Berzelius discovered the element in 1817. It is used in glassmaking and for photocells, for example."
+      }
+    }
+  },
+  {
+    "id": "ns208",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Welches Metall brennt so hell, dass man es früher als Blitzlichtpulver benutzte?",
+    "options": [
+      "Gold",
+      "Blei",
+      "Magnesium",
+      "Kupfer"
+    ],
+    "correct_index": 2,
+    "explanation": "Seine Flamme ist grellweiß, und es lässt sich sehr leicht entzünden. Es gibt sogar Fackeln mit Magnesium, die unter Wasser brennen.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Metalle",
+      "Licht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Magnesium",
+    "source_url": "https://de.wikipedia.org/wiki/Magnesium",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which metal burns so brightly that it was once used as flash powder?",
+        "options": [
+          "gold",
+          "lead",
+          "magnesium",
+          "copper"
+        ],
+        "explanation": "Its flame is dazzling white, and it catches fire very easily. There are even magnesium torches that burn underwater."
+      }
+    }
+  },
+  {
+    "id": "ns209",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Forscher verglichen eineiige Zwillinge im Alter von 3 und von 50 Jahren. Worin unterschieden sich ältere Zwillinge, die wenig gemeinsam erlebt hatten?",
+    "options": [
+      "in ihrer Blutgruppe",
+      "in der Zahl ihrer Gene",
+      "in der Zahl ihrer Knochen",
+      "in dem, was ihre Gene an- oder abschaltet"
+    ],
+    "correct_index": 3,
+    "explanation": "Damit beschäftigt sich die Epigenetik. Sie untersucht, was die Aktivität der Gene beeinflusst. Untersucht wurden 80 eineiige Zwillinge. Im Alter von drei Jahren stimmten sie darin noch stark überein.",
+    "difficulty": 3,
+    "tags": [
+      "Gene",
+      "Zwillinge",
+      "Biologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Epigenetik",
+    "source_url": "https://de.wikipedia.org/wiki/Epigenetik",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Researchers compared identical twins aged 3 and 50. In what did older twins differ who had shared little of their lives?",
+        "options": [
+          "in their blood group",
+          "in the number of their genes",
+          "in the number of their bones",
+          "in what switches their genes on or off"
+        ],
+        "explanation": "This is the field of epigenetics. It studies what influences the activity of genes. Researchers examined 80 identical twins. At the age of three, they were still very similar in this respect."
+      }
+    }
+  },
+  {
+    "id": "ns210",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Selbst eine gut gebaute Sonnenuhr geht im Lauf des Jahres mal vor und mal nach. Um wie viel höchstens?",
+    "options": [
+      "um etwa eine Sekunde",
+      "um etwa eine Viertelstunde",
+      "um etwa drei Stunden",
+      "um etwa einen halben Tag"
+    ],
+    "correct_index": 1,
+    "explanation": "Gegenüber der gleichmäßigen mittleren Zeit geht sie bis etwa 16 Minuten vor oder bis etwa 14 Minuten nach. Das liegt daran, dass die Erde auf ihrer Bahn mal schneller, mal langsamer wird und dass ihre Achse schief steht.",
+    "difficulty": 3,
+    "tags": [
+      "Zeit",
+      "Sonne",
+      "Erdbahn"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zeitgleichung",
+    "source_url": "https://de.wikipedia.org/wiki/Zeitgleichung",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Even a well-made sundial runs fast at times and slow at others over the course of a year. By how much at most?",
+        "options": [
+          "by about a second",
+          "by about a quarter of an hour",
+          "by about three hours",
+          "by about half a day"
+        ],
+        "explanation": "Compared with steady mean time, it runs up to about 16 minutes fast or up to about 14 minutes slow. This is because the Earth speeds up and slows down along its orbit and because its axis is tilted."
+      }
+    }
+  },
+  {
+    "id": "ns211",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Das Metall Bismut galt lange als stabil. Was stellte man 2003 fest?",
+    "options": [
+      "Es gibt auf der Erde keines mehr.",
+      "Es ist in Wirklichkeit Blei.",
+      "Es ist ganz schwach radioaktiv.",
+      "Es löst sich in kaltem Wasser auf."
+    ],
+    "correct_index": 2,
+    "explanation": "Im Alltag merkt man davon nichts: Bis die Hälfte zerfallen ist, dauert es etwa 19 Trillionen Jahre. Und noch etwas ist besonders: Bismut dehnt sich beim Erstarren aus, genau wie Wasser.",
+    "difficulty": 3,
+    "tags": [
+      "Chemie",
+      "Radioaktivität",
+      "Metalle"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bismut",
+    "source_url": "https://de.wikipedia.org/wiki/Bismut",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The metal bismuth was long considered stable. What was discovered in 2003?",
+        "options": [
+          "There is none left on Earth.",
+          "It is actually lead.",
+          "It is very weakly radioactive.",
+          "It dissolves in cold water."
+        ],
+        "explanation": "You do not notice this in everyday life: it takes about 19 quintillion years for half of it to decay. Another special feature is that bismuth expands when it solidifies, just like water."
+      }
+    }
+  },
+  {
+    "id": "t225",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Wie kommt der Beton auf der Baustelle aus der Trommel des Mischfahrzeugs?",
+    "options": [
+      "Die Trommel dreht sich andersherum.",
+      "Die Trommel wird aufgeklappt.",
+      "Arbeiter schaufeln ihn heraus.",
+      "Der Fahrer kippt das Auto um."
+    ],
+    "correct_index": 0,
+    "explanation": "Während der Fahrt dreht sich die Trommel langsam weiter. So trennt sich die Mischung beim Rütteln nicht.",
+    "difficulty": 1,
+    "tags": [
+      "Fahrzeuge",
+      "Baustelle",
+      "Beton"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fahrmischer",
+    "source_url": "https://de.wikipedia.org/wiki/Fahrmischer",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How does the concrete get out of the drum of a mixer lorry at the building site?",
+        "options": [
+          "The drum turns the other way.",
+          "The drum is opened like a lid.",
+          "Workers shovel it out.",
+          "The driver tips the lorry over."
+        ],
+        "explanation": "During the journey, the drum keeps turning slowly. This stops the mixture from separating when it is shaken."
+      }
+    }
+  },
+  {
+    "id": "t226",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der Chemiker Adolf von Baeyer entwickelte fluoreszierende Stifte. Für wen waren sie zuerst gedacht?",
+    "options": [
+      "für die Feuerwehr",
+      "für seine Kinder",
+      "für Kartenzeichner",
+      "für die Post"
+    ],
+    "correct_index": 1,
+    "explanation": "Später markierte man damit auch in Büros wichtige Stellen in Texten. Den leuchtenden Farbstoff Fluorescein hatte er 1871 hergestellt.",
+    "difficulty": 2,
+    "tags": [
+      "Stifte",
+      "Erfindungen",
+      "Farben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Filzstift",
+    "source_url": "https://de.wikipedia.org/wiki/Filzstift",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The chemist Adolf von Baeyer developed fluorescent pens. Who were they first meant for?",
+        "options": [
+          "the fire brigade",
+          "his children",
+          "mapmakers",
+          "the postal service"
+        ],
+        "explanation": "Later they were also used in offices to mark important passages in texts. He had produced the glowing dye fluorescein in 1871."
+      }
+    }
+  },
+  {
+    "id": "t227",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Manche Flugzeuge können auf dem Wasser und auf einem Flugplatz landen. Wie heißen sie?",
+    "options": [
+      "Muschelflugzeuge",
+      "Reptilienflugzeuge",
+      "Amphibienflugzeuge",
+      "Pinguinflugzeuge"
+    ],
+    "correct_index": 2,
+    "explanation": "Gemeint sind Flugboote, die zusätzlich Räder zum Einziehen haben. Andere Wasserflugzeuge stehen auf zwei schmalen Schwimmern, die wie kleine Boote geformt sind.",
+    "difficulty": 1,
+    "tags": [
+      "Flugzeuge",
+      "Wasser",
+      "Räder"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wasserflugzeug",
+    "source_url": "https://de.wikipedia.org/wiki/Wasserflugzeug",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some aircraft can land both on water and at an airfield. What are they called?",
+        "options": [
+          "mussel aircraft",
+          "reptile aircraft",
+          "amphibious aircraft",
+          "penguin aircraft"
+        ],
+        "explanation": "These are flying boats that also have retractable wheels. Other seaplanes stand on two slim floats shaped like little boats."
+      }
+    }
+  },
+  {
+    "id": "t228",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der Joystick für Computerspiele ist einem Hebel aus einem Fahrzeug nachempfunden. Aus welchem?",
+    "options": [
+      "aus dem Heißluftballon",
+      "aus dem U-Boot",
+      "aus der Kutsche",
+      "aus dem Flugzeug"
+    ],
+    "correct_index": 3,
+    "explanation": "Gemeint ist der Steuerknüppel. Ein anderes Vorbild war der Schalthebel im Auto. Manche Joysticks rütteln sogar, damit man im Spiel zum Beispiel holpriges Gelände spürt.",
+    "difficulty": 1,
+    "tags": [
+      "Computerspiele",
+      "Flugzeuge",
+      "Steuerung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Joystick",
+    "source_url": "https://de.wikipedia.org/wiki/Joystick",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The joystick for computer games is modelled on a lever from a vehicle. Which one?",
+        "options": [
+          "the hot-air balloon",
+          "the submarine",
+          "the carriage",
+          "the aircraft"
+        ],
+        "explanation": "It is the control stick. Another model was the gear lever in a car. Some joysticks even shake so that players can feel bumpy ground in a game, for example."
+      }
+    }
+  },
+  {
+    "id": "ws267",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was macht man mit ausgedienten Satelliten, die sehr weit von der Erde entfernt sind?",
+    "options": [
+      "Man schiebt sie auf eine höhere Bahn.",
+      "Man holt sie mit Netzen zurück.",
+      "Man lenkt sie in die Sonne.",
+      "Man lässt sie auf den Mond stürzen."
+    ],
+    "correct_index": 0,
+    "explanation": "Diese Bahn heißt Friedhofsorbit. Für geostationäre Satelliten liegt sie etwa 300 Kilometer höher als die normale. Dort stören sie neue Satelliten nicht.",
+    "difficulty": 2,
+    "tags": [
+      "Satelliten",
+      "Umlaufbahn",
+      "Weltraummüll"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Friedhofsorbit",
+    "source_url": "https://de.wikipedia.org/wiki/Friedhofsorbit",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is done with retired satellites that are very far from the Earth?",
+        "options": [
+          "They are pushed into a higher orbit.",
+          "They are brought back with nets.",
+          "They are steered into the Sun.",
+          "They are crashed into the Moon."
+        ],
+        "explanation": "This is called a graveyard orbit. For geostationary satellites, it lies about 300 kilometres above the normal one. There they do not get in the way of new satellites."
+      }
+    }
+  },
+  {
+    "id": "ws268",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Im Dezember 1995 nahm das Hubble-Teleskop zehn Tage lang einen winzigen Fleck mit kaum einem nahen Stern auf. Was war auf dem Bild zu sehen?",
+    "options": [
+      "nur Schwärze",
+      "fast nur ferne Galaxien",
+      "ein neuer Planet",
+      "die Rückseite des Mondes"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Bild entstand aus 342 Einzelaufnahmen und heißt Hubble Deep Field. Darunter waren die am weitesten entfernten Galaxien, die man bis dahin beobachtet hatte.",
+    "difficulty": 2,
+    "tags": [
+      "Teleskope",
+      "Galaxien",
+      "Fotos"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hubble Deep Field",
+    "source_url": "https://de.wikipedia.org/wiki/Hubble Deep Field",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In December 1995, the Hubble telescope photographed a tiny patch with hardly a nearby star for ten days. What did the picture show?",
+        "options": [
+          "nothing but blackness",
+          "almost nothing but distant galaxies",
+          "a new planet",
+          "the far side of the Moon"
+        ],
+        "explanation": "The image was made from 342 single exposures and is called the Hubble Deep Field. It included the most distant galaxies observed up to that time."
+      }
+    }
+  },
+  {
+    "id": "ws269",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Asteroid Ryugu heißt nach einem Palast aus einer japanischen Sage. Wo steht dieser Palast?",
+    "options": [
+      "in einem Vulkan",
+      "auf einer Wolke",
+      "unter Wasser",
+      "auf einem Schildkrötenpanzer"
+    ],
+    "correct_index": 2,
+    "explanation": "Er gehört dort dem Drachengott Ryūjin, und das Wort bedeutet „Drachenpalast“. Ein Fischer besucht ihn und kehrt mit einer geheimnisvollen Kiste zurück.",
+    "difficulty": 2,
+    "tags": [
+      "Asteroiden",
+      "Sagen",
+      "Japan"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (162173) Ryugu",
+    "source_url": "https://de.wikipedia.org/wiki/(162173) Ryugu",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The asteroid Ryugu is named after a palace from a Japanese legend. Where does this palace stand?",
+        "options": [
+          "inside a volcano",
+          "on a cloud",
+          "under water",
+          "on the shell of a turtle"
+        ],
+        "explanation": "In the legend it belongs to the dragon god Ryūjin, and the word means ‘dragon palace’. A fisherman visits it and returns with a mysterious box."
+      }
+    }
+  },
+  {
+    "id": "ws270",
+    "kind": "question",
+    "category_id": "space",
+    "question": "1969 fiel bei Murchison in Australien ein Meteorit vom Himmel. Was wies man darin zum ersten Mal in Material aus dem All nach?",
+    "options": [
+      "Aminosäuren",
+      "Plastik",
+      "Fossilien",
+      "flüssiges Wasser"
+    ],
+    "correct_index": 0,
+    "explanation": "Aminosäuren sind für Lebewesen auf der Erde wichtig. Etwa 100 Kilogramm des Meteoriten wurden gefunden. Darin steckt Sternenstaub, der rund sieben Milliarden Jahre alt ist.",
+    "difficulty": 3,
+    "tags": [
+      "Meteoriten",
+      "Chemie",
+      "Australien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Murchison (Meteorit)",
+    "source_url": "https://de.wikipedia.org/wiki/Murchison (Meteorit)",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1969, a meteorite fell near Murchison in Australia. What was detected in it for the first time in material from space?",
+        "options": [
+          "amino acids",
+          "plastic",
+          "fossils",
+          "liquid water"
+        ],
+        "explanation": "Amino acids are important for living things on Earth. About 100 kilograms of the meteorite were found. It contains stardust that is around seven billion years old."
+      }
+    }
+  },
+  {
+    "id": "m240",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Was ist der früheste Tag, auf den der Ostersonntag fallen kann?",
+    "options": [
+      "der 22. März",
+      "der 1. März",
+      "der 7. April",
+      "der 1. April"
+    ],
+    "correct_index": 0,
+    "explanation": "Ostern feiert man am ersten Sonntag nach dem ersten Vollmond im Frühling. Als Frühlingsanfang gilt dabei der 21. März. Carl Friedrich Gauß fand eine Formel, mit der man das Datum für jedes Jahr berechnen kann.",
+    "difficulty": 2,
+    "tags": [
+      "Kalender",
+      "Formeln",
+      "Ostern"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gaußsche Osterformel",
+    "source_url": "https://de.wikipedia.org/wiki/Gaußsche Osterformel",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the earliest day on which Easter Sunday can fall?",
+        "options": [
+          "22 March",
+          "1 March",
+          "7 April",
+          "1 April"
+        ],
+        "explanation": "Easter is celebrated on the first Sunday after the first full moon of spring. For this purpose, 21 March counts as the start of spring. Carl Friedrich Gauss found a formula that gives the date for any year."
+      }
+    }
+  },
+  {
+    "id": "m241",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Was brauchte Thales der Überlieferung nach, um die Höhe der Cheopspyramide zu bestimmen?",
+    "options": [
+      "ein sehr langes Seil",
+      "einen Stab und den Schatten",
+      "eine Leiter und ein Lot",
+      "einen Brunnen und einen Spiegel"
+    ],
+    "correct_index": 1,
+    "explanation": "Man vergleicht die Schattenlängen: Das Verhältnis von Höhe zu Schatten ist beim Stab und bei der Pyramide gleich. Dahinter steckt der Strahlensatz. In anderen Sprachen heißt er oft „Satz des Thales“.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Antike",
+      "Pyramiden"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Strahlensatz",
+    "source_url": "https://de.wikipedia.org/wiki/Strahlensatz",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "According to tradition, what did Thales need to work out the height of the Great Pyramid?",
+        "options": [
+          "a very long rope",
+          "a stick and the shadow",
+          "a ladder and a plumb line",
+          "a well and a mirror"
+        ],
+        "explanation": "The lengths of the shadows are compared: the ratio of height to shadow is the same for the stick and the pyramid. This is the intercept theorem. In other languages it is often called ‘Thales’ theorem’."
+      }
+    }
+  },
+  {
+    "id": "m242",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Für Landkarten teilte man ganze Länder in Dreiecke auf. Warum maß man dabei lieber Winkel als lange Strecken?",
+    "options": [
+      "Strecken durften nur Könige messen.",
+      "Winkel verändern sich mit dem Wetter.",
+      "Winkel lassen sich leichter und genauer messen.",
+      "Strecken kommen in Dreiecken nicht vor."
+    ],
+    "correct_index": 2,
+    "explanation": "Die fehlenden Strecken kann man dann ausrechnen. Das Verfahren heißt Triangulation. Im 18. und 19. Jahrhundert entstanden solche Vermessungsnetze in fast allen Staaten Europas und Amerikas.",
+    "difficulty": 2,
+    "tags": [
+      "Landkarten",
+      "Geometrie",
+      "Vermessung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Triangulation (Geodäsie)",
+    "source_url": "https://de.wikipedia.org/wiki/Triangulation (Geodäsie)",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "To make maps, whole countries were divided into triangles. Why did people prefer measuring angles to long distances?",
+        "options": [
+          "Only kings were allowed to measure distances.",
+          "Angles change with the weather.",
+          "Angles are easier to measure and more accurate.",
+          "Triangles do not have any distances."
+        ],
+        "explanation": "The missing distances can then be calculated. The method is called triangulation. In the 18th and 19th centuries, such survey networks were set up in almost all countries of Europe and the Americas."
+      }
+    }
+  },
+  {
+    "id": "m243",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Ein Nomogramm besteht zum Beispiel aus drei Skalen. Wie findet man damit ein Ergebnis?",
+    "options": [
+      "Man zählt die Karos unter der Kurve.",
+      "Man dreht an einer Kurbel.",
+      "Man faltet das Blatt in der Mitte.",
+      "Man verbindet zwei Werte durch eine Gerade."
+    ],
+    "correct_index": 3,
+    "explanation": "Die Linie schneidet die dritte Skala genau beim gesuchten Wert. Aufwendig rechnen muss man dabei nicht. Das Nomogramm ist also eine Art Rechner aus Papier, ähnlich wie ein Rechenschieber.",
+    "difficulty": 2,
+    "tags": [
+      "Diagramme",
+      "Rechnen",
+      "Hilfsmittel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nomogramm",
+    "source_url": "https://de.wikipedia.org/wiki/Nomogramm",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A nomogram may consist of three scales, for example. How is it used to find a result?",
+        "options": [
+          "The squares under the curve are counted.",
+          "A crank is turned.",
+          "The sheet is folded in the middle.",
+          "Two values are joined by a straight line."
+        ],
+        "explanation": "The line crosses the third scale exactly at the value you are looking for. No lengthy calculations are needed. A nomogram is thus a kind of paper calculator, similar to a slide rule."
+      }
+    }
+  },
+  {
+    "id": "l263",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Was verrät ein „Schibboleth“ über einen Menschen?",
+    "options": [
+      "ob er gerade lügt",
+      "wie alt er ungefähr ist",
+      "aus welcher Gruppe oder Region er kommt",
+      "welchen Beruf er gelernt hat"
+    ],
+    "correct_index": 2,
+    "explanation": "Gemeint ist eine Besonderheit beim Sprechen, zum Beispiel ein Wort, das Fremde anders aussprechen als Einheimische. Der Ausdruck stammt aus der Bibel.",
+    "difficulty": 3,
+    "tags": [
+      "Aussprache",
+      "Dialekte",
+      "Bibel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schibboleth",
+    "source_url": "https://de.wikipedia.org/wiki/Schibboleth",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does a ‘shibboleth’ reveal about a person?",
+        "options": [
+          "whether they are lying",
+          "roughly how old they are",
+          "which group or region they come from",
+          "which trade they have learnt"
+        ],
+        "explanation": "It is a peculiarity of speech, for example a word that outsiders pronounce differently from locals. The expression comes from the Bible."
+      }
+    }
+  },
+  {
+    "id": "l264",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Wie oft versprechen sich Menschen beim Reden ungefähr?",
+    "options": [
+      "nur in einer Fremdsprache",
+      "etwa einmal auf 10 Wörter",
+      "etwa einmal im Monat",
+      "etwa einmal auf 1000 Wörter"
+    ],
+    "correct_index": 3,
+    "explanation": "So schätzt man es in der Sprachforschung. Viele Versprecher verbessern wir sofort, oft ohne es zu merken. Absichtliche Wortspiele zählen nicht dazu.",
+    "difficulty": 2,
+    "tags": [
+      "Sprechen",
+      "Fehler",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Versprecher",
+    "source_url": "https://de.wikipedia.org/wiki/Versprecher",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Roughly how often do people make a slip of the tongue when speaking?",
+        "options": [
+          "only in a foreign language",
+          "about once in 10 words",
+          "about once a month",
+          "about once in 1,000 words"
+        ],
+        "explanation": "This is an estimate from linguistics. We correct many slips straight away, often without noticing. Deliberate wordplay does not count."
+      }
+    }
+  },
+  {
+    "id": "l265",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Singen, sang, gesungen: Wie heißt dieser regelmäßige Wechsel des Vokals?",
+    "options": [
+      "Ablaut",
+      "Umlaut",
+      "Anlaut",
+      "Stabreim"
+    ],
+    "correct_index": 0,
+    "explanation": "Jacob Grimm führte den Begriff 1819 in die Sprachwissenschaft ein. Manchmal ändert sich dabei die Färbung des Vokals, manchmal nur seine Länge.",
+    "difficulty": 3,
+    "tags": [
+      "Grammatik",
+      "Verben",
+      "Vokale"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ablaut",
+    "source_url": "https://de.wikipedia.org/wiki/Ablaut",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Sing, sang, sung: what is this regular change of vowel called?",
+        "options": [
+          "ablaut",
+          "umlaut",
+          "initial sound",
+          "alliteration"
+        ],
+        "explanation": "Jacob Grimm introduced the term into linguistics in 1819. Sometimes the quality of the vowel changes, sometimes only its length."
+      }
+    }
+  },
+  {
+    "id": "l266",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Im bekannten Friedenszeichen stecken zwei Buchstaben des Winkeralphabets. Welche?",
+    "options": [
+      "F und R",
+      "N und D",
+      "P und X",
+      "A und O"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Zeichen entstand 1958 für die Kampagne zur nuklearen Abrüstung, auf Englisch „Nuclear Disarmament“. Im Winkeralphabet zeigt die Stellung zweier Flaggen, welcher Buchstabe gemeint ist.",
+    "difficulty": 2,
+    "tags": [
+      "Zeichen",
+      "Flaggen",
+      "Buchstaben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Winkeralphabet",
+    "source_url": "https://de.wikipedia.org/wiki/Winkeralphabet",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The well-known peace sign contains two letters of the semaphore alphabet. Which ones?",
+        "options": [
+          "F and R",
+          "N and D",
+          "P and X",
+          "A and O"
+        ],
+        "explanation": "The sign was created in 1958 for the Campaign for Nuclear Disarmament. In the semaphore alphabet, the position of two flags shows which letter is meant."
+      }
+    }
+  },
+  {
+    "id": "sp278",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Im 19. Jahrhundert wäre das Surfen auf Hawaii fast verschwunden. Wer war der Grund dafür?",
+    "options": [
+      "Hotelbesitzer",
+      "Walfänger",
+      "Haie",
+      "Missionare"
+    ],
+    "correct_index": 3,
+    "explanation": "In den 1950er Jahren entdeckten viele US-Amerikaner den Sport für sich, und er erlebte einen neuen Aufschwung. Sein hawaiischer Name bedeutet „Wellengleiten“.",
+    "difficulty": 2,
+    "tags": [
+      "Surfen",
+      "Hawaii",
+      "Wassersport"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wellenreiten",
+    "source_url": "https://de.wikipedia.org/wiki/Wellenreiten",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century, surfing almost died out in Hawaii. Who was the reason for this?",
+        "options": [
+          "hotel owners",
+          "whalers",
+          "sharks",
+          "missionaries"
+        ],
+        "explanation": "In the 1950s, many Americans discovered the sport, and it experienced a new boom. Its Hawaiian name means ‘wave sliding’."
+      }
+    }
+  },
+  {
+    "id": "sp279",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Wie überwanden Springreiter in den frühen Jahren ein Hindernis?",
+    "options": [
+      "weit nach hinten gelehnt",
+      "stehend auf dem Sattel",
+      "mit dem Gesicht nach hinten",
+      "flach auf dem Hals des Pferdes"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Zügel ließen sie dabei lang. Den modernen Springsitz prägte der Italiener Federico Caprilli. 1902 stellte er in Turin mit 2,08 Metern einen europäischen Hochsprungrekord auf.",
+    "difficulty": 2,
+    "tags": [
+      "Reiten",
+      "Pferde",
+      "Technik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Springreiten",
+    "source_url": "https://de.wikipedia.org/wiki/Springreiten",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How did show jumpers clear an obstacle in the early years?",
+        "options": [
+          "leaning far back",
+          "standing on the saddle",
+          "facing backwards",
+          "lying flat on the horse’s neck"
+        ],
+        "explanation": "They kept the reins long as they did so. The modern jumping seat was shaped by the Italian Federico Caprilli. In Turin in 1902, he set a European high-jump record of 2.08 metres."
+      }
+    }
+  },
+  {
+    "id": "sp280",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Eistanz ist heute olympisch. Was war es bis in die 1920er Jahre?",
+    "options": [
+      "ein Schulfach",
+      "eine Nummer im Zirkus",
+      "ein geselliges Vergnügen",
+      "eine Mutprobe"
+    ],
+    "correct_index": 2,
+    "explanation": "Für das Eiskunstlaufen allein und zu zweit gab es damals schon Wettkämpfe. Getanzt wurde auf dem Eis dagegen nur zum Spaß.",
+    "difficulty": 2,
+    "tags": [
+      "Eislaufen",
+      "Tanz",
+      "Olympia"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Eistanz",
+    "source_url": "https://de.wikipedia.org/wiki/Eistanz",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Ice dance is an Olympic discipline today. What was it until the 1920s?",
+        "options": [
+          "a school subject",
+          "a circus act",
+          "a social pastime",
+          "a test of courage"
+        ],
+        "explanation": "At that time there were already competitions for singles and pair skating. Dancing on ice, however, was purely for fun."
+      }
+    }
+  },
+  {
+    "id": "sp281",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Auf einer Buckelpiste ist der Schnee voller Hügel. Was tun viele Skigebiete, damit sie von selbst entsteht?",
+    "options": [
+      "Sie sprengen Löcher in den Hang.",
+      "Sie vergraben Fässer im Schnee.",
+      "Sie treiben Kühe über den Hang.",
+      "Sie walzen den Schnee nicht platt."
+    ],
+    "correct_index": 3,
+    "explanation": "Dann zerfahren die Skifahrer den Tiefschnee selbst. Die Buckel können einen Meter und höher werden. Künstlich angelegt werden sie vor allem für Wettkämpfe.",
+    "difficulty": 1,
+    "tags": [
+      "Skifahren",
+      "Schnee",
+      "Winter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Buckelpiste",
+    "source_url": "https://de.wikipedia.org/wiki/Buckelpiste",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On a mogul piste, the snow is full of bumps. What do many ski resorts do so that it forms by itself?",
+        "options": [
+          "They blast holes in the slope.",
+          "They bury barrels in the snow.",
+          "They drive cows across the slope.",
+          "They do not flatten the snow."
+        ],
+        "explanation": "The skiers then churn up the deep snow themselves. The moguls can be a metre high or more. Artificial ones are built mainly for competitions."
+      }
+    }
+  },
+  {
+    "id": "cu217",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Das Wort „Tempura“ geht auf das lateinische „tempora“ zurück, das „Zeiten“ bedeutet. Welche Zeit war gemeint?",
+    "options": [
+      "die Mittagszeit",
+      "die Erntezeit",
+      "die Regenzeit",
+      "die Fastenzeit"
+    ],
+    "correct_index": 3,
+    "explanation": "In der Fastenzeit erlaubte die Kirche kein Fleisch. Vermutlich übernahmen die Japaner die Zubereitung im 16. Jahrhundert von portugiesischen Missionaren.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Essen",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tempura",
+    "source_url": "https://de.wikipedia.org/wiki/Tempura",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘tempura’ goes back to the Latin ‘tempora’, meaning ‘times’. Which time was meant?",
+        "options": [
+          "lunchtime",
+          "harvest time",
+          "the rainy season",
+          "Lent"
+        ],
+        "explanation": "During Lent, the Church did not allow meat. The Japanese probably adopted this way of cooking from Portuguese missionaries in the 16th century."
+      }
+    }
+  },
+  {
+    "id": "cu218",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "An wen erinnert der Name des Kartenspiels „Schwarzer Peter“ möglicherweise?",
+    "options": [
+      "an einen Räuber",
+      "an einen Schornsteinfeger",
+      "an einen Zauberer",
+      "an einen Kater"
+    ],
+    "correct_index": 0,
+    "explanation": "Johann Peter Petri war auch als „der alte Schwarzpeter“ bekannt. Er soll das Spiel im Gefängnis erfunden haben, aber höchstwahrscheinlich ist es älter. Verloren hat, wer die Karte nicht mehr loswird.",
+    "difficulty": 2,
+    "tags": [
+      "Kartenspiele",
+      "Namen",
+      "Spiele"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schwarzer Peter",
+    "source_url": "https://de.wikipedia.org/wiki/Schwarzer Peter",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Who might the name of the German card game ‘Black Peter’ refer to?",
+        "options": [
+          "a robber",
+          "a chimney sweep",
+          "a magician",
+          "a tomcat"
+        ],
+        "explanation": "Johann Peter Petri was also known as ‘old Black Peter’. He is said to have invented the game in prison, but it is most likely older. Whoever cannot get rid of the card loses."
+      }
+    }
+  },
+  {
+    "id": "cu219",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was erklärte die Kirchenleitung in München noch 1913 über Vereine, die kurze Lederhosen trugen?",
+    "options": [
+      "Sie seien vorbildlich.",
+      "Sie seien sittenwidrig.",
+      "Sie seien zu leise.",
+      "Sie seien steuerfrei."
+    ],
+    "correct_index": 1,
+    "explanation": "Bei Prozessionen durften sie nicht mitgehen. Der erste bayerische Trachtenverein war 1883 in Bayrischzell gegründet worden. Unterstützung bekamen die Freunde der Lederhose von König Ludwig II.",
+    "difficulty": 2,
+    "tags": [
+      "Tracht",
+      "Bayern",
+      "Kleidung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lederhose",
+    "source_url": "https://de.wikipedia.org/wiki/Lederhose",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did the Church authorities in Munich declare as late as 1913 about clubs whose members wore short lederhosen?",
+        "options": [
+          "that they were exemplary",
+          "that they were immoral",
+          "that they were too quiet",
+          "that they were tax-free"
+        ],
+        "explanation": "They were not allowed to join processions. The first Bavarian club for traditional costume had been founded in Bayrischzell in 1883. Lovers of lederhosen were supported by King Ludwig II."
+      }
+    }
+  },
+  {
+    "id": "cu220",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Warum hat manches Knäckebrot in der Mitte ein Loch?",
+    "options": [
+      "Mäuse haben es hineingeknabbert.",
+      "Früher aß man es vom Finger.",
+      "Dort saß früher eine Kerze.",
+      "Früher hängte man es an Stangen auf."
+    ],
+    "correct_index": 3,
+    "explanation": "So lagerte man das Brot unter dem Dach. Knäckebrot stammt ursprünglich aus Schweden und Finnland. In Deutschland wurde es zum ersten Mal 1927 hergestellt.",
+    "difficulty": 1,
+    "tags": [
+      "Brot",
+      "Skandinavien",
+      "Vorräte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Knäckebrot",
+    "source_url": "https://de.wikipedia.org/wiki/Knäckebrot",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why does some crispbread have a hole in the middle?",
+        "options": [
+          "Mice nibbled it there.",
+          "People used to eat it off a finger.",
+          "A candle used to sit there.",
+          "People used to hang it on poles."
+        ],
+        "explanation": "This is how the bread was stored under the roof. Crispbread originally comes from Sweden and Finland. It was first made in Germany in 1927."
+      }
+    }
+  }
+]

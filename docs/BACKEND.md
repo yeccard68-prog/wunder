@@ -1476,3 +1476,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: das Jahr, seit dem die Steinlaus im Wörterbuch steht (in der Quelle uneinheitlich), der Markenname hinter den Comic-Übersetzungen, der Name des Motorroller-Herstellers.
 - **Stand**: 4.207 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-6.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit de04331, live seit 19:52 Uhr (1.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.207 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
+
+## 173. 60 Fragen aus allen 14 Bereichen, siebte Runde (1.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf in Natur, Geschichte, Unternehmen und Wissenschaft, je vier in den anderen zehn Bereichen. Tiere `ti286`–`ti289`: Erdwolf, Taubenschwänzchen, Igelfische, Galagos. Natur `eg224`–`eg228`: Klatschmohn, Kautschukbaum, Kapokbaum, Agaven, Stechpalmen. Geschichte `hg182`–`hg186`: Triclinium, Diskos von Phaistos, Kirchenbuch, Terra Sigillata, Pflug. Kunst `kn265`–`kn268`: Strebewerk, künstliche Ruine, Guckkasten, Kare-san-sui. Musik `mk263`–`mk266`: Calypso, Boogie-Woogie, Volkslied, Mariachi. Wirtschaft `e259`–`e262`: Biersteuer, Großmarkt, Kaffeesteuer, Carsharing. Unternehmen `b283`–`b287`: Butler, Ghostwriter, Kürschner, Fleischer, Präparator. Wissenschaft `ns207`–`ns211`: Selen, Magnesium, Epigenetik, Zeitgleichung, Bismut. Technik `t225`–`t228`: Fahrmischer, Textmarker, Wasserflugzeug, Joystick. Weltraum `ws267`–`ws270`: Friedhofsorbit, Hubble Deep Field, Ryugu, Murchison-Meteorit. Mathe `m240`–`m243`: Osterformel, Strahlensatz, Triangulation, Nomogramm. Sprache `l263`–`l266`: Schibboleth, Versprecher, Ablaut, Winkeralphabet. Sport `sp278`–`sp281`: Wellenreiten, Springreiten, Eistanz, Buckelpiste. Kultur `cu217`–`cu220`: Tempura, Schwarzer Peter, Lederhose, Knäckebrot.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: der Überschallknall (schon `ns53` und `ns182`), der Locher (schon `b133`), die Abstandsmessung zum Mond (schon `ws185`).
+- **Stand**: 4.267 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-7.json`, die Datenbank holt sie nach dem Deploy selbst ab.
