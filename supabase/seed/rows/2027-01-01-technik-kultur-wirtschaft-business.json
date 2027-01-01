@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "t169",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "In großen Flugzeugen zeichnet eine „Black Box“ den Flug auf. Welche Farbe hat sie wirklich?",
+    "options": [
+      "Himmelblau",
+      "Tiefschwarz",
+      "Schneeweiß",
+      "Leuchtend orange"
+    ],
+    "correct_index": 3,
+    "explanation": "Mit der knalligen Farbe findet man sie leichter wieder. Fachleute sagen „Flugschreiber“ dazu. Das Gerät ist etwa so groß wie ein Schuhkarton und sehr robust: Es muss 60 Minuten lang eine Hitze von 1100 Grad aushalten und bis in 6000 Meter Wassertiefe dicht bleiben.",
+    "difficulty": 1,
+    "tags": [
+      "Flugzeug",
+      "Farben",
+      "Sicherheit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Flugschreiber",
+    "source_url": "https://de.wikipedia.org/wiki/Flugschreiber",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In large aircraft, a ‘black box’ records the flight. What colour is it really?",
+        "options": [
+          "Sky blue",
+          "Pitch black",
+          "Snow white",
+          "Bright orange"
+        ],
+        "explanation": "The bold colour makes it easier to find again. Experts call it a flight recorder. The device is about the size of a shoebox and very tough: it has to withstand a heat of 1,100 degrees for 60 minutes and stay watertight down to a depth of 6,000 metres."
+      }
+    }
+  },
+  {
+    "id": "t170",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "In den 1920er Jahren standen Zapfsäulen oft auf dem Gehsteig vor einem Gasthof oder Kaufhaus. Wie kam man an das Benzin?",
+    "options": [
+      "Man warf eine Münze in die Säule",
+      "Man klopfte am Geschäft und wurde bedient",
+      "Man bestellte es am Tag vorher per Brief",
+      "Man pumpte es selbst und zahlte im Rathaus"
+    ],
+    "correct_index": 1,
+    "explanation": "Gepumpt wurde von Hand. An einem Glaszylinder mit Skala konnte man ablesen, wie viel Benzin in den Tank lief. Erst ab Mitte der 1930er Jahre gab es Zapfsäulen mit einem Zählwerk, das auch den Preis anzeigte.",
+    "difficulty": 2,
+    "tags": [
+      "Auto",
+      "Benzin",
+      "Tankstelle"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zapfsäule",
+    "source_url": "https://de.wikipedia.org/wiki/Zapfsäule",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 1920s, petrol pumps in Germany often stood on the pavement outside an inn or a department store. How did you get your petrol?",
+        "options": [
+          "You put a coin into the pump",
+          "You knocked at the shop and were served",
+          "You ordered it by letter the day before",
+          "You pumped it yourself and paid at the town hall"
+        ],
+        "explanation": "The pumping was done by hand. A glass cylinder with a scale showed how much petrol was flowing into the tank. Pumps with a counter that also displayed the price only appeared from the mid-1930s."
+      }
+    }
+  },
+  {
+    "id": "t171",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Viele Standseilbahnen haben zwei Wagen an einem Seil: Einer fährt hinauf, der andere hinunter. Was ist der Vorteil?",
+    "options": [
+      "Das Seil kann sich so nicht verknoten",
+      "Die Wagen fahren dadurch doppelt so schnell",
+      "Die Wagen halten sich fast im Gleichgewicht",
+      "Man braucht keine Schienen"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Wagen, der hinunterfährt, hilft beim Hochziehen des anderen. Der Motor muss deshalb nur wenig Kraft aufbringen. Früher ging es oft sogar ganz ohne Motor: Man füllte oben Wasser in den Wagen, und sein Gewicht zog den unteren hinauf.",
+    "difficulty": 2,
+    "tags": [
+      "Seilbahn",
+      "Gleichgewicht",
+      "Berge"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Standseilbahn",
+    "source_url": "https://de.wikipedia.org/wiki/Standseilbahn",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many funicular railways have two cars on one cable: one goes up while the other comes down. What is the advantage?",
+        "options": [
+          "It stops the cable from getting knotted",
+          "It makes the cars go twice as fast",
+          "The cars almost balance each other",
+          "You do not need any rails"
+        ],
+        "explanation": "The car going down helps to pull the other one up. The motor therefore needs only a little power. In the past, it often worked without any motor at all: water was poured into the car at the top, and its weight pulled up the one at the bottom."
+      }
+    }
+  },
+  {
+    "id": "t172",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Was macht ein „Storchenschnabel“, den ein Gelehrter im Jahr 1603 erfand?",
+    "options": [
+      "Er zählt die Schritte beim Gehen",
+      "Er greift Obst aus hohen Bäumen",
+      "Er zieht Nägel aus der Wand",
+      "Er vergrößert oder verkleinert Zeichnungen"
+    ],
+    "correct_index": 3,
+    "explanation": "Vier Leisten sind mit Gelenken verbunden. Fährt man mit einem Stift die Linien eines Bildes nach, zeichnet ein zweiter Stift dasselbe Bild in einer anderen Größe. So übertrug man früher Karten und Pläne. Das Gerät heißt auch Pantograf, heute gibt es ihn noch als Malspielzeug.",
+    "difficulty": 2,
+    "tags": [
+      "Zeichnen",
+      "Erfindung",
+      "Karten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pantograf",
+    "source_url": "https://de.wikipedia.org/wiki/Pantograf",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does a ‘stork’s bill’ do? That is the German nickname of a device a scholar invented in 1603.",
+        "options": [
+          "It counts your steps as you walk",
+          "It picks fruit from tall trees",
+          "It pulls nails out of the wall",
+          "It makes drawings larger or smaller"
+        ],
+        "explanation": "Four strips are joined with hinges. When you trace the lines of a picture with one pen, a second pen draws the same picture in a different size. This is how maps and plans used to be copied. The device is also called a pantograph, and today it still exists as a drawing toy."
+      }
+    }
+  },
+  {
+    "id": "t173",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Am 19. Januar 2038 könnten ältere Computerprogramme plötzlich glauben, es sei das Jahr 1901. Woran liegt das?",
+    "options": [
+      "Ihr Sekundenzähler läuft über",
+      "Ihre Batterien sind dann leer",
+      "An diesem Tag fallen alle Satelliten aus",
+      "Das Internet wird dann neu gestartet"
+    ],
+    "correct_index": 0,
+    "explanation": "Viele Systeme zählen die Sekunden seit dem 1. Januar 1970. Ist dafür nur ein Speicherplatz von 32 Bit vorgesehen, passt bald keine größere Zahl mehr hinein. Der Zähler springt dann in den negativen Bereich, und das Programm landet im Dezember 1901.",
+    "difficulty": 3,
+    "tags": [
+      "Computer",
+      "Zeit",
+      "Programme"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Jahr-2038-Problem",
+    "source_url": "https://de.wikipedia.org/wiki/Jahr-2038-Problem",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On 19 January 2038, older computer programs might suddenly think it is the year 1901. Why?",
+        "options": [
+          "Their counter of seconds overflows",
+          "Their batteries will be empty by then",
+          "All satellites will fail that day",
+          "The internet will be restarted then"
+        ],
+        "explanation": "Many systems count the seconds since 1 January 1970. If only 32 bits of memory are set aside for this, no larger number will fit before long. The counter then jumps to negative numbers, and the program ends up in December 1901."
+      }
+    }
+  },
+  {
+    "id": "t174",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der schottische Geistliche Robert Stirling erfand 1816 einen neuen Motor. Was wollte er damit ersetzen?",
+    "options": [
+      "Pferde, die zu viel Hafer fraßen",
+      "Dampfmaschinen, deren Kessel explodieren konnten",
+      "Windmühlen, die zu laut klapperten",
+      "Segelschiffe, die zu langsam waren"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei den neuen Dampfmaschinen mit hohem Druck platzten damals immer wieder Kessel. Stirlings Motor ist nach der Dampfmaschine die zweitälteste Maschine, die Wärme in Bewegung verwandelt. Später trieb er in Haushalten zum Beispiel Ventilatoren an.",
+    "difficulty": 2,
+    "tags": [
+      "Motor",
+      "Erfindung",
+      "Dampf"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Stirlingmotor",
+    "source_url": "https://de.wikipedia.org/wiki/Stirlingmotor",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1816, the Scottish clergyman Robert Stirling invented a new engine. What did he want to replace with it?",
+        "options": [
+          "Horses that ate too many oats",
+          "Steam engines whose boilers could explode",
+          "Windmills that rattled too loudly",
+          "Sailing ships that were too slow"
+        ],
+        "explanation": "At that time, boilers kept bursting in the new high-pressure steam engines. After the steam engine, Stirling’s is the second-oldest machine that turns heat into motion. Later, it drove things like fans in people’s homes."
+      }
+    }
+  },
+  {
+    "id": "t175",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Eine Brennstoffzelle macht aus Wasserstoff und Sauerstoff elektrischen Strom. Was kommt dabei als Abgas heraus?",
+    "options": [
+      "Helium",
+      "Ruß",
+      "Wasserdampf",
+      "Kohlendioxid"
+    ],
+    "correct_index": 2,
+    "explanation": "Wasserstoff und Sauerstoff verbinden sich nämlich zu Wasser. Die Idee ist erstaunlich alt: Der Chemiker Christian Friedrich Schönbein entdeckte das Prinzip schon 1838. Man hoffte bald, damit Kohle und Dampfmaschinen zu ersetzen, doch dann setzte sich erst einmal der Generator durch.",
+    "difficulty": 2,
+    "tags": [
+      "Wasserstoff",
+      "Strom",
+      "Energie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Brennstoffzelle",
+    "source_url": "https://de.wikipedia.org/wiki/Brennstoffzelle",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A fuel cell turns hydrogen and oxygen into electricity. What comes out as exhaust?",
+        "options": [
+          "Helium",
+          "Soot",
+          "Water vapour",
+          "Carbon dioxide"
+        ],
+        "explanation": "That is because hydrogen and oxygen combine to form water. The idea is surprisingly old: the chemist Christian Friedrich Schönbein discovered the principle as early as 1838. People soon hoped it would replace coal and steam engines, but then the generator won the day for the time being."
+      }
+    }
+  },
+  {
+    "id": "t176",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Forscher in Kanada sprühten in den 1940er Jahren bei Kälte Wasser in einen Windkanal. Was entdeckten sie dabei aus Versehen?",
+    "options": [
+      "Wie man Wolken einfärbt",
+      "Wie man Regen verhindert",
+      "Wie man Eis ohne Kälte herstellt",
+      "Wie man Schnee macht"
+    ],
+    "correct_index": 3,
+    "explanation": "Eigentlich wollten sie wissen, wie Triebwerke von Flugzeugen vereisen. Der Schnee im Windkanal störte sie sogar. Trotzdem steckt dieses Prinzip bis heute in Schneekanonen mit Propeller. Die erste Schneekanone mit Druckluft bauten 1950 Mitarbeiter eines Skiherstellers in den USA, nach einem Winter ohne Schnee.",
+    "difficulty": 2,
+    "tags": [
+      "Schnee",
+      "Zufall",
+      "Skifahren"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schneekanone",
+    "source_url": "https://de.wikipedia.org/wiki/Schneekanone",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 1940s, researchers in Canada sprayed water into a wind tunnel in the cold. What did they discover by accident?",
+        "options": [
+          "How to colour clouds",
+          "How to prevent rain",
+          "How to make ice without cold",
+          "How to make snow"
+        ],
+        "explanation": "What they really wanted to know was how aircraft engines ice up. The snow in the wind tunnel was actually a nuisance to them. Even so, this principle is still at work in snow cannons with propellers. The first compressed-air snow cannon was built in 1950 by employees of a ski maker in the USA, after a winter without snow."
+      }
+    }
+  },
+  {
+    "id": "t177",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Auf manchen Schiffen stehen hohe Zylinder, die sich im Wind drehen. Wozu sind diese Flettner-Rotoren da?",
+    "options": [
+      "Sie treiben das Schiff an wie ein Segel",
+      "Sie pumpen Regenwasser in die Tanks",
+      "Sie vertreiben Möwen vom Deck",
+      "Sie kühlen die Ladung im Bauch des Schiffs"
+    ],
+    "correct_index": 0,
+    "explanation": "Bläst Wind auf einen drehenden Zylinder, wird er quer zur Windrichtung gedrückt. Das nennt man Magnus-Effekt, und er ist viel stärker als der einfache Druck des Windes. Meist dreht ein Elektromotor den Zylinder. Bei Flaute hilft der Rotor nicht, deshalb hat so ein Schiff noch einen anderen Antrieb.",
+    "difficulty": 3,
+    "tags": [
+      "Schiffe",
+      "Wind",
+      "Antrieb"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Flettner-Rotor",
+    "source_url": "https://de.wikipedia.org/wiki/Flettner-Rotor",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some ships have tall cylinders that spin in the wind. What are these Flettner rotors for?",
+        "options": [
+          "They drive the ship like a sail",
+          "They pump rainwater into the tanks",
+          "They scare gulls away from the deck",
+          "They cool the cargo in the ship’s hold"
+        ],
+        "explanation": "When wind blows against a spinning cylinder, it is pushed at right angles to the wind. This is called the Magnus effect, and it is much stronger than the simple pressure of the wind. An electric motor usually turns the cylinder. Without wind, the rotor is no help, so a ship like this has another means of propulsion as well."
+      }
+    }
+  },
+  {
+    "id": "t178",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Unter dem Waschbecken macht das Abflussrohr eine Biegung, in der immer etwas Wasser stehen bleibt. Wozu ist das gut?",
+    "options": [
+      "Das Wasser hält das Rohr sauber",
+      "Das Wasser lässt keinen Gestank aus dem Kanal herein",
+      "Das Wasser wärmt das Becken vor",
+      "Das Wasser bremst verlorene Ringe ab"
+    ],
+    "correct_index": 1,
+    "explanation": "Das stehende Wasser verschließt das Rohr wie ein Deckel: Schmutzwasser kann hinunter, aber Gase aus der Kanalisation kommen nicht herauf. Man nennt das Geruchsverschluss oder Siphon. Alexander Cumming, der Erfinder des modernen Wasserklosetts, bekam dafür 1775 in England ein Patent.",
+    "difficulty": 1,
+    "tags": [
+      "Waschbecken",
+      "Geruch",
+      "Erfindung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Geruchsverschluss",
+    "source_url": "https://de.wikipedia.org/wiki/Geruchsverschluss",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Under the washbasin, the drainpipe has a bend in which some water always remains. What is that good for?",
+        "options": [
+          "The water keeps the pipe clean",
+          "The water keeps out the stench from the sewer",
+          "The water warms up the basin",
+          "The water slows down lost rings"
+        ],
+        "explanation": "The standing water closes the pipe like a lid: dirty water can go down, but gases from the sewer cannot come up. It is called a trap or siphon. Alexander Cumming, the inventor of the modern flush toilet, was granted a patent for it in England in 1775."
+      }
+    }
+  },
+  {
+    "id": "cu152",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "In Deutschland holt die Zahnfee den ausgefallenen Milchzahn. Wer kommt in Frankreich?",
+    "options": [
+      "Ein alter Storch",
+      "Eine kleine Maus",
+      "Ein Eichhörnchen",
+      "Ein Zwerg mit Zange"
+    ],
+    "correct_index": 1,
+    "explanation": "Sie heißt „La Petite Souris“, und auch sie findet den Zahn unter dem Kopfkissen. Am Morgen liegt dort eine kleine Überraschung, zum Beispiel etwas Geld. Die Zahnfee selbst ist gar nicht so alt: Eine der ersten Erwähnungen steht in einer Zeitung aus Chicago von 1908.",
+    "difficulty": 1,
+    "tags": [
+      "Zähne",
+      "Frankreich",
+      "Brauch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zahnfee",
+    "source_url": "https://de.wikipedia.org/wiki/Zahnfee",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany, as in Britain, the tooth fairy collects a milk tooth that has fallen out. Who comes in France?",
+        "options": [
+          "An old stork",
+          "A little mouse",
+          "A squirrel",
+          "A dwarf with pliers"
+        ],
+        "explanation": "She is called ‘La Petite Souris’, and she, too, finds the tooth under the pillow. In the morning, there is a little surprise, such as some money. The tooth fairy herself is not that old: one of the first mentions is in a Chicago newspaper from 1908."
+      }
+    }
+  },
+  {
+    "id": "cu153",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "In viele japanische Teeräume kommt man nur auf Knien, weil der Eingang so niedrig ist. Warum hat man ihn so gebaut?",
+    "options": [
+      "Damit niemand Möbel hinaustragen kann",
+      "Damit kein Regen hineinweht",
+      "Damit alle bescheiden und als Gleiche eintreten",
+      "Damit sich Tiere nicht hineintrauen"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Kriecheingang ist knapp einen Meter hoch. An der Schwelle sollen alle gesellschaftlichen Unterschiede abgelegt werden. Drinnen ist es klein und schlicht, Möbel gibt es nicht. Oft ist in der Mitte eine Grube für ein Holzkohlenfeuer, über dem das Teewasser heiß wird.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Tee",
+      "Zeremonie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Japanische Teezeremonie",
+    "source_url": "https://de.wikipedia.org/wiki/Japanische Teezeremonie",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "You can only enter many Japanese tea rooms on your knees because the entrance is so low. Why was it built like that?",
+        "options": [
+          "So that nobody can carry out the furniture",
+          "So that no rain blows in",
+          "So that everyone enters humbly and as equals",
+          "So that animals do not dare to go in"
+        ],
+        "explanation": "The crawl-in entrance is just under a metre high. All social differences are meant to be left behind at the threshold. Inside, it is small and simple, and there is no furniture. Often there is a pit in the middle for a charcoal fire that heats the water for the tea."
+      }
+    }
+  },
+  {
+    "id": "cu154",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "In Japan schlägt man Geschenke oft in ein Tuch ein, das Furoshiki. Was bedeutet der Name ungefähr?",
+    "options": [
+      "„Reis-Sack“",
+      "„Glücks-Segel“",
+      "„Zauber-Beutel“",
+      "„Bade-Tuch“"
+    ],
+    "correct_index": 3,
+    "explanation": "In öffentlichen Badehäusern bewahrte man früher seine Kleidung in solchen Tüchern auf. Heute knotet man darin Geschenke oder die Box mit dem Mittagessen ein. Beim Essen dient das Tuch dann gleich als Tischset oder Serviette.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Geschenke",
+      "Verpackung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Furoshiki",
+    "source_url": "https://de.wikipedia.org/wiki/Furoshiki",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Japan, presents are often wrapped in a cloth called a furoshiki. What does the name roughly mean?",
+        "options": [
+          "‘Rice sack’",
+          "‘Lucky sail’",
+          "‘Magic pouch’",
+          "‘Bath cloth’"
+        ],
+        "explanation": "In public bathhouses, people used to keep their clothes in cloths like these. Today, they are knotted around presents or the box with your lunch. While you eat, the cloth then serves as a place mat or napkin."
+      }
+    }
+  },
+  {
+    "id": "cu155",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Im Nordwesten Amerikas stehen hohe, geschnitzte Pfähle, oft „Totempfähle“ genannt. Was hatten sie für eine Aufgabe?",
+    "options": [
+      "Sie zeigten die Stellung einer Familie",
+      "Sie wurden als Götter angebetet",
+      "Sie wiesen Schiffen den Weg in den Hafen",
+      "Sie hielten Bären vom Dorf fern"
+    ],
+    "correct_index": 0,
+    "explanation": "Missionare hielten die Pfähle für heilig, doch sie irrten sich: Ihre Aufgabe war sozial und politisch. Statt „Totempfahl“ sagt man auch „Wappenpfahl“. Die bemalten Figuren sitzen übereinander auf einem großen Baumstamm. Aufgestellt wurde so ein Pfahl bei einem Fest, dem Potlatch.",
+    "difficulty": 2,
+    "tags": [
+      "Amerika",
+      "Schnitzen",
+      "Familie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wappenpfahl",
+    "source_url": "https://de.wikipedia.org/wiki/Wappenpfahl",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the north-west of America, there are tall carved poles, often called ‘totem poles’. What was their purpose?",
+        "options": [
+          "They showed the standing of a family",
+          "They were worshipped as gods",
+          "They guided ships into the harbour",
+          "They kept bears away from the village"
+        ],
+        "explanation": "Missionaries thought the poles were sacred, but they were wrong: their purpose was social and political. In German, they are also called ‘heraldic poles’. The painted figures sit one above the other on a large tree trunk. Such a pole was put up at a feast, the potlatch."
+      }
+    }
+  },
+  {
+    "id": "cu156",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was geschieht nach dem Glauben der Ojibwe mit schlechten Träumen, wenn über dem Bett ein Traumfänger hängt?",
+    "options": [
+      "Sie verwandeln sich in gute Träume",
+      "Sie bleiben im Netz hängen",
+      "Sie fliegen zum Mond zurück",
+      "Sie wecken den Schläfer sofort auf"
+    ],
+    "correct_index": 1,
+    "explanation": "Die guten Träume schlüpfen durch das Netz, die schlechten verfangen sich darin und vergehen in der Morgensonne. Das Netz wird in einen Reifen aus Weide geknüpft. In der Sprache der Ojibwe, die in Nordamerika leben, hängt der Name mit dem Wort für „Spinne“ zusammen.",
+    "difficulty": 1,
+    "tags": [
+      "Träume",
+      "Nordamerika",
+      "Glaube"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Traumfänger",
+    "source_url": "https://de.wikipedia.org/wiki/Traumfänger",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do the Ojibwe believe happens to bad dreams when a dreamcatcher hangs above the bed?",
+        "options": [
+          "They turn into good dreams",
+          "They get caught in the net",
+          "They fly back to the moon",
+          "They wake the sleeper at once"
+        ],
+        "explanation": "The good dreams slip through the net, while the bad ones get caught in it and fade in the morning sun. The net is woven into a hoop made of willow. In the language of the Ojibwe, who live in North America, its name is related to the word for ‘spider’."
+      }
+    }
+  },
+  {
+    "id": "cu157",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Poesiealben kennt man vor allem aus der Schule. Wer schrieb im 19. Jahrhundert hauptsächlich hinein?",
+    "options": [
+      "Nur Lehrer",
+      "Nur Königinnen und Könige",
+      "Erwachsene",
+      "Nur Kinder unter zehn Jahren"
+    ],
+    "correct_index": 2,
+    "explanation": "Vor allem in literarischen Kreisen „verewigte“ man sich mit Versen und kleinen Kunstwerken. Typisch waren getrocknete Blumen oder sogar geflochtene Haarsträhnen. Der Brauch ist noch älter: Schon im 16. Jahrhundert trugen Freunde Namen, Wappen und Wahlspruch in ein Stammbuch ein.",
+    "difficulty": 2,
+    "tags": [
+      "Freundschaft",
+      "Verse",
+      "Album"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Poesiealbum",
+    "source_url": "https://de.wikipedia.org/wiki/Poesiealbum",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany, friendship albums with little verses are mainly known from school. Who mostly wrote in them in the 19th century?",
+        "options": [
+          "Only teachers",
+          "Only kings and queens",
+          "Adults",
+          "Only children under ten"
+        ],
+        "explanation": "People in literary circles, above all, ‘immortalised’ themselves with verses and little works of art. Dried flowers or even braided locks of hair were typical. The custom is older still: as early as the 16th century, friends entered their names, coats of arms and mottos in a book."
+      }
+    }
+  },
+  {
+    "id": "cu158",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Zu Silvester verschenkt man gern Glücksklee im Topf. Warum hat daran jedes Blatt vier Teile?",
+    "options": [
+      "Er wächst nur in Vollmondnächten",
+      "Gärtner zupfen alle anderen Blätter ab",
+      "Das vierte Blättchen wird angeklebt",
+      "Es ist gar kein Klee, sondern Sauerklee"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Pflanze stammt aus Mexiko, und vierteilige Blätter sind bei ihr ganz normal. Glück soll eigentlich etwas anderes bringen: der Fund eines vierblättrigen Kleeblatts auf der Wiese. Dort haben die Blätter fast immer nur drei Teile, deshalb ist so ein Fund selten.",
+    "difficulty": 2,
+    "tags": [
+      "Glück",
+      "Silvester",
+      "Pflanzen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Glücksklee",
+    "source_url": "https://de.wikipedia.org/wiki/Glücksklee",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On New Year’s Eve, Germans like to give each other pots of lucky clover. Why does every leaf have four parts?",
+        "options": [
+          "It only grows on nights with a full moon",
+          "Gardeners pluck off all the other leaves",
+          "The fourth leaflet is glued on",
+          "It is not clover at all, but wood sorrel"
+        ],
+        "explanation": "The plant comes from Mexico, and four-part leaves are quite normal for it. It is really something else that is supposed to bring luck: finding a four-leaf clover in a meadow. There, the leaves almost always have only three parts, which makes such a find rare."
+      }
+    }
+  },
+  {
+    "id": "cu159",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was gilt beim Handkuss nach traditioneller Etikette als Fehler?",
+    "options": [
+      "Die Hand wirklich zu küssen",
+      "Sich dabei vorzubeugen",
+      "Danach Blickkontakt aufzunehmen",
+      "Die rechte Hand zu nehmen"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Kuss wird nur angedeutet. Wer die Hand tatsächlich küsst, macht damit unter Umständen eine Liebeserklärung. Falsch ist es auch, die Hand zu fest zu halten oder sie ruckartig hochzuziehen. Trägt die Dame Handschuhe, darf sie sie anbehalten.",
+    "difficulty": 2,
+    "tags": [
+      "Benimm",
+      "Gruß",
+      "Etikette"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Handkuss",
+    "source_url": "https://de.wikipedia.org/wiki/Handkuss",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "According to traditional etiquette, what is considered a mistake when kissing a lady’s hand?",
+        "options": [
+          "Actually kissing the hand",
+          "Bending forward while doing so",
+          "Making eye contact afterwards",
+          "Taking the right hand"
+        ],
+        "explanation": "The kiss is only hinted at. Anyone who really kisses the hand may be making a declaration of love. It is also wrong to hold the hand too tightly or to jerk it upwards. If the lady is wearing gloves, she may keep them on."
+      }
+    }
+  },
+  {
+    "id": "cu160",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Beim Käsefondue in der Schweiz fällt dein Brotstück in den Topf. Was verlangt ein verbreiteter Brauch?",
+    "options": [
+      "Das Brot mit der Hand herausfischen",
+      "Den ganzen Topf allein aufessen",
+      "Eine Runde ausgeben oder ein Lied singen",
+      "Den Platz mit dem Nachbarn tauschen"
+    ],
+    "correct_index": 2,
+    "explanation": "Solche Regeln sind überall ein bisschen anders. Der Name „Fondue“ kommt vom französischen Wort für „geschmolzen“. In der Schweiz gilt das Gericht als Nationalgericht. Zum Käse kommt meist etwas Maisstärke: Sie verhindert, dass sich Fett und Wasser trennen.",
+    "difficulty": 1,
+    "tags": [
+      "Schweiz",
+      "Käse",
+      "Essen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Käsefondue",
+    "source_url": "https://de.wikipedia.org/wiki/Käsefondue",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "While eating cheese fondue in Switzerland, you drop your piece of bread in the pot. What does a common custom demand?",
+        "options": [
+          "Fish the bread out with your hand",
+          "Finish the whole pot on your own",
+          "Buy a round or sing a song",
+          "Swap seats with your neighbour"
+        ],
+        "explanation": "Such rules vary a little from place to place. The name ‘fondue’ comes from the French word for ‘melted’. In Switzerland, it is regarded as a national dish. A little cornflour is usually added to the cheese: it stops the fat and water from separating."
+      }
+    }
+  },
+  {
+    "id": "cu161",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Am 1. April 1957 zeigte das britische Fernsehen einen Film über eine besondere Ernte. Was pflückte man dort angeblich von den Bäumen?",
+    "options": [
+      "Lakritzschnecken",
+      "Teebeutel",
+      "Käsestangen",
+      "Spaghetti"
+    ],
+    "correct_index": 3,
+    "explanation": "Etwa acht Millionen Menschen sahen den Aprilscherz. Hunderte riefen danach beim Sender an, und manche wollten wissen, wie man Spaghetti selbst anbaut. In Deutschland ist die Redensart „in den April schicken“ zum ersten Mal 1618 überliefert, und zwar in Bayern.",
+    "difficulty": 1,
+    "tags": [
+      "Aprilscherz",
+      "Fernsehen",
+      "Nudeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Aprilscherz",
+    "source_url": "https://de.wikipedia.org/wiki/Aprilscherz",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On 1 April 1957, British television showed a film about a special harvest. What were people supposedly picking from the trees?",
+        "options": [
+          "Liquorice wheels",
+          "Tea bags",
+          "Cheese straws",
+          "Spaghetti"
+        ],
+        "explanation": "About eight million people saw the April Fool’s joke. Hundreds called the broadcaster afterwards, and some wanted to know how to grow spaghetti themselves. In Germany, the phrase for playing an April Fool’s joke, literally ‘to send someone into April’, was first recorded in Bavaria in 1618."
+      }
+    }
+  },
+  {
+    "id": "e193",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Bis 1983 gab es in der Bundesrepublik ein Monopol auf ein kleines Alltagsding. Nur eine Gesellschaft durfte es vertreiben. Was war es?",
+    "options": [
+      "Bleistifte",
+      "Streichhölzer",
+      "Büroklammern",
+      "Wäscheklammern"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Regel stammte aus dem Jahr 1930: Ein schwedischer Industrieller lieh Deutschland damals sehr viel Geld und bekam dafür das Geschäft mit den Streichhölzern. Solche Verträge schloss er mit vielen Ländern. Frankreich hatte schon ab 1872 ein eigenes Monopol.",
+    "difficulty": 2,
+    "tags": [
+      "Monopol",
+      "Streichhölzer",
+      "Handel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zündwarenmonopol",
+    "source_url": "https://de.wikipedia.org/wiki/Zündwarenmonopol",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Until 1983, there was a monopoly on a small everyday item in West Germany. Only one company was allowed to distribute it. What was it?",
+        "options": [
+          "Pencils",
+          "Matches",
+          "Paper clips",
+          "Clothes pegs"
+        ],
+        "explanation": "The rule dated from 1930: a Swedish industrialist lent Germany a great deal of money at the time and was given the match business in return. He made deals like this with many countries. France had had a monopoly of its own since 1872."
+      }
+    }
+  },
+  {
+    "id": "e194",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Mit bestimmten Ziegeln konnte man früher tauschen, fast wie mit Geld. Woraus bestanden sie?",
+    "options": [
+      "Aus getrocknetem Honig",
+      "Aus gebackenem Salzteig",
+      "Aus gepresstem Tee",
+      "Aus gefrorener Milch"
+    ],
+    "correct_index": 2,
+    "explanation": "Dafür presst man gemahlene Teeblätter fest in eine Form. Zum Trinken bricht man einfach ein Stück ab. Die Mongolen kochen solchen Tee mit Milch, Fett und etwas geröstetem Mehl und geben ein wenig Salz dazu. Das Ergebnis erinnert eher an eine Suppe.",
+    "difficulty": 2,
+    "tags": [
+      "Tee",
+      "Tauschen",
+      "Geld"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tee",
+    "source_url": "https://de.wikipedia.org/wiki/Tee",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Certain bricks could once be used for bartering, almost like money. What were they made of?",
+        "options": [
+          "Dried honey",
+          "Baked salt dough",
+          "Pressed tea",
+          "Frozen milk"
+        ],
+        "explanation": "To make them, ground tea leaves are pressed firmly into a mould. To drink the tea, you simply break off a piece. The Mongols boil this kind of tea with milk, fat and a little roasted flour and add a pinch of salt. The result is more like a soup."
+      }
+    }
+  },
+  {
+    "id": "e195",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Der Ökonom Adam Smith schrieb von einer „unsichtbaren Hand“. Welche Idee steckt dahinter?",
+    "options": [
+      "Maschinen ersetzen bald alle Menschen",
+      "Der Staat lenkt heimlich alle Preise",
+      "Diebe sind der größte Feind des Handels",
+      "Wer für sich selbst sorgt, nützt oft auch allen"
+    ],
+    "correct_index": 3,
+    "explanation": "Wer gute Ware anbietet, um Geld zu verdienen, hilft nebenbei auch seinen Kunden. So kann das Wohl aller wachsen, ohne dass es jemand plant. Ob Smith es genau so meinte, ist umstritten. Das Bild selbst ist älter: 1703 dankte ein Kapitän nach einem Sturm der „unsichtbaren Hand der Vorsehung“.",
+    "difficulty": 2,
+    "tags": [
+      "Markt",
+      "Eigennutz",
+      "Ökonomen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Unsichtbare Hand",
+    "source_url": "https://de.wikipedia.org/wiki/Unsichtbare Hand",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The economist Adam Smith wrote about an ‘invisible hand’. What is the idea behind it?",
+        "options": [
+          "Machines will soon replace all people",
+          "The state secretly controls all prices",
+          "Thieves are the greatest enemy of trade",
+          "People who look after themselves often help everyone"
+        ],
+        "explanation": "Anyone who offers good products in order to earn money also helps their customers along the way. The common good can grow without anyone planning it. Whether Smith meant it exactly like this is disputed. The image itself is older: in 1703, a captain thanked the ‘invisible hand of Providence’ after a storm."
+      }
+    }
+  },
+  {
+    "id": "e196",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Die Vereinten Nationen vergleichen jedes Jahr, wie weit Länder entwickelt sind. Was zählt dabei außer dem Einkommen?",
+    "options": [
+      "Lebenserwartung und Ausbildung",
+      "Fläche und Höhe der Berge",
+      "Sonnenstunden und Regentage",
+      "Siege bei Olympischen Spielen"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Index heißt kurz HDI und erscheint seit 1990. Die Idee dahinter: Geld allein verrät zu wenig darüber, wie gut es den Menschen geht. Deshalb schaut man zum Beispiel auch, wie viele Jahre eine 25-jährige Person zur Schule gegangen ist.",
+    "difficulty": 2,
+    "tags": [
+      "Entwicklung",
+      "Länder",
+      "Statistik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Index der menschlichen Entwicklung",
+    "source_url": "https://de.wikipedia.org/wiki/Index der menschlichen Entwicklung",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Every year, the United Nations compares how developed countries are. What counts besides income?",
+        "options": [
+          "Life expectancy and education",
+          "Area and height of the mountains",
+          "Hours of sunshine and rainy days",
+          "Victories at the Olympic Games"
+        ],
+        "explanation": "The index is called the HDI for short and has been published since 1990. The idea behind it: money alone says too little about how well people are doing. That is why it also looks, for example, at how many years a 25-year-old has spent at school."
+      }
+    }
+  },
+  {
+    "id": "e197",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Banken müssen in vielen Ländern etwas Geld fest bei der Zentralbank liegen lassen. Wogegen sollte das ursprünglich schützen?",
+    "options": [
+      "Gegen Falschgeld an der Kasse",
+      "Gegen einen Ansturm von Kunden, die ihr Geld wollen",
+      "Gegen verlorene Sparbücher",
+      "Gegen zu hohe Gehälter in der Bank"
+    ],
+    "correct_index": 1,
+    "explanation": "Wollen in einer Krise sehr viele Menschen auf einmal Geld abheben, braucht die Bank einen Vorrat. Das Pflichtguthaben heißt Mindestreserve. Zum ersten Mal verlangte sie der US-Staat New York im Jahr 1838. Einige Länder, zum Beispiel Kanada und Schweden, kommen heute ohne sie aus.",
+    "difficulty": 3,
+    "tags": [
+      "Banken",
+      "Zentralbank",
+      "Sicherheit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mindestreserve",
+    "source_url": "https://de.wikipedia.org/wiki/Mindestreserve",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In many countries, banks have to leave some money at the central bank. What was this originally meant to protect against?",
+        "options": [
+          "Counterfeit money at the counter",
+          "A rush of customers wanting their money",
+          "Lost savings books",
+          "Salaries at the bank that are too high"
+        ],
+        "explanation": "If a great many people want to withdraw money at once in a crisis, the bank needs a reserve. The compulsory deposit is called the minimum reserve. It was first required by the US state of New York in 1838. Some countries, such as Canada and Sweden, now do without it."
+      }
+    }
+  },
+  {
+    "id": "e198",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Auf einer Packung Kaffee steht, dass er fair gehandelt ist. Was bekommen die Erzeuger dann?",
+    "options": [
+      "Einen Anteil am Supermarkt",
+      "Eine Reise nach Europa",
+      "Einen festgelegten Mindestpreis",
+      "Jedes Jahr eine neue Maschine"
+    ],
+    "correct_index": 2,
+    "explanation": "Auch wenn Kaffee auf dem Weltmarkt billiger wird, sollen sie ein verlässliches Einkommen haben. Dazu kommen Regeln für Umwelt und Arbeit. Welcher Preis gerecht ist, darüber wird viel diskutiert. Den ersten fair gehandelten Kaffee der Welt verkaufte man 1973 in den Niederlanden.",
+    "difficulty": 1,
+    "tags": [
+      "Kaffee",
+      "Gerechtigkeit",
+      "Preise"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fairer Handel",
+    "source_url": "https://de.wikipedia.org/wiki/Fairer Handel",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A packet of coffee says that it is fair trade. What do the producers get in that case?",
+        "options": [
+          "A share in the supermarket",
+          "A trip to Europe",
+          "A fixed minimum price",
+          "A new machine every year"
+        ],
+        "explanation": "Even when coffee gets cheaper on the world market, they are meant to have a reliable income. There are also rules for the environment and for work. What makes a price fair is the subject of much debate. The world’s first fair-trade coffee was sold in the Netherlands in 1973."
+      }
+    }
+  },
+  {
+    "id": "e199",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Im Film tragen Diebe oft ganze Stapel Goldbarren davon. Wie viel wiegt ein einziger Standardbarren im internationalen Handel?",
+    "options": [
+      "Rund 80 Kilogramm",
+      "Rund 1 Kilogramm",
+      "Rund 3 Kilogramm",
+      "Rund 12 Kilogramm"
+    ],
+    "correct_index": 3,
+    "explanation": "Genau genommen sind es meist 400 Feinunzen, also rund 12,44 Kilogramm. Zehn Barren zusammen sind schwerer als die meisten Erwachsenen, kaum ein Dieb könnte sie also schleppen. Auf jedem Barren stehen der Hersteller, das Jahr und eine Seriennummer. So lässt sich jeder einzelne wiedererkennen.",
+    "difficulty": 2,
+    "tags": [
+      "Gold",
+      "Gewicht",
+      "Handel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Barren (Metall)",
+    "source_url": "https://de.wikipedia.org/wiki/Barren (Metall)",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In films, thieves often carry off whole stacks of gold bars. How much does a single standard bar in international trade weigh?",
+        "options": [
+          "About 80 kilograms",
+          "About 1 kilogram",
+          "About 3 kilograms",
+          "About 12 kilograms"
+        ],
+        "explanation": "To be precise, it is usually 400 fine ounces, or about 12.44 kilograms. Ten bars together are heavier than most adults, so hardly any thief could carry them. Each bar shows the manufacturer, the year and a serial number. That way, every single one can be identified."
+      }
+    }
+  },
+  {
+    "id": "e200",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Eine Stadt „verkauft ihr Tafelsilber“. Was ist damit meistens gemeint?",
+    "options": [
+      "Sie gibt wertvollen Besitz her, um an Geld zu kommen",
+      "Sie versteigert alte Löffel aus dem Rathaus",
+      "Sie schafft das Bargeld ab",
+      "Sie verschenkt Besteck an ihre Bürger"
+    ],
+    "correct_index": 0,
+    "explanation": "Echtes Tafelsilber ist kostbares Geschirr und Besteck für festliche Tische. Verkauft man es, kommt einmal Geld herein, und dann ist es weg. So ist es auch, wenn eine Stadt ihre Häuser verkauft: Muss sie die Räume danach mieten, zahlt sie dafür jeden Monat.",
+    "difficulty": 2,
+    "tags": [
+      "Redensart",
+      "Besitz",
+      "Stadt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tafelsilber",
+    "source_url": "https://de.wikipedia.org/wiki/Tafelsilber",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A town ‘sells the family silver’. What does that usually mean?",
+        "options": [
+          "It parts with valuable property to get money",
+          "It auctions off old spoons from the town hall",
+          "It abolishes cash",
+          "It gives its citizens cutlery as a present"
+        ],
+        "explanation": "Real family silver is precious crockery and cutlery for festive tables. If you sell it, money comes in once, and then the silver is gone. It is the same when a town sells its buildings: if it then has to rent the rooms, it pays for them every month."
+      }
+    }
+  },
+  {
+    "id": "e201",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Bei einer Ausgrabung tauchen alte Münzen auf. Warum freuen sich Fachleute darüber ganz besonders?",
+    "options": [
+      "Münzen muss man nie reinigen",
+      "Münzen verraten oft, wie alt ein Fund ist",
+      "Jede alte Münze macht ihren Finder reich",
+      "Münzen zeigen den Weg zum nächsten Schatz"
+    ],
+    "correct_index": 1,
+    "explanation": "Das hilft vor allem bei Zeiten, aus denen es nur wenige Schriften gibt. Die Wissenschaft vom Geld und seiner Geschichte heißt Numismatik. Sie untersucht nicht nur Münzen, sondern auch Geldscheine, Medaillen und Jetons. Auch das Sammeln von Münzen nennt man oft so.",
+    "difficulty": 2,
+    "tags": [
+      "Münzen",
+      "Ausgrabung",
+      "Forschung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Numismatik",
+    "source_url": "https://de.wikipedia.org/wiki/Numismatik",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Old coins turn up during an excavation. Why are experts especially pleased about them?",
+        "options": [
+          "Coins never need to be cleaned",
+          "Coins often reveal how old a find is",
+          "Every old coin makes its finder rich",
+          "Coins show the way to the next treasure"
+        ],
+        "explanation": "This is particularly helpful for periods that left few written records. The study of money and its history is called numismatics. It looks not only at coins, but also at banknotes, medals and tokens. Collecting coins is often called numismatics, too."
+      }
+    }
+  },
+  {
+    "id": "e202",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Für ein Eis hättest du 3 Euro bezahlt, es kostet aber nur 2. Wie nennen Ökonomen den Euro, den du dir sparst?",
+    "options": [
+      "Taschengeldbonus",
+      "Eisdividende",
+      "Konsumentenrente",
+      "Sommerzins"
+    ],
+    "correct_index": 2,
+    "explanation": "Gemeint ist der Unterschied zwischen dem, was man höchstens zahlen würde, und dem echten Preis. Mit der Rente im Alter hat das nichts zu tun. Für Verkäufer gibt es ein Gegenstück, die Produzentenrente. Schon 1844 beschäftigte sich Jules Dupuit mit dieser Idee.",
+    "difficulty": 3,
+    "tags": [
+      "Preise",
+      "Kaufen",
+      "Begriffe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Konsumentenrente",
+    "source_url": "https://de.wikipedia.org/wiki/Konsumentenrente",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "You would have paid 3 euros for an ice cream, but it only costs 2. What do economists call the euro you save?",
+        "options": [
+          "Pocket-money bonus",
+          "Ice-cream dividend",
+          "Consumer surplus",
+          "Summer interest"
+        ],
+        "explanation": "It is the difference between the most you would pay and the actual price. The German term literally means ‘consumer’s pension’, although it has nothing to do with old age. Sellers have a counterpart, the producer surplus. Jules Dupuit was already exploring this idea in 1844."
+      }
+    }
+  },
+  {
+    "id": "b218",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Beim „Buzzword-Bingo“ streicht man in einer langweiligen Besprechung Felder auf einer Karte ab. Was steht auf den Feldern?",
+    "options": [
+      "Uhrzeiten bis zum Feierabend",
+      "Die Namen der Kollegen",
+      "Schlagwörter, die ständig fallen",
+      "Zahlen aus dem Jahresbericht"
+    ],
+    "correct_index": 2,
+    "explanation": "Sobald jemand eines der Wörter sagt, wird es gestrichen. Wer eine ganze Reihe voll hat, soll nach den Regeln aufstehen und „Bingo!“ rufen. Das Spiel entstand 1993 in einer Computerfirma in den USA und macht sich über Vorträge lustig, die aus leeren Wörtern bestehen.",
+    "difficulty": 1,
+    "tags": [
+      "Büro",
+      "Sprache",
+      "Spiel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Buzzword-Bingo",
+    "source_url": "https://de.wikipedia.org/wiki/Buzzword-Bingo",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In ‘buzzword bingo’, you cross off squares on a card during a boring meeting. What is written in the squares?",
+        "options": [
+          "Times left until the end of work",
+          "The names of your colleagues",
+          "Buzzwords that come up all the time",
+          "Figures from the annual report"
+        ],
+        "explanation": "As soon as someone says one of the words, it is crossed off. According to the rules, anyone who fills a whole row should stand up and shout ‘Bingo!’ The game was created at a computer company in the USA in 1993 and pokes fun at talks made up of empty words."
+      }
+    }
+  },
+  {
+    "id": "b219",
+    "kind": "question",
+    "category_id": "business",
+    "question": "In vielen Büros darf man sich freitags lockerer anziehen. Was durften Angestellte auf Hawaii ab 1966 am Freitag tragen?",
+    "options": [
+      "Taucheranzüge",
+      "Badehosen",
+      "Schlafanzüge",
+      "Hawaiihemden"
+    ],
+    "correct_index": 3,
+    "explanation": "Dort hieß der Tag „Aloha Friday“. Weltweit bekannt wurde der lässige Freitag erst in den 1990er Jahren, auch weil feine Bürokleidung teuer war. In manchen Firmen, in denen alle immer leger kommen, macht man es inzwischen umgekehrt: Dort zieht man sich freitags extra schick an.",
+    "difficulty": 1,
+    "tags": [
+      "Kleidung",
+      "Büro",
+      "Hawaii"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Casual Friday",
+    "source_url": "https://de.wikipedia.org/wiki/Casual Friday",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In many offices, people can dress more casually on Fridays. What were employees in Hawaii allowed to wear on Fridays from 1966?",
+        "options": [
+          "Wetsuits",
+          "Swimming trunks",
+          "Pyjamas",
+          "Hawaiian shirts"
+        ],
+        "explanation": "There, the day was called ‘Aloha Friday’. Casual Friday only became widely known in the 1990s, partly because smart office clothes were expensive. Some companies where everyone always dresses casually now do it the other way round: on Fridays, people there dress up specially."
+      }
+    }
+  },
+  {
+    "id": "b220",
+    "kind": "question",
+    "category_id": "business",
+    "question": "In Japan gibt es Kapselhotels, in denen vor allem Geschäftsreisende schlafen. Wie groß ist so ein „Zimmer“?",
+    "options": [
+      "So groß wie eine Garage",
+      "Kaum größer als eine Matratze",
+      "So groß wie ein Klassenzimmer",
+      "So groß wie ein Schwimmbad"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Kabine hat etwa 2 Quadratmeter Boden und ist 1,20 Meter hoch. Fernseher und Radio passen trotzdem hinein, Waschbecken und Toiletten teilt man sich. Das erste Kapselhotel eröffnete 1979 in Osaka. Eine Nacht dort ist viel billiger als in einem normalen Hotel.",
+    "difficulty": 1,
+    "tags": [
+      "Hotel",
+      "Japan",
+      "Reisen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kapselhotel",
+    "source_url": "https://de.wikipedia.org/wiki/Kapselhotel",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Japan has capsule hotels, where mainly business travellers sleep. How big is a ‘room’ like this?",
+        "options": [
+          "As big as a garage",
+          "Hardly bigger than a mattress",
+          "As big as a classroom",
+          "As big as a swimming pool"
+        ],
+        "explanation": "The cabin has about 2 square metres of floor space and is 1.20 metres high. There is still room for a television and a radio, while washbasins and toilets are shared. The first capsule hotel opened in Osaka in 1979. A night there is much cheaper than in a normal hotel."
+      }
+    }
+  },
+  {
+    "id": "b221",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Ein Organigramm zeigt mit Kästchen und Linien, wer in einer Firma wem untersteht. In welcher Branche entstand es um 1855?",
+    "options": [
+      "Im Theater",
+      "Im Bergbau",
+      "Bei der Eisenbahn",
+      "In einer Brauerei"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Eisenbahnmanager Daniel Craig McCallum benutzte es als Erster. Das Wort setzt sich aus „Organisation“ und „Diagramm“ zusammen. Man kann es lesen wie eine Landkarte des Unternehmens: Kästchen stehen für Stellen, Kreise für Stellen, die andere unterstützen.",
+    "difficulty": 2,
+    "tags": [
+      "Firma",
+      "Eisenbahn",
+      "Übersicht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Organigramm",
+    "source_url": "https://de.wikipedia.org/wiki/Organigramm",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "An organisational chart uses boxes and lines to show who reports to whom in a company. In which industry was it first used, around 1855?",
+        "options": [
+          "The theatre",
+          "Mining",
+          "The railways",
+          "A brewery"
+        ],
+        "explanation": "The railway manager Daniel Craig McCallum was the first to use one. The German word ‘Organigramm’ is made up of ‘organisation’ and ‘diagram’. You can read it like a map of the company: boxes stand for positions, circles for positions that support others."
+      }
+    }
+  },
+  {
+    "id": "b222",
+    "kind": "question",
+    "category_id": "business",
+    "question": "In feinen Hotels hilft der Concierge bei Ausflügen und bucht Tische im Restaurant. Wen nannte man in Frankreich ursprünglich so?",
+    "options": [
+      "Den Kutscher eines Arztes",
+      "Den Koch des Königs",
+      "Den Glöckner einer Kirche",
+      "Den Torhüter einer Burg"
+    ],
+    "correct_index": 3,
+    "explanation": "Später hießen auch Gefängniswärter so und die Pförtnerinnen großer Wohnhäuser, die dort die Post verteilten. In Hotels erkennt man manche Concierges an zwei gekreuzten goldenen Schlüsseln am Revers. Sie sind das Zeichen ihres internationalen Berufsverbands.",
+    "difficulty": 2,
+    "tags": [
+      "Hotel",
+      "Beruf",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Concierge",
+    "source_url": "https://de.wikipedia.org/wiki/Concierge",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In smart hotels, the concierge helps with outings and books tables at restaurants. Who was originally given this name in France?",
+        "options": [
+          "A doctor’s coachman",
+          "The king’s cook",
+          "The bell-ringer of a church",
+          "The gatekeeper of a castle"
+        ],
+        "explanation": "Later, prison warders were also called this, as were the women who looked after large apartment buildings and distributed the post there. In hotels, you can recognise some concierges by two crossed golden keys on their lapels. They are the symbol of their international professional association."
+      }
+    }
+  },
+  {
+    "id": "b223",
+    "kind": "question",
+    "category_id": "business",
+    "question": "An Heiligabend 1926 sang ein Quartett in einem US-Radiosender ein kurzes Lied über Frühstücksflocken. Was war daran neu?",
+    "options": [
+      "Es war der erste gesungene Werbe-Jingle",
+      "Es war das erste Weihnachtslied im Radio",
+      "Es war der erste Gesang ohne Instrumente",
+      "Es war das erste Lied auf Englisch"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Flocken verkauften sich so schlecht, dass es sie bald nicht mehr geben sollte. Doch dann stieg der Umsatz enorm, und das Lied soll dabei geholfen haben. „Jingle“ heißt auf Englisch „klimpern“. Auch die kurze Erkennungsmelodie eines Senders nennt man so.",
+    "difficulty": 2,
+    "tags": [
+      "Werbung",
+      "Radio",
+      "Musik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Jingle",
+    "source_url": "https://de.wikipedia.org/wiki/Jingle",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On Christmas Eve 1926, a quartet sang a short song about breakfast cereal on a US radio station. What was new about it?",
+        "options": [
+          "It was the first sung advertising jingle",
+          "It was the first Christmas carol on the radio",
+          "It was the first singing without instruments",
+          "It was the first song in English"
+        ],
+        "explanation": "The cereal was selling so badly that it was due to be taken off the market. But then sales rose enormously, and the song is said to have helped. To ‘jingle’ is to make a light ringing sound. The short signature tune of a radio station is also called a jingle."
+      }
+    }
+  },
+  {
+    "id": "b224",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Im Impressum steht, wer für ein Buch oder eine Webseite verantwortlich ist. Woher kommt das Wort?",
+    "options": [
+      "Vom Nachnamen eines Druckers",
+      "Vom lateinischen Wort für „Aufgedrücktes“",
+      "Vom italienischen Wort für „beeindruckend“",
+      "Von einer römischen Göttin der Bücher"
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Buchdruck wird die Farbe ja wirklich aufs Papier gedrückt. Das erste Impressum findet sich in einem Buch mit Psalmen, das 1457 in Mainz erschien. In frühen Büchern stand es noch unten auf dem Titelblatt. Heute nennt es zum Beispiel den Verlag, den Autor oder die Redaktion.",
+    "difficulty": 2,
+    "tags": [
+      "Bücher",
+      "Latein",
+      "Drucken"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Impressum",
+    "source_url": "https://de.wikipedia.org/wiki/Impressum",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, the ‘Impressum’ states who is responsible for a book or a website. Where does the word come from?",
+        "options": [
+          "From the surname of a printer",
+          "From the Latin word for ‘something pressed on’",
+          "From the Italian word for ‘impressive’",
+          "From a Roman goddess of books"
+        ],
+        "explanation": "In letterpress printing, ink really is pressed onto the paper. The first such imprint is found in a book of psalms that appeared in Mainz in 1457. In early books, it was still at the foot of the title page. Today, it names the publisher, the author or the editors, for example."
+      }
+    }
+  },
+  {
+    "id": "b225",
+    "kind": "question",
+    "category_id": "business",
+    "question": "„Alles, was schiefgehen kann, wird auch schiefgehen“: Was hatte ein Ingenieur namens Murphy 1949 erlebt, als ihm dieser Gedanke kam?",
+    "options": [
+      "Er hatte dreimal den Zug verpasst",
+      "Sein Butterbrot war auf die Hose gefallen",
+      "Jemand hatte alle Sensoren falsch angeschlossen",
+      "Ein Blitz hatte sein Büro getroffen"
+    ],
+    "correct_index": 2,
+    "explanation": "Sechzehn Sensoren sollten bei einem teuren Versuch messen, welche Beschleunigung ein Mensch aushält. Jeder ließ sich richtig oder falsch herum befestigen. Heute hilft Murphys Gesetz in der Technik: Man plant von Anfang an ein, dass etwas ausfällt, und baut zum Beispiel Ersatzsysteme ein.",
+    "difficulty": 2,
+    "tags": [
+      "Fehler",
+      "Technik",
+      "Redensart"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Murphys Gesetz",
+    "source_url": "https://de.wikipedia.org/wiki/Murphys Gesetz",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Anything that can go wrong will go wrong’: what had happened to an engineer called Murphy in 1949 when this thought came to him?",
+        "options": [
+          "He had missed the train three times",
+          "His buttered bread had landed on his trousers",
+          "Someone had connected all the sensors wrongly",
+          "Lightning had struck his office"
+        ],
+        "explanation": "In a costly experiment, sixteen sensors were meant to measure how much acceleration a person can withstand. Each could be attached the right way or the wrong way round. Today, Murphy’s law is useful in engineering: people plan for something to fail from the start and build in back-up systems, for example."
+      }
+    }
+  },
+  {
+    "id": "b226",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Wer Missstände in einer Firma aufdeckt, heißt auf Englisch „Whistleblower“, also „Pfeifenbläser“. Woher kommt das Wort vermutlich?",
+    "options": [
+      "Von Vögeln, die im Bergwerk warnen",
+      "Von Hirten, die ihre Hunde rufen",
+      "Von Teekesseln, die im Büro pfeifen",
+      "Von Polizisten oder Schiedsrichtern mit Pfeife"
+    ],
+    "correct_index": 3,
+    "explanation": "Beide pfeifen, wenn jemand gegen Regeln verstößt. Ganz geklärt ist die Herkunft aber nicht. In der heutigen Bedeutung taucht das Wort erst in den 1970er Jahren auf. Wer so etwas meldet, geht oft ein Risiko ein: Nicht wenige verlieren danach ihre Arbeit.",
+    "difficulty": 2,
+    "tags": [
+      "Wörter",
+      "Regeln",
+      "Mut"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Whistleblower",
+    "source_url": "https://de.wikipedia.org/wiki/Whistleblower",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Someone who exposes wrongdoing in a company is called a ‘whistleblower’. Where does the word probably come from?",
+        "options": [
+          "From birds giving a warning in a mine",
+          "From shepherds calling their dogs",
+          "From kettles whistling in the office",
+          "From police officers or referees with whistles"
+        ],
+        "explanation": "Both blow a whistle when someone breaks the rules. Its origin has not been fully settled, though. The word only appears in its present meaning in the 1970s. Anyone who reports something like this often takes a risk: quite a few lose their jobs afterwards."
+      }
+    }
+  },
+  {
+    "id": "b227",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Von zu Hause aus zu arbeiten, hatte in den USA schon 1976 einen Namen. Wie lautet er auf Deutsch?",
+    "options": [
+      "Telependeln",
+      "Sofaschicht",
+      "Fernfrühstück",
+      "Hausaufgaben"
+    ],
+    "correct_index": 0,
+    "explanation": "Pendeln sollten nicht mehr die Menschen, sondern die Arbeitsmittel: vom Büro in die Wohnung. „Tele“ kommt aus dem Griechischen und bedeutet „fern“. In Deutschland las man erst nach 1982 davon. Stark zugenommen hat das Arbeiten von zu Hause seit 2020 durch die Corona-Pandemie.",
+    "difficulty": 2,
+    "tags": [
+      "Arbeit",
+      "Zuhause",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Telearbeit",
+    "source_url": "https://de.wikipedia.org/wiki/Telearbeit",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Working from home already had a name in the USA in 1976. What was it?",
+        "options": [
+          "Telecommuting",
+          "Sofa shift",
+          "Remote breakfast",
+          "Homework"
+        ],
+        "explanation": "It was no longer people who were supposed to commute, but the tools of their work: from the office to the home. ‘Tele’ comes from Greek and means ‘far’. In Germany, people only read about it after 1982. Working from home has increased sharply since 2020 because of the coronavirus pandemic."
+      }
+    }
+  }
+]
