@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "l204",
+    "kind": "question",
+    "category_id": "language",
+    "question": "In der chinesischen Provinz Hunan entstand im 15. Jahrhundert die Schrift Nüshu. Was war daran besonders?",
+    "options": [
+      "Sie bestand nur aus Punkten",
+      "Nur Frauen benutzten sie",
+      "Man las sie mit den Fingern",
+      "Sie war nur im Dunkeln sichtbar"
+    ],
+    "correct_index": 1,
+    "explanation": "Mit Nüshu schrieben Frauen vor allem Briefe und Erzählungen. Jedes Zeichen steht für eine Silbe. Es gibt nur wenige alte Texte, denn sie wurden mit den Toten begraben oder verbrannt. Die letzte Anwenderin starb 2004. Seit 2017 gibt es die Zeichen auch für den Computer.",
+    "difficulty": 2,
+    "tags": [
+      "Schrift",
+      "China",
+      "Frauen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nüshu",
+    "source_url": "https://de.wikipedia.org/wiki/Nüshu",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Nüshu script was developed in the Chinese province of Hunan in the 15th century. What was special about it?",
+        "options": [
+          "It consisted only of dots",
+          "Only women used it",
+          "It was read with the fingers",
+          "It was only visible in the dark"
+        ],
+        "explanation": "Women used Nüshu mainly to write letters and stories. Each character stands for a syllable. Few old texts survive because they were buried with the dead or burned. The last woman to use it died in 2004. Since 2017 the characters have also been available on computers."
+      }
+    }
+  },
+  {
+    "id": "l205",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Die erfundene Sprache Toki Pona soll besonders einfach sein. Wie groß ist ihr Wortschatz?",
+    "options": [
+      "Nur ein einziges Wort",
+      "Ungefähr 13.000 Wörter",
+      "Ungefähr 130 Wörter",
+      "Genauso groß wie im Deutschen"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Name bedeutet „gute Sprache“ oder „einfache Sprache“. Veröffentlicht wurde sie 2001 im Internet. Ihr Alphabet hat nur 14 Buchstaben, und es gibt bloß sechs Zahlwörter. Die Zahl 17 heißt deshalb „luka luka luka tu“, also „fünf fünf fünf zwei“.",
+    "difficulty": 2,
+    "tags": [
+      "Plansprachen",
+      "Wortschatz",
+      "Zahlen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Toki Pona",
+    "source_url": "https://de.wikipedia.org/wiki/Toki Pona",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The invented language Toki Pona is meant to be particularly simple. How large is its vocabulary?",
+        "options": [
+          "Just one single word",
+          "Around 13,000 words",
+          "Around 130 words",
+          "Just as large as in German"
+        ],
+        "explanation": "The name means ‘good language’ or ‘simple language’. It was published on the internet in 2001. Its alphabet has only 14 letters and there are just six number words. That is why the number 17 is called ‘luka luka luka tu’, meaning ‘five five five two’."
+      }
+    }
+  },
+  {
+    "id": "l206",
+    "kind": "question",
+    "category_id": "language",
+    "question": "„Er schlug die Scheibe und den Weg nach Hause ein.“ Warum klingt dieser Satz so komisch?",
+    "options": [
+      "Er besteht nur aus kurzen Wörtern",
+      "Das Verb fehlt ganz",
+      "Er lässt sich auch rückwärts lesen",
+      "Ein Verb wird auf zwei verschiedene Arten benutzt"
+    ],
+    "correct_index": 3,
+    "explanation": "Einmal ist „einschlagen“ wörtlich gemeint, einmal übertragen. So ein Wortspiel heißt Zeugma, griechisch für „das Zusammengespannte“. Genauso funktioniert der Satz „Ich heiße Heinz und Sie herzlich willkommen!“.",
+    "difficulty": 2,
+    "tags": [
+      "Stilmittel",
+      "Wortspiele",
+      "Griechisch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zeugma (Sprache)",
+    "source_url": "https://de.wikipedia.org/wiki/Zeugma (Sprache)",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A zeugma uses one verb for two things that do not belong together, as in the German joke ‘My name is Heinz and you are welcome’. Why does it sound so funny?",
+        "options": [
+          "It only contains short words",
+          "The verb is missing altogether",
+          "It can also be read backwards",
+          "One verb is used in two different ways"
+        ],
+        "explanation": "In the German original, one verb means both ‘to be called’ and ‘to bid welcome’. Zeugma is Greek for ‘that which is yoked together’. Another German example says that someone smashed the window and took the way home, using a single verb for both."
+      }
+    }
+  },
+  {
+    "id": "l207",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Manche alten Inschriften laufen in einer Zeile nach rechts und in der nächsten nach links. Das nennt man „bustrophedon“. Woran erinnert der griechische Name?",
+    "options": [
+      "An einen Ochsen beim Pflügen",
+      "An eine Schlange im Gras",
+      "An einen Krebs am Strand",
+      "An ein Pendel an der Wand"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Wort setzt sich aus „Ochse“ und „wenden“ zusammen: Am Ende der Furche dreht das Gespann um. Die Buchstaben zeigen oft in Schreibrichtung, darum sieht jede zweite Zeile wie Spiegelschrift aus. Praktisch ist das auch: Der Sprung zum Zeilenanfang fällt weg.",
+    "difficulty": 2,
+    "tags": [
+      "Schrift",
+      "Griechisch",
+      "Antike"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bustrophedon",
+    "source_url": "https://de.wikipedia.org/wiki/Bustrophedon",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In some old inscriptions one line runs to the right and the next to the left. This is called ‘boustrophedon’. What does the Greek name remind us of?",
+        "options": [
+          "An ox ploughing",
+          "A snake in the grass",
+          "A crab on the beach",
+          "A pendulum on the wall"
+        ],
+        "explanation": "The word combines ‘ox’ and ‘turn’: at the end of the furrow, the team turns round. The letters often face the direction of writing, so every second line looks like mirror writing. It is practical too: there is no need to jump back to the start of a line."
+      }
+    }
+  },
+  {
+    "id": "l208",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Die alte irische Schrift Ogham besteht aus einfachen Strichen. Wo ritzte man sie meistens ein?",
+    "options": [
+      "Auf der Schale von Eiern",
+      "An den Kanten von Steinen",
+      "In die Rinde lebender Bäume",
+      "Auf den Boden von Tontöpfen"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Steinkante diente als Linie, an der die Striche sitzen. Gelesen wird von unten nach oben. Meist steht dort nur der Name eines Menschen. Jedes der 20 Zeichen besteht aus einem bis fünf Strichen, und alle sind nach Bäumen und Pflanzen benannt.",
+    "difficulty": 2,
+    "tags": [
+      "Schrift",
+      "Irland",
+      "Mittelalter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ogham",
+    "source_url": "https://de.wikipedia.org/wiki/Ogham",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The old Irish script ogham consists of simple strokes. Where was it usually carved?",
+        "options": [
+          "On eggshells",
+          "On the edges of stones",
+          "Into the bark of living trees",
+          "On the bottom of clay pots"
+        ],
+        "explanation": "The edge of the stone served as the line on which the strokes sit. It is read from bottom to top. Usually it only gives a person’s name. Each of the 20 characters consists of one to five strokes, and all of them are named after trees and plants."
+      }
+    }
+  },
+  {
+    "id": "l209",
+    "kind": "question",
+    "category_id": "language",
+    "question": "In Papua-Neuguinea spricht man Tok Pisin. Manche Varianten dieser Sprache haben zwei verschiedene Wörter für „wir“. Worin unterscheiden sie sich?",
+    "options": [
+      "Ob man dabei sitzt oder steht",
+      "Ob es gerade Tag oder Nacht ist",
+      "Ob der Angesprochene dazugehört",
+      "Ob Kinder in der Nähe sind"
+    ],
+    "correct_index": 2,
+    "explanation": "Das eine „wir“ schließt die Zuhörer mit ein, das andere nicht. So ist sofort klar, wer mitgemeint ist. Tok Pisin ist die am weitesten verbreitete Verkehrssprache des Landes und mischt Englisch mit Sprachen Melanesiens. Auch deutsche Einflüsse gibt es. „Ich ging“ heißt „mi bin go“.",
+    "difficulty": 2,
+    "tags": [
+      "Ozeanien",
+      "Grammatik",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tok Pisin",
+    "source_url": "https://de.wikipedia.org/wiki/Tok Pisin",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "People in Papua New Guinea speak Tok Pisin. Some varieties of this language have two different words for ‘we’. What is the difference?",
+        "options": [
+          "Whether you are sitting or standing",
+          "Whether it is day or night",
+          "Whether the listener is included",
+          "Whether children are nearby"
+        ],
+        "explanation": "One ‘we’ includes the listeners, the other does not. That makes it clear at once who is meant. Tok Pisin is the country’s most widespread common language and mixes English with Melanesian languages. There are German influences too. ‘I went’ is ‘mi bin go’."
+      }
+    }
+  },
+  {
+    "id": "l210",
+    "kind": "question",
+    "category_id": "language",
+    "question": "„Abrakadabra“ ist uralt: Schon in der Spätantike schrieb man das Wort auf Amulette. Was sollte es bewirken?",
+    "options": [
+      "Krankheiten vertreiben",
+      "Kaninchen herbeizaubern",
+      "Verlorene Schätze finden",
+      "Die Ernte größer machen"
+    ],
+    "correct_index": 0,
+    "explanation": "Man schrieb das Wort als Dreieck untereinander, jede Zeile einen Buchstaben kürzer, bis nur noch einer übrig war. Man glaubte, genauso schwinde auch die Krankheit. Woher das Wort stammt, ist umstritten. Am wahrscheinlichsten ist ein aramäischer Ursprung.",
+    "difficulty": 2,
+    "tags": [
+      "Zauberspruch",
+      "Antike",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Abrakadabra",
+    "source_url": "https://de.wikipedia.org/wiki/Abrakadabra",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Abracadabra’ is ancient: even in late antiquity people wrote the word on amulets. What was it supposed to do?",
+        "options": [
+          "Drive away illnesses",
+          "Conjure up rabbits",
+          "Find lost treasure",
+          "Make the harvest bigger"
+        ],
+        "explanation": "People wrote the word as a triangle, each line one letter shorter, until only one was left. They believed that the illness would dwindle in the same way. Where the word comes from is disputed. An Aramaic origin is the most likely."
+      }
+    }
+  },
+  {
+    "id": "l211",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Was ist ein „Mondegreen“?",
+    "options": [
+      "Ein grün schimmernder Edelstein",
+      "Ein falsch verstandener Liedtext",
+      "Ein Tanz bei Vollmond",
+      "Ein Wort, das rückwärts gleich klingt"
+    ],
+    "correct_index": 1,
+    "explanation": "Eine amerikanische Autorin hatte als Kind in einer alten schottischen Ballade von einer „Lady Mondegreen“ gehört. In Wahrheit sang man „laid him on the green“, also „legten ihn aufs Gras“. 1954 machte sie aus ihrem Irrtum ein neues Wort. Auf Deutsch sagt man „Verhörer“.",
+    "difficulty": 2,
+    "tags": [
+      "Hören",
+      "Lieder",
+      "Englisch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Verhörer",
+    "source_url": "https://de.wikipedia.org/wiki/Verhörer",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is a ‘mondegreen’?",
+        "options": [
+          "A gemstone with a green shimmer",
+          "A misheard song lyric",
+          "A dance under a full moon",
+          "A word that sounds the same backwards"
+        ],
+        "explanation": "As a child, an American writer had heard of a ‘Lady Mondegreen’ in an old Scottish ballad. What was really sung was ‘laid him on the green’. In 1954 she turned her mistake into a new word. In German it is called a ‘Verhörer’."
+      }
+    }
+  },
+  {
+    "id": "l212",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Wenn uns fröstelt, bekommen wir eine Gänsehaut. An welches Tier denkt man dabei in Frankreich, Spanien und den Niederlanden?",
+    "options": [
+      "An ein Schaf",
+      "An einen Igel",
+      "An ein Huhn",
+      "An einen Fisch"
+    ],
+    "correct_index": 2,
+    "explanation": "Dort heißt es „Hühnerhaut“: „chair de poule“, „piel de gallina“ und „kippenvel“. Auch in der Schweiz sagt man so. Gemeint ist immer dasselbe Bild: Die Haut sieht aus wie bei einem gerupften Vogel. Winzige Muskeln richten dabei die Haare auf.",
+    "difficulty": 1,
+    "tags": [
+      "Sprachvergleich",
+      "Tiere",
+      "Redewendungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gänsehaut",
+    "source_url": "https://de.wikipedia.org/wiki/Gänsehaut",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "When Germans shiver, they get ‘goose skin’, and English speakers get goose bumps. Which animal do people in France, Spain and the Netherlands think of?",
+        "options": [
+          "A sheep",
+          "A hedgehog",
+          "A chicken",
+          "A fish"
+        ],
+        "explanation": "There it is called ‘chicken skin’: ‘chair de poule’, ‘piel de gallina’ and ‘kippenvel’. People in Switzerland say so too. The image is always the same: the skin looks like that of a plucked bird. Tiny muscles make the hairs stand up."
+      }
+    }
+  },
+  {
+    "id": "l213",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Wer am Funk buchstabiert, sagt statt „K“ und „I“ lieber „Kilo“ und „India“. Worauf achtet man bei der Auswahl solcher Wörter?",
+    "options": [
+      "Sie sollen sich reimen",
+      "Sie sollen alle gleich lang sein",
+      "Sie sollen Tiere bezeichnen",
+      "Sie sollen ganz verschieden klingen"
+    ],
+    "correct_index": 3,
+    "explanation": "Auch wenn es rauscht und knackt, darf man kein Wort mit einem anderen verwechseln. Deshalb vermeidet man meistens auch einsilbige Wörter. Bei internationalen Tafeln müssen Menschen jeder Muttersprache die Wörter aussprechen können. Eine der gebräuchlichsten stammt aus der Luftfahrt.",
+    "difficulty": 2,
+    "tags": [
+      "Buchstaben",
+      "Funk",
+      "Alphabet"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Buchstabiertafel",
+    "source_url": "https://de.wikipedia.org/wiki/Buchstabiertafel",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "When spelling over the radio, people say ‘Kilo’ and ‘India’ instead of ‘K’ and ‘I’. What matters when choosing such words?",
+        "options": [
+          "They should rhyme",
+          "They should all be the same length",
+          "They should be names of animals",
+          "They should sound very different"
+        ],
+        "explanation": "Even when the line hisses and crackles, no word may be confused with another. That is also why one-syllable words are usually avoided. In international tables, speakers of every native language have to be able to pronounce the words. One of the most widely used comes from aviation."
+      }
+    }
+  },
+  {
+    "id": "l214",
+    "kind": "question",
+    "category_id": "language",
+    "question": "1974 starb der letzte Mensch, der die Sprache Manx von der Isle of Man als Muttersprache gelernt hatte. Was geschah danach?",
+    "options": [
+      "Die Sprache wurde wiederbelebt",
+      "Die Sprache wurde verboten",
+      "Niemand konnte sie mehr lesen",
+      "Sie wurde zur Geheimsprache"
+    ],
+    "correct_index": 0,
+    "explanation": "Zum Glück gab es Tonaufnahmen, und viele Menschen setzten sich jahrelang für die Sprache ein. Seit 1992 können alle Schulkinder der Insel Manx lernen, in zwei Schulen ist es sogar Unterrichtssprache. Inzwischen wachsen wieder Kinder mit Manx auf.",
+    "difficulty": 2,
+    "tags": [
+      "Sprachen",
+      "Insel",
+      "Aussterben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Manx (Sprache)",
+    "source_url": "https://de.wikipedia.org/wiki/Manx (Sprache)",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1974 the last person who had learned Manx, the language of the Isle of Man, as a native language died. What happened next?",
+        "options": [
+          "The language was revived",
+          "The language was banned",
+          "Nobody could read it any more",
+          "It became a secret language"
+        ],
+        "explanation": "Luckily there were sound recordings, and many people worked for the language for years. Since 1992 all schoolchildren on the island have been able to learn Manx, and in two schools it is even the language of instruction. Today children are growing up with Manx again."
+      }
+    }
+  },
+  {
+    "id": "l215",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Ein Hügel in Neuseeland trägt einen Maori-Namen mit 85 Buchstaben. Welcher Ort hat offiziell einen noch längeren Namen?",
+    "options": [
+      "Rom",
+      "Bangkok",
+      "Kairo",
+      "Sydney"
+    ],
+    "correct_index": 1,
+    "explanation": "Der volle Name der thailändischen Hauptstadt ist der längste Ortsname der Welt, der Hügel kommt auf Platz zwei. Zum Glück nennt man ihn meist einfach „Taumata“. In seinem langen Namen steckt der Satz „Tamatea spielt Flöte“.",
+    "difficulty": 2,
+    "tags": [
+      "Ortsnamen",
+      "Neuseeland",
+      "Rekorde"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+    "source_url": "https://de.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A hill in New Zealand has a Maori name with 85 letters. Which place officially has an even longer name?",
+        "options": [
+          "Rome",
+          "Bangkok",
+          "Cairo",
+          "Sydney"
+        ],
+        "explanation": "The full name of the Thai capital is the longest place name in the world, and the hill comes second. Luckily, people usually just call it ‘Taumata’. Its long name contains the phrase ‘Tamatea plays the flute’."
+      }
+    }
+  },
+  {
+    "id": "ns151",
+    "kind": "question",
+    "category_id": "science",
+    "question": "1897 meldeten zwei Männer eine Maschine für Zuckerwatte zum Patent an. Welche Berufe hatten sie?",
+    "options": [
+      "Schmied und Clown",
+      "Zahnarzt und Konditor",
+      "Lehrer und Kapitän",
+      "Schneider und Bauer"
+    ],
+    "correct_index": 1,
+    "explanation": "William Morrison und John Wharton kamen aus Nashville in den USA. 1904 zeigten sie ihre Maschine auf einer Weltausstellung. Darin wird flüssiger Zucker durch winzige Löcher geschleudert und erstarrt zu Fäden. Erfunden haben sie die Süßigkeit aber nicht: Berichte darüber gibt es schon aus dem 18. Jahrhundert.",
+    "difficulty": 1,
+    "tags": [
+      "Zucker",
+      "Erfindungen",
+      "Süßigkeiten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zuckerwatte",
+    "source_url": "https://de.wikipedia.org/wiki/Zuckerwatte",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1897 two men applied for a patent for a candyfloss machine. What were their jobs?",
+        "options": [
+          "Blacksmith and clown",
+          "Dentist and confectioner",
+          "Teacher and captain",
+          "Tailor and farmer"
+        ],
+        "explanation": "William Morrison and John Wharton came from Nashville in the USA. In 1904 they showed their machine at a world’s fair. Inside it, liquid sugar is flung through tiny holes and sets into threads. But they did not invent the sweet itself: there are reports of it from as early as the 18th century."
+      }
+    }
+  },
+  {
+    "id": "ns152",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Das Schaf Dolly wurde 1996 in Schottland geboren und weltberühmt. Was war an ihm so besonders?",
+    "options": [
+      "Es hatte grüne Wolle",
+      "Es konnte bis zehn zählen",
+      "Es war ein Klon eines erwachsenen Schafs",
+      "Es war im Weltraum gewesen"
+    ],
+    "correct_index": 2,
+    "explanation": "Forscher setzten Zellkerne aus dem Euter eines Schafs in leere Eizellen ein. Von 277 Versuchen gelang nur einer. So etwas hatte es bei Säugetieren noch nie gegeben. Dolly bekam später selbst Lämmer, ganz auf natürliche Weise. Sie starb 2003 und steht ausgestopft in einem Museum in Edinburgh.",
+    "difficulty": 1,
+    "tags": [
+      "Klonen",
+      "Schafe",
+      "Genetik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dolly (Schaf)",
+    "source_url": "https://de.wikipedia.org/wiki/Dolly (Schaf)",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Dolly the sheep was born in Scotland in 1996 and became world-famous. What was so special about her?",
+        "options": [
+          "She had green wool",
+          "She could count to ten",
+          "She was a clone of an adult sheep",
+          "She had been to space"
+        ],
+        "explanation": "Researchers put cell nuclei from a sheep’s udder into empty egg cells. Of 277 attempts, only one worked. Nothing like it had ever been done with mammals. Dolly later had lambs of her own, quite naturally. She died in 2003 and stands stuffed in a museum in Edinburgh."
+      }
+    }
+  },
+  {
+    "id": "ns153",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Auf den Galápagos-Inseln leben mehrere Arten von Darwinfinken. Woran kann man sie am besten unterscheiden?",
+    "options": [
+      "An der Länge ihrer Beine",
+      "An der Zahl ihrer Flügel",
+      "An der Farbe ihrer Eier",
+      "An der Form ihres Schnabels"
+    ],
+    "correct_index": 3,
+    "explanation": "Alle stammen von einem gemeinsamen Vorfahren ab, der wohl durch einen Sturm auf die Inseln kam. Getrennt voneinander entwickelten sich die Gruppen zu verschiedenen Arten. Das gilt als Musterbeispiel dafür, wie neue Arten entstehen. Echte Finken sind sie übrigens nicht.",
+    "difficulty": 2,
+    "tags": [
+      "Evolution",
+      "Vögel",
+      "Galápagos"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Darwinfinken",
+    "source_url": "https://de.wikipedia.org/wiki/Darwinfinken",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Several species of Darwin’s finches live on the Galápagos Islands. What is the best way to tell them apart?",
+        "options": [
+          "By the length of their legs",
+          "By the number of their wings",
+          "By the colour of their eggs",
+          "By the shape of their beaks"
+        ],
+        "explanation": "They all descend from a common ancestor that probably reached the islands in a storm. Separated from one another, the groups developed into different species. This is regarded as a model example of how new species arise. Incidentally, they are not true finches."
+      }
+    }
+  },
+  {
+    "id": "ns154",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Der Urvogel Archaeopteryx hatte Federn wie ein Vogel. Was hatte er aber noch von seinen Dinosaurier-Verwandten?",
+    "options": [
+      "Zähne im Maul",
+      "Hörner auf dem Kopf",
+      "Einen Panzer auf dem Rücken",
+      "Vier gleich lange Beine"
+    ],
+    "correct_index": 0,
+    "explanation": "Außerdem hatte er einen langen Schwanz aus Wirbeln und Krallen an den Flügeln. Er war etwa so groß wie ein Rabe. Gefunden wurde er in Kalkplatten der Fränkischen Alb. Das erste Fundstück, 1861 beschrieben, war eine einzelne Feder. Der Name bedeutet „uralte Feder“ oder „uralter Flügel“.",
+    "difficulty": 2,
+    "tags": [
+      "Fossilien",
+      "Vögel",
+      "Dinosaurier"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Archaeopteryx",
+    "source_url": "https://de.wikipedia.org/wiki/Archaeopteryx",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The early bird Archaeopteryx had feathers like a bird. But what did it still have from its dinosaur relatives?",
+        "options": [
+          "Teeth in its mouth",
+          "Horns on its head",
+          "Armour on its back",
+          "Four legs of equal length"
+        ],
+        "explanation": "It also had a long tail made of vertebrae and claws on its wings. It was about the size of a raven. It was found in limestone slabs in the Franconian Jura in Bavaria. The first find, described in 1861, was a single feather. The name means ‘ancient feather’ or ‘ancient wing’."
+      }
+    }
+  },
+  {
+    "id": "ns155",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Das chemische Element Technetium ist nach dem griechischen Wort für „künstlich“ benannt. Warum?",
+    "options": [
+      "Es leuchtet wie eine Glühbirne",
+      "Es war das erste künstlich hergestellte Element",
+      "Man braucht es für künstliche Blumen",
+      "Sein Entdecker war Künstler"
+    ],
+    "correct_index": 1,
+    "explanation": "Im Periodensystem klaffte an seinem Platz lange eine Lücke. 1937 wiesen Emilio Segrè und Carlo Perrier das Element in Palermo nach. Die Universität hätte es gern nach dem lateinischen Namen der Stadt „Panormium“ genannt. Alle Arten von Technetium sind radioaktiv, in der Natur kommt es kaum vor.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Elemente",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Technetium",
+    "source_url": "https://de.wikipedia.org/wiki/Technetium",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The chemical element technetium is named after the Greek word for ‘artificial’. Why?",
+        "options": [
+          "It glows like a light bulb",
+          "It was the first element to be made artificially",
+          "It is needed for artificial flowers",
+          "Its discoverer was an artist"
+        ],
+        "explanation": "For a long time there was a gap in its place in the periodic table. In 1937 Emilio Segrè and Carlo Perrier identified the element in Palermo. The university would have liked to call it ‘panormium’ after the city’s Latin name. All forms of technetium are radioactive, and it hardly occurs in nature."
+      }
+    }
+  },
+  {
+    "id": "ns156",
+    "kind": "question",
+    "category_id": "science",
+    "question": "In Westafrika wächst die „Wunderbeere“. Was passiert, wenn man nach ihr etwas Saures isst?",
+    "options": [
+      "Es wird im Mund eiskalt",
+      "Es fängt an zu knistern",
+      "Es schmeckt süß",
+      "Es schmeckt nach gar nichts"
+    ],
+    "correct_index": 2,
+    "explanation": "Verantwortlich ist der Stoff Miraculin. Er verändert die Geschmackswahrnehmung: Saures kommt beim Menschen als süß an. Bei Hunden und Ratten klappt das nicht. Die roten Beeren sind so groß wie eine Kirsche und wachsen an kleinen Bäumen oder Sträuchern.",
+    "difficulty": 1,
+    "tags": [
+      "Geschmack",
+      "Pflanzen",
+      "Afrika"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wunderbeere",
+    "source_url": "https://de.wikipedia.org/wiki/Wunderbeere",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘miracle berry’ grows in West Africa. What happens if you eat something sour after it?",
+        "options": [
+          "It turns ice-cold in your mouth",
+          "It starts to crackle",
+          "It tastes sweet",
+          "It tastes of nothing at all"
+        ],
+        "explanation": "The substance miraculin is responsible. It changes the sense of taste: for humans, sour things come across as sweet. This does not work with dogs and rats. The red berries are the size of a cherry and grow on small trees or shrubs."
+      }
+    }
+  },
+  {
+    "id": "ns157",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Menthol aus der Minze fühlt sich auf der Haut kühl an. Warum?",
+    "options": [
+      "Es lässt den Wind stärker wehen",
+      "Es entzieht der Haut alle Wärme",
+      "Es enthält winzige Eiskristalle",
+      "Es reizt die Fühler für Kälte"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Körper wird dabei gar nicht kälter: Menthol täuscht ihm Kälte nur vor. In Japan gewinnt man seit dem 17. Jahrhundert Minzöl aus Ackerminze. Heute werden weltweit jedes Jahr über 19.000 Tonnen Menthol hergestellt, etwa zwei Drittel davon aus Pflanzen.",
+    "difficulty": 2,
+    "tags": [
+      "Sinne",
+      "Pflanzen",
+      "Haut"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Menthol",
+    "source_url": "https://de.wikipedia.org/wiki/Menthol",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Menthol from mint feels cool on the skin. Why?",
+        "options": [
+          "It makes the wind blow harder",
+          "It draws all the heat out of the skin",
+          "It contains tiny ice crystals",
+          "It stimulates the sensors for cold"
+        ],
+        "explanation": "The body does not actually get colder: menthol only tricks it into feeling cold. Mint oil has been made from corn mint in Japan since the 17th century. Today more than 19,000 tonnes of menthol are produced worldwide every year, around two thirds of it from plants."
+      }
+    }
+  },
+  {
+    "id": "ns158",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Manche Menschen müssen niesen, sobald sie aus dem Dunkeln nach draußen kommen. Was löst das aus?",
+    "options": [
+      "Plötzliches helles Licht",
+      "Der Geruch von Gras",
+      "Laute Geräusche",
+      "Der Gedanke an Pfeffer"
+    ],
+    "correct_index": 0,
+    "explanation": "Dieser „photische Niesreflex“ betrifft 17 bis 35 Prozent der Menschen und wird sehr wahrscheinlich vererbt. Vermutlich liegen bei ihnen zwei Nerven ungewöhnlich nah beieinander: der für das Sehen und der für Gesicht und Nase. Schon in der Antike rätselte man darüber und gab der Wärme der Sonne die Schuld.",
+    "difficulty": 1,
+    "tags": [
+      "Körper",
+      "Licht",
+      "Nerven"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Photischer Niesreflex",
+    "source_url": "https://de.wikipedia.org/wiki/Photischer Niesreflex",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some people have to sneeze as soon as they step outside from the dark. What triggers it?",
+        "options": [
+          "Sudden bright light",
+          "The smell of grass",
+          "Loud noises",
+          "The thought of pepper"
+        ],
+        "explanation": "This ‘photic sneeze reflex’ affects 17 to 35 per cent of people and is very probably inherited. In their case two nerves presumably lie unusually close together: the one for sight and the one for the face and nose. People were already puzzling over it in antiquity and blamed the warmth of the sun."
+      }
+    }
+  },
+  {
+    "id": "ns159",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Der gelbe Schleimpilz Physarum polycephalum besteht aus einer einzigen Zelle. Was schaffte er im Jahr 2000 trotzdem?",
+    "options": [
+      "Er lernte, seinen Namen zu schreiben",
+      "Er fand den kürzesten Weg durch einen Irrgarten",
+      "Er überlebte eine Reise zum Mond",
+      "Er gewann gegen einen Hund im Wettlauf"
+    ],
+    "correct_index": 1,
+    "explanation": "2010 verglichen Forscher sein Netz aus Fäden sogar mit dem Bahnnetz um Tokio. Mit bloßem Auge ist er gut zu sehen: 1987 züchteten Forscher in Bonn ein Exemplar von 5,54 Quadratmetern, die größte Einzelzelle der Welt. 2021 wurde er „Einzeller des Jahres“.",
+    "difficulty": 2,
+    "tags": [
+      "Schleimpilze",
+      "Zellen",
+      "Experimente"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Physarum polycephalum",
+    "source_url": "https://de.wikipedia.org/wiki/Physarum polycephalum",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The yellow slime mould Physarum polycephalum consists of a single cell. What did it manage to do in 2000 all the same?",
+        "options": [
+          "It learned to write its name",
+          "It found the shortest way through a maze",
+          "It survived a trip to the Moon",
+          "It beat a dog in a race"
+        ],
+        "explanation": "In 2010 researchers even compared its network of threads with the railway network around Tokyo. It is easy to see with the naked eye: in 1987 researchers in Bonn grew a specimen of 5.54 square metres, the largest single cell in the world. In 2021 it was named ‘single-celled organism of the year’ in Germany."
+      }
+    }
+  },
+  {
+    "id": "ns160",
+    "kind": "question",
+    "category_id": "science",
+    "question": "1948 gab ein Psychologe allen Studenten eine Beschreibung ihrer Persönlichkeit. Die meisten fanden sie sehr treffend. Was wussten sie nicht?",
+    "options": [
+      "Jeder Text beschrieb den Sitznachbarn",
+      "Die Texte stammten von ihren Eltern",
+      "Die Texte waren aus einem Roman",
+      "Alle hatten denselben Text bekommen"
+    ],
+    "correct_index": 3,
+    "explanation": "Den Test davor hatte er gar nicht ausgewertet. Seine Sätze passten einfach auf fast jeden Menschen. Trotzdem gaben die Studenten im Schnitt 4,26 von 5 Punkten. Man nennt das Barnum-Effekt, nach einem Zirkusgründer, der „jedem Geschmack“ etwas bieten wollte.",
+    "difficulty": 2,
+    "tags": [
+      "Psychologie",
+      "Experimente",
+      "Täuschung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Barnum-Effekt",
+    "source_url": "https://de.wikipedia.org/wiki/Barnum-Effekt",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1948 a psychologist gave all his students a description of their personality. Most of them found it very accurate. What did they not know?",
+        "options": [
+          "Each text described the person next to them",
+          "Their parents had written the texts",
+          "The texts came from a novel",
+          "They had all been given the same text"
+        ],
+        "explanation": "He had not evaluated the preceding test at all. His sentences simply fitted almost everyone. Even so, the students gave an average of 4.26 out of 5 points. This is called the Barnum effect, after a circus founder who wanted to offer ‘a little something for everybody’."
+      }
+    }
+  },
+  {
+    "id": "ns161",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Warum müssen wir kaum lachen, wenn wir uns selbst kitzeln?",
+    "options": [
+      "Das Gehirn weiß schon, was kommt",
+      "Die eigenen Finger sind zu warm",
+      "Die Haut ist dann wie taub",
+      "Man hält dabei die Luft an"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Kleinhirn meldet vorher, was gleich zu spüren ist, und der Reiz wird gedämpft. In einem Versuch durften Menschen einen Kitzelroboter selbst steuern. Reagierte er mit bis zu 0,2 Sekunden Verspätung, kitzelte es wieder mehr. Auch Ratten lachen beim Kitzeln, vor allem junge und gut gelaunte.",
+    "difficulty": 1,
+    "tags": [
+      "Gehirn",
+      "Körper",
+      "Experimente"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kitzeln",
+    "source_url": "https://de.wikipedia.org/wiki/Kitzeln",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why do we hardly have to laugh when we tickle ourselves?",
+        "options": [
+          "The brain already knows what is coming",
+          "Our own fingers are too warm",
+          "Our skin goes numb",
+          "We hold our breath while doing it"
+        ],
+        "explanation": "The cerebellum announces in advance what is about to be felt, and the sensation is dampened. In one experiment, people were allowed to control a tickling robot themselves. When it reacted up to 0.2 seconds late, it tickled more again. Rats laugh when tickled too, especially young ones in a good mood."
+      }
+    }
+  },
+  {
+    "id": "ns162",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Tief in einem Berg auf Spitzbergen lagern Samen aus aller Welt bei eisiger Kälte. Wozu?",
+    "options": [
+      "Um hungrige Zugvögel durch den langen Winter zu bringen",
+      "Um Nutzpflanzen nach einer Katastrophe neu anbauen zu können",
+      "Um aus der Insel nach und nach einen Wald zu machen",
+      "Um aus den Samen Treibstoff für Schiffe zu gewinnen"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Saatgut-Tresor ist der größte von 1.400 solchen Lagern. Reis, Mais, Weizen und viele andere Pflanzen liegen dort bei minus 18 Grad. Platz ist für bis zu 4,5 Millionen Proben. Die Hallen liegen 130 Meter über dem Meer, damit sie auch bei steigendem Wasser trocken bleiben.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Norwegen",
+      "Vorsorge"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Svalbard Global Seed Vault",
+    "source_url": "https://de.wikipedia.org/wiki/Svalbard Global Seed Vault",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Deep inside a mountain on Spitsbergen, seeds from all over the world are stored in icy cold. What for?",
+        "options": [
+          "To help hungry migratory birds through the long winter",
+          "To be able to grow crops again after a disaster",
+          "To gradually turn the island into a forest",
+          "To make fuel for ships from the seeds"
+        ],
+        "explanation": "The seed vault is the largest of 1,400 such stores. Rice, maize, wheat and many other plants are kept there at minus 18 degrees Celsius. There is room for up to 4.5 million samples. The halls lie 130 metres above the sea so that they stay dry even if the water rises."
+      }
+    }
+  },
+  {
+    "id": "hg126",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Die Hängenden Gärten von Babylon gehörten zu den sieben Weltwundern der Antike. Wie muss man sie sich vorstellen?",
+    "options": [
+      "Als Beete auf schwimmenden Booten",
+      "Als Blumenkörbe an Ketten",
+      "Als Bäume, die kopfüber wachsen",
+      "Als bepflanzte hohe Terrassen"
+    ],
+    "correct_index": 3,
+    "explanation": "Antike Schriftsteller beschreiben Terrassen von 25 bis 30 Metern Höhe. Ein König soll sie für seine Frau gebaut haben, die sich nach Wäldern und Bergen sehnte. Gefunden hat man die Gärten bis heute nicht sicher. Manche Forscher vermuten sie gar nicht in Babylon, sondern in Ninive.",
+    "difficulty": 1,
+    "tags": [
+      "Weltwunder",
+      "Babylon",
+      "Gärten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hängende Gärten der Semiramis",
+    "source_url": "https://de.wikipedia.org/wiki/Hängende Gärten der Semiramis",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Hanging Gardens of Babylon were one of the seven wonders of the ancient world. How should we picture them?",
+        "options": [
+          "As beds on floating boats",
+          "As flower baskets on chains",
+          "As trees growing upside down",
+          "As tall planted terraces"
+        ],
+        "explanation": "Ancient writers describe terraces 25 to 30 metres high. A king is said to have built them for his wife, who longed for forests and mountains. To this day, the gardens have not been located with certainty. Some researchers suspect that they were not in Babylon at all, but in Nineveh."
+      }
+    }
+  },
+  {
+    "id": "hg127",
+    "kind": "question",
+    "category_id": "history",
+    "question": "„Das liegt ja in Timbuktu!“ Wofür steht der Name der Stadt in Europa sprichwörtlich?",
+    "options": [
+      "Für einen sehr weit entfernten Ort",
+      "Für einen Ort, an dem es nie regnet",
+      "Für einen besonders lauten Markt",
+      "Für eine Stadt ohne Straßen"
+    ],
+    "correct_index": 0,
+    "explanation": "Jahrhundertelang galt Timbuktu als fast unerreichbar. Dabei gibt es die Oasenstadt wirklich: Sie liegt in Mali am südlichen Rand der Sahara. In Marokko steht ein berühmtes Schild für Karawanen: „Timbuktu 52 Tage“. Weil Steine fehlten, baute man in der Stadt vor allem mit Lehm.",
+    "difficulty": 1,
+    "tags": [
+      "Mali",
+      "Sahara",
+      "Redewendungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Timbuktu",
+    "source_url": "https://de.wikipedia.org/wiki/Timbuktu",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘That’s as far as Timbuktu!’ What does the name of this city proverbially stand for in Europe?",
+        "options": [
+          "A very distant place",
+          "A place where it never rains",
+          "A particularly noisy market",
+          "A city without streets"
+        ],
+        "explanation": "For centuries Timbuktu was considered almost unreachable. Yet the oasis city really exists: it lies in Mali on the southern edge of the Sahara. In Morocco there is a famous sign for caravans: ‘Timbuktu 52 days’. Because stone was scarce, people in the city built mainly with mud."
+      }
+    }
+  },
+  {
+    "id": "hg128",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Die riesige Tempelanlage Borobudur auf der Insel Java war lange vergessen. Wie sah sie aus, als man sie 1814 wiederentdeckte?",
+    "options": [
+      "Wie ein tiefer Kratersee",
+      "Wie ein bewachsener Hügel",
+      "Wie ein verlassenes Dorf",
+      "Wie eine Mauer am Strand"
+    ],
+    "correct_index": 1,
+    "explanation": "Vulkanasche und Pflanzen hatten das Bauwerk völlig zugedeckt. Dabei ist es die größte buddhistische Tempelanlage der Welt. Gebaut wurde sie vermutlich zwischen 750 und 850. Ihre Steinbilder wären aneinandergereiht über fünf Kilometer lang.",
+    "difficulty": 2,
+    "tags": [
+      "Indonesien",
+      "Tempel",
+      "Archäologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Borobudur",
+    "source_url": "https://de.wikipedia.org/wiki/Borobudur",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The huge temple complex of Borobudur on the island of Java was long forgotten. What did it look like when it was rediscovered in 1814?",
+        "options": [
+          "Like a deep crater lake",
+          "Like an overgrown hill",
+          "Like an abandoned village",
+          "Like a wall on the beach"
+        ],
+        "explanation": "Volcanic ash and plants had covered the structure completely. Yet it is the largest Buddhist temple complex in the world. It was probably built between 750 and 850. Laid end to end, its stone reliefs would be more than five kilometres long."
+      }
+    }
+  },
+  {
+    "id": "hg129",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Auf Wandbildern im uralten Palast von Knossos auf Kreta turnen junge Leute. Worüber springen sie?",
+    "options": [
+      "Über einen Löwen",
+      "Über ein Feuer",
+      "Über einen Stier",
+      "Über einen Fluss"
+    ],
+    "correct_index": 2,
+    "explanation": "Dieser Stiersprung hatte wahrscheinlich eine religiöse Bedeutung. Knossos war der größte Palast der minoischen Kultur auf Kreta. Auch die Sage vom Labyrinth spielt hier: Darin lebte der Minotauros, halb Mensch, halb Stier. Theseus fand mit einem Wollknäuel wieder hinaus.",
+    "difficulty": 2,
+    "tags": [
+      "Kreta",
+      "Wandbilder",
+      "Sagen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Knossos",
+    "source_url": "https://de.wikipedia.org/wiki/Knossos",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In wall paintings in the ancient palace of Knossos on Crete, young people perform acrobatics. What are they leaping over?",
+        "options": [
+          "A lion",
+          "A fire",
+          "A bull",
+          "A river"
+        ],
+        "explanation": "This bull-leaping probably had a religious meaning. Knossos was the largest palace of the Minoan culture on Crete. The legend of the labyrinth is set here too: in it lived the Minotaur, half man, half bull. Theseus found his way out again with a ball of wool."
+      }
+    }
+  },
+  {
+    "id": "hg130",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im römischen Vindolanda in England fanden Forscher im Boden rund 6000 Stück von etwas ganz Alltäglichem. Was war es?",
+    "options": [
+      "Schuhe",
+      "Brillen",
+      "Regenschirme",
+      "Türklingeln"
+    ],
+    "correct_index": 0,
+    "explanation": "Im Boden gab es fast keinen Sauerstoff, darum blieb das Leder erhalten. In vielen Schuhen steht noch der Name des Herstellers. Manche Sandale wurde nur weggeworfen, weil der Zehenriemen gerissen war. Berühmt ist der Ort auch für seine Bruchstücke antiker Schreibtafeln.",
+    "difficulty": 1,
+    "tags": [
+      "Römer",
+      "Schuhe",
+      "Archäologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vindolanda",
+    "source_url": "https://de.wikipedia.org/wiki/Vindolanda",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At Roman Vindolanda in England, researchers found around 6,000 examples of something quite ordinary in the ground. What was it?",
+        "options": [
+          "Shoes",
+          "Glasses",
+          "Umbrellas",
+          "Doorbells"
+        ],
+        "explanation": "There was almost no oxygen in the ground, so the leather survived. Many shoes still bear the name of their maker. Some sandals were only thrown away because the toe strap had snapped. The site is also famous for its fragments of ancient writing tablets."
+      }
+    }
+  },
+  {
+    "id": "hg131",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Früher leuchteten in den Städten Gaslaternen. Wie gingen sie abends zuerst an?",
+    "options": [
+      "Sie gingen bei Regen von selbst an",
+      "Jemand zündete jede einzeln an",
+      "Der Bürgermeister drückte einen Knopf",
+      "Die Kirchenglocken schalteten sie ein"
+    ],
+    "correct_index": 1,
+    "explanation": "Das war die Arbeit der Laternenanzünder. Sie lehnten eine Leiter an die Laterne und stiegen hinauf. 1814 ersetzten Gaslaternen in einem ganzen Londoner Kirchspiel die alten Öllampen. In Berlin leuchten noch immer Tausende davon, und in Zagreb und Breslau zündet man sie sogar von Hand an.",
+    "difficulty": 1,
+    "tags": [
+      "Berufe",
+      "Licht",
+      "Stadt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gasbeleuchtung",
+    "source_url": "https://de.wikipedia.org/wiki/Gasbeleuchtung",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Cities used to be lit by gas lamps. How were they first lit in the evening?",
+        "options": [
+          "They came on by themselves when it rained",
+          "Someone lit each one separately",
+          "The mayor pressed a button",
+          "The church bells switched them on"
+        ],
+        "explanation": "This was the job of the lamplighters. They leaned a ladder against the lamp and climbed up. In 1814 gas lamps replaced the old oil lamps in a whole London parish. Thousands of them still shine in Berlin, and in Zagreb and Wrocław they are even lit by hand."
+      }
+    }
+  },
+  {
+    "id": "hg132",
+    "kind": "question",
+    "category_id": "history",
+    "question": "In Skandinavien stehen viele Steine mit Runen aus der Wikingerzeit. Wozu stellte man sie meistens auf?",
+    "options": [
+      "Als Grenze zwischen Feldern",
+      "Als Wegweiser für Händler",
+      "Zur Erinnerung an Verstorbene",
+      "Als Tische für große Feste"
+    ],
+    "correct_index": 2,
+    "explanation": "Grau waren sie damals nicht: Die Bilder leuchteten in Rot, Schwarz und Weiß. Später benutzte man viele Runensteine einfach als Baumaterial für Brücken, Mauern und Häuser. Ein berühmter Runenstein aus Minnesota in den USA ist eine Fälschung.",
+    "difficulty": 2,
+    "tags": [
+      "Wikinger",
+      "Schrift",
+      "Skandinavien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Runenstein",
+    "source_url": "https://de.wikipedia.org/wiki/Runenstein",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Scandinavia there are many stones with runes from the Viking Age. What were they usually put up for?",
+        "options": [
+          "As boundaries between fields",
+          "As signposts for traders",
+          "To remember the dead",
+          "As tables for big feasts"
+        ],
+        "explanation": "They were not grey back then: the pictures shone in red, black and white. Later, many runestones were simply used as building material for bridges, walls and houses. A famous runestone from Minnesota in the USA is a forgery."
+      }
+    }
+  },
+  {
+    "id": "hg133",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Wikinger fällten im Jahr 1021 Bäume in Kanada. Was half Forschern, das Jahr so genau zu bestimmen?",
+    "options": [
+      "Ein Brief an den König",
+      "Ein vergessener Kalender",
+      "Eine Münze mit Jahreszahl",
+      "Ein alter Sonnensturm"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Holz stammt aus der Siedlung L’Anse aux Meadows. In einem der Jahresringe steckte die Spur eines Sonnensturms aus dem Jahr 993. Von dort bis zur Rinde zählte man genau 28 weitere Ringe. So weiß man sicher: Schon fast 500 Jahre vor Kolumbus waren Europäer in Amerika.",
+    "difficulty": 3,
+    "tags": [
+      "Wikinger",
+      "Kanada",
+      "Forschung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: L’Anse aux Meadows",
+    "source_url": "https://de.wikipedia.org/wiki/L’Anse aux Meadows",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Vikings felled trees in Canada in the year 1021. What helped researchers to determine the year so precisely?",
+        "options": [
+          "A letter to the king",
+          "A forgotten calendar",
+          "A coin with a date on it",
+          "An ancient solar storm"
+        ],
+        "explanation": "The wood comes from the settlement of L’Anse aux Meadows. One of the tree rings held the trace of a solar storm from the year 993. From there to the bark, researchers counted exactly 28 more rings. So we know for certain: Europeans were in America almost 500 years before Columbus."
+      }
+    }
+  },
+  {
+    "id": "hg134",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Unter alten Grenzsteinen vergrub man oft kleine Gegenstände, die „Zeugen“. Wozu?",
+    "options": [
+      "Um zu beweisen, dass der Stein echt ist",
+      "Um die Ernte besser wachsen zu lassen",
+      "Um Maulwürfe vom Feld fernzuhalten",
+      "Um den nächsten Besitzer zu beschenken"
+    ],
+    "correct_index": 0,
+    "explanation": "Ohne solche Zeugen hatte ein einzelner Stein keine Beweiskraft. Benutzt wurden zum Beispiel Tonscheiben mit einem Wappen oder eine umgedrehte Glasflasche. Die Römer hatten für Grenzsteine sogar einen eigenen Gott: Terminus. Auf dem Kapitol in Rom war ihm ein Stein geweiht.",
+    "difficulty": 2,
+    "tags": [
+      "Grenzen",
+      "Recht",
+      "Felder"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Grenzstein",
+    "source_url": "https://de.wikipedia.org/wiki/Grenzstein",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Small objects known as ‘witnesses’ were often buried under old boundary stones. What for?",
+        "options": [
+          "To prove that the stone was genuine",
+          "To make the harvest grow better",
+          "To keep moles away from the field",
+          "To give the next owner a present"
+        ],
+        "explanation": "Without such witnesses, a single stone had no value as proof. Clay discs with a coat of arms or an upturned glass bottle were used, for example. The Romans even had a god of their own for boundary stones: Terminus. A stone on the Capitoline Hill in Rome was dedicated to him."
+      }
+    }
+  },
+  {
+    "id": "hg135",
+    "kind": "question",
+    "category_id": "history",
+    "question": "1835 reiste die Lokomotive „Adler“ in Kisten von England nach Nürnberg. Wie legte sie das letzte Stück zurück?",
+    "options": [
+      "Auf eigenen Schienen",
+      "Auf Pferdewagen",
+      "Auf einem Floß",
+      "An einem Heißluftballon"
+    ],
+    "correct_index": 1,
+    "explanation": "Bis Köln ging es mit dem Schiff, doch der Main führte zu wenig Wasser. Also mussten ausgerechnet Pferde die moderne Maschine ziehen. In Nürnberg wurde sie zusammengebaut. Am 7. Dezember 1835 fuhr sie zum ersten Mal offiziell nach Fürth: 6,05 Kilometer in neun Minuten.",
+    "difficulty": 2,
+    "tags": [
+      "Eisenbahn",
+      "Transport",
+      "Nürnberg"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: LEG – Adler und Pfeil",
+    "source_url": "https://de.wikipedia.org/wiki/LEG – Adler und Pfeil",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1835 the locomotive ‘Adler’ travelled in crates from England to Nuremberg. How did it cover the last stretch?",
+        "options": [
+          "On its own rails",
+          "On horse-drawn carts",
+          "On a raft",
+          "Under a hot-air balloon"
+        ],
+        "explanation": "It went by ship as far as Cologne, but there was too little water in the River Main. So horses, of all things, had to pull the modern machine. It was assembled in Nuremberg. On 7 December 1835 it made its first official journey to Fürth: 6.05 kilometres in nine minutes."
+      }
+    }
+  },
+  {
+    "id": "hg136",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im Salzbergwerk von Hallstatt in Österreich blieb etwas aus Holz mehr als dreitausend Jahre lang vollständig erhalten. Was?",
+    "options": [
+      "Ein Webstuhl",
+      "Ein kleines Ruderboot",
+      "Eine breite Treppe",
+      "Ein Kinderbett"
+    ],
+    "correct_index": 2,
+    "explanation": "Es ist die älteste erhaltene Holztreppe Europas. Ihr Holz ließ sich auf die Jahre 1344 und 1343 v. Chr. datieren. Die Stufen sind über einen Meter breit, darum konnten mehrere Menschen nebeneinander gehen. Über solche Treppen schleppten die Bergleute das Salz in Tragsäcken zum Schacht.",
+    "difficulty": 2,
+    "tags": [
+      "Bronzezeit",
+      "Bergbau",
+      "Österreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hallstatt (Archäologie)",
+    "source_url": "https://de.wikipedia.org/wiki/Hallstatt (Archäologie)",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the salt mine at Hallstatt in Austria, something made of wood survived complete for more than three thousand years. What was it?",
+        "options": [
+          "A loom",
+          "A small rowing boat",
+          "A wide staircase",
+          "A child’s bed"
+        ],
+        "explanation": "It is the oldest surviving wooden staircase in Europe. Its timber has been dated to the years 1344 and 1343 BC. The steps are more than a metre wide, so several people could walk side by side. The miners hauled the salt up stairs like these to the shaft in sacks."
+      }
+    }
+  },
+  {
+    "id": "hg137",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Auch die alten Ägypter putzten sich schon die Zähne. Womit?",
+    "options": [
+      "Mit einer Muschelschale",
+      "Mit einer Bürste aus Katzenhaar",
+      "Mit einem Schwamm aus dem Nil",
+      "Mit einem zerfaserten Aststück"
+    ],
+    "correct_index": 3,
+    "explanation": "Solche Kaustöckchen fand man in Gräbern aus der Zeit um 3000 v. Chr. Um 1500 entwarf man in China Zahnbürsten mit Schweineborsten, befestigt an Bambus oder Knochen. Erst 1780 gründete der Engländer William Addis die erste Firma, die Zahnbürsten herstellte.",
+    "difficulty": 1,
+    "tags": [
+      "Ägypten",
+      "Alltag",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zahnbürste",
+    "source_url": "https://de.wikipedia.org/wiki/Zahnbürste",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Even the ancient Egyptians cleaned their teeth. What with?",
+        "options": [
+          "A seashell",
+          "A brush made of cat hair",
+          "A sponge from the Nile",
+          "A frayed piece of twig"
+        ],
+        "explanation": "Such chewing sticks were found in tombs from around 3000 BC. Around 1500, toothbrushes with pig bristles fixed to bamboo or bone were designed in China. It was not until 1780 that the Englishman William Addis founded the first company to produce toothbrushes."
+      }
+    }
+  },
+  {
+    "id": "sp221",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Spartathlon laufen die Teilnehmer 246 Kilometer von Athen nach Sparta. Wie viel Zeit haben sie höchstens?",
+    "options": [
+      "Einen Vormittag",
+      "Anderthalb Tage",
+      "Eine ganze Woche",
+      "Einen ganzen Monat"
+    ],
+    "correct_index": 1,
+    "explanation": "Nach 36 Stunden ist Schluss. Vorbild ist der Bote Pheidippides: Er soll die Strecke im Jahr 490 v. Chr. gelaufen sein und am Abend des zweiten Tages Sparta erreicht haben. Den Lauf gibt es seit 1983.",
+    "difficulty": 2,
+    "tags": [
+      "Laufen",
+      "Griechenland",
+      "Ausdauer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spartathlon",
+    "source_url": "https://de.wikipedia.org/wiki/Spartathlon",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the Spartathlon, runners cover 246 kilometres from Athens to Sparta. How much time do they have at most?",
+        "options": [
+          "One morning",
+          "A day and a half",
+          "A whole week",
+          "A whole month"
+        ],
+        "explanation": "After 36 hours it is over. The model is the messenger Pheidippides: he is said to have run the distance in 490 BC and to have reached Sparta on the evening of the second day. The race has been held since 1983."
+      }
+    }
+  },
+  {
+    "id": "sp222",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Pferderennen Palio di Siena fällt ein Reiter kurz vor dem Ziel vom Pferd. Was gilt dann?",
+    "options": [
+      "Er darf zu Fuß weiterlaufen",
+      "Das Rennen beginnt von vorn",
+      "Sein Pferd kann trotzdem gewinnen",
+      "Alle anderen müssen warten"
+    ],
+    "correct_index": 2,
+    "explanation": "Es zählt nur das Pferd. Solche Siege sind gar nicht selten, denn ohne Reiter läuft es schneller. Gerannt wird am 2. Juli und am 16. August mitten in der Stadt. Von den 17 Stadtteilen dürfen immer nur zehn antreten. Tierschützer kritisieren das Rennen.",
+    "difficulty": 2,
+    "tags": [
+      "Italien",
+      "Pferde",
+      "Tradition"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Palio di Siena",
+    "source_url": "https://de.wikipedia.org/wiki/Palio di Siena",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the Palio di Siena horse race, a rider falls off just before the finish. What happens then?",
+        "options": [
+          "He may continue on foot",
+          "The race starts again",
+          "His horse can still win",
+          "Everyone else has to wait"
+        ],
+        "explanation": "Only the horse counts. Such wins are not at all rare, because a horse runs faster without a rider. The races take place on 2 July and 16 August in the middle of the city. Of the 17 city districts, only ten may compete at a time. Animal welfare campaigners criticise the race."
+      }
+    }
+  },
+  {
+    "id": "sp223",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Woher hat der schwere Medizinball seinen Namen?",
+    "options": [
+      "Er wurde in Kliniken genäht",
+      "Ein Apotheker hat ihn erfunden",
+      "Früher steckten darin Tabletten",
+      "Er galt als „Medizin für den Körper“"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Name kommt aus den USA: Beim Werfen und Fangen wird fast jeder Muskel gekräftigt. Anders als viele Bälle ist er nicht aufgepumpt, sondern gefüllt, etwa mit Wildhaaren oder Korkgranulat. In besonders guten Bällen stecken sogar Rentierhaare.",
+    "difficulty": 1,
+    "tags": [
+      "Training",
+      "Bälle",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Medizinball",
+    "source_url": "https://de.wikipedia.org/wiki/Medizinball",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How did the heavy medicine ball get its name?",
+        "options": [
+          "It was sewn in hospitals",
+          "A pharmacist invented it",
+          "It used to contain tablets",
+          "It was seen as ‘medicine for the body’"
+        ],
+        "explanation": "The name comes from the USA: throwing and catching strengthens almost every muscle. Unlike many balls it is not pumped up but filled, for example with game hair or cork granules. Particularly good ones even contain reindeer hair."
+      }
+    }
+  },
+  {
+    "id": "sp224",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "In Finnland gibt es seit 1996 eine Weltmeisterschaft im Luftgitarre-Spielen. Was halten die Teilnehmer dabei in den Händen?",
+    "options": [
+      "Gar nichts",
+      "Eine Gitarre aus Papier",
+      "Einen Besenstiel",
+      "Einen Luftballon"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Gitarre gibt es nur in der Fantasie, gespielt wird mit Armen, Händen und dem ganzen Körper. Bewertet wird auch die „Airness“, also wie gut jemand das Luftige rüberbringt. Die Auftritte dauern jeweils 60 Sekunden.",
+    "difficulty": 1,
+    "tags": [
+      "Musik",
+      "Finnland",
+      "Wettbewerbe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Luftgitarre",
+    "source_url": "https://de.wikipedia.org/wiki/Luftgitarre",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Finland has hosted an air guitar world championship since 1996. What do the competitors hold in their hands?",
+        "options": [
+          "Nothing at all",
+          "A paper guitar",
+          "A broomstick",
+          "A balloon"
+        ],
+        "explanation": "The guitar exists only in the imagination; it is played with arms, hands and the whole body. One of the things judged is ‘airness’, in other words how well someone gets the airy part across. Each performance lasts 60 seconds."
+      }
+    }
+  },
+  {
+    "id": "sp225",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Cheerleading entstand 1898 in den USA. Wer machte am Anfang mit?",
+    "options": [
+      "Nur Frauen",
+      "Nur Männer",
+      "Nur Kinder",
+      "Nur ehemalige Turner"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei einem Football-Spiel feuerte man die Mannschaft mit gemeinsamen Rufen aus dem Publikum an. Mit der Zeit kamen Tanz, Hebefiguren und Pompons dazu. In den 1930er Jahren durften auch Frauen mitmachen, sie waren aber zunächst in der Minderheit.",
+    "difficulty": 2,
+    "tags": [
+      "USA",
+      "Football",
+      "Tanz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cheerleading",
+    "source_url": "https://de.wikipedia.org/wiki/Cheerleading",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Cheerleading began in the USA in 1898. Who took part at first?",
+        "options": [
+          "Only women",
+          "Only men",
+          "Only children",
+          "Only former gymnasts"
+        ],
+        "explanation": "At an American football game, people cheered the team on from the crowd with organised chants. Over time, dance moves, lifts and pompoms were added. In the 1930s women were allowed to join in too, but at first they were in the minority."
+      }
+    }
+  },
+  {
+    "id": "sp226",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "In Düren gibt es eine Weltmeisterschaft im Kirschkernweitspucken. Was wird dabei gemessen?",
+    "options": [
+      "Wie hoch der Kern fliegt",
+      "Wo der Kern zuerst aufkommt",
+      "Wo der Kern am Ende liegen bleibt",
+      "Wie schnell der Kern fliegt"
+    ],
+    "correct_index": 2,
+    "explanation": "Auch das Ausrollen zählt also mit. Der Kern muss aber auf der Bahn bleiben, und die ist nur ungefähr einen Meter breit. Jeder hat sechs Versuche, Hilfsmittel sind verboten. Ausgetragen wird der Wettbewerb seit 1974 jedes Jahr auf einer Kirmes.",
+    "difficulty": 1,
+    "tags": [
+      "Wettbewerbe",
+      "Kirschen",
+      "Deutschland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Weltmeisterschaft im Kirschkernweitspucken",
+    "source_url": "https://de.wikipedia.org/wiki/Weltmeisterschaft im Kirschkernweitspucken",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Düren in Germany hosts a world championship in cherry stone spitting. What is measured?",
+        "options": [
+          "How high the stone flies",
+          "Where the stone first lands",
+          "Where the stone finally comes to rest",
+          "How fast the stone flies"
+        ],
+        "explanation": "So rolling counts as well. But the stone has to stay on the track, which is only about one metre wide. Everyone has six attempts, and aids are forbidden. The competition has been held every year since 1974 at a funfair."
+      }
+    }
+  },
+  {
+    "id": "sp227",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "In Finnland gibt es eine Weltmeisterschaft im Frauentragen. Wie hält sich die Frau bei der „estnischen Technik“ am Mann fest?",
+    "options": [
+      "Auf seinen Füßen stehend",
+      "Sitzend auf seinen Schultern",
+      "In einem großen Rucksack",
+      "Kopfüber auf seinem Rücken"
+    ],
+    "correct_index": 3,
+    "explanation": "Ihre Beine liegen dabei über seinen Schultern. So geht es über eine 253,5 Meter lange Strecke. Die Weltmeisterschaft findet seit 1992 im Ort Sonkajärvi statt. Verheiratet sein müssen die Paare nicht. Einen Preis gibt es auch für die beste Verkleidung.",
+    "difficulty": 1,
+    "tags": [
+      "Finnland",
+      "Wettbewerbe",
+      "Laufen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Frauentragen",
+    "source_url": "https://de.wikipedia.org/wiki/Frauentragen",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Finland hosts a wife-carrying world championship. How does the woman hold on to the man in the ‘Estonian technique’?",
+        "options": [
+          "Standing on his feet",
+          "Sitting on his shoulders",
+          "In a big rucksack",
+          "Upside down on his back"
+        ],
+        "explanation": "Her legs rest over his shoulders. This is how they cover a 253.5-metre course. The world championship has been held in Sonkajärvi since 1992. The couples do not have to be married. There is also a prize for the best costume."
+      }
+    }
+  },
+  {
+    "id": "sp228",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "In Florenz spielt man jedes Jahr „Calcio storico“, ein altes Ballspiel. Worauf wird gespielt?",
+    "options": [
+      "Auf Sand mitten in der Stadt",
+      "Auf dem zugefrorenen Fluss",
+      "Auf dem Dach des Doms",
+      "Auf einem Feld voller Heu"
+    ],
+    "correct_index": 0,
+    "explanation": "Dafür bedeckt man einen Platz im Zentrum mit Sand. Jeweils 27 Männer treten gegeneinander an, der Ball darf mit Füßen und Händen gespielt werden. Die vier Mannschaften kommen aus historischen Vierteln der Stadt. Entstanden ist das sehr raue Spiel im 15. Jahrhundert.",
+    "difficulty": 2,
+    "tags": [
+      "Italien",
+      "Ballspiele",
+      "Tradition"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Calcio storico",
+    "source_url": "https://de.wikipedia.org/wiki/Calcio storico",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Every year Florence hosts ‘calcio storico’, an old ball game. What is it played on?",
+        "options": [
+          "On sand in the middle of the city",
+          "On the frozen river",
+          "On the roof of the cathedral",
+          "On a field full of hay"
+        ],
+        "explanation": "A square in the city centre is covered with sand for it. Teams of 27 men play against each other, and the ball may be played with feet and hands. The four teams come from historic districts of the city. The very rough game dates back to the 15th century."
+      }
+    }
+  },
+  {
+    "id": "sp229",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Bei Kamelrennen am Persischen Golf sitzen heute oft keine Menschen mehr im Sattel. Wer reitet stattdessen?",
+    "options": [
+      "Dressierte Affen",
+      "Ferngesteuerte Roboter",
+      "Abgerichtete Falken",
+      "Puppen aus Stroh"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Besitzer fahren im Auto neben der Rennbahn her und steuern den Roboter aus der Ferne. Früher mussten oft Kinder reiten. Das ist in Katar und den Vereinigten Arabischen Emiraten inzwischen verboten. Die Kamele werden bis zu 64 Kilometer pro Stunde schnell.",
+    "difficulty": 1,
+    "tags": [
+      "Kamele",
+      "Roboter",
+      "Arabien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kamelrennen",
+    "source_url": "https://de.wikipedia.org/wiki/Kamelrennen",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In camel races in some Gulf states, there are often no longer any people in the saddle. Who rides instead?",
+        "options": [
+          "Trained monkeys",
+          "Remote-controlled robots",
+          "Tame falcons",
+          "Straw dolls"
+        ],
+        "explanation": "The owners drive alongside the track in a car and control the robot from there. In the past, children often had to ride. This is now banned in Qatar and the United Arab Emirates. The camels can reach speeds of up to 64 kilometres per hour."
+      }
+    }
+  },
+  {
+    "id": "sp230",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Blindenfußball muss man laut „Voy!“ rufen, wenn man auf den Spieler mit dem Ball zuläuft. Was heißt das?",
+    "options": [
+      "Pass auf den Ball auf",
+      "Gib ab",
+      "Tor",
+      "Ich komme"
+    ],
+    "correct_index": 3,
+    "explanation": "Das spanische Wort verhindert Zusammenstöße, denn die Feldspieler sehen nichts. Im Ball stecken Rasseln, darum bittet man das Publikum um Ruhe. Nur der Torwart darf sehen. Seit 2004 gehört Blindenfußball zu den Paralympischen Spielen.",
+    "difficulty": 2,
+    "tags": [
+      "Fußball",
+      "Paralympics",
+      "Spanisch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Blindenfußball",
+    "source_url": "https://de.wikipedia.org/wiki/Blindenfußball",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In blind football you have to shout ‘Voy!’ when you run towards the player with the ball. What does it mean?",
+        "options": [
+          "Watch the ball",
+          "Pass it",
+          "Goal",
+          "I’m coming"
+        ],
+        "explanation": "The Spanish word prevents collisions, because the outfield players cannot see anything. There are rattles inside the ball, which is why the crowd is asked to be quiet. Only the goalkeeper is allowed to see. Blind football has been part of the Paralympic Games since 2004."
+      }
+    }
+  },
+  {
+    "id": "sp231",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "In England gibt es eine Weltmeisterschaft im Schneckenrennen. Was ruft man beim Start?",
+    "options": [
+      "„Auf die Plätze, fertig, langsam!“",
+      "„Auf die Plätze, fertig, Salat!“",
+      "„Kriecht, so schnell ihr könnt!“",
+      "„Haus einziehen und los!“"
+    ],
+    "correct_index": 0,
+    "explanation": "Auf Englisch heißt es „Ready, steady, slow“, denn „slow“ bedeutet langsam. Die Schnecken starten in der Mitte eines Kreises und tragen Nummern auf dem Haus. Gewonnen hat, wer zuerst am Rand ankommt. Für 33 Zentimeter braucht eine sehr schnelle Schnecke rund zwei Minuten.",
+    "difficulty": 1,
+    "tags": [
+      "Schnecken",
+      "England",
+      "Wettbewerbe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schneckenrennen",
+    "source_url": "https://de.wikipedia.org/wiki/Schneckenrennen",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "England hosts a world championship in snail racing. What is called out at the start?",
+        "options": [
+          "‘Ready, steady, slow!’",
+          "‘Ready, steady, salad!’",
+          "‘Crawl as fast as you can!’",
+          "‘Pull in your shell and go!’"
+        ],
+        "explanation": "Instead of ‘go’, people call out ‘slow’. The snails start in the middle of a circle and wear numbers on their shells. The first to reach the edge wins. A very fast snail takes about two minutes to cover 33 centimetres."
+      }
+    }
+  },
+  {
+    "id": "sp232",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Klippenspringen geht es aus mehr als zehn Metern Höhe ins Wasser. Wie tauchen die Profis fast immer ein?",
+    "options": [
+      "Mit dem Kopf voran",
+      "Mit den Füßen voran",
+      "Mit dem Bauch voran",
+      "Sitzend mit angezogenen Knien"
+    ],
+    "correct_index": 1,
+    "explanation": "Kopfüber würden Hals und Schultern bei mehreren Sprüngen am Tag zu stark belastet. Vorher zeigen die Profis Salti und Schrauben. Rettungstaucher warten in der Nähe. Wer das kann, hat jahrelang Wasserspringen trainiert, zum Nachmachen ist es also nichts.",
+    "difficulty": 2,
+    "tags": [
+      "Wasserspringen",
+      "Sicherheit",
+      "Höhe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Klippenspringen",
+    "source_url": "https://de.wikipedia.org/wiki/Klippenspringen",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In cliff diving, athletes leap into the water from a height of more than ten metres. How do the professionals almost always enter the water?",
+        "options": [
+          "Head first",
+          "Feet first",
+          "Belly first",
+          "Sitting with knees drawn up"
+        ],
+        "explanation": "Head first, the neck and shoulders would be under too much strain with several jumps a day. Before that, the professionals show somersaults and twists. Rescue divers wait nearby. Anyone who can do this has trained in diving for years, so it is not something to imitate."
+      }
+    }
+  }
+]
