@@ -1485,3 +1485,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: der Überschallknall (schon `ns53` und `ns182`), der Locher (schon `b133`), die Abstandsmessung zum Mond (schon `ws185`).
 - **Stand**: 4.267 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-7.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit 6dbcbb7, live seit 20:10 Uhr (1.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.267 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
+
+## 174. 60 Fragen aus allen 14 Bereichen, achte Runde (2.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf in Tiere, Technik, Weltraum und Kultur, je vier in den anderen zehn Bereichen. Tiere `ti290`–`ti294`: Springböcke, Ohrwürmer, Mandrill, Nebelparder, Kleine Pandas. Natur `eg229`–`eg232`: Lärchen, Kornblume, Teakbaum, Edelkastanie. Geschichte `hg187`–`hg190`: Forum Romanum, römische Feuerwehren, Uschebti, Cahokia. Kunst `kn269`–`kn272`: Votivbild, Terrazzo, Loggia, Streetart. Musik `mk267`–`mk270`: Schlager, Raï, Highlife, Rhapsodie. Wirtschaft `e263`–`e266`: Scheck, Kündigungsknopf, Ratingagentur, Urlaubsgeld. Unternehmen `b288`–`b291`: Klempner, Bestatter, Sattler, Spedition. Wissenschaft `ns212`–`ns215`: Vanadium, Chrom, Americium, Mimese. Technik `t229`–`t233`: Transistorradio, Quarzuhr, Geschwindigkeitsregler, Klimaanlage, Zollstock. Weltraum `ws271`–`ws275`: ALH 84001, KIC 8462852, Phoebe, Mathilde, Omega Centauri. Mathe `m244`–`m247`: Siebeneck, Inkreis, Eulersche Gerade, Lissajous-Figur. Sprache `l267`–`l270`: Guaraní, birmanische Schrift, Tifinagh, Erbwort. Sport `sp282`–`sp285`: Rückwärtslaufen, Ultramarathon, Savate, Glíma. Kultur `cu221`–`cu225`: Gulasch, Ricotta, Bierdeckel, Ceviche, Lange Nacht der Museen.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: der Regenstab (schon `mk246`), Unterwasser-Rugby (schon `sp90`), Steinstoßen (schon `sp186`), der Daumen des Pandas (schon `ti5`).
+- **Stand**: 4.327 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-8.json`, die Datenbank holt sie nach dem Deploy selbst ab.
