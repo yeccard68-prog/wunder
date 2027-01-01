@@ -1317,3 +1317,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst vorsichtig formuliert**: Die Herkunft von „Whistleblower“ und die Deutung der unsichtbaren Hand stehen als umstritten da. Bei der Zahnfee verrät der Text nichts, was Kinder noch nicht wissen. Firmennamen und lebende Personen werden nicht genannt, keine Frage gibt Anlagetipps.
 - **Stand**: 3.401 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-technik-kultur-wirtschaft-business.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit 09b35c9, live seit 02:26 Uhr (1.1.2027). Danach 40 Fragen und 40 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 3.401 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest vollständig „ok“.
+
+## 156. 48 Fragen: Weltraum, Musik, Kunst und Erde (1.1.2027)
+
+- **Was**: neue Wissensfragen, zwölf je Kategorie. Weltraum `ws201`–`ws212`: Laniakea, Mimas, Sedna, DART, Proxima Centauri, Overview-Effekt, Eise Eisinga, Planetenweg, Venustransit, Giotto, Weltraumvertrag, Zirkumpolarsterne. Musik `mk198`–`mk209` (Instrumente und Klänge aus aller Welt): Obertongesang, Bruder Jakob, Duduk, Shamisen, Berimbau, Charango, Sirtaki, Zimbelstern, Wechselläuten, Schwirrholz, Meeresorgel, Notenwender. Kunst `kn202`–`kn213`: Mund der Wahrheit, Groteske, Diorama, Panorama, Land Art, Spolie, Papiertheater, Naturselbstdruck, Miserikordie, lebende Bilder, Klecksographie, Fotogramm. Erde `eg165`–`eg176`: Dallol, La Brea Pitch Lake, Moeraki Boulders, Chocolate Hills, Krater von Derweze, Grand Prismatic Spring, Okavangodelta, Aralsee, Eisheilige, Datumsgrenze, Polumkehr, Sargassosee.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 48 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare). Die Stichwortsuche schloss vor dem Schreiben das Zodiakallicht (`ws92`), den Kunstfälscher-Stoff und Mount Rushmore aus.
+- **Bewusst weggelassen**: Beim Planetarium von Franeker steht im Artikel, Uranus sei bei der Fertigstellung noch nicht entdeckt gewesen; weil beides ins Jahr 1781 fällt, nennt die Frage nur „bis zum Saturn“. Bei der Sargassosee fehlt die Angabe zum Meeresspiegel, sie ist physikalisch zweifelhaft. Die Entstehung des Kraters von Derweze steht als umstritten da.
+- **Stand**: 3.449 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-weltraum-musik-kunst-erde.json`, die Datenbank holt sie nach dem Deploy selbst ab.

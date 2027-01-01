@@ -137062,5 +137062,1973 @@
         "explanation": "It was no longer people who were supposed to commute, but the tools of their work: from the office to the home. ‘Tele’ comes from Greek and means ‘far’. In Germany, people only read about it after 1982. Working from home has increased sharply since 2020 because of the coronavirus pandemic."
       }
     }
+  },
+  {
+    "id": "ws201",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Unsere Milchstraße gehört zu einer riesigen Ansammlung von Galaxien, die Laniakea heißt. Was bedeutet der hawaiische Name?",
+    "options": [
+      "Unermesslicher Himmel",
+      "Fluss ohne Ende",
+      "Weißer Berg",
+      "Haus der tausend Lichter"
+    ],
+    "correct_index": 0,
+    "explanation": "„Lani“ heißt auf Hawaiisch „Himmel“, „akea“ heißt „unermesslich“ oder „riesig“. Passend, denn Laniakea umfasst etwa 100.000 Galaxien und misst 520 Millionen Lichtjahre. Beschrieben wurde dieser Superhaufen erstmals 2014, und zwar von einem Team um einen Forscher aus Hawaii.",
+    "difficulty": 2,
+    "tags": [
+      "Galaxien",
+      "Milchstraße",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Laniakea",
+    "source_url": "https://de.wikipedia.org/wiki/Laniakea",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Our Milky Way belongs to a vast collection of galaxies called Laniakea. What does the Hawaiian name mean?",
+        "options": [
+          "Immeasurable heaven",
+          "River without end",
+          "White mountain",
+          "House of a thousand lights"
+        ],
+        "explanation": "In Hawaiian, ‘lani’ means ‘heaven’ and ‘akea’ means ‘immeasurable’ or ‘huge’. That fits, because Laniakea contains about 100,000 galaxies and is 520 million light years across. This supercluster was first described in 2014 by a team led by a researcher from Hawaii."
+      }
+    }
+  },
+  {
+    "id": "ws202",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der kleine Saturnmond Mimas trägt einen Krater, der im Vergleich zu ihm riesig ist. Wie breit ist er?",
+    "options": [
+      "Genauso breit wie ganz Mimas",
+      "Fast ein Drittel so breit wie Mimas",
+      "Ein Hundertstel so breit wie Mimas",
+      "So breit wie ein Fußballfeld"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Einschlag, der den Krater Herschel schuf, muss Mimas beinahe zerrissen haben. Der Kraterwall ist fast 5 Kilometer hoch. Auf der Erde wäre ein Krater in diesem Verhältnis etwa 4.000 Kilometer breit.",
+    "difficulty": 2,
+    "tags": [
+      "Saturn",
+      "Monde",
+      "Krater"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mimas (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Mimas (Mond)",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Saturn’s small moon Mimas has a crater that is gigantic in comparison with it. How wide is the crater?",
+        "options": [
+          "Just as wide as the whole of Mimas",
+          "Almost a third as wide as Mimas",
+          "A hundredth as wide as Mimas",
+          "As wide as a football pitch"
+        ],
+        "explanation": "The impact that created the crater Herschel must have almost torn Mimas apart. The crater wall is nearly 5 kilometres high. On Earth, a crater of the same proportions would be about 4,000 kilometres wide."
+      }
+    }
+  },
+  {
+    "id": "ws203",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Weit draußen im Sonnensystem zieht ein rötlicher Himmelskörper namens Sedna seine Bahn. Nach wem ist er benannt?",
+    "options": [
+      "Nach einem Schiff aus Norwegen",
+      "Nach der Tochter des Entdeckers",
+      "Nach der Meeresgöttin der Inuit",
+      "Nach der griechischen Göttin der Nacht"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Sage erzählt, dass Sedna in den kalten Tiefen des Ozeans lebt. Auch der Himmelskörper ist fern und kalt: Für einen einzigen Umlauf um die Sonne braucht er etwa 12.606 Jahre. Entdeckt wurde er am 14. November 2003.",
+    "difficulty": 2,
+    "tags": [
+      "Sonnensystem",
+      "Namen",
+      "Sagen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (90377) Sedna",
+    "source_url": "https://de.wikipedia.org/wiki/(90377) Sedna",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Far out in the solar system, a reddish object called Sedna follows its orbit. Who is it named after?",
+        "options": [
+          "A ship from Norway",
+          "The discoverer’s daughter",
+          "The sea goddess of the Inuit",
+          "The Greek goddess of the night"
+        ],
+        "explanation": "Legend has it that Sedna lives in the cold depths of the ocean. The object itself is distant and cold too: it takes about 12,606 years to orbit the Sun just once. It was discovered on 14 November 2003."
+      }
+    }
+  },
+  {
+    "id": "ws204",
+    "kind": "question",
+    "category_id": "space",
+    "question": "2022 ließ die NASA eine Sonde absichtlich in einen Asteroiden krachen. Was wollte sie damit ausprobieren?",
+    "options": [
+      "Ob man auf ihm Gold findet",
+      "Ob er hohl ist",
+      "Wie laut ein Einschlag im All ist",
+      "Ob sich seine Bahn verändern lässt"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Sonde DART traf am 26. September 2022 den Asteroiden Dimorphos, der einen größeren umkreist. Seitdem braucht er für eine Runde 33 Minuten weniger. Noch nie zuvor hatten Menschen versucht, die Bahn eines Himmelskörpers zu ändern. Gefährlich war das für die Erde nicht.",
+    "difficulty": 1,
+    "tags": [
+      "Asteroiden",
+      "Raumfahrt",
+      "NASA"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Double Asteroid Redirection Test",
+    "source_url": "https://de.wikipedia.org/wiki/Double Asteroid Redirection Test",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 2022, NASA deliberately crashed a probe into an asteroid. What did it want to try out?",
+        "options": [
+          "Whether gold could be found on it",
+          "Whether it is hollow",
+          "How loud an impact in space is",
+          "Whether its orbit could be changed"
+        ],
+        "explanation": "On 26 September 2022 the DART probe hit the asteroid Dimorphos, which orbits a larger one. Since then, each lap has taken 33 minutes less. Never before had people tried to change the orbit of a celestial body. It posed no danger to Earth."
+      }
+    }
+  },
+  {
+    "id": "ws205",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Kein Stern ist der Sonne näher als Proxima Centauri. Warum wurde er trotzdem erst 1915 entdeckt?",
+    "options": [
+      "Er leuchtet zu schwach für das bloße Auge",
+      "Er steht immer genau hinter der Sonne",
+      "Er leuchtet nur alle hundert Jahre auf",
+      "Er ist erst damals entstanden"
+    ],
+    "correct_index": 0,
+    "explanation": "Proxima Centauri ist etwa 4,247 Lichtjahre entfernt, hat aber nur rund ein Siebtel des Sonnendurchmessers. Selbst unter guten Bedingungen braucht man ein Fernrohr. Von Europa aus ist er gar nicht zu sehen, weil er am Südhimmel steht.",
+    "difficulty": 2,
+    "tags": [
+      "Sterne",
+      "Entdeckungen",
+      "Südhimmel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Proxima Centauri",
+    "source_url": "https://de.wikipedia.org/wiki/Proxima Centauri",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "No star is closer to the Sun than Proxima Centauri. So why was it only discovered in 1915?",
+        "options": [
+          "It is too faint for the naked eye",
+          "It is always exactly behind the Sun",
+          "It only lights up every hundred years",
+          "It only formed at that time"
+        ],
+        "explanation": "Proxima Centauri is about 4.247 light years away, but its diameter is only around a seventh of the Sun’s. Even under good conditions you need a telescope. It cannot be seen from Europe at all, because it lies in the southern sky."
+      }
+    }
+  },
+  {
+    "id": "ws206",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Viele Raumfahrer berichten vom „Overview-Effekt“. Was erleben sie dabei?",
+    "options": [
+      "Schwindel beim Start der Rakete",
+      "Tiefe Ehrfurcht beim Anblick der Erde",
+      "Langeweile auf langen Flügen",
+      "Plötzlichen Hunger in der Schwerelosigkeit"
+    ],
+    "correct_index": 1,
+    "explanation": "Wer die Erde zum ersten Mal aus dem Weltall sieht, fühlt sich oft mit allem Leben verbunden und für die Umwelt verantwortlich. Den Begriff prägte 1987 ein Buch. Die ersten Menschen, die unseren Planeten im Ganzen sahen, waren 1968 die Astronauten von Apollo 8.",
+    "difficulty": 1,
+    "tags": [
+      "Raumfahrt",
+      "Erde",
+      "Gefühle"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Overview-Effekt",
+    "source_url": "https://de.wikipedia.org/wiki/Overview-Effekt",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many space travellers report the ‘overview effect’. What do they experience?",
+        "options": [
+          "Dizziness when the rocket launches",
+          "Deep awe at the sight of the Earth",
+          "Boredom on long flights",
+          "Sudden hunger in weightlessness"
+        ],
+        "explanation": "People who see the Earth from space for the first time often feel connected to all life and responsible for the environment. The term was coined by a book in 1987. The first people to see our planet as a whole were the astronauts of Apollo 8 in 1968."
+      }
+    }
+  },
+  {
+    "id": "ws207",
+    "kind": "question",
+    "category_id": "space",
+    "question": "In der niederländischen Stadt Franeker steht das älteste noch funktionierende Modell des Sonnensystems. Was war sein Erbauer von Beruf?",
+    "options": [
+      "Pfarrer",
+      "Uhrmacher",
+      "Wollkämmer",
+      "Professor für Mathematik"
+    ],
+    "correct_index": 2,
+    "explanation": "Eise Eisinga hatte sich die Astronomie selbst beigebracht. 1774 gerieten viele Menschen in Panik, weil sie glaubten, die Planeten würden zusammenstoßen. Eisinga wollte ihnen die Angst nehmen und baute bis 1781 sein Planetarium. Es zeigt die Planeten bis zum Saturn.",
+    "difficulty": 2,
+    "tags": [
+      "Planeten",
+      "Niederlande",
+      "Erfinder"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Eise Eisinga",
+    "source_url": "https://de.wikipedia.org/wiki/Eise Eisinga",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Dutch town of Franeker is home to the oldest model of the solar system that still works. What was its builder’s job?",
+        "options": [
+          "Clergyman",
+          "Clockmaker",
+          "Wool comber",
+          "Professor of mathematics"
+        ],
+        "explanation": "Eise Eisinga had taught himself astronomy. In 1774 many people panicked because they believed the planets would collide. Eisinga wanted to calm their fears and had built his planetarium by 1781. It shows the planets as far as Saturn."
+      }
+    }
+  },
+  {
+    "id": "ws208",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Auf einem Planetenweg wandert man durch ein verkleinertes Sonnensystem. Ist die Erde darin nur 13 Millimeter groß: Wie groß ist dann die Sonne?",
+    "options": [
+      "Etwa 1,4 Meter",
+      "Etwa 14 Zentimeter",
+      "Etwa 14 Meter",
+      "Etwa 140 Meter"
+    ],
+    "correct_index": 0,
+    "explanation": "Das ist der Maßstab 1 zu 1 Milliarde. Die Sonne ist dann so groß wie ein Kind, und bis zum Neptun läuft man knapp 4,5 Kilometer. Der nächste Stern wäre über 40.000 Kilometer entfernt: einmal um die ganze Erde.",
+    "difficulty": 2,
+    "tags": [
+      "Sonnensystem",
+      "Maßstab",
+      "Wandern"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Planetenweg",
+    "source_url": "https://de.wikipedia.org/wiki/Planetenweg",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On a planet trail you walk through a scaled-down solar system. If the Earth is only 13 millimetres wide, how wide is the Sun?",
+        "options": [
+          "About 1.4 metres",
+          "About 14 centimetres",
+          "About 14 metres",
+          "About 140 metres"
+        ],
+        "explanation": "This is a scale of 1 to 1 billion. The Sun is then as tall as a child, and it is a walk of almost 4.5 kilometres to Neptune. The nearest star would be more than 40,000 kilometres away: once around the whole Earth."
+      }
+    }
+  },
+  {
+    "id": "ws209",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Manchmal wandert die Venus als kleiner schwarzer Punkt vor der Sonne vorbei. Wie oft kommt das vor?",
+    "options": [
+      "Nur viermal in etwa 243 Jahren",
+      "Einmal in jedem Sommer",
+      "Alle vier Jahre, immer im Schaltjahr",
+      "Jeden Monat bei Neumond"
+    ],
+    "correct_index": 0,
+    "explanation": "Ein Venustransit ist so selten, weil die Bahnen von Venus und Erde ein wenig gegeneinander geneigt sind. Im 20. Jahrhundert gab es keinen einzigen. Der letzte war am 6. Juni 2012, der nächste kommt erst am 11. Dezember 2117. Hinschauen darf man nur mit einem Sonnenfilter.",
+    "difficulty": 2,
+    "tags": [
+      "Venus",
+      "Sonne",
+      "Himmelsereignisse"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Venustransit",
+    "source_url": "https://de.wikipedia.org/wiki/Venustransit",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Sometimes Venus passes in front of the Sun as a small black dot. How often does this happen?",
+        "options": [
+          "Only four times in about 243 years",
+          "Once every summer",
+          "Every four years, always in a leap year",
+          "Every month at new moon"
+        ],
+        "explanation": "A transit of Venus is so rare because the orbits of Venus and Earth are slightly tilted towards each other. There was not a single one in the 20th century. The last was on 6 June 2012, and the next will not come until 11 December 2117. You may only look with a solar filter."
+      }
+    }
+  },
+  {
+    "id": "ws210",
+    "kind": "question",
+    "category_id": "space",
+    "question": "1986 flog die Raumsonde Giotto dicht am Halleyschen Kometen vorbei. Wie sieht dessen Kern aus?",
+    "options": [
+      "Blau wie Gletschereis",
+      "Weiß wie Schnee",
+      "Dunkler als Kohle",
+      "Glänzend wie ein Spiegel"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Kern gehört zu den dunkelsten bekannten Objekten im Sonnensystem. Giotto kam ihm bis auf 596 Kilometer nahe und wurde dabei schwer getroffen, fing sich aber wieder. Benannt ist die Sonde nach dem Maler Giotto di Bondone, der den Kometen 1301 beobachtete.",
+    "difficulty": 2,
+    "tags": [
+      "Kometen",
+      "Raumfahrt",
+      "Maler"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Giotto (Raumsonde)",
+    "source_url": "https://de.wikipedia.org/wiki/Giotto (Raumsonde)",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1986 the space probe Giotto flew close past Halley’s Comet. What does the comet’s nucleus look like?",
+        "options": [
+          "Blue as glacier ice",
+          "White as snow",
+          "Darker than coal",
+          "Shiny as a mirror"
+        ],
+        "explanation": "The nucleus is one of the darkest known objects in the solar system. Giotto came within 596 kilometres of it and was badly hit, but recovered. The probe is named after the painter Giotto di Bondone, who observed the comet in 1301."
+      }
+    }
+  },
+  {
+    "id": "ws211",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Darf ein Staat den Mond zu seinem Eigentum erklären?",
+    "options": [
+      "Nein, das soll ein Vertrag von 1967 verhindern",
+      "Ja, wenn er dort eine Flagge aufstellt",
+      "Ja, aber nur die Rückseite",
+      "Nur, wenn er genug dafür bezahlt"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Weltraumvertrag soll verhindern, dass einzelne Staaten Himmelskörper in Besitz nehmen. Er gilt seit dem 10. Oktober 1967. Bis Mai 2025 hatten ihn 117 Staaten ratifiziert. Richtet Technik im All Schaden an, muss außerdem der Staat haften, der sie hinaufgebracht hat.",
+    "difficulty": 1,
+    "tags": [
+      "Mond",
+      "Recht",
+      "Raumfahrt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Weltraumvertrag",
+    "source_url": "https://de.wikipedia.org/wiki/Weltraumvertrag",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Is a country allowed to declare the Moon its own property?",
+        "options": [
+          "No, a treaty from 1967 is meant to prevent that",
+          "Yes, if it puts up a flag there",
+          "Yes, but only the far side",
+          "Only if it pays enough for it"
+        ],
+        "explanation": "The Outer Space Treaty is meant to stop individual countries from taking possession of celestial bodies. It has been in force since 10 October 1967. By May 2025, 117 countries had ratified it. If objects in space cause damage, the country that put them there is also liable."
+      }
+    }
+  },
+  {
+    "id": "ws212",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Manche Sterne gehen bei uns niemals unter. Woran liegt das?",
+    "options": [
+      "Sie stehen nahe am Himmelspol",
+      "Sie leuchten heller als alle anderen",
+      "Sie drehen sich mit der Erde mit",
+      "Sie sind uns am nächsten"
+    ],
+    "correct_index": 0,
+    "explanation": "Weil sich die Erde dreht, scheinen alle Sterne Kreise um den Himmelspol zu ziehen. Wer nahe genug daran steht, sinkt nie unter den Horizont. Solche Sterne heißen zirkumpolar. Am Nord- und am Südpol gilt das für alle sichtbaren Sterne, am Äquator für keinen.",
+    "difficulty": 2,
+    "tags": [
+      "Sterne",
+      "Nachthimmel",
+      "Erdrotation"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zirkumpolar (Astronomie)",
+    "source_url": "https://de.wikipedia.org/wiki/Zirkumpolar (Astronomie)",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some stars never set where we live. Why is that?",
+        "options": [
+          "They are close to the celestial pole",
+          "They shine brighter than all the others",
+          "They turn along with the Earth",
+          "They are the closest to us"
+        ],
+        "explanation": "Because the Earth rotates, all stars seem to draw circles around the celestial pole. Those close enough to it never sink below the horizon. Such stars are called circumpolar. At the North and South Poles this is true of all visible stars, at the equator of none."
+      }
+    }
+  },
+  {
+    "id": "mk198",
+    "kind": "question",
+    "category_id": "music",
+    "question": "In Tuwa und in der Mongolei gibt es Menschen, die ganz allein zweistimmig singen. Wie machen sie das?",
+    "options": [
+      "Sie pfeifen und klatschen dazu",
+      "Sie singen beim Ein- und Ausatmen zugleich",
+      "Sie nutzen das Echo zwischen den Bergen",
+      "Sie filtern Obertöne aus ihrer Stimme heraus"
+    ],
+    "correct_index": 3,
+    "explanation": "In jedem gesungenen Ton stecken leise Obertöne. Beim Obertongesang werden einzelne davon so herausgefiltert, dass man sie als eigene Töne hört. In Tuwa heißt diese Kunst Khoomei, nach dem Wort für „Kehle“. Seit 2009 steht der mongolische Khoomei auf der UNESCO-Liste des Kulturerbes.",
+    "difficulty": 2,
+    "tags": [
+      "Gesang",
+      "Mongolei",
+      "Obertöne"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Obertongesang",
+    "source_url": "https://de.wikipedia.org/wiki/Obertongesang",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Tuva and Mongolia there are people who can sing in two voices all on their own. How do they do it?",
+        "options": [
+          "They whistle and clap along",
+          "They sing while breathing in and out at once",
+          "They use the echo between the mountains",
+          "They filter overtones out of their voice"
+        ],
+        "explanation": "Every sung note contains quiet overtones. In overtone singing, some of them are filtered out so clearly that you hear them as separate notes. In Tuva this art is called khoomei, after the word for ‘throat’. Mongolian khoomei has been on UNESCO’s cultural heritage list since 2009."
+      }
+    }
+  },
+  {
+    "id": "mk199",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Worum geht es im französischen Lied „Frère Jacques“, das bei uns „Bruder Jakob“ heißt?",
+    "options": [
+      "Ein Mönch hat das Läuten verschlafen",
+      "Ein Bäcker hat seine Brötchen vergessen",
+      "Ein Wanderer hat sich im Wald verlaufen",
+      "Ein Bauer sucht seine Kuh"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Mönch hätte in der Nacht zum Gebet läuten müssen, ist aber eingeschlafen. Jetzt wird er geweckt. Das Lied stammt aus dem 18. Jahrhundert und ist ein vierstimmiger Kanon. Gustav Mahler zitiert es in seiner 1. Sinfonie in Moll, dort klingt es wie ein Trauermarsch.",
+    "difficulty": 1,
+    "tags": [
+      "Kinderlied",
+      "Kanon",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Frère Jacques",
+    "source_url": "https://de.wikipedia.org/wiki/Frère Jacques",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the French song ‘Frère Jacques’ about?",
+        "options": [
+          "A monk has slept through the bell-ringing",
+          "A baker has forgotten his bread rolls",
+          "A hiker has got lost in the forest",
+          "A farmer is looking for his cow"
+        ],
+        "explanation": "The monk should have rung the bell for prayers during the night, but he fell asleep. Now someone is waking him up. The song dates from the 18th century and is a round for four voices. Gustav Mahler quotes it in his First Symphony in a minor key, where it sounds like a funeral march."
+      }
+    }
+  },
+  {
+    "id": "mk200",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die Duduk gilt als das Nationalinstrument Armeniens. Aus welchem Holz wird dieses Blasinstrument meistens gebaut?",
+    "options": [
+      "Aus Fichtenholz",
+      "Aus Aprikosenholz",
+      "Aus Ebenholz",
+      "Aus Birkenholz"
+    ],
+    "correct_index": 1,
+    "explanation": "Manche nennen die Duduk deshalb auch „ziranapogh“, das heißt Aprikosenrohr. Auffällig ist ihr großes Mundstück: Das doppelte Rohrblatt wird bis zu zehn Zentimeter lang. Es besteht aus Schilfrohr, das am liebsten am Ufer des Flusses Aras geschnitten wird.",
+    "difficulty": 2,
+    "tags": [
+      "Armenien",
+      "Blasinstrumente",
+      "Holz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Duduk",
+    "source_url": "https://de.wikipedia.org/wiki/Duduk",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The duduk is regarded as the national instrument of Armenia. Which wood is this wind instrument usually made from?",
+        "options": [
+          "Spruce wood",
+          "Apricot wood",
+          "Ebony",
+          "Birch wood"
+        ],
+        "explanation": "That is why some people also call the duduk ‘tsiranapogh’, which means apricot pipe. Its large mouthpiece is striking: the double reed is up to ten centimetres long. It is made from reed, preferably cut on the banks of the River Aras."
+      }
+    }
+  },
+  {
+    "id": "mk201",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was bedeutet der Name des japanischen Zupfinstruments Shamisen?",
+    "options": [
+      "Langer Hals",
+      "Singender Mond",
+      "Drei Saiten",
+      "Kirschblüte"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Shamisen ist eine Laute mit drei Saiten und einem langen, schmalen Hals. Ihr Vorbild kam Ende des 16. Jahrhunderts von China über die Ryūkyū-Inseln nach Japan. Dort erklingt sie bis heute auf der Bühne, vor allem im Kabuki und im Puppentheater Bunraku.",
+    "difficulty": 1,
+    "tags": [
+      "Japan",
+      "Saiteninstrumente",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Shamisen",
+    "source_url": "https://de.wikipedia.org/wiki/Shamisen",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the name of the Japanese plucked instrument shamisen mean?",
+        "options": [
+          "Long neck",
+          "Singing moon",
+          "Three strings",
+          "Cherry blossom"
+        ],
+        "explanation": "The shamisen is a lute with three strings and a long, narrow neck. Its model came to Japan from China via the Ryukyu Islands at the end of the 16th century. There it can still be heard on stage today, above all in kabuki and in bunraku puppet theatre."
+      }
+    }
+  },
+  {
+    "id": "mk202",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Der brasilianische Berimbau sieht aus wie ein Bogen mit einer einzigen Saite. Was dient ihm als Klangkörper?",
+    "options": [
+      "Eine Kiste aus Blech",
+      "Eine leere Kokosnuss",
+      "Ein Topf aus Ton",
+      "Ein ausgehöhlter Flaschenkürbis"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Kürbis sitzt am unteren Teil des Holzbogens und verstärkt den Ton. Als Saite dient ein Draht, der oft aus alten Autoreifen stammt. Der Berimbau ist das wichtigste Instrument beim Kampftanz Capoeira: Sein Rhythmus bestimmt, wie getanzt wird.",
+    "difficulty": 2,
+    "tags": [
+      "Brasilien",
+      "Capoeira",
+      "Saiteninstrumente"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Berimbau",
+    "source_url": "https://de.wikipedia.org/wiki/Berimbau",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Brazilian berimbau looks like a bow with a single string. What does it use as a sound box?",
+        "options": [
+          "A tin box",
+          "An empty coconut",
+          "A clay pot",
+          "A hollowed-out bottle gourd"
+        ],
+        "explanation": "The gourd sits on the lower part of the wooden bow and amplifies the sound. The string is a wire that often comes from old car tyres. The berimbau is the most important instrument in the martial dance capoeira: its rhythm decides how people move."
+      }
+    }
+  },
+  {
+    "id": "mk203",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Der Charango ist ein kleines Zupfinstrument aus den Anden. Woraus machte man früher seinen Klangkörper?",
+    "options": [
+      "Aus dem Panzer eines Gürteltiers",
+      "Aus dem Haus einer Riesenschnecke",
+      "Aus einer Kokosnussschale",
+      "Aus einem alten Wanderstiefel"
+    ],
+    "correct_index": 0,
+    "explanation": "Heute baut man den Charango überwiegend aus Holz. Er ist noch kleiner als eine Ukulele. Seine Wurzeln liegen vermutlich in der Silberstadt Potosí in Bolivien: Im 16. Jahrhundert kamen dort Menschen aus aller Welt zusammen und brachten Gitarren und Drehleiern mit.",
+    "difficulty": 2,
+    "tags": [
+      "Anden",
+      "Saiteninstrumente",
+      "Bolivien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Charango",
+    "source_url": "https://de.wikipedia.org/wiki/Charango",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The charango is a small plucked instrument from the Andes. What was its sound box made of in the past?",
+        "options": [
+          "The shell of an armadillo",
+          "The shell of a giant snail",
+          "A coconut shell",
+          "An old hiking boot"
+        ],
+        "explanation": "Today the charango is mostly made of wood. It is even smaller than a ukulele. Its roots probably lie in the silver-mining city of Potosí in Bolivia: in the 16th century people from all over the world came together there and brought guitars and hurdy-gurdies with them."
+      }
+    }
+  },
+  {
+    "id": "mk204",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Der Sirtaki gilt vielen als uralter griechischer Volkstanz. Wie alt ist er wirklich?",
+    "options": [
+      "Er stammt aus der Zeit der Antike",
+      "Er wurde 1964 für einen Film erfunden",
+      "Er kam im Mittelalter mit Seefahrern",
+      "Er entstand um 1700 auf Kreta"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Schritte dachte man sich für den Film „Alexis Sorbas“ aus. Getanzt wird in einer Reihe, die Arme liegen auf den Schultern der Nachbarn. Bei vielen wirklich alten Tänzen geht es dagegen im Kreis, und man fasst sich an den Händen.",
+    "difficulty": 1,
+    "tags": [
+      "Tanz",
+      "Griechenland",
+      "Film"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sirtaki",
+    "source_url": "https://de.wikipedia.org/wiki/Sirtaki",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many people think the sirtaki is an ancient Greek folk dance. How old is it really?",
+        "options": [
+          "It dates from antiquity",
+          "It was invented for a film in 1964",
+          "It came with sailors in the Middle Ages",
+          "It was created in Crete around 1700"
+        ],
+        "explanation": "The steps were thought up for the film ‘Zorba the Greek’. People dance in a line with their arms on their neighbours’ shoulders. In many genuinely old dances, by contrast, people move in a circle and hold hands."
+      }
+    }
+  },
+  {
+    "id": "mk205",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Manche Kirchenorgeln haben einen Zimbelstern. Was passiert, wenn man ihn einschaltet?",
+    "options": [
+      "Die Orgel spielt von selbst weiter",
+      "Alle Kerzen gehen auf einmal an",
+      "Glöckchen klingen, und ein Stern dreht sich",
+      "Ein Stern fällt von der Decke"
+    ],
+    "correct_index": 2,
+    "explanation": "Den Stern sieht man vorn an der Orgel, die Glöckchen stecken meist unsichtbar im Inneren. Zimbelsterne gibt es seit dem 15. Jahrhundert. Weil sie gern zur letzten Strophe von „O du fröhliche“ erklingen, heißen sie im Scherz auch „Zimtstern“.",
+    "difficulty": 1,
+    "tags": [
+      "Orgel",
+      "Weihnachten",
+      "Glocken"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zimbelstern",
+    "source_url": "https://de.wikipedia.org/wiki/Zimbelstern",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some church organs have a device called a Zimbelstern. What happens when it is switched on?",
+        "options": [
+          "The organ carries on playing by itself",
+          "All the candles light up at once",
+          "Little bells ring and a star turns",
+          "A star falls from the ceiling"
+        ],
+        "explanation": "You can see the star on the front of the organ, while the little bells are usually hidden inside. These stars have existed since the 15th century. In Germany they are often used for the last verse of the carol ‘O du fröhliche’, so organists jokingly call them ‘cinnamon stars’."
+      }
+    }
+  },
+  {
+    "id": "mk206",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Beim englischen Wechselläuten erklingen Kirchenglocken in ständig neuer Reihenfolge. Welche Regel gilt dabei?",
+    "options": [
+      "Jede Glocke darf nur einmal am Tag klingen",
+      "Die größte Glocke muss immer schweigen",
+      "Es dürfen nur Kinder läuten",
+      "Keine Reihenfolge darf zweimal vorkommen"
+    ],
+    "correct_index": 3,
+    "explanation": "Sechs Glocken lassen sich in 720 Reihenfolgen läuten, sieben schon in 5.040. Bei zwölf Glocken würde es über 30 Jahre dauern, alle zu spielen. Damit sich nichts wiederholt, folgen die Läutenden mathematischen Mustern, die sie auswendig können müssen.",
+    "difficulty": 2,
+    "tags": [
+      "Glocken",
+      "England",
+      "Mathematik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wechselläuten",
+    "source_url": "https://de.wikipedia.org/wiki/Wechselläuten",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In English change ringing, church bells sound in an ever-changing order. Which rule applies?",
+        "options": [
+          "Each bell may ring only once a day",
+          "The largest bell must always stay silent",
+          "Only children may ring the bells",
+          "No order may occur twice"
+        ],
+        "explanation": "Six bells can be rung in 720 different orders, seven in as many as 5,040. With twelve bells it would take more than 30 years to ring them all. To avoid repeating anything, the ringers follow mathematical patterns that they have to know by heart."
+      }
+    }
+  },
+  {
+    "id": "mk207",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Das Schwirrholz gehört zu den ältesten Klangerzeugern der Menschheit. Wie bringt man es zum Klingen?",
+    "options": [
+      "Man schwingt es an einer Schnur im Kreis",
+      "Man schlägt es gegen einen Baum",
+      "Man bläst in ein Loch hinein",
+      "Man reibt es mit nassen Fingern"
+    ],
+    "correct_index": 0,
+    "explanation": "Das flache Stück Holz dreht sich dabei auch um sich selbst und erzeugt Wirbel in der Luft. So entsteht ein tiefer Ton, der an- und abschwillt. Je schneller man schwingt, desto mehr wird daraus ein Brummen. Funde aus Knochen und Geweih stammen schon aus der Altsteinzeit.",
+    "difficulty": 2,
+    "tags": [
+      "Steinzeit",
+      "Schall",
+      "Instrumente"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schwirrgerät",
+    "source_url": "https://de.wikipedia.org/wiki/Schwirrgerät",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The bullroarer is one of the oldest sound-makers of humankind. How do you make it sound?",
+        "options": [
+          "You swing it round on a string",
+          "You hit it against a tree",
+          "You blow into a hole",
+          "You rub it with wet fingers"
+        ],
+        "explanation": "The flat piece of wood also spins around itself and creates vortices in the air. This produces a deep tone that swells and fades. The faster you swing it, the more it turns into a hum. Finds made of bone and antler date back to the Old Stone Age."
+      }
+    }
+  },
+  {
+    "id": "mk208",
+    "kind": "question",
+    "category_id": "music",
+    "question": "In der kroatischen Stadt Zadar steht am Ufer eine besondere Orgel. Wer spielt auf ihr?",
+    "options": [
+      "Der Bürgermeister",
+      "Die Wellen des Meeres",
+      "Ein Chor aus Möwen",
+      "Die Glocken der Schiffe"
+    ],
+    "correct_index": 1,
+    "explanation": "Unter den Stufen zum Wasser liegen 35 Röhren, die in Orgelpfeifen enden. Drückt eine Welle Wasser hinein und läuft es wieder hinaus, entsteht ein Klang. Weil jede Welle anders ist, klingt die Meeresorgel immer wieder neu. Eröffnet wurde sie am 15. April 2005.",
+    "difficulty": 1,
+    "tags": [
+      "Meer",
+      "Kroatien",
+      "Orgel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Meeresorgel",
+    "source_url": "https://de.wikipedia.org/wiki/Meeresorgel",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the Croatian town of Zadar there is a special organ on the waterfront. Who plays it?",
+        "options": [
+          "The mayor",
+          "The waves of the sea",
+          "A choir of seagulls",
+          "The bells of the ships"
+        ],
+        "explanation": "Beneath the steps leading to the water are 35 tubes that end in organ pipes. When a wave pushes water in and it runs out again, a sound is made. Because every wave is different, the sea organ always sounds new. It was opened on 15 April 2005."
+      }
+    }
+  },
+  {
+    "id": "mk209",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Bei Konzerten sitzt neben der Pianistin manchmal jemand, der keinen einzigen Ton spielt. Was ist seine Aufgabe?",
+    "options": [
+      "Er stimmt das Klavier nach",
+      "Er zählt laut den Takt",
+      "Er blättert die Noten um",
+      "Er bewacht das Instrument"
+    ],
+    "correct_index": 2,
+    "explanation": "Am Klavier sind beide Hände beschäftigt, deshalb braucht man für schnelle Stücke mit wenigen Pausen einen Notenwender. Zum Umblättern steht er meistens auf. Wer Noten druckt, legt das Seitenende möglichst auf eine Pause. Heute gibt es auch digitale Noten, die man mit dem Fuß weiterblättert.",
+    "difficulty": 1,
+    "tags": [
+      "Klavier",
+      "Noten",
+      "Berufe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Notenwender",
+    "source_url": "https://de.wikipedia.org/wiki/Notenwender",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At concerts, someone sometimes sits next to the pianist without playing a single note. What is their job?",
+        "options": [
+          "They retune the piano",
+          "They count the beat out loud",
+          "They turn the pages of the music",
+          "They guard the instrument"
+        ],
+        "explanation": "At the piano both hands are busy, so fast pieces with few rests need a page-turner, who usually stands up to turn the page. Music printers try to put a rest at the end of a page. Today there is also digital sheet music, which you turn with your foot."
+      }
+    }
+  },
+  {
+    "id": "kn202",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In Rom hängt eine große Marmorscheibe mit einem Gesicht: der „Mund der Wahrheit“. Was passiert laut einer alten Legende, wenn man lügt und dabei die Hand hineinsteckt?",
+    "options": [
+      "Man bekommt eine lange Nase",
+      "Die Scheibe beginnt zu lachen",
+      "Man verliert seine Hand",
+      "Es fängt an zu regnen"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Legende stammt aus dem Mittelalter, die Scheibe selbst ist etwa 2000 Jahre alt. Sie wiegt mehr als eine Tonne. Wozu sie ursprünglich diente, weiß niemand sicher. Seit 1632 hängt sie in der Vorhalle der Kirche Santa Maria in Cosmedin.",
+    "difficulty": 1,
+    "tags": [
+      "Rom",
+      "Legenden",
+      "Skulptur"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bocca della Verità",
+    "source_url": "https://de.wikipedia.org/wiki/Bocca della Verità",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Rome there is a large marble disc with a face: the ‘Mouth of Truth’. According to an old legend, what happens if you tell a lie with your hand inside it?",
+        "options": [
+          "Your nose grows long",
+          "The disc starts to laugh",
+          "You lose your hand",
+          "It starts to rain"
+        ],
+        "explanation": "The legend dates from the Middle Ages, while the disc itself is about 2,000 years old. It weighs more than a tonne. Nobody knows for certain what it was originally used for. Since 1632 it has been in the porch of the church of Santa Maria in Cosmedin."
+      }
+    }
+  },
+  {
+    "id": "kn203",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Ranken mit Fabelwesen, Vasen und kleinen Figuren heißen in der Kunst „Grotesken“. Woher kommt der Name?",
+    "options": [
+      "Von einer griechischen Insel",
+      "Vom lateinischen Wort für „lachen“",
+      "Vom Namen eines Malers",
+      "Vom italienischen Wort für „Höhle“"
+    ],
+    "correct_index": 3,
+    "explanation": "Gegen 1479 entdeckte man in Rom verschüttete Säle aus der Antike, die mit Ornamenten ausgemalt waren. Weil sie wie unterirdische Grotten wirkten, nannte man ihre Muster „grottesco“. In der Renaissance wurden sie gern nachgeahmt. Später hieß dann alles Verzerrte und Übertriebene grotesk.",
+    "difficulty": 2,
+    "tags": [
+      "Wortherkunft",
+      "Renaissance",
+      "Ornament"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Groteske (Ornament)",
+    "source_url": "https://de.wikipedia.org/wiki/Groteske (Ornament)",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In art, tendrils with mythical creatures, vases and small figures are called ‘grotesques’. Where does the name come from?",
+        "options": [
+          "From a Greek island",
+          "From the Latin word for ‘to laugh’",
+          "From the name of a painter",
+          "From the Italian word for ‘cave’"
+        ],
+        "explanation": "Around 1479, buried halls from antiquity painted with ornaments were discovered in Rome. Because they seemed like underground grottoes, their patterns were called ‘grottesco’. They were often imitated in the Renaissance. Later, anything distorted and exaggerated came to be called grotesque."
+      }
+    }
+  },
+  {
+    "id": "kn204",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Heute ist ein Diorama meist ein Schaukasten mit kleinen Figuren. Was war es ursprünglich, als Louis Daguerre es erfand?",
+    "options": [
+      "Eine dunkle Bühne mit durchscheinenden Bildern",
+      "Ein Fernglas für die Oper",
+      "Eine Kamera mit zwei Linsen",
+      "Ein Puppenhaus mit Uhrwerk"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Bilder waren auf beiden Seiten verschieden bemalt. Je nachdem, ob das Licht von vorn oder von hinten kam, wechselte zum Beispiel die Tageszeit. 1822 bekam Daguerre dafür sein erstes Patent. Der Name kommt aus dem Griechischen und bedeutet „hindurchsehen“.",
+    "difficulty": 2,
+    "tags": [
+      "Bühne",
+      "Licht",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Diorama",
+    "source_url": "https://de.wikipedia.org/wiki/Diorama",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Today a diorama is usually a display case with small figures. What was it originally, when Louis Daguerre invented it?",
+        "options": [
+          "A dark stage with translucent pictures",
+          "A pair of opera glasses",
+          "A camera with two lenses",
+          "A doll’s house with clockwork"
+        ],
+        "explanation": "The pictures were painted differently on each side. Depending on whether the light came from the front or from behind, the time of day, for example, would change. Daguerre was granted his first patent for it in 1822. The name comes from Greek and means ‘to see through’."
+      }
+    }
+  },
+  {
+    "id": "kn205",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Im 19. Jahrhundert war der Besuch in einem „Panorama“ ein Vergnügen für die Massen. Was gab es dort zu sehen?",
+    "options": [
+      "Die ganze Stadt von einem hohen Turm aus",
+      "Ein riesiges Rundbild, in dessen Mitte man stand",
+      "Exotische Pflanzen in einem Glashaus",
+      "Ein Karussell mit bemalten Pferden"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Leinwand war 1000 bis 2000 Quadratmeter groß. Anfangs wurde manchen Gästen schwindlig, denn jeder Schritt fühlte sich an wie mehrere Meilen. Deshalb baute man die Rundbilder später größer. Die Idee hatte der Ire Robert Barker: 1787 meldete er sie zum Patent an.",
+    "difficulty": 2,
+    "tags": [
+      "Gemälde",
+      "19. Jahrhundert",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Panorama (Kunst)",
+    "source_url": "https://de.wikipedia.org/wiki/Panorama (Kunst)",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century, visiting a ‘panorama’ was entertainment for the masses. What was there to see?",
+        "options": [
+          "The whole city from a high tower",
+          "A huge circular picture with you in the middle",
+          "Exotic plants in a glasshouse",
+          "A carousel with painted horses"
+        ],
+        "explanation": "The canvas measured 1,000 to 2,000 square metres. At first some visitors felt dizzy, because every step seemed like several miles. That is why the circular pictures were later made bigger. The idea came from the Irishman Robert Barker, who applied for a patent in 1787."
+      }
+    }
+  },
+  {
+    "id": "kn206",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wo muss man suchen, wenn man Kunstwerke der „Land Art“ sehen will?",
+    "options": [
+      "Auf historischen Landkarten",
+      "In alten Bauernhäusern",
+      "Draußen in der Landschaft",
+      "Auf dem Dach von Museen"
+    ],
+    "correct_index": 2,
+    "explanation": "Wer Land Art macht, greift in die Landschaft selbst ein, oft mit Material, das dort herumliegt. Die Werke gehören an genau diesen Ort und verschwinden häufig mit der Zeit wieder. Entstanden ist diese Kunstrichtung in den 1960er-Jahren in den USA.",
+    "difficulty": 1,
+    "tags": [
+      "Natur",
+      "Moderne Kunst",
+      "USA"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Land Art",
+    "source_url": "https://de.wikipedia.org/wiki/Land Art",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Where do you have to look if you want to see works of ‘land art’?",
+        "options": [
+          "On historical maps",
+          "In old farmhouses",
+          "Outdoors in the landscape",
+          "On the roofs of museums"
+        ],
+        "explanation": "Land artists work directly with the landscape, often using material found on the spot. The works belong to exactly that place and often disappear again over time. This art movement began in the USA in the 1960s."
+      }
+    }
+  },
+  {
+    "id": "kn207",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In alten Kirchen stecken manchmal Säulen aus noch älteren Bauwerken. Solche Teile heißen „Spolien“. Was bedeutet das lateinische Wort dafür?",
+    "options": [
+      "Zwilling",
+      "Geschenk",
+      "Schutt",
+      "Beute"
+    ],
+    "correct_index": 3,
+    "explanation": "Alte Bauteile waren praktisch, sie sollten aber oft auch eine Tradition fortsetzen. Die Säulen der Pfalzkapelle in Aachen zum Beispiel stammen aus Ravenna. Und in der Kathedrale von Syrakus stehen bis heute die Säulen eines griechischen Tempels.",
+    "difficulty": 2,
+    "tags": [
+      "Architektur",
+      "Latein",
+      "Antike"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spolie",
+    "source_url": "https://de.wikipedia.org/wiki/Spolie",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Old churches sometimes contain columns from even older buildings. Such parts are called ‘spolia’. What does the Latin word mean?",
+        "options": [
+          "Twin",
+          "Gift",
+          "Rubble",
+          "Booty"
+        ],
+        "explanation": "Old building parts were practical, but they were often also meant to carry on a tradition. The columns of the Palatine Chapel in Aachen, for example, come from Ravenna. And the cathedral of Syracuse still contains the columns of a Greek temple."
+      }
+    }
+  },
+  {
+    "id": "kn208",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Im 19. Jahrhundert besaßen viele bürgerliche Familien eine kleine Bühne aus Papier. Was machten sie damit?",
+    "options": [
+      "Sie spielten Opern und Theaterstücke nach",
+      "Sie nähten Kleider für Puppen",
+      "Sie übten Zaubertricks mit Karten",
+      "Sie warfen Schatten an die Wand"
+    ],
+    "correct_index": 0,
+    "explanation": "Figuren und Kulissen gab es auf gedruckten Bögen. Beim Spielen schob man die Figuren an Stäben von der Seite herein. Oft gespielt wurden zum Beispiel „Die Zauberflöte“ und „Der Freischütz“. Die ersten dieser Bühnen entstanden um 1810 in Deutschland und England.",
+    "difficulty": 1,
+    "tags": [
+      "Theater",
+      "Papier",
+      "19. Jahrhundert"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Papiertheater",
+    "source_url": "https://de.wikipedia.org/wiki/Papiertheater",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century many middle-class families owned a small stage made of paper. What did they do with it?",
+        "options": [
+          "They re-enacted operas and plays",
+          "They sewed clothes for dolls",
+          "They practised card tricks",
+          "They cast shadows on the wall"
+        ],
+        "explanation": "Figures and scenery came on printed sheets. During the play, the figures were pushed in from the side on sticks. Operas such as ‘The Magic Flute’ and ‘Der Freischütz’ were often performed. The first of these stages appeared around 1810 in Germany and England."
+      }
+    }
+  },
+  {
+    "id": "kn209",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Beim Naturselbstdruck wird ein Stück Natur selbst zum Stempel. Wovon findet sich so ein Abdruck in einem Skizzenbuch von Leonardo da Vinci?",
+    "options": [
+      "Von einer Pfauenfeder",
+      "Von einem Salbeiblatt",
+      "Von einem Schmetterling",
+      "Von seiner eigenen Hand"
+    ],
+    "correct_index": 1,
+    "explanation": "Man bestreicht die Pflanze mit Ruß oder Ölfarbe und presst sie auf angefeuchtetes Papier. So werden selbst feine Adern sichtbar. Darum nutzte vor allem die Botanik das Verfahren. Es funktioniert auch mit Vogelfedern, Insektenflügeln und flachen Fossilien.",
+    "difficulty": 2,
+    "tags": [
+      "Druck",
+      "Pflanzen",
+      "Leonardo da Vinci"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Naturselbstdruck",
+    "source_url": "https://de.wikipedia.org/wiki/Naturselbstdruck",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In nature printing, a piece of nature itself becomes the stamp. What is such a print in one of Leonardo da Vinci’s sketchbooks made from?",
+        "options": [
+          "A peacock feather",
+          "A sage leaf",
+          "A butterfly",
+          "His own hand"
+        ],
+        "explanation": "The plant is coated with soot or oil paint and pressed onto damp paper. Even fine veins become visible this way. That is why botany in particular used the method. It also works with bird feathers, insect wings and flat fossils."
+      }
+    }
+  },
+  {
+    "id": "kn210",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Unter den Klappsitzen im Chorgestühl alter Kirchen sitzen oft kleine, geschnitzte Brettchen. Wobei halfen sie den Mönchen?",
+    "options": [
+      "Beim Wachwerden am Morgen",
+      "Beim Anzünden der Kerzen",
+      "Beim Tragen schwerer Bücher",
+      "Beim langen Stehen"
+    ],
+    "correct_index": 3,
+    "explanation": "War der Sitz hochgeklappt, konnte man sich auf das Brettchen stützen. Es heißt Miserikordie, nach dem lateinischen Wort für „Barmherzigkeit“. Anfangs war es wohl nur für ältere, kranke oder schwache Mönche gedacht. Die Schnitzereien zeigen selten Frommes, dafür oft freche Fratzen.",
+    "difficulty": 2,
+    "tags": [
+      "Kirchen",
+      "Holz",
+      "Mittelalter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Miserikordie",
+    "source_url": "https://de.wikipedia.org/wiki/Miserikordie",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Under the folding seats in the choir stalls of old churches there are often small carved ledges. What did they help the monks with?",
+        "options": [
+          "Waking up in the morning",
+          "Lighting the candles",
+          "Carrying heavy books",
+          "Standing for a long time"
+        ],
+        "explanation": "When the seat was folded up, you could lean on the ledge. It is called a misericord, from the Latin word for ‘mercy’. At first it was probably only meant for older, sick or weak monks. The carvings rarely show anything pious, but often cheeky grimaces."
+      }
+    }
+  },
+  {
+    "id": "kn211",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Auf Festen im 19. Jahrhundert waren „lebende Bilder“ beliebt. Was war das?",
+    "options": [
+      "Menschen stellten reglos ein Kunstwerk nach",
+      "Gemälde wurden mit einer Kurbel bewegt",
+      "Blumenbeete wurden wie Bilder bepflanzt",
+      "Tiere liefen mit bunten Pfoten über Papier"
+    ],
+    "correct_index": 0,
+    "explanation": "Auf Französisch heißt das „tableau vivant“. Vorbilder waren Gemälde und Statuen, und stillhalten musste die ganze Gruppe. Gegen Ende des Jahrhunderts davor kam diese Mode auf. Bei den Passionsspielen in Oberammergau gehören lebende Bilder seit dem 18. Jahrhundert ohne Unterbrechung dazu.",
+    "difficulty": 1,
+    "tags": [
+      "Feste",
+      "Theater",
+      "19. Jahrhundert"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tableau vivant",
+    "source_url": "https://de.wikipedia.org/wiki/Tableau vivant",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Living pictures’ were popular at parties in the 19th century. What were they?",
+        "options": [
+          "People posed motionless as a work of art",
+          "Paintings were moved with a crank",
+          "Flower beds were planted like pictures",
+          "Animals walked over paper with colourful paws"
+        ],
+        "explanation": "In French this is called a ‘tableau vivant’. Paintings and statues served as models, and the whole group had to keep still. The fashion had emerged towards the end of the previous century. Living pictures have been part of the Passion Play in Oberammergau without interruption since the 18th century."
+      }
+    }
+  },
+  {
+    "id": "kn212",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Der Dichter Justinus Kerner machte aus Tintenklecksen lustige Figuren. Was tat er mit dem Papier, solange die Tinte nass war?",
+    "options": [
+      "Er tauchte es in Milch",
+      "Er faltete es in der Mitte",
+      "Er hängte es in den Wind",
+      "Er zerriss es in Streifen"
+    ],
+    "correct_index": 1,
+    "explanation": "So entstanden Figuren, die links und rechts gleich aussehen. Kerner nannte sie „Klecksographien“ und machte ein Büchlein daraus. Auch der Schriftsteller Victor Hugo spielte gern mit Klecksen. Der Arzt Hermann Rorschach entwickelte aus der Idee später einen Test, der 1921 erschien.",
+    "difficulty": 1,
+    "tags": [
+      "Tinte",
+      "Symmetrie",
+      "Dichter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Klecksographie",
+    "source_url": "https://de.wikipedia.org/wiki/Klecksographie",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The poet Justinus Kerner turned ink blots into funny figures. What did he do with the paper while the ink was still wet?",
+        "options": [
+          "He dipped it in milk",
+          "He folded it in the middle",
+          "He hung it in the wind",
+          "He tore it into strips"
+        ],
+        "explanation": "This created figures that look the same on the left and right. Kerner called them ‘klecksographs’ and turned them into a little book. The writer Victor Hugo also liked playing with ink blots. The doctor Hermann Rorschach later developed a test from the idea, which was published in 1921."
+      }
+    }
+  },
+  {
+    "id": "kn213",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wie entsteht ein Fotogramm, also ein Foto ganz ohne Kamera?",
+    "options": [
+      "Man malt mit Tinte auf einen Spiegel",
+      "Man bügelt ein altes Foto auf Stoff",
+      "Man legt Dinge auf Fotopapier und belichtet es",
+      "Man friert nasses Fotopapier ein"
+    ],
+    "correct_index": 2,
+    "explanation": "Wo etwas liegt, fällt Schatten auf das Papier, und der Umriss wird sichtbar. William Henry Fox Talbot machte schon 1834 solche Bilder im Sonnenlicht. Er nannte sie „durch Licht entstandene Zeichnungen“. In den 1920er Jahren entwickelten Künstler des Dadaismus das Verfahren weiter.",
+    "difficulty": 2,
+    "tags": [
+      "Fotografie",
+      "Licht",
+      "Schatten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fotogramm",
+    "source_url": "https://de.wikipedia.org/wiki/Fotogramm",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do you make a photogram, a photo without any camera at all?",
+        "options": [
+          "You paint with ink on a mirror",
+          "You iron an old photo onto fabric",
+          "You place things on photo paper and expose it",
+          "You freeze wet photo paper"
+        ],
+        "explanation": "Wherever something is lying, a shadow falls on the paper and the outline becomes visible. William Henry Fox Talbot was making such pictures in sunlight as early as 1834. He called them drawings created by light. In the 1920s artists of the Dada movement developed the technique further."
+      }
+    }
+  },
+  {
+    "id": "eg165",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Das heiße Gebiet Dallol in Äthiopien leuchtet weiß, gelb und rot. Woher kommen die Farben?",
+    "options": [
+      "Von seltenen Pilzen",
+      "Von bunten Korallen",
+      "Von Blütenstaub aus der Wüste",
+      "Von Schwefel und Salzen"
+    ],
+    "correct_index": 3,
+    "explanation": "Heißes Grundwasser löst in der Tiefe Mineralien aus dicken Salzschichten und lagert sie oben wieder ab. Die Quellen sind ungefähr 70 Grad heiß und extrem sauer. Ringsum liegt eine Salzebene 120 Meter unter dem Meeresspiegel. Nirgends auf der Erde wurde im Jahresdurchschnitt mehr Hitze gemessen.",
+    "difficulty": 2,
+    "tags": [
+      "Äthiopien",
+      "Mineralien",
+      "Rekorde"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dallol",
+    "source_url": "https://de.wikipedia.org/wiki/Dallol",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The hot area of Dallol in Ethiopia glows white, yellow and red. Where do the colours come from?",
+        "options": [
+          "From rare fungi",
+          "From colourful corals",
+          "From desert pollen",
+          "From sulphur and salts"
+        ],
+        "explanation": "Hot groundwater dissolves minerals from thick layers of salt deep down and deposits them again at the surface. The springs are around 70 degrees hot and extremely acidic. All around lies a salt plain 120 metres below sea level. Nowhere on Earth has a higher average annual temperature been measured."
+      }
+    }
+  },
+  {
+    "id": "eg166",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Auf der Karibikinsel Trinidad gibt es einen See, über den man an den meisten Stellen laufen kann. Woraus besteht er?",
+    "options": [
+      "Aus Asphalt",
+      "Aus dickem Eis",
+      "Aus dichtem Schilf",
+      "Aus Zuckersirup"
+    ],
+    "correct_index": 0,
+    "explanation": "Der La Brea Pitch Lake ist das größte Vorkommen dieser Art auf der Welt. Ganz fest ist der Asphalt nicht: Manchmal federt der Boden, und an den Schuhen ziehen sich klebrige Fäden. Früher schlossen sich sogar sechzig Zentimeter tiefe Löcher innerhalb von zwei Tagen von selbst.",
+    "difficulty": 1,
+    "tags": [
+      "Karibik",
+      "Seen",
+      "Rohstoffe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: La Brea Pitch Lake",
+    "source_url": "https://de.wikipedia.org/wiki/La Brea Pitch Lake",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On the Caribbean island of Trinidad there is a lake that you can walk across in most places. What is it made of?",
+        "options": [
+          "Asphalt",
+          "Thick ice",
+          "Dense reeds",
+          "Sugar syrup"
+        ],
+        "explanation": "The La Brea Pitch Lake is the largest deposit of its kind in the world. The asphalt is not completely solid: sometimes the ground is springy, and sticky threads cling to your shoes. In the past, even holes sixty centimetres deep closed up by themselves within two days."
+      }
+    }
+  },
+  {
+    "id": "eg167",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Am Strand von Moeraki in Neuseeland liegen fast perfekte Steinkugeln, viele so hoch wie ein Mensch. Wie sind sie entstanden?",
+    "options": [
+      "Das Meer hat große Felsen rund geschliffen",
+      "Sie wuchsen Millionen Jahre lang im Schlamm",
+      "Ein Vulkan hat sie ausgespuckt",
+      "Steinmetze haben sie gemeißelt"
+    ],
+    "correct_index": 1,
+    "explanation": "Die größten brauchten dafür 4 bis 5,5 Millionen Jahre. Heute tragen die Wellen das Gestein ringsum ab und legen immer neue Kugeln frei. Eine Legende der Māori erzählt es anders: Es seien Aalkörbe, Kürbisse und Süßkartoffeln aus dem Wrack eines sagenhaften Kanus.",
+    "difficulty": 2,
+    "tags": [
+      "Neuseeland",
+      "Steine",
+      "Māori"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Moeraki Boulders",
+    "source_url": "https://de.wikipedia.org/wiki/Moeraki Boulders",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Almost perfect stone balls, many as tall as a person, lie on the beach at Moeraki in New Zealand. How did they form?",
+        "options": [
+          "The sea ground large rocks into balls",
+          "They grew in mud for millions of years",
+          "A volcano spat them out",
+          "Stonemasons carved them"
+        ],
+        "explanation": "The largest took 4 to 5.5 million years to form. Today the waves wear away the rock around them and keep exposing new ones. A Māori legend tells it differently: they are said to be eel baskets, gourds and sweet potatoes from the wreck of a legendary canoe."
+      }
+    }
+  },
+  {
+    "id": "eg168",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Auf der philippinischen Insel Bohol stehen mehr als tausend fast gleiche Hügel. Warum heißen sie „Chocolate Hills“, also Schokoladenhügel?",
+    "options": [
+      "Sie duften nach Schokolade",
+      "Dort wächst besonders viel Kakao",
+      "Ihr Gras wird in der Trockenzeit braun",
+      "Kinder dürfen dort Süßes suchen"
+    ],
+    "correct_index": 2,
+    "explanation": "Den Rest des Jahres sind die mindestens 1268 Hügel grün. Sie bestehen aus Kalkstein und waren einmal Korallenriffe im Meer. Als sich der Boden hob, gaben ihnen Wind und Wasser die runde Form. Sogar auf der Flagge der Inselprovinz sind sie zu sehen.",
+    "difficulty": 1,
+    "tags": [
+      "Philippinen",
+      "Hügel",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Chocolate Hills",
+    "source_url": "https://de.wikipedia.org/wiki/Chocolate Hills",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On the Philippine island of Bohol there are more than a thousand hills that look almost the same. Why are they called the ‘Chocolate Hills’?",
+        "options": [
+          "They smell of chocolate",
+          "A lot of cocoa grows there",
+          "Their grass turns brown in the dry season",
+          "Children may hunt for sweets there"
+        ],
+        "explanation": "For the rest of the year the hills, of which there are at least 1,268, are green. They are made of limestone and were once coral reefs in the sea. When the ground rose, wind and water gave them their rounded shape. They even appear on the flag of the island province."
+      }
+    }
+  },
+  {
+    "id": "eg169",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "In der Wüste von Turkmenistan liegt ein brennender Krater, den die Einheimischen „Tor zur Hölle“ nennen. Was brennt dort seit Jahrzehnten?",
+    "options": [
+      "Ein vergessenes Lager voller Kohle",
+      "Die Reste eines versunkenen Waldes",
+      "Flüssige Lava aus dem Erdinneren",
+      "Erdgas, das aus dem Boden strömt"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Krater von Derweze ist etwa 69 Meter breit und 30 Meter tief. Wie er entstand, ist umstritten. Meist heißt es, Geologen hätten dort 1971 nach Gas gebohrt, und dabei sei eine Höhle eingestürzt. Akten darüber hat bisher niemand gefunden.",
+    "difficulty": 2,
+    "tags": [
+      "Turkmenistan",
+      "Wüste",
+      "Erdgas"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Krater von Derweze",
+    "source_url": "https://de.wikipedia.org/wiki/Krater von Derweze",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the desert of Turkmenistan there is a burning crater that locals call the ‘Gateway to Hell’. What has been burning there for decades?",
+        "options": [
+          "A forgotten store full of coal",
+          "The remains of a sunken forest",
+          "Liquid lava from inside the Earth",
+          "Natural gas streaming out of the ground"
+        ],
+        "explanation": "The Derweze crater is about 69 metres wide and 30 metres deep. How it came about is disputed. It is usually said that geologists were drilling for gas there in 1971 and that a cave collapsed. So far nobody has found any files about it."
+      }
+    }
+  },
+  {
+    "id": "eg170",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Die Quelle Grand Prismatic Spring im Yellowstone-Nationalpark ist von einem leuchtend bunten Rand umgeben. Wer sorgt für die Farben?",
+    "options": [
+      "Bunte Kieselsteine",
+      "Winzige Lebewesen",
+      "Verrostete Rohre",
+      "Abgefallenes Laub"
+    ],
+    "correct_index": 1,
+    "explanation": "Am Rand leben Bakterien und Archaeen, denen die Hitze nichts ausmacht. Im Sommer sehen sie eher orange und rot aus, im Winter dunkelgrün. In der Mitte ist es selbst ihnen zu heiß, dort leuchtet das klare, tiefe Wasser blau. Die Quelle ist die größte Thermalquelle der USA.",
+    "difficulty": 2,
+    "tags": [
+      "Yellowstone",
+      "Bakterien",
+      "Farben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Grand Prismatic Spring",
+    "source_url": "https://de.wikipedia.org/wiki/Grand Prismatic Spring",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Grand Prismatic Spring in Yellowstone National Park is surrounded by a brightly coloured rim. What creates the colours?",
+        "options": [
+          "Colourful pebbles",
+          "Tiny living things",
+          "Rusty pipes",
+          "Fallen leaves"
+        ],
+        "explanation": "Bacteria and archaea that do not mind the heat live at the edge. In summer they look more orange and red, in winter dark green. In the middle it is too hot even for them, and there the clear, deep water glows blue. The spring is the largest thermal spring in the USA."
+      }
+    }
+  },
+  {
+    "id": "eg171",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Viele große Flüsse münden ins Meer. Was passiert mit dem Okavango im Süden Afrikas?",
+    "options": [
+      "Er fließt in den Nil",
+      "Er verschwindet in einer riesigen Höhle",
+      "Er versickert und verdunstet in der Kalahari",
+      "Er stürzt von einer Klippe in den Atlantik"
+    ],
+    "correct_index": 2,
+    "explanation": "Vorher fächert er sich in Botswana zu einem Delta mitten im Trockenen auf, einem der tierreichsten Feuchtgebiete Afrikas. Die Flut braucht etwa vier Monate bis ans andere Ende. Dort kommt sie genau dann an, wenn die Trockenzeit ihren Höhepunkt erreicht.",
+    "difficulty": 2,
+    "tags": [
+      "Flüsse",
+      "Botswana",
+      "Wüste"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Okavangodelta",
+    "source_url": "https://de.wikipedia.org/wiki/Okavangodelta",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many great rivers flow into the sea. What happens to the Okavango in southern Africa?",
+        "options": [
+          "It flows into the Nile",
+          "It disappears into a huge cave",
+          "It seeps away and evaporates in the Kalahari",
+          "It falls off a cliff into the Atlantic"
+        ],
+        "explanation": "Before that, it fans out in Botswana into a delta in the middle of dry land, one of the wetlands richest in animals in Africa. The flood takes about four months to reach the other end. It arrives there just when the dry season is at its peak."
+      }
+    }
+  },
+  {
+    "id": "eg172",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Der Aralsee in Zentralasien war früher der viertgrößte Binnensee der Erde. Was ist heute auf dem größten Teil seiner Fläche?",
+    "options": [
+      "Ein Reisfeld",
+      "Ein dichter Wald",
+      "Eine Millionenstadt",
+      "Eine Wüste"
+    ],
+    "correct_index": 3,
+    "explanation": "Den Zuflüssen wurde sehr viel Wasser entnommen, vor allem für riesige Baumwollfelder. Seit etwa 1960 trocknet der See deshalb aus, übrig blieben mehrere kleine Teile. Die neue Wüste heißt Aralkum. Das Ganze gilt als eine der größten Umweltkatastrophen, die Menschen verursacht haben.",
+    "difficulty": 1,
+    "tags": [
+      "Seen",
+      "Umwelt",
+      "Zentralasien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Aralsee",
+    "source_url": "https://de.wikipedia.org/wiki/Aralsee",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Aral Sea in Central Asia used to be the fourth-largest inland lake on Earth. What covers most of its area today?",
+        "options": [
+          "A rice field",
+          "A dense forest",
+          "A city of millions",
+          "A desert"
+        ],
+        "explanation": "Huge amounts of water were taken from the rivers that feed it, mainly for vast cotton fields. As a result, the lake has been drying up since around 1960, leaving several small parts. The new desert is called the Aralkum. It is regarded as one of the greatest environmental disasters caused by humans."
+      }
+    }
+  },
+  {
+    "id": "eg173",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Nach alten Bauernregeln kann es bis zu den „Eisheiligen“ noch einmal Frost geben. In welchem Monat sind sie?",
+    "options": [
+      "Im Mai",
+      "Im Januar",
+      "Im August",
+      "Im Oktober"
+    ],
+    "correct_index": 0,
+    "explanation": "Gemeint sind die Namenstage von Mamertus, Pankratius, Servatius, Bonifatius und der „Kalten Sophie“ vom 11. bis zum 15. Mai. Wegen der Kalenderreform von 1582 haben sich die Tage verschoben. Eigentlich müsste man die Regel deshalb heute eine gute Woche später anwenden.",
+    "difficulty": 1,
+    "tags": [
+      "Wetter",
+      "Bauernregeln",
+      "Kalender"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Eisheilige",
+    "source_url": "https://de.wikipedia.org/wiki/Eisheilige",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "According to old German weather lore, there can still be frost until the ‘Ice Saints’. In which month do they fall?",
+        "options": [
+          "In May",
+          "In January",
+          "In August",
+          "In October"
+        ],
+        "explanation": "This refers to the name days of Mamertus, Pancras, Servatius, Boniface and ‘Cold Sophie’, from 11 to 15 May. The calendar reform of 1582 shifted the days. So strictly speaking, the rule should be applied a good week later today."
+      }
+    }
+  },
+  {
+    "id": "eg174",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Ein Schiff fährt im Pazifik nach Osten über die Datumsgrenze. Was ändert sich an Bord?",
+    "options": [
+      "Die Uhren laufen rückwärts",
+      "Das Datum springt einen Tag zurück",
+      "Der Kompass zeigt nach Süden",
+      "Es wird sofort dunkel"
+    ],
+    "correct_index": 1,
+    "explanation": "So kann man denselben Tag zweimal erleben. Auf das Problem mit dem Datum stießen zuerst Seeleute aus Magellans Flotte: Als ihr Schiff Victoria 1522 die Kapverden erreichte, war an Bord Mittwoch, der 9. Juli. An Land war aber schon Donnerstag. Sie hatten fast die ganze Erde umrundet.",
+    "difficulty": 2,
+    "tags": [
+      "Zeit",
+      "Pazifik",
+      "Seefahrt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Datumsgrenze",
+    "source_url": "https://de.wikipedia.org/wiki/Datumsgrenze",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A ship in the Pacific crosses the International Date Line heading east. What changes on board?",
+        "options": [
+          "The clocks run backwards",
+          "The date jumps back one day",
+          "The compass points south",
+          "It gets dark at once"
+        ],
+        "explanation": "So you can live through the same day twice. The first to come across the puzzle of the date were sailors from Magellan’s fleet: when their ship Victoria reached Cape Verde in 1522, it was Wednesday 9 July on board. On land, however, it was already Thursday. They had sailed almost all the way round the world."
+      }
+    }
+  },
+  {
+    "id": "eg175",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Was ist mit dem Magnetfeld der Erde im Lauf der Erdgeschichte schon viele Male passiert?",
+    "options": [
+      "Es wurde vom Mond eingefangen",
+      "Es hat sich in Licht verwandelt",
+      "Seine Pole haben die Plätze getauscht",
+      "Es ist jeden Winter verschwunden"
+    ],
+    "correct_index": 2,
+    "explanation": "Im Durchschnitt polte es sich etwa alle 250.000 Jahre um. Das letzte Mal ist aber schon etwa 780.000 Jahre her. Forscher erkennen das an Gestein, in dem die Magnetisierung von früher erhalten geblieben ist.",
+    "difficulty": 2,
+    "tags": [
+      "Magnetismus",
+      "Erdgeschichte",
+      "Pole"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Erdmagnetfeld",
+    "source_url": "https://de.wikipedia.org/wiki/Erdmagnetfeld",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What has happened to the Earth’s magnetic field many times in the course of the Earth’s history?",
+        "options": [
+          "It was captured by the Moon",
+          "It has turned into light",
+          "Its poles have swapped places",
+          "It has vanished every winter"
+        ],
+        "explanation": "On average it reversed about every 250,000 years. The last time, however, was about 780,000 years ago. Researchers can tell from rocks in which the magnetisation from earlier times has been preserved."
+      }
+    }
+  },
+  {
+    "id": "eg176",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Welches Meer hat keine einzige Küste?",
+    "options": [
+      "Das Rote Meer",
+      "Das Karibische Meer",
+      "Die Barentssee",
+      "Die Sargassosee"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Sargassosee liegt mitten im Atlantik, umgeben von Strömungen statt von Land. Sie ist größer als das Mittelmeer und das Karibische Meer zusammen. Ihren Namen hat sie von den Braunalgen der Gattung Sargassum, die in großen Mengen frei im Wasser schweben.",
+    "difficulty": 2,
+    "tags": [
+      "Meere",
+      "Atlantik",
+      "Algen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sargassosee",
+    "source_url": "https://de.wikipedia.org/wiki/Sargassosee",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which sea has no coast at all?",
+        "options": [
+          "The Red Sea",
+          "The Caribbean Sea",
+          "The Barents Sea",
+          "The Sargasso Sea"
+        ],
+        "explanation": "The Sargasso Sea lies in the middle of the Atlantic, surrounded by currents instead of land. It is larger than the Mediterranean and the Caribbean Sea put together. It gets its name from the brown algae of the genus Sargassum, which float freely in the water in large quantities."
+      }
+    }
   }
 ]
