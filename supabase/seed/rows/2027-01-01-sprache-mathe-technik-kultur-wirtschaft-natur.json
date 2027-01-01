@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "m204",
+    "kind": "question",
+    "category_id": "math",
+    "question": "„Wie viele Klavierstimmer gibt es in Chicago?“ ist ein berühmtes „Fermi-Problem“. Wie löst man so etwas?",
+    "options": [
+      "Mit klugen Schätzungen",
+      "Mit einer Volkszählung",
+      "Mit einem Blick ins Telefonbuch",
+      "Mit einem Anruf beim Bürgermeister"
+    ],
+    "correct_index": 0,
+    "explanation": "Man schätzt Schritt für Schritt: Wie viele Menschen leben dort? Wie viele haben ein Klavier? Wie oft muss man es stimmen? Zu hohe und zu niedrige Schätzungen gleichen sich dabei zum Teil aus. Benannt ist die Methode nach dem Physiker Enrico Fermi.",
+    "difficulty": 2,
+    "tags": [
+      "Schätzen",
+      "Fermi",
+      "Klavier"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fermi-Problem",
+    "source_url": "https://de.wikipedia.org/wiki/Fermi-Problem",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘How many piano tuners are there in Chicago?’ is a famous ‘Fermi problem’. How do you solve something like that?",
+        "options": [
+          "With clever estimates",
+          "With a census",
+          "With a look in the phone book",
+          "With a call to the mayor"
+        ],
+        "explanation": "You estimate step by step: how many people live there? How many have a piano? How often does it need tuning? Guesses that are too high and too low partly cancel each other out. The method is named after the physicist Enrico Fermi."
+      }
+    }
+  },
+  {
+    "id": "m205",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Du siehst Wohnungen nacheinander an und musst sofort zusagen oder verzichten. Wie viele solltest du laut Mathematik erst nur anschauen?",
+    "options": [
+      "Genau die Hälfte",
+      "Gut ein Drittel",
+      "Nur die allererste",
+      "Fast alle bis auf zwei"
+    ],
+    "correct_index": 1,
+    "explanation": "Danach nimmt man die erste, die besser ist als alle bisherigen. Das nennt man die 37-Prozent-Regel. Sie gilt, wenn man vorher weiß, wie viele es insgesamt sind. In der Mathematik ging es dabei um Bewerberinnen, deshalb heißt die Aufgabe „Sekretärinnenproblem“.",
+    "difficulty": 3,
+    "tags": [
+      "Entscheidung",
+      "Wahrscheinlichkeit",
+      "Strategie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sekretärinnenproblem",
+    "source_url": "https://de.wikipedia.org/wiki/Sekretärinnenproblem",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "You view flats one after another and have to say yes or no to each on the spot. According to maths, how many should you only look at first?",
+        "options": [
+          "Exactly half",
+          "A good third",
+          "Only the very first",
+          "Almost all except two"
+        ],
+        "explanation": "After that you take the first one that is better than all the previous ones. This is called the 37 per cent rule. It works if you know in advance how many there are in total. Mathematicians described it with job applicants, which is why it is known as the ‘secretary problem’."
+      }
+    }
+  },
+  {
+    "id": "m206",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Ein Münzspiel zahlt bei jedem weiteren Wurf doppelt so viel, bis „Kopf“ fällt. Was ist an seinem rechnerischen Wert seltsam?",
+    "options": [
+      "Er ist kleiner als null",
+      "Er ist immer null",
+      "Er ist unendlich groß",
+      "Er ändert sich jeden Tag"
+    ],
+    "correct_index": 2,
+    "explanation": "Nach dieser Rechnung müsste man jeden Preis zahlen, um mitspielen zu dürfen. Trotzdem würde das kein vernünftiger Mensch tun, denn meist endet das Spiel nach wenigen Würfen. Daniel Bernoulli stellte das Rätsel und seine Lösung 1738 in Sankt Petersburg vor. Daher heißt es Sankt-Petersburg-Paradoxon.",
+    "difficulty": 3,
+    "tags": [
+      "Paradox",
+      "Wahrscheinlichkeit",
+      "Münzwurf"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sankt-Petersburg-Paradoxon",
+    "source_url": "https://de.wikipedia.org/wiki/Sankt-Petersburg-Paradoxon",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A coin game pays twice as much for every further toss until ‘heads’ comes up. What is odd about its calculated value?",
+        "options": [
+          "It is less than zero",
+          "It is always zero",
+          "It is infinitely large",
+          "It changes every day"
+        ],
+        "explanation": "By that calculation you should pay any price to be allowed to play. Yet no sensible person would do so, because the game usually ends after a few tosses. Daniel Bernoulli presented the puzzle and his solution in Saint Petersburg in 1738. That is why it is called the Saint Petersburg paradox."
+      }
+    }
+  },
+  {
+    "id": "m207",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Es gibt zwei Spiele, bei denen man auf Dauer sicher verliert. Wie kann man mit ihnen manchmal trotzdem gewinnen?",
+    "options": [
+      "Indem man sie mit links spielt",
+      "Indem man besonders schnell spielt",
+      "Indem man bei beiden mehr einsetzt",
+      "Indem man sie abwechselnd spielt"
+    ],
+    "correct_index": 3,
+    "explanation": "Das klappt nicht mit beliebigen Spielen, sondern nur, wenn sie auf besondere Weise zusammenpassen. Beschrieben wurde diese Überraschung erst 1996.",
+    "difficulty": 3,
+    "tags": [
+      "Paradox",
+      "Spieltheorie",
+      "Spiele"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Parrondo-Paradoxon",
+    "source_url": "https://de.wikipedia.org/wiki/Parrondo-Paradoxon",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "There are two games that you are sure to lose in the long run. How can you sometimes win with them all the same?",
+        "options": [
+          "By playing them left-handed",
+          "By playing extra fast",
+          "By betting more on both",
+          "By playing them alternately"
+        ],
+        "explanation": "It does not work with just any games, only if they fit together in a special way. This surprise was only described in 1996."
+      }
+    }
+  },
+  {
+    "id": "m208",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Ein Wesen ahnt fast immer, was du tust. Schachtel A enthält 1000 Dollar. In B legt es eine Million, aber nur, wenn es glaubt, dass du allein B nimmst. Nimmst du B oder beide?",
+    "options": [
+      "Für beides gibt es gute Gründe",
+      "Nur B zu nehmen ist verboten",
+      "B enthält immer die Million",
+      "A ist immer leer"
+    ],
+    "correct_index": 0,
+    "explanation": "Wer nur B nimmt, findet darin meist die Million. Andere sagen: Das Geld liegt längst darin oder eben nicht, also nimm ruhig beide. Zwei vernünftige Regeln raten hier zum Gegenteil. Das Rätsel aus den 1960er Jahren heißt „Newcombs Problem“.",
+    "difficulty": 3,
+    "tags": [
+      "Paradox",
+      "Entscheidung",
+      "Vorhersage"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Newcombs Problem",
+    "source_url": "https://de.wikipedia.org/wiki/Newcombs Problem",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A being almost always guesses what you will do. Box A holds 1,000 dollars. It puts a million in B, but only if it believes you will take B alone. Do you take B or both?",
+        "options": [
+          "There are good reasons for either",
+          "Taking only B is forbidden",
+          "B always contains the million",
+          "A is always empty"
+        ],
+        "explanation": "Anyone who takes only B usually finds the million there. Others say: the money is already in there or it is not, so go ahead and take both. Two sensible rules give opposite advice here. The puzzle dates from the 1960s and is called Newcomb’s problem."
+      }
+    }
+  },
+  {
+    "id": "t189",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Was konnte der erste „Pop-up-Toaster“, den ein Mechaniker 1919 zum Patent anmeldete?",
+    "options": [
+      "Er schnitt das Brot in Scheiben",
+      "Er warf das fertige Brot von selbst aus",
+      "Er spielte beim Rösten Musik",
+      "Er bestrich das Brot mit Butter"
+    ],
+    "correct_index": 1,
+    "explanation": "Eine Zeitsteuerung sorgte dafür, dass der Toast nach der gewünschten Bräunung herausgestoßen wurde. Bei älteren Geräten musste man das Brot von Hand wenden und verbrannte sich dabei leicht die Finger. Ab 1926 gab es den Toaster für jedermann zu kaufen.",
+    "difficulty": 2,
+    "tags": [
+      "Küche",
+      "Erfindung",
+      "Brot"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Toaster",
+    "source_url": "https://de.wikipedia.org/wiki/Toaster",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What could the first ‘pop-up toaster’ do, for which a mechanic applied for a patent in 1919?",
+        "options": [
+          "Cut the bread into slices",
+          "Eject the finished toast by itself",
+          "Play music while toasting",
+          "Spread butter on the bread"
+        ],
+        "explanation": "A timer made sure that the toast was pushed out once it was as brown as you wanted it. With older devices you had to turn the bread by hand and could easily burn your fingers. From 1926 the toaster was on sale for everyone."
+      }
+    }
+  },
+  {
+    "id": "t190",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Warum ist ein Presslufthammer so laut?",
+    "options": [
+      "Er sprengt den Boden mit Pulver",
+      "In seinem Griff steckt ein Lautsprecher",
+      "Sein Meißel ist innen hohl",
+      "Die Luft entweicht in schnellen Stößen"
+    ],
+    "correct_index": 3,
+    "explanation": "Druckluft treibt einen Kolben an, und der schlägt auf den Meißel. Die Luft kommt aus einem Kompressor und strömt durch einen robusten Schlauch. Im Ruhrgebiet nannten Bergleute das Gerät „Boxer“.",
+    "difficulty": 2,
+    "tags": [
+      "Baustelle",
+      "Druckluft",
+      "Lärm"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Drucklufthammer",
+    "source_url": "https://de.wikipedia.org/wiki/Drucklufthammer",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why is a pneumatic drill so loud?",
+        "options": [
+          "It blasts the ground with powder",
+          "There is a loudspeaker in its handle",
+          "Its chisel is hollow inside",
+          "The air escapes in rapid bursts"
+        ],
+        "explanation": "Compressed air drives a piston, which strikes the chisel. The air comes from a compressor and flows through a sturdy hose. Miners in Germany’s Ruhr area called the machine a ‘boxer’."
+      }
+    }
+  },
+  {
+    "id": "t191",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der Däne Valdemar Poulsen erfand 1898 das „Telegraphon“, das Töne auf Stahldraht aufnahm. Wofür war es vor allem gedacht?",
+    "options": [
+      "Als Anrufbeantworter",
+      "Als Hörgerät",
+      "Als Wecker",
+      "Als Türklingel"
+    ],
+    "correct_index": 0,
+    "explanation": "Durchsetzen konnte sich das Gerät nicht. Es hatte noch viele technische Schwächen, vor allem war es zu leise. Außerdem gab es damals so wenige Telefone, dass kaum jemand einen Anrufbeantworter brauchte.",
+    "difficulty": 2,
+    "tags": [
+      "Telefon",
+      "Tonaufnahme",
+      "Erfindung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Anrufbeantworter",
+    "source_url": "https://de.wikipedia.org/wiki/Anrufbeantworter",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1898 the Dane Valdemar Poulsen invented the ‘telegraphone’, which recorded sounds on steel wire. What was it mainly intended to be?",
+        "options": [
+          "An answering machine",
+          "A hearing aid",
+          "An alarm clock",
+          "A doorbell"
+        ],
+        "explanation": "The device did not catch on. It still had many technical weaknesses; above all, it was too quiet. Besides, there were so few telephones in those days that hardly anyone needed an answering machine."
+      }
+    }
+  },
+  {
+    "id": "t192",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Petroleum verdrängte schnell die alten Öle aus den Lampen. Was war sein großer Vorteil?",
+    "options": [
+      "Es duftet nach Blumen",
+      "Es steigt im Docht viel höher",
+      "Es brennt ganz ohne Flamme",
+      "Es wächst auf Feldern nach"
+    ],
+    "correct_index": 1,
+    "explanation": "Petroleum ist dünnflüssig. Deshalb zieht es mehr als 10 Zentimeter weit nach oben, höher als alle Lampenöle davor. Außerdem war es ziemlich billig. Man gewinnt es aus Erdöl, das dafür gereinigt und zerlegt wird.",
+    "difficulty": 2,
+    "tags": [
+      "Licht",
+      "Lampe",
+      "Erdöl"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Petroleumlampe",
+    "source_url": "https://de.wikipedia.org/wiki/Petroleumlampe",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Paraffin quickly replaced the old oils in lamps. What was its great advantage?",
+        "options": [
+          "It smells of flowers",
+          "It climbs much higher up the wick",
+          "It burns without any flame",
+          "It grows again in the fields"
+        ],
+        "explanation": "Paraffin is thin and runny. That is why it is drawn up more than 10 centimetres, higher than any lamp oil before it. It was also fairly cheap. It is obtained from crude oil, which is cleaned and separated for this purpose."
+      }
+    }
+  },
+  {
+    "id": "t193",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Warum schickt man in Lebensmittelfabriken fertige Waren durch einen Metalldetektor?",
+    "options": [
+      "Um sie zu wiegen",
+      "Um Münzen zu sammeln",
+      "Um Metallsplitter zu finden",
+      "Um sie zu kühlen"
+    ],
+    "correct_index": 2,
+    "explanation": "So gelangt kein Metall ins Essen. Das Gerät besitzt eine Spule mit einem Magnetfeld. Kommt Metall in die Nähe, merkt die Elektronik das. Auch Schatzsucher und Archäologen benutzen Metalldetektoren.",
+    "difficulty": 1,
+    "tags": [
+      "Metall",
+      "Fabrik",
+      "Sicherheit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Metalldetektor",
+    "source_url": "https://de.wikipedia.org/wiki/Metalldetektor",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why are finished products sent through a metal detector in food factories?",
+        "options": [
+          "To weigh them",
+          "To collect coins",
+          "To find splinters of metal",
+          "To cool them"
+        ],
+        "explanation": "That way no metal gets into the food. The device has a coil with a magnetic field. If metal comes near it, the electronics notice. Treasure hunters and archaeologists use metal detectors too."
+      }
+    }
+  },
+  {
+    "id": "t194",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Vermesser stellen auf Baustellen oft ein Gerät auf ein Stativ und schauen hindurch. Was misst dieser „Theodolit“?",
+    "options": [
+      "Lautstärke",
+      "Temperaturen",
+      "Gewichte",
+      "Winkel"
+    ],
+    "correct_index": 3,
+    "explanation": "Er misst Winkel in der Waagerechten und in der Senkrechten. Damit lässt sich ein ganzes Land vermessen. Für den Bergbau gibt es eine Ausführung zum Aufhängen. Woher das Wort Theodolit kommt, weiß niemand genau.",
+    "difficulty": 2,
+    "tags": [
+      "Vermessung",
+      "Winkel",
+      "Baustelle"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Theodolit",
+    "source_url": "https://de.wikipedia.org/wiki/Theodolit",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On building sites surveyors often put a device on a tripod and look through it. What does this ‘theodolite’ measure?",
+        "options": [
+          "Loudness",
+          "Temperatures",
+          "Weights",
+          "Angles"
+        ],
+        "explanation": "It measures horizontal and vertical angles. That makes it possible to survey a whole country. For mining there is a version that hangs. Nobody knows exactly where the word theodolite comes from."
+      }
+    }
+  },
+  {
+    "id": "cu182",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "In Frankreich trugen früher viele Künstler eine Baskenmütze. Wer trug sie ursprünglich?",
+    "options": [
+      "Mönche in einem Kloster",
+      "Köche am Königshof",
+      "Bauern und Hirten in den Bergen",
+      "Schüler in Paris"
+    ],
+    "correct_index": 2,
+    "explanation": "Sie entstand wahrscheinlich um 1570/1580 in den Pyrenäen, in der Gegend Béarn. Erst von dort kam sie ins Baskenland, nach dem sie heißt. Der kurze Zipfel in der Mitte entsteht beim Filzen. Auf Baskisch heißt er „Schwänzchen“.",
+    "difficulty": 2,
+    "tags": [
+      "Kleidung",
+      "Mützen",
+      "Pyrenäen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Baskenmütze",
+    "source_url": "https://de.wikipedia.org/wiki/Baskenmütze",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In France, many artists used to wear a beret. Who originally wore it?",
+        "options": [
+          "Monks in a monastery",
+          "Cooks at the royal court",
+          "Farmers and shepherds in the mountains",
+          "Schoolchildren in Paris"
+        ],
+        "explanation": "It probably came about in the Pyrenees around 1570 to 1580, in the Béarn region. From there it spread to the neighbouring Basque Country, and in German it is still called a ‘Basque cap’. The short stalk in the middle forms when the wool is felted. Its Basque name means ‘little tail’."
+      }
+    }
+  },
+  {
+    "id": "cu183",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Ein Stück Aleppo-Seife aus Syrien ist außen honigfarben. Welche Farbe hat es innen?",
+    "options": [
+      "Schwarz",
+      "Blau",
+      "Rot",
+      "Grün"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Seife wird aus Olivenöl und Lorbeeröl gekocht. Danach trocknen die Stücke sechs bis neun Monate lang an der Luft. Dabei verändert nur die Außenseite ihre Farbe. Jedes Stück bekommt einen Stempel.",
+    "difficulty": 2,
+    "tags": [
+      "Seife",
+      "Handwerk",
+      "Syrien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Aleppo-Seife",
+    "source_url": "https://de.wikipedia.org/wiki/Aleppo-Seife",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A bar of Aleppo soap from Syria is honey-coloured on the outside. What colour is it inside?",
+        "options": [
+          "Black",
+          "Blue",
+          "Red",
+          "Green"
+        ],
+        "explanation": "The soap is boiled from olive oil and laurel oil. After that the bars dry in the air for six to nine months. Only the outside changes colour. Each bar is given a stamp."
+      }
+    }
+  },
+  {
+    "id": "cu184",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Bei der „Falknerei“ jagen Menschen mit einem Tier. Mit welchem?",
+    "options": [
+      "Mit einem Greifvogel",
+      "Mit einem Igel",
+      "Mit einem Delfin",
+      "Mit einer Schildkröte"
+    ],
+    "correct_index": 0,
+    "explanation": "Das können Falken sein, aber auch Habichte, Sperber und Adler. Die Vögel werden dafür trainiert. Seit 2010 steht die Falknerei auf einer Liste der UNESCO für das Kulturerbe der Menschheit.",
+    "difficulty": 1,
+    "tags": [
+      "Vögel",
+      "Jagd",
+      "Kulturerbe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Falknerei",
+    "source_url": "https://de.wikipedia.org/wiki/Falknerei",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In ‘falconry’ people hunt with an animal. Which one?",
+        "options": [
+          "A bird of prey",
+          "A hedgehog",
+          "A dolphin",
+          "A tortoise"
+        ],
+        "explanation": "It can be a falcon, but also a goshawk, a sparrowhawk or an eagle. The birds are trained for it. Since 2010 falconry has been on a UNESCO list of the cultural heritage of humanity."
+      }
+    }
+  },
+  {
+    "id": "cu185",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Im 18. Jahrhundert hieß der weite Reifrock auch „Panier“. Nach welchem Gegenstand?",
+    "options": [
+      "Nach einer Kirchenglocke",
+      "Nach einem Hühnerkorb",
+      "Nach einem Regenschirm",
+      "Nach einem Weinfass"
+    ],
+    "correct_index": 1,
+    "explanation": "„Panier“ ist Französisch und bedeutet „Korb“. Der Rock hatte dieselbe Form wie die runden Körbe, in denen auf dem Markt Hühner saßen. Damit er so weit abstand, steckten Reifen darin, zum Beispiel aus Holz oder Fischbein.",
+    "difficulty": 2,
+    "tags": [
+      "Mode",
+      "Kleidung",
+      "Französisch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Reifrock",
+    "source_url": "https://de.wikipedia.org/wiki/Reifrock",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 18th century the wide hoop skirt was also called a ‘panier’. What object was it named after?",
+        "options": [
+          "A church bell",
+          "A chicken basket",
+          "An umbrella",
+          "A wine barrel"
+        ],
+        "explanation": "‘Panier’ is French for ‘basket’. The skirt had the same shape as the round baskets in which chickens were kept at the market. To make it stand out so far, there were hoops inside it, made of wood or whalebone, for example."
+      }
+    }
+  },
+  {
+    "id": "cu186",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Beim „Makramee“ entstehen Wandbehänge und Blumenampeln. Was braucht man dafür nicht?",
+    "options": [
+      "Schnüre",
+      "Hände",
+      "Nadeln",
+      "Knoten"
+    ],
+    "correct_index": 2,
+    "explanation": "Alles wird von Hand geknüpft. Seit dem Ende der 1960er Jahre war Makramee sehr beliebt, und auf vielen Wandbehängen saß eine Eule. Der Name stammt vermutlich aus dem Arabischen.",
+    "difficulty": 1,
+    "tags": [
+      "Handarbeit",
+      "Knoten",
+      "Mode"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Makramee",
+    "source_url": "https://de.wikipedia.org/wiki/Makramee",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Macramé’ is used to make wall hangings and plant hangers. What do you not need for it?",
+        "options": [
+          "Cords",
+          "Hands",
+          "Needles",
+          "Knots"
+        ],
+        "explanation": "Everything is knotted by hand. Macramé was very popular from the late 1960s, and many wall hangings featured an owl. The name probably comes from Arabic."
+      }
+    }
+  },
+  {
+    "id": "e223",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Früher suchten Menschen die teuren Trüffelpilze mit Schweinen. Was war das Problem dabei?",
+    "options": [
+      "Die Schweine konnten die Trüffel nicht riechen",
+      "Die Schweine fraßen die Trüffel gern selbst",
+      "Die Schweine schliefen im Wald ein",
+      "Die Schweine hatten Angst vor Bäumen"
+    ],
+    "correct_index": 1,
+    "explanation": "Außerdem beschädigen sie beim Graben die Wurzeln. In Italien ist die Suche mit Schweinen deshalb seit 1982 verboten. Auch Hunde können Trüffel aufspüren. Ein Kilogramm weiße Trüffel kostet bis zu 9.000 Euro.",
+    "difficulty": 2,
+    "tags": [
+      "Pilze",
+      "Preise",
+      "Schweine"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Trüffel",
+    "source_url": "https://de.wikipedia.org/wiki/Trüffel",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "People used to look for expensive truffles with pigs. What was the problem with that?",
+        "options": [
+          "The pigs could not smell the truffles",
+          "The pigs liked to eat the truffles themselves",
+          "The pigs fell asleep in the forest",
+          "The pigs were afraid of trees"
+        ],
+        "explanation": "They also damage the roots when they dig. That is why truffle hunting with pigs has been banned in Italy since 1982. Dogs can sniff out truffles too. A kilogram of white truffles costs up to 9,000 euros."
+      }
+    }
+  },
+  {
+    "id": "e224",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Das Wort „Schmuggel“ geht wahrscheinlich auf ein altes germanisches Wort zurück. Was bedeutete es?",
+    "options": [
+      "Sich als Händler verkleiden",
+      "Über eine Mauer springen",
+      "In ein Loch kriechen",
+      "Mit gespaltener Zunge reden"
+    ],
+    "correct_index": 2,
+    "explanation": "Wer schmuggelt, bringt verbotenerweise Waren über eine Grenze. Meist sind sie im Zielland viel teurer, zum Beispiel wegen hoher Steuern oder Zölle. Nach einer anderen Erklärung steckt ein Wort aus Westflandern dahinter, das „Nebel“ bedeutete.",
+    "difficulty": 2,
+    "tags": [
+      "Zoll",
+      "Grenze",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schmuggel",
+    "source_url": "https://de.wikipedia.org/wiki/Schmuggel",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘smuggle’ probably goes back to an old Germanic word. What did that word mean?",
+        "options": [
+          "To dress up as a merchant",
+          "To jump over a wall",
+          "To creep into a hole",
+          "To speak with a forked tongue"
+        ],
+        "explanation": "Smugglers illegally take goods across a border. Usually the goods are much more expensive in the destination country, for example because of high taxes or customs duties. According to another explanation, a word from West Flanders meaning ‘fog’ lies behind it."
+      }
+    }
+  },
+  {
+    "id": "b248",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Eine falsche Meldung in der Zeitung hat auf Deutsch einen Tiernamen. Welchen?",
+    "options": [
+      "Kuckuck",
+      "Esel",
+      "Frosch",
+      "Ente"
+    ],
+    "correct_index": 3,
+    "explanation": "Man sagt „Zeitungsente“. Woher das kommt, ist nicht sicher geklärt. Auf Französisch hieß „Enten geben“ so viel wie „lügen“. Von dort kam der Ausdruck wohl im 19. Jahrhundert ins Deutsche. Manche Enten sind Absicht, andere bloß ein Irrtum.",
+    "difficulty": 1,
+    "tags": [
+      "Zeitung",
+      "Falschmeldung",
+      "Redensart"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zeitungsente",
+    "source_url": "https://de.wikipedia.org/wiki/Zeitungsente",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German a false report in a newspaper is named after an animal. Which one?",
+        "options": [
+          "A cuckoo",
+          "A donkey",
+          "A frog",
+          "A duck"
+        ],
+        "explanation": "The word is Zeitungsente, ‘newspaper duck’. Nobody knows for certain where it comes from. In French, ‘giving ducks’ once meant ‘lying’. The expression probably came into German from there in the 19th century. Some ‘ducks’ are deliberate, others are simply mistakes."
+      }
+    }
+  },
+  {
+    "id": "b249",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Im Radsport nennt man manche Fahrer „Wasserträger“. Was ist ihre Aufgabe?",
+    "options": [
+      "Sie helfen dem Besten im Team",
+      "Sie putzen nach dem Rennen die Räder",
+      "Sie fahren nur bei Regen",
+      "Sie messen die Länge der Strecke"
+    ],
+    "correct_index": 0,
+    "explanation": "Sie spenden zum Beispiel Windschatten und haben selbst kaum Aussicht auf den Sieg. Wasserträger war früher ein echter Beruf: Mit einem Joch über den Schultern trug man zwei Eimer durch die Stadt. In Hamburg war Hans Hummel dafür bekannt.",
+    "difficulty": 2,
+    "tags": [
+      "Beruf",
+      "Radsport",
+      "Wasser"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wasserträger",
+    "source_url": "https://de.wikipedia.org/wiki/Wasserträger",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, some racing cyclists are called ‘water carriers’. What is their job?",
+        "options": [
+          "They help the best rider in the team",
+          "They clean the bikes after the race",
+          "They only ride in the rain",
+          "They measure the length of the course"
+        ],
+        "explanation": "They provide a slipstream, for example, and have hardly any chance of winning themselves. Water carrier used to be a real job: with a yoke across their shoulders, people carried two buckets through the town. In Hamburg, Hans Hummel was well known for it."
+      }
+    }
+  },
+  {
+    "id": "b250",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Einfache Schaufensterpuppen aus dünnem Material haben einen Spitznamen. Welchen?",
+    "options": [
+      "Kartoffelsäcke",
+      "Gartenzwerge",
+      "Joghurtbecher",
+      "Schneemänner"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Material ist so dünn, dass es leicht zerbricht. Schaufensterpuppen sind Werbung: Sie sollen Kundschaft in den Laden locken. Viele haben bewegliche Glieder, und den Kopf kann man meist abnehmen.",
+    "difficulty": 2,
+    "tags": [
+      "Laden",
+      "Werbung",
+      "Schaufenster"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schaufensterpuppe",
+    "source_url": "https://de.wikipedia.org/wiki/Schaufensterpuppe",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, simple shop-window dummies made of thin material have a nickname. What is it?",
+        "options": [
+          "Potato sacks",
+          "Garden gnomes",
+          "Yoghurt pots",
+          "Snowmen"
+        ],
+        "explanation": "The material is so thin that it breaks easily. Shop-window dummies are advertising: they are meant to draw customers into the shop. Many have movable limbs, and the head can usually be taken off."
+      }
+    }
+  },
+  {
+    "id": "b251",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Wie viele Schuhputzer, die ihr Handwerk richtig gut beherrschen, gibt es laut ihrem Verband in der ganzen EU?",
+    "options": [
+      "Keinen einzigen",
+      "Etwa zehntausend",
+      "Etwa eine Million",
+      "Etwa hundert"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Europäische Verband der Schuhputzer schätzt ihre Zahl auf 80 bis 120. Früher arbeiteten sie meist auf der Straße. Heute trifft man sie eher auf Messen oder wenn ein Geschäft eröffnet wird. In Indien ist der Beruf noch verbreitet.",
+    "difficulty": 2,
+    "tags": [
+      "Beruf",
+      "Schuhe",
+      "Europa"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schuhputzer",
+    "source_url": "https://de.wikipedia.org/wiki/Schuhputzer",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "According to their association, how many shoe shiners with real mastery of the craft are there in the whole EU?",
+        "options": [
+          "Not a single one",
+          "About ten thousand",
+          "About a million",
+          "About a hundred"
+        ],
+        "explanation": "The European Shoe Shine Association puts the number at 80 to 120. They used to work mostly in the street. Today you are more likely to meet them at trade fairs or when a shop opens. In India the job is still common."
+      }
+    }
+  },
+  {
+    "id": "eg190",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "„Stromatolithen“ sind Gesteine aus vielen dünnen Schichten. Wer hat sie gebaut?",
+    "options": [
+      "Dinosaurier",
+      "Urzeitliche Ameisen",
+      "Die ersten Menschen",
+      "Winzige Bakterien"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Bakterien leben im Wasser und lassen beim Wachsen Kalk entstehen, Schicht für Schicht. Die ältesten Stromatolithen sind bis zu 3,5 Milliarden Jahre alt und gehören zu den ältesten bekannten Fossilien. In der Shark Bay in Australien wachsen heute noch welche.",
+    "difficulty": 3,
+    "tags": [
+      "Fossilien",
+      "Bakterien",
+      "Gestein"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Stromatolith",
+    "source_url": "https://de.wikipedia.org/wiki/Stromatolith",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Stromatolites’ are rocks made of many thin layers. Who built them?",
+        "options": [
+          "Dinosaurs",
+          "Prehistoric ants",
+          "The first humans",
+          "Tiny bacteria"
+        ],
+        "explanation": "The bacteria live in water and cause limestone to form as they grow, layer by layer. The oldest stromatolites are up to 3.5 billion years old and are among the oldest known fossils. In Shark Bay in Australia, some are still growing today."
+      }
+    }
+  },
+  {
+    "id": "eg191",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Manche „Natronseen“ leuchten in kräftigen Farben. Woher kommt das?",
+    "options": [
+      "Von winzigen Lebewesen im Wasser",
+      "Von Farbe, die man hineinkippt",
+      "Vom Salz auf dem Grund",
+      "Von Scherben aus buntem Glas"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Einzeller fangen mit ihren Farbstoffen das Sonnenlicht ein. Natronseen liegen in trockenen Gegenden und haben keinen Abfluss. Ihr Wasser ist eine Lauge, weil darin viele Natriumsalze gelöst sind. Trotzdem gehören sie zu den Lebensräumen, in denen besonders viel wächst.",
+    "difficulty": 2,
+    "tags": [
+      "Seen",
+      "Farben",
+      "Einzeller"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Natronsee",
+    "source_url": "https://de.wikipedia.org/wiki/Natronsee",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some ‘soda lakes’ glow in bright colours. Where does that come from?",
+        "options": [
+          "Tiny living things in the water",
+          "Paint that is poured in",
+          "The salt on the lake bed",
+          "Pieces of coloured glass"
+        ],
+        "explanation": "The single-celled organisms use their pigments to catch sunlight. Soda lakes lie in dry regions and have no outlet. Their water is very alkaline because a lot of sodium salts are dissolved in it. Even so, they are among the habitats where an especially large amount grows."
+      }
+    }
+  },
+  {
+    "id": "eg192",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "In den Bergen der Tropen wachsen „Nebelwälder“. Woher bekommen sie einen großen Teil ihres Wassers?",
+    "options": [
+      "Aus dem Meer",
+      "Aus dem Nebel",
+      "Aus schmelzendem Eis",
+      "Aus tiefen Brunnen"
+    ],
+    "correct_index": 1,
+    "explanation": "Am Berg ist es kühler, deshalb wird die Feuchtigkeit der Luft dort zu Wolken, Nebel und Sprühregen. Auf den Stämmen und Ästen wachsen viel mehr Moose, Farne und Flechten als im Regenwald. Palmen fehlen dagegen fast ganz.",
+    "difficulty": 2,
+    "tags": [
+      "Wald",
+      "Nebel",
+      "Tropen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wolken- und Nebelwald",
+    "source_url": "https://de.wikipedia.org/wiki/Wolken- und Nebelwald",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Cloud forests’ grow in the mountains of the tropics. Where do they get much of their water from?",
+        "options": [
+          "From the sea",
+          "From the fog",
+          "From melting ice",
+          "From deep wells"
+        ],
+        "explanation": "It is cooler on the mountain, so the moisture in the air turns into clouds, fog and drizzle there. Far more mosses, ferns and lichens grow on the trunks and branches than in the rainforest. Palm trees, on the other hand, are almost completely absent."
+      }
+    }
+  },
+  {
+    "id": "ti251",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Die Brückenechse lebt nur in Neuseeland. Woran erkennt man, wie alt sie ungefähr ist?",
+    "options": [
+      "An der Zahl ihrer Streifen",
+      "An ihren Krallen",
+      "An ihren Zähnen",
+      "An ihrer Stimme"
+    ],
+    "correct_index": 2,
+    "explanation": "Ihre Zähne sind fest mit dem Kiefer verwachsen und wachsen nicht nach. Je älter das Tier ist, desto stärker sind sie abgenutzt. Ein Tier in menschlicher Obhut war 2009 schon 111 Jahre alt. Die Blütezeit seiner Verwandten liegt mehr als 150 Millionen Jahre zurück.",
+    "difficulty": 3,
+    "tags": [
+      "Reptilien",
+      "Neuseeland",
+      "Zähne"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Brückenechse",
+    "source_url": "https://de.wikipedia.org/wiki/Brückenechse",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The tuatara lives only in New Zealand. How can you tell roughly how old one is?",
+        "options": [
+          "By the number of its stripes",
+          "By its claws",
+          "By its teeth",
+          "By its voice"
+        ],
+        "explanation": "Its teeth are fused to the jaw and do not grow back. The older the animal, the more worn they are. One tuatara in human care was already 111 years old in 2009. The heyday of its relatives was more than 150 million years ago."
+      }
+    }
+  },
+  {
+    "id": "ti252",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der „Bücherskorpion“ ist nur wenige Millimeter groß und lebt manchmal in Wohnungen. Was tut er dort?",
+    "options": [
+      "Er baut Nester aus Papier",
+      "Er frisst Seiten aus Büchern",
+      "Er sticht schlafende Menschen",
+      "Er jagt Milben und Läuse"
+    ],
+    "correct_index": 3,
+    "explanation": "Für Menschen ist er harmlos: Mit seinen Scheren kommt er nicht durch unsere Haut. Er läuft rückwärts so gut wie vorwärts. Manche seiner Verwandten reisen sogar als blinde Passagiere, festgeklammert an den Beinen von Fliegen.",
+    "difficulty": 2,
+    "tags": [
+      "Spinnentiere",
+      "Zuhause",
+      "Nützlinge"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bücherskorpion",
+    "source_url": "https://de.wikipedia.org/wiki/Bücherskorpion",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘book scorpion’ is only a few millimetres long and sometimes lives in people’s homes. What does it do there?",
+        "options": [
+          "It builds nests out of paper",
+          "It eats pages out of books",
+          "It stings people in their sleep",
+          "It hunts mites and lice"
+        ],
+        "explanation": "It is harmless to humans: its pincers cannot get through our skin. It walks backwards as well as it does forwards. Some of its relatives even travel as stowaways, clinging to the legs of flies."
+      }
+    }
+  },
+  {
+    "id": "ti253",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Die Japanische Riesenkrabbe ist der größte lebende Krebs. Wie weit reicht sie mit ausgestreckten Beinen?",
+    "options": [
+      "Bis zu knapp vier Meter",
+      "Bis zu einem halben Meter",
+      "Bis zu elf Meter",
+      "Bis zu zwanzig Meter"
+    ],
+    "correct_index": 0,
+    "explanation": "Gemessen wurden bis zu 3,8 Meter von Beinspitze zu Beinspitze. Der Körper selbst ist nur etwa 37 Zentimeter breit. Die Krabbe lebt rund um Japan, meist 300 bis 400 Meter tief im Meer.",
+    "difficulty": 2,
+    "tags": [
+      "Krebse",
+      "Japan",
+      "Rekord"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Japanische Riesenkrabbe",
+    "source_url": "https://de.wikipedia.org/wiki/Japanische Riesenkrabbe",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Japanese spider crab is the largest living crustacean. How far does it reach with its legs stretched out?",
+        "options": [
+          "Up to almost four metres",
+          "Up to half a metre",
+          "Up to eleven metres",
+          "Up to twenty metres"
+        ],
+        "explanation": "Up to 3.8 metres has been measured from the tip of one leg to the tip of another. The body itself is only about 37 centimetres wide. The crab lives around Japan, mostly 300 to 400 metres down in the sea."
+      }
+    }
+  },
+  {
+    "id": "ti254",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der „Vielfraß“ ist ein Marder aus dem Norden. Was bedeutete sein alter norwegischer Name wahrscheinlich?",
+    "options": [
+      "Honigdieb",
+      "Felsenkater",
+      "Nimmersatt",
+      "Schneebär"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Wort „fjeldfross“ kam vermutlich mit dem Pelzhandel nach Deutschland. Dort wurde „Vielfraß“ daraus, weil es ähnlich klang. Ganz sicher ist das nicht. Der Vielfraß ist nicht besonders schnell, aber ausdauernd: In einer Nacht schafft er bis zu 45 Kilometer.",
+    "difficulty": 2,
+    "tags": [
+      "Marder",
+      "Norden",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vielfraß",
+    "source_url": "https://de.wikipedia.org/wiki/Vielfraß",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German the wolverine is called Vielfraß, ‘eats a lot’. What did its old Norwegian name probably mean?",
+        "options": [
+          "Honey thief",
+          "Rock tomcat",
+          "Never full",
+          "Snow bear"
+        ],
+        "explanation": "The word ‘fjeldfross’ probably reached Germany with the fur trade. There it became Vielfraß because it sounded similar. This is not certain. The wolverine belongs to the weasel family. It is not especially fast, but it has stamina: it can cover up to 45 kilometres in one night."
+      }
+    }
+  },
+  {
+    "id": "ti255",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Menschen gähnen, wenn sie müde sind. Welche Tiere gähnen auch?",
+    "options": [
+      "Nur Hunde",
+      "Nur Affen",
+      "Die meisten Säugetiere",
+      "Kein einziges Tier"
+    ],
+    "correct_index": 2,
+    "explanation": "Auch viele andere Tiere mit Wirbelsäule tun es. Raubtiere gähnen mehr als Pflanzenfresser. Bei Hunden bedeutet es nicht immer Müdigkeit: Manchmal sind sie unsicher oder wollen beschwichtigen. Ein Gähner dauert im Schnitt etwa sechs Sekunden.",
+    "difficulty": 1,
+    "tags": [
+      "Säugetiere",
+      "Verhalten",
+      "Müdigkeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gähnen",
+    "source_url": "https://de.wikipedia.org/wiki/Gähnen",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "People yawn when they are tired. Which animals yawn too?",
+        "options": [
+          "Only dogs",
+          "Only monkeys and apes",
+          "Most mammals",
+          "Not a single animal"
+        ],
+        "explanation": "Many other animals with a backbone do it as well. Predators yawn more than plant eaters. In dogs it does not always mean they are tired: sometimes they feel unsure or want to calm things down. On average a yawn lasts about six seconds."
+      }
+    }
+  },
+  {
+    "id": "l226",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Maltesisch ist aus einem arabischen Dialekt entstanden. Was ist an dieser Sprache trotzdem besonders?",
+    "options": [
+      "Man schreibt sie von unten nach oben",
+      "Man schreibt sie mit lateinischen Buchstaben",
+      "Sie hat keine Wörter für Farben",
+      "Sie wird nur geflüstert"
+    ],
+    "correct_index": 1,
+    "explanation": "Keine andere semitische Sprache benutzt unser Alphabet. Zu dieser Familie gehören auch Arabisch und Hebräisch. Beeinflusst wurde sie lange vom Italienischen und später auch vom Englischen. Maltesisch ist eine Amtssprache der Europäischen Union.",
+    "difficulty": 2,
+    "tags": [
+      "Malta",
+      "Arabisch",
+      "Alphabet"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Maltesische Sprache",
+    "source_url": "https://de.wikipedia.org/wiki/Maltesische Sprache",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Maltese developed from an Arabic dialect. What is special about this language all the same?",
+        "options": [
+          "It is written from bottom to top",
+          "It is written with Latin letters",
+          "It has no words for colours",
+          "It is only ever whispered"
+        ],
+        "explanation": "No other Semitic language uses our alphabet. Arabic and Hebrew belong to the same family. For a long time it was influenced by Italian, and later by English too. Maltese is an official language of the European Union."
+      }
+    }
+  },
+  {
+    "id": "l227",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Auf dem französischen Wort „fenêtre“ (Fenster) sitzt ein kleines Dach. Woran erinnert es?",
+    "options": [
+      "An einen Druckfehler",
+      "An den Giebel eines Hauses",
+      "An ein verschwundenes s",
+      "An den Erfinder des Wortes"
+    ],
+    "correct_index": 2,
+    "explanation": "Früher hieß es „fenestre“. Ab der Mitte des 16. Jahrhunderts fiel das s weg, und das kleine Dach trat an seine Stelle. Im Englischen ist das s manchmal noch da: Das Krankenhaus heißt auf Französisch „hôpital“, auf Englisch „hospital“.",
+    "difficulty": 3,
+    "tags": [
+      "Französisch",
+      "Schrift",
+      "Buchstaben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zirkumflex",
+    "source_url": "https://de.wikipedia.org/wiki/Zirkumflex",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The French word ‘fenêtre’ (window) has a little roof on it. What does it remind us of?",
+        "options": [
+          "A printing error",
+          "The gable of a house",
+          "A letter s that has disappeared",
+          "The inventor of the word"
+        ],
+        "explanation": "The word used to be ‘fenestre’. From the middle of the 16th century the s was dropped, and the little roof took its place. In English the s is sometimes still there: the French word is ‘hôpital’, the English one ‘hospital’."
+      }
+    }
+  },
+  {
+    "id": "l228",
+    "kind": "question",
+    "category_id": "language",
+    "question": "In der äthiopischen Schrift stecken Mitlaut und Selbstlaut in einem einzigen Zeichen. Wie erkennt man meist den Selbstlaut?",
+    "options": [
+      "An der Dicke der Linien",
+      "An der Farbe",
+      "An einer Zahl darunter",
+      "An einem kleinen Anhängsel"
+    ],
+    "correct_index": 3,
+    "explanation": "Für ein „i“ bekommt der Mitlaut meist ein Häkchen rechts unten, für ein „e“ einen Kringel. Geschrieben wird von links nach rechts, anders als bei Arabisch und Hebräisch. In dieser Schrift schreibt man unter anderem Amharisch.",
+    "difficulty": 3,
+    "tags": [
+      "Schrift",
+      "Äthiopien",
+      "Selbstlaute"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Äthiopische Schrift",
+    "source_url": "https://de.wikipedia.org/wiki/Äthiopische Schrift",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the Ethiopian script, a consonant and a vowel are combined in a single sign. How can you usually recognise the vowel?",
+        "options": [
+          "By the thickness of the lines",
+          "By the colour",
+          "By a number underneath",
+          "By a small attachment"
+        ],
+        "explanation": "For an ‘i’ the consonant usually gets a little hook at the bottom right, for an ‘e’ a small loop. The script is written from left to right, unlike Arabic and Hebrew. Amharic is one of the languages written in it."
+      }
+    }
+  },
+  {
+    "id": "l229",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Ein Scherz sagt, „Ehe“ sei die Abkürzung für „errare humanum est“ (Irren ist menschlich). Wie heißt so eine nachträglich erfundene Abkürzung?",
+    "options": [
+      "Backronym",
+      "Palindrom",
+      "Anagramm",
+      "Synonym"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Wort ist aus dem englischen „back“ (zurück) und „acronym“ zusammengesetzt. Auch SOS war zuerst nur ein auffälliges Morsezeichen. Die Deutung „Save Our Souls“ (Rettet unsere Seelen) kam erst später dazu.",
+    "difficulty": 3,
+    "tags": [
+      "Abkürzung",
+      "Wortspiel",
+      "Morsezeichen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Backronym",
+    "source_url": "https://de.wikipedia.org/wiki/Backronym",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A German joke claims that ‘Ehe’ (marriage) is short for ‘errare humanum est’ (to err is human). What do you call an abbreviation invented after the fact?",
+        "options": [
+          "A backronym",
+          "A palindrome",
+          "An anagram",
+          "A synonym"
+        ],
+        "explanation": "The word combines ‘back’ and ‘acronym’. SOS, too, was at first just a striking Morse code signal. The reading ‘Save Our Souls’ was only added later."
+      }
+    }
+  },
+  {
+    "id": "l230",
+    "kind": "question",
+    "category_id": "language",
+    "question": "„Gehst du heute Viktoriapark?“ Solche Sätze sind typisch für „Kiezdeutsch“. Was fehlt darin?",
+    "options": [
+      "Das Subjekt",
+      "Das Verb",
+      "Präposition und Artikel",
+      "Die Zeitangabe"
+    ],
+    "correct_index": 2,
+    "explanation": "In der Standardsprache hieße es „zum Viktoriapark“. Kiezdeutsch sprechen vor allem Jugendliche in Stadtvierteln, in denen viele Menschen mehrere Sprachen können. Ähnliches hört man auch anderswo: In Berlin lässt man diese Wörter oft weg, wenn man Haltestellen nennt.",
+    "difficulty": 2,
+    "tags": [
+      "Jugendsprache",
+      "Grammatik",
+      "Berlin"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kiezdeutsch",
+    "source_url": "https://de.wikipedia.org/wiki/Kiezdeutsch",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Gehst du heute Viktoriapark?’ (‘Are you going Viktoria Park today?’) is typical of ‘Kiezdeutsch’, a way of speaking German. What is missing?",
+        "options": [
+          "The subject",
+          "The verb",
+          "The preposition and the article",
+          "The time"
+        ],
+        "explanation": "In standard German it would be ‘zum Viktoriapark’, ‘to the Viktoria Park’. Kiezdeutsch is spoken mainly by teenagers in city districts where many people speak several languages. You can hear something similar elsewhere: in Berlin people often drop these words when they name public transport stops."
+      }
+    }
+  },
+  {
+    "id": "l231",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Luxemburgisch ist eng mit dem Deutschen verwandt. Wie sagt man auf Luxemburgisch „danke“?",
+    "options": [
+      "Tack",
+      "Grazie",
+      "Gracias",
+      "Merci"
+    ],
+    "correct_index": 3,
+    "explanation": "Viele luxemburgische Wörter stammen aus dem Französischen, auch „Pardon“ für „Entschuldigung“. Amtssprachen sind in Luxemburg alle drei: Luxemburgisch, Französisch und Deutsch. Rund 400.000 Menschen auf der Welt sprechen Luxemburgisch.",
+    "difficulty": 1,
+    "tags": [
+      "Luxemburg",
+      "Danke",
+      "Lehnwörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Luxemburgische Sprache",
+    "source_url": "https://de.wikipedia.org/wiki/Luxemburgische Sprache",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Luxembourgish is closely related to German. How do you say ‘thank you’ in Luxembourgish?",
+        "options": [
+          "Tack",
+          "Grazie",
+          "Gracias",
+          "Merci"
+        ],
+        "explanation": "Many Luxembourgish words come from French, including ‘Pardon’ for ‘sorry’. All three are official languages in Luxembourg: Luxembourgish, French and German. Around 400,000 people in the world speak Luxembourgish."
+      }
+    }
+  },
+  {
+    "id": "l232",
+    "kind": "question",
+    "category_id": "language",
+    "question": "In Norddeutschland gibt es Nachnamen wie Janssen. Was bedeutete so ein Name ursprünglich?",
+    "options": [
+      "Sohn des Jan",
+      "Haus am Deich",
+      "Starker Fischer",
+      "Freund der Möwen"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Endung „-sen“ steht für „Sohn“. Das Vorbild dafür kam aus Dänemark. In Island macht man es noch heute ähnlich: Statt eines Familiennamens trägt man den Namen des Vaters oder der Mutter mit „-son“ für Sohn oder „-dóttir“ für Tochter.",
+    "difficulty": 1,
+    "tags": [
+      "Namen",
+      "Familie",
+      "Island"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Patronym",
+    "source_url": "https://de.wikipedia.org/wiki/Patronym",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In northern Germany there are surnames like Janssen. What did a name like that originally mean?",
+        "options": [
+          "Son of Jan",
+          "House by the dyke",
+          "Strong fisherman",
+          "Friend of the seagulls"
+        ],
+        "explanation": "The ending ‘-sen’ stands for ‘son’. The model for it came from Denmark. In Iceland people still do something similar today: instead of a family name they use the name of their father or mother with ‘-son’ for son or ‘-dóttir’ for daughter."
+      }
+    }
+  },
+  {
+    "id": "l233",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Chinesisch schreibt man mit Schriftzeichen. Wozu gibt es zusätzlich die Umschrift „Pinyin“?",
+    "options": [
+      "Sie macht Texte geheim",
+      "Sie zeigt die Aussprache",
+      "Sie spart Papier",
+      "Sie ist nur für Zahlen da"
+    ],
+    "correct_index": 1,
+    "explanation": "Pinyin benutzt lateinische Buchstaben. Chinas Hauptstadt schreibt man damit „Běijīng“. Die kleinen Zeichen über den Vokalen verraten, wie sich die Tonhöhe der Silbe bewegt. Denn im Chinesischen ist auch der Ton wichtig.",
+    "difficulty": 2,
+    "tags": [
+      "Chinesisch",
+      "Schrift",
+      "Aussprache"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pinyin",
+    "source_url": "https://de.wikipedia.org/wiki/Pinyin",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Chinese is written with characters. What is the additional script ‘Pinyin’ for?",
+        "options": [
+          "It makes texts secret",
+          "It shows the pronunciation",
+          "It saves paper",
+          "It is only used for numbers"
+        ],
+        "explanation": "Pinyin uses Latin letters. China’s capital is written ‘Běijīng’ in it. The small marks above the vowels tell you how the pitch of the syllable moves, because in Chinese the tone matters too."
+      }
+    }
+  },
+  {
+    "id": "l234",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Wer mit „gezinkten Karten“ spielt, betrügt. Woher kommt das Wort „gezinkt“?",
+    "options": [
+      "Von einem Spieler namens Zink",
+      "Vom Metall Zink",
+      "Von geheimen Zeichen",
+      "Vom Klingeln der Münzen"
+    ],
+    "correct_index": 2,
+    "explanation": "Solche Karten tragen auf der Rückseite geheime Zeichen. „Zinken“ hießen die Zeichen, mit denen sich früher Hausierer, Bettler und Diebe verständigten. Sie malten sie zum Beispiel mit Kreide. Ein Pfeil zeigte, in welche Richtung jemand weitergezogen war.",
+    "difficulty": 2,
+    "tags": [
+      "Geheimzeichen",
+      "Kartenspiel",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zinken (Geheimzeichen)",
+    "source_url": "https://de.wikipedia.org/wiki/Zinken (Geheimzeichen)",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, cheats play with ‘gezinkte Karten’, marked cards. Where does the word ‘gezinkt’ come from?",
+        "options": [
+          "From a player called Zink",
+          "From the metal zinc",
+          "From secret signs",
+          "From the jingling of coins"
+        ],
+        "explanation": "Such cards have secret signs on the back. ‘Zinken’ was the name for the signs that pedlars, beggars and thieves once used to pass on messages. They drew them with chalk, for example. An arrow showed in which direction someone had moved on."
+      }
+    }
+  },
+  {
+    "id": "m209",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Aus sieben verschiedenen Teilen baut man beim „Somawürfel“ einen großen Würfel. Wie viele Lösungen gibt es?",
+    "options": [
+      "Nur eine einzige",
+      "Über zweihundert",
+      "Genau sieben",
+      "Mehr als eine Million"
+    ],
+    "correct_index": 1,
+    "explanation": "Es sind 240, wenn man gedrehte und gespiegelte Würfel nicht extra zählt. Zusammen bestehen die sieben Teile aus 27 kleinen Würfeln. Erfunden wurde das Puzzle 1933 während einer Vorlesung über Physik. Heute wird es auch in Grundschulen benutzt.",
+    "difficulty": 2,
+    "tags": [
+      "Würfel",
+      "Puzzle",
+      "Geometrie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Somawürfel",
+    "source_url": "https://de.wikipedia.org/wiki/Somawürfel",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "With the ‘Soma cube’ you build one big cube out of seven different pieces. How many solutions are there?",
+        "options": [
+          "Only one",
+          "More than two hundred",
+          "Exactly seven",
+          "More than a million"
+        ],
+        "explanation": "There are 240 if you do not count rotated and mirrored cubes separately. Together the seven pieces are made up of 27 small cubes. The puzzle was invented in 1933 during a physics lecture. Today it is also used in primary schools."
+      }
+    }
+  },
+  {
+    "id": "t195",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "In den 1880er Jahren entstanden die ersten Kontaktlinsen. Woraus waren sie?",
+    "options": [
+      "Aus Glas",
+      "Aus Papier",
+      "Aus Bernstein",
+      "Aus Horn"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Glasschalen bedeckten den größten Teil der Augenoberfläche. Einer der Erfinder konnte sie höchstens eine halbe Stunde tragen. Linsen aus Kunststoff gibt es seit 1936. Die Idee ist viel älter: Schon 1636 dachte Descartes an eine Glasröhre voll Flüssigkeit, die man aufs Auge setzt.",
+    "difficulty": 2,
+    "tags": [
+      "Brille",
+      "Auge",
+      "Erfindung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kontaktlinse",
+    "source_url": "https://de.wikipedia.org/wiki/Kontaktlinse",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The first contact lenses were made in the 1880s. What were they made of?",
+        "options": [
+          "Glass",
+          "Paper",
+          "Amber",
+          "Horn"
+        ],
+        "explanation": "The glass shells covered most of the surface of the eye. One of the inventors could only wear them for half an hour at most. Plastic lenses have existed since 1936. The idea is much older: as early as 1636 Descartes thought of a glass tube full of liquid that you place on the eye."
+      }
+    }
+  },
+  {
+    "id": "t196",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Vor langer Zeit fuhren ein paar Kinder in kleinen Wagen. Wer zog diese Wagen?",
+    "options": [
+      "Gänse oder Schwäne",
+      "Hunde oder Ziegen",
+      "Katzen oder Mäuse",
+      "Bären oder Wölfe"
+    ],
+    "correct_index": 1,
+    "explanation": "Das war vor dem Jahr 1800. Die Kinder mussten im Wagen sitzen. Die erste Fabrik für Kinderwagen entstand 1840 in England. Ihre ersten Wagen waren sehr hoch und hatten nur drei Räder. 1880 baute man endlich Wagen, in denen ein Baby liegen konnte.",
+    "difficulty": 1,
+    "tags": [
+      "Kinder",
+      "Fahrzeuge",
+      "Tiere"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kinderwagen",
+    "source_url": "https://de.wikipedia.org/wiki/Kinderwagen",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Long ago a few children rode in little carts. Who pulled these carts?",
+        "options": [
+          "Geese or swans",
+          "Dogs or goats",
+          "Cats or mice",
+          "Bears or wolves"
+        ],
+        "explanation": "That was before the year 1800. The children had to sit up in the cart. The first pram factory was set up in England in 1840. Its first prams were very high and had only three wheels. In 1880 prams were finally built that a baby could lie down in."
+      }
+    }
+  },
+  {
+    "id": "cu187",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Der Eingang zu einem japanischen Teeraum ist oft nur knapp einen Meter hoch. Warum?",
+    "options": [
+      "Nur Kinder dürfen hinein",
+      "Vögel sollen nicht hineinfliegen",
+      "Der Tee soll warm bleiben",
+      "Alle sollen sich klein machen"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Gäste kommen auf den Knien herein, voller Demut und Respekt. Ob jemand reich oder mächtig ist, spielt im Teeraum keine Rolle. Vorher reinigen sich alle Mund und Hände mit frischem Wasser.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Tee",
+      "Gäste"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Japanische Teezeremonie",
+    "source_url": "https://de.wikipedia.org/wiki/Japanische Teezeremonie",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The entrance to a Japanese tearoom is often just under a metre high. Why?",
+        "options": [
+          "Only children are allowed in",
+          "Birds are not meant to fly in",
+          "The tea is meant to stay warm",
+          "Everyone is meant to make themselves small"
+        ],
+        "explanation": "The guests come in on their knees, full of humility and respect. It does not matter in the tearoom whether someone is rich or powerful. Before going in, everyone cleans their mouth and hands with fresh water."
+      }
+    }
+  },
+  {
+    "id": "cu188",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "„Blinde Kuh“ heißt in anderen Ländern anders. Welches Tier ist in Italien blind?",
+    "options": [
+      "Die Fliege",
+      "Die Katze",
+      "Das Pferd",
+      "Der Elefant"
+    ],
+    "correct_index": 0,
+    "explanation": "Auf Italienisch heißt das Spiel „Mosca Cieca“, also „Blinde Fliege“. In Spanien ist es ein blindes Huhn, in Schweden ein blinder Bock. Im 17. und 18. Jahrhundert spielten es sogar erwachsene Hofdamen und Herren.",
+    "difficulty": 2,
+    "tags": [
+      "Spiele",
+      "Tiere",
+      "Italien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Blinde Kuh",
+    "source_url": "https://de.wikipedia.org/wiki/Blinde Kuh",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, blind man’s buff is called ‘Blind Cow’. Which animal is blind in Italy?",
+        "options": [
+          "The fly",
+          "The cat",
+          "The horse",
+          "The elephant"
+        ],
+        "explanation": "In Italian the game is called ‘Mosca Cieca’, ‘Blind Fly’. In Spain it is a blind hen, in Sweden a blind buck. In the 17th and 18th centuries even grown-up ladies and gentlemen at court played it."
+      }
+    }
+  },
+  {
+    "id": "cu189",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was für ein Spielzeugpferd gab es lange vor dem Schaukelpferd?",
+    "options": [
+      "Ein Pferd aus Gummi",
+      "Ein Pferd auf Rädern",
+      "Ein Pferd mit Motor",
+      "Ein Pferd aus Schokolade"
+    ],
+    "correct_index": 1,
+    "explanation": "Solche Pferde konnte man hinter sich herziehen, auf große sogar aufsitzen. Schon im alten Griechenland gab es sie. Das Schaukelpferd kam erst im 17. Jahrhundert dazu, vermutlich in Amerika.",
+    "difficulty": 1,
+    "tags": [
+      "Spielzeug",
+      "Pferde",
+      "Griechenland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schaukelpferd",
+    "source_url": "https://de.wikipedia.org/wiki/Schaukelpferd",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What kind of toy horse existed long before the rocking horse?",
+        "options": [
+          "A horse made of rubber",
+          "A horse on wheels",
+          "A horse with an engine",
+          "A horse made of chocolate"
+        ],
+        "explanation": "You could pull horses like this along behind you, and even sit on the big ones. They already existed in ancient Greece. The rocking horse only came along in the 17th century, probably in America."
+      }
+    }
+  },
+  {
+    "id": "e225",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Auf manchen Spargelfeldern liegt schwarze Folie. Wozu?",
+    "options": [
+      "Damit Vögel dort landen können",
+      "Damit der Spargel schwarz wird",
+      "Damit niemand darüberläuft",
+      "Damit der Spargel schneller wächst"
+    ],
+    "correct_index": 3,
+    "explanation": "Unter der schwarzen Folie wird die Erde wärmer. Mit weißer Folie bremst man das Wachstum. So können die Höfe besser steuern, wann sie ernten. Traditionell endet die Saison in Deutschland am 24. Juni.",
+    "difficulty": 2,
+    "tags": [
+      "Landwirtschaft",
+      "Gemüse",
+      "Ernte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gemüsespargel",
+    "source_url": "https://de.wikipedia.org/wiki/Gemüsespargel",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Black sheeting lies on some asparagus fields. What is it for?",
+        "options": [
+          "To let birds land there",
+          "To turn the asparagus black",
+          "To stop people walking over it",
+          "To make the asparagus grow faster"
+        ],
+        "explanation": "The soil gets warmer under the black sheeting. White sheeting slows growth down. This gives farms more control over when they harvest. Traditionally the season in Germany ends on 24 June."
+      }
+    }
+  },
+  {
+    "id": "e226",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Die Pflanze Jute liefert „die goldene Faser“. Was macht man daraus zum Beispiel?",
+    "options": [
+      "Säcke und Teppiche",
+      "Ringe und Münzen",
+      "Fensterscheiben",
+      "Fahrradketten"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Fasern glänzen golden und seidig, daher der Name. Sie sind vollständig biologisch abbaubar. Angebaut wird Jute vor allem in Indien und Bangladesch. Die Stängel können mehr als drei Meter lang werden.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Stoffe",
+      "Indien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Jute",
+    "source_url": "https://de.wikipedia.org/wiki/Jute",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The jute plant provides ‘the golden fibre’. What is made from it, for example?",
+        "options": [
+          "Sacks and carpets",
+          "Rings and coins",
+          "Window panes",
+          "Bicycle chains"
+        ],
+        "explanation": "The fibres have a golden, silky shine, hence the name. They are completely biodegradable. Jute is grown mainly in India and Bangladesh. The stems can grow more than three metres long."
+      }
+    }
+  },
+  {
+    "id": "e227",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "In manchen Gegenden gibt es neben dem Euro ein eigenes „Regiogeld“. Was soll es bewirken?",
+    "options": [
+      "Alle sollen weniger einkaufen",
+      "Das Geld soll in der Gegend bleiben",
+      "Touristen sollen mehr bezahlen",
+      "Der Euro soll verschwinden"
+    ],
+    "correct_index": 1,
+    "explanation": "Regiogeld gilt meist nur in einer Region, und Läden müssen es nicht annehmen. Wer damit bezahlt, gibt sein Geld also vor Ort aus. Das soll die Wirtschaft der Region stärken. Ein „Regio“ ist zum Beispiel so viel wert wie ein Euro.",
+    "difficulty": 3,
+    "tags": [
+      "Geld",
+      "Region",
+      "Handel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Regionalwährung",
+    "source_url": "https://de.wikipedia.org/wiki/Regionalwährung",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some areas have their own ‘regional money’ alongside the euro. What is it meant to achieve?",
+        "options": [
+          "Everyone should shop less",
+          "The money should stay in the area",
+          "Tourists should pay more",
+          "The euro should disappear"
+        ],
+        "explanation": "Regional money is usually only valid in one region, and shops do not have to accept it. Anyone who pays with it therefore spends their money locally. That is meant to strengthen the region’s economy. One ‘regio’, for example, is worth as much as one euro."
+      }
+    }
+  },
+  {
+    "id": "e228",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Hagel kann eine Ernte schwer beschädigen. In welchem Land konnten sich Bauernhöfe zuerst dagegen versichern?",
+    "options": [
+      "In Australien",
+      "In Ägypten",
+      "In Deutschland",
+      "In Brasilien"
+    ],
+    "correct_index": 2,
+    "explanation": "Seit der zweiten Hälfte des 18. Jahrhunderts gibt es dort Hagelversicherungen. Versichern kann man zum Beispiel Wein, Obst und Gemüse. In manchen Jahren sind die Schäden besonders hoch. Dafür müssen die Versicherungen Geld zurücklegen.",
+    "difficulty": 2,
+    "tags": [
+      "Versicherung",
+      "Wetter",
+      "Landwirtschaft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hagelversicherung",
+    "source_url": "https://de.wikipedia.org/wiki/Hagelversicherung",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Hail can badly damage a harvest. In which country could farms first insure themselves against it?",
+        "options": [
+          "Australia",
+          "Egypt",
+          "Germany",
+          "Brazil"
+        ],
+        "explanation": "Hail insurance has existed there since the second half of the 18th century. Wine, fruit and vegetables can be insured, for example. In some years the damage is especially high. That is what the insurers have to put money aside for."
+      }
+    }
+  },
+  {
+    "id": "e229",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Das Metall Lithium ist heute sehr gefragt. Wofür wird es vor allem gebraucht?",
+    "options": [
+      "Für Kirchenglocken",
+      "Für Münzen",
+      "Für Kochtöpfe",
+      "Für Batterien und Akkus"
+    ],
+    "correct_index": 3,
+    "explanation": "Von allen festen Elementen hat Lithium die geringste Dichte, es ist also besonders leicht. Man gewinnt es aus hartem Gestein, zum Beispiel in Australien, oder aus Salzlauge, zum Beispiel in Chile. Der Name kommt vom altgriechischen Wort für „Stein“.",
+    "difficulty": 2,
+    "tags": [
+      "Metall",
+      "Batterie",
+      "Rohstoffe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lithium",
+    "source_url": "https://de.wikipedia.org/wiki/Lithium",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The metal lithium is in great demand today. What is it mainly used for?",
+        "options": [
+          "Church bells",
+          "Coins",
+          "Saucepans",
+          "Batteries"
+        ],
+        "explanation": "Of all the solid elements, lithium has the lowest density, so it is especially light. It is extracted from hard rock, for example in Australia, or from salt brine, for example in Chile. Its name comes from the ancient Greek word for ‘stone’."
+      }
+    }
+  },
+  {
+    "id": "b252",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Im Restaurant berät ein Sommelier die Gäste beim Wein. Was war ein „sommelier“ im 13. Jahrhundert?",
+    "options": [
+      "Ein Führer von Lasttieren",
+      "Ein Wächter am Stadttor",
+      "Ein Sänger am Königshof",
+      "Ein Hersteller von Hüten"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Wort geht auf den Packsattel der Tiere zurück. Später kümmerte sich der Sommelier um das Gepäck, noch später um den Wein im Haushalt. Als Beruf in Restaurants gibt es den Namen seit 1812.",
+    "difficulty": 3,
+    "tags": [
+      "Beruf",
+      "Restaurant",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sommelier",
+    "source_url": "https://de.wikipedia.org/wiki/Sommelier",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a restaurant, a sommelier advises guests on wine. What was a ‘sommelier’ in the 13th century?",
+        "options": [
+          "Someone who led pack animals",
+          "A guard at the city gate",
+          "A singer at the royal court",
+          "Someone who made hats"
+        ],
+        "explanation": "The word goes back to the pack saddle the animals wore. Later the sommelier looked after the luggage, and later still the wine in a household. The name has been used for the job in restaurants since 1812."
+      }
+    }
+  },
+  {
+    "id": "b253",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Kammerjäger vertreiben heute Mäuse und Schaben. Was war ein Kammerjäger ursprünglich?",
+    "options": [
+      "Ein Dieb in der Nacht",
+      "Der Jäger eines Fürsten",
+      "Ein Hund für die Jagd",
+      "Ein Maler von Jagdbildern"
+    ],
+    "correct_index": 1,
+    "explanation": "Zur „Kammer“ gehörten die persönlichen Diener des Fürsten. Ende des 18. Jahrhunderts nannte man zum Spaß auch Leute so, die Mäuse und Ratten fingen. Der Name blieb. In ganz Deutschland kann man den Beruf seit 2004 in einer Ausbildung lernen.",
+    "difficulty": 2,
+    "tags": [
+      "Beruf",
+      "Schädlinge",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kammerjäger",
+    "source_url": "https://de.wikipedia.org/wiki/Kammerjäger",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A German Kammerjäger, ‘chamber hunter’, gets rid of mice and cockroaches today. What was the original Kammerjäger?",
+        "options": [
+          "A thief in the night",
+          "A prince’s huntsman",
+          "A dog for hunting",
+          "A painter of hunting scenes"
+        ],
+        "explanation": "The prince’s personal servants belonged to the ‘chamber’. At the end of the 18th century people jokingly gave the same name to those who caught mice and rats. The name stuck. Since 2004 it has been possible to train for the job all over Germany."
+      }
+    }
+  },
+  {
+    "id": "b254",
+    "kind": "question",
+    "category_id": "business",
+    "question": "1933 eröffnete in den USA das erste Autokino der Welt. Was störte die Nachbarschaft?",
+    "options": [
+      "Das helle Mondlicht",
+      "Der Geruch von Popcorn",
+      "Der laute Ton",
+      "Die vielen Fahrräder"
+    ],
+    "correct_index": 2,
+    "explanation": "Drei große Lautsprecher beschallten den Platz, und man hörte sie noch mehrere Kilometer weit. Spätere Autokinos stellten deshalb viele kleine Lautsprecher auf. Statt auf eine Leinwand schaute man auf eine weiße Mauer. Platz war für 335 Autos.",
+    "difficulty": 2,
+    "tags": [
+      "Kino",
+      "Autos",
+      "Lärm"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Autokino",
+    "source_url": "https://de.wikipedia.org/wiki/Autokino",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1933 the world’s first drive-in cinema opened in the USA. What bothered the neighbours?",
+        "options": [
+          "The bright moonlight",
+          "The smell of popcorn",
+          "The loud sound",
+          "The many bicycles"
+        ],
+        "explanation": "Three big loudspeakers filled the site with sound, and they could be heard several kilometres away. That is why later drive-ins put up many small loudspeakers. Instead of a screen, people watched a white wall. There was room for 335 cars."
+      }
+    }
+  },
+  {
+    "id": "b255",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Bei einer Tombola kann man mit Losen Preise gewinnen. Was bedeutet das italienische Wort dahinter?",
+    "options": [
+      "Bezahlen",
+      "Träumen",
+      "Jubeln",
+      "Purzeln"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Tombola war zuerst ein Lottospiel in Italien. Dabei purzelten die Zettel mit den Nummern in einer Trommel durcheinander. Gezogen wird erst, wenn alle Lose verkauft sind. Öffentliche Tombolas sollen meist Geld einbringen. Deshalb braucht man dafür in der Regel eine Genehmigung.",
+    "difficulty": 1,
+    "tags": [
+      "Lose",
+      "Feste",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tombola",
+    "source_url": "https://de.wikipedia.org/wiki/Tombola",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At a tombola you can win prizes with tickets. What does the Italian word behind it mean?",
+        "options": [
+          "To pay",
+          "To dream",
+          "To cheer",
+          "To tumble"
+        ],
+        "explanation": "The tombola was originally a lottery game in Italy. The slips of paper with the numbers tumbled around in a drum. The draw only begins when all the tickets have been sold. Public tombolas are mostly meant to raise money. That is why they generally need a permit in Germany."
+      }
+    }
+  },
+  {
+    "id": "eg193",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "In manchen Höhlen liegen kleine runde „Höhlenperlen“ aus Kalk. Wie werden sie so rund?",
+    "options": [
+      "Der Wind bläst sie durch die Höhle",
+      "Fledermäuse rollen sie umher",
+      "Tropfendes Wasser dreht sie ständig",
+      "Menschen schleifen sie glatt"
+    ],
+    "correct_index": 2,
+    "explanation": "Am Anfang liegt ein winziges Steinchen in einem flachen Wasserbecken. Darum lagert sich Schicht für Schicht Kalk ab. Wird die Perle zu schwer, bewegt sie sich nicht mehr und kann am Boden festwachsen.",
+    "difficulty": 2,
+    "tags": [
+      "Höhlen",
+      "Kalk",
+      "Wasser"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Höhlenperle",
+    "source_url": "https://de.wikipedia.org/wiki/Höhlenperle",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In some caves there are small round ‘cave pearls’ made of limestone. How do they become so round?",
+        "options": [
+          "The wind blows them through the cave",
+          "Bats roll them around",
+          "Dripping water keeps turning them",
+          "People polish them smooth"
+        ],
+        "explanation": "It starts with a tiny stone in a shallow pool of water. Layer by layer, limestone builds up around it. If the pearl becomes too heavy, it stops moving and can grow onto the ground."
+      }
+    }
+  },
+  {
+    "id": "eg194",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Auf dem Grund der Tiefsee liegen „Manganknollen“, dunkle Klumpen voller Metall. Wie schnell wachsen sie?",
+    "options": [
+      "Mehrere Meter am Tag",
+      "Etwa einen Zentimeter im Jahr",
+      "Ungefähr so schnell wie Gras",
+      "Wenige Millimeter in einer Million Jahre"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Knollen liegen etwa 3000 bis 6000 Meter tief. Manche sind rund um einen Haifischzahn entstanden. Außer Mangan und Eisen enthalten sie Kupfer, Nickel und Cobalt. Deshalb möchten Firmen sie abbauen. Doch die Knollen sind auch Lebensraum für Würmer, Krebstiere und andere Tiere.",
+    "difficulty": 2,
+    "tags": [
+      "Tiefsee",
+      "Metalle",
+      "Rohstoffe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Manganknolle",
+    "source_url": "https://de.wikipedia.org/wiki/Manganknolle",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Manganese nodules’, dark lumps full of metal, lie on the floor of the deep sea. How fast do they grow?",
+        "options": [
+          "Several metres a day",
+          "About a centimetre a year",
+          "Roughly as fast as grass",
+          "A few millimetres in a million years"
+        ],
+        "explanation": "The nodules lie about 3,000 to 6,000 metres down. Some formed around a shark’s tooth. Besides manganese and iron they contain copper, nickel and cobalt. That is why companies want to mine them. But the nodules are also a habitat for worms, crustaceans and other animals."
+      }
+    }
+  },
+  {
+    "id": "eg195",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Manchmal steht im Wald ein Fliegenpilz ohne weiße Punkte. Was ist passiert?",
+    "options": [
+      "Der Regen hat sie abgewaschen",
+      "Die Sonne hat sie verbrannt",
+      "Ameisen haben sie gefressen",
+      "Er hat sie gegen neue getauscht"
+    ],
+    "correct_index": 0,
+    "explanation": "Die weißen Flocken sitzen nur locker auf dem roten Hut. Bei alten Fliegenpilzen sieht der Hut aus wie ein Becher. Das Regenwasser darin heißt „Zwergenwein“. Trinken darf man es nicht, denn der Pilz ist giftig.",
+    "difficulty": 1,
+    "tags": [
+      "Pilze",
+      "Wald",
+      "Regen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fliegenpilz",
+    "source_url": "https://de.wikipedia.org/wiki/Fliegenpilz",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Sometimes there is a fly agaric in the forest without any white spots. What has happened?",
+        "options": [
+          "The rain has washed them off",
+          "The sun has burned them",
+          "Ants have eaten them",
+          "It has swapped them for new ones"
+        ],
+        "explanation": "The white flakes sit only loosely on the red cap. On old fly agarics the cap looks like a cup. In German, the rainwater in it is called ‘dwarfs’ wine’. You must not drink it, because the mushroom is poisonous."
+      }
+    }
+  },
+  {
+    "id": "eg196",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Hoch oben im Gebirge wachsen Bäume oft nur klein und krumm. Woran liegt das vor allem?",
+    "options": [
+      "Es ist zu laut",
+      "Es ist zu kalt",
+      "Es ist zu nass",
+      "Es ist zu dunkel"
+    ],
+    "correct_index": 1,
+    "explanation": "Auch der kurze Sommer, der starke Wind und der schwere Schnee machen ihnen zu schaffen. Noch weiter oben wächst gar kein Baum mehr: Das ist die Baumgrenze. Auch im hohen Norden gibt es so eine Grenze. Den südlichsten Baum der Welt fand man auf einer Insel beim Kap Hoorn.",
+    "difficulty": 1,
+    "tags": [
+      "Bäume",
+      "Berge",
+      "Kälte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wald- und Baumgrenze",
+    "source_url": "https://de.wikipedia.org/wiki/Wald- und Baumgrenze",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "High up in the mountains trees often grow small and crooked. What is the main reason?",
+        "options": [
+          "It is too loud",
+          "It is too cold",
+          "It is too wet",
+          "It is too dark"
+        ],
+        "explanation": "The short summer, the strong wind and the heavy snow make life hard for them too. Even higher up no tree grows at all: that is the tree line. There is a line like this in the far north as well. The southernmost tree in the world was found on an island near Cape Horn."
+      }
+    }
+  },
+  {
+    "id": "ti256",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Schnecken sind langsam. Wie fangen manche Kegelschnecken im Meer trotzdem Fische?",
+    "options": [
+      "Mit einem langen Sprung",
+      "Mit einem klebrigen Netz",
+      "Mit einem lauten Knall",
+      "Mit einer giftigen Harpune"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Harpune ist ein hohler, spitzer Zahn, der mit einer Giftdrüse verbunden ist. Die Schnecke schießt ihn in ihre Beute. Danach ist der Zahn weg, aber sie hat immer Ersatz dabei.",
+    "difficulty": 2,
+    "tags": [
+      "Schnecken",
+      "Gift",
+      "Meer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kegelschnecken",
+    "source_url": "https://de.wikipedia.org/wiki/Kegelschnecken",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Snails are slow. How do some cone snails in the sea manage to catch fish all the same?",
+        "options": [
+          "With a long leap",
+          "With a sticky net",
+          "With a loud bang",
+          "With a venomous harpoon"
+        ],
+        "explanation": "The harpoon is a hollow, sharp tooth connected to a venom gland. The snail shoots it into its prey. After that the tooth is gone, but the snail always has spares with it."
+      }
+    }
+  },
+  {
+    "id": "ti257",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Riesenmuscheln werden auch „Mördermuscheln“ genannt. Was ist an dem Namen dran?",
+    "options": [
+      "Nichts, er beruht auf einem Märchen",
+      "Sie beißen Löcher in Schiffe",
+      "Sie jagen nachts Haie",
+      "Sie verspritzen Säure"
+    ],
+    "correct_index": 0,
+    "explanation": "Man erzählte, sie würden nach Tauchern schnappen und sie in der Tiefe festhalten. In Wirklichkeit schließen sie sich ziemlich langsam. In den Muscheln leben winzige Algen, die sie mit Nahrung und Sauerstoff versorgen.",
+    "difficulty": 1,
+    "tags": [
+      "Muscheln",
+      "Meer",
+      "Irrtum"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Riesenmuscheln",
+    "source_url": "https://de.wikipedia.org/wiki/Riesenmuscheln",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Giant clams are also called ‘killer clams’. Is there any truth in the name?",
+        "options": [
+          "No, it is based on a tall tale",
+          "They bite holes in ships",
+          "They hunt sharks at night",
+          "They squirt acid"
+        ],
+        "explanation": "People used to say that they snapped at divers and held them down in the deep. In reality they close fairly slowly. Tiny algae live in the clams and supply them with food and oxygen."
+      }
+    }
+  }
+]
