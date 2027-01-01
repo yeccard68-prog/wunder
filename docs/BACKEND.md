@@ -1402,6 +1402,7 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: Firmen- und Produktnamen (Vorschlagswesen, Industrieroboter), militärische Vorgeschichten (Himmelsschreiben, Raketenrucksack) und die Angabe, nach wem die Sonnensonde heißt.
 - **Stand**: 3.907 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit b2d5823, live seit 08:50 Uhr (1.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 3.907 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest vollständig „ok“.
 
 ## 165. Ruhiger Hintergrund hinter der Clip-Frage (1.1.2027)
 
@@ -1422,3 +1423,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **XP**: Funktion `language_done(p_kind, p_local_date)`. Eine neue Lektion bringt 10 XP und zählt wie fünf Antworten für Tagesziel und Streak, eine Wiederholung 5 XP und drei Antworten. Der Server kann die Antworten nicht prüfen (die Wörter liegen auf dem Gerät), deshalb höchstens 60 XP am Tag; nach 30 Lektionen und Runden zählt nichts mehr.
 - **Migration**: `supabase/migrations/20270101150000_language_journey.sql` (nur Ergänzungen: eine Tabelle, eine Funktion).
 - **Tests**: `tests/languages.test.ts` (Inhalte, eindeutige Antworten in allen sechs Kursen, getippte Antworten, Wiederholung, Zusammenführen), `e2e/languages.spec.ts`, Sicherheitstest Punkte 72–83.
+- **Betrieb**: Migration vor dem Deploy eingespielt (Version 20270101152417), Commit beb1d60, live seit 16:37 Uhr (1.1.2027). Alle Dateien der Seite laden; Sicherheitstest vollständig „ok“, nachdem die Punkte 72–83 ein eigenes Testkonto bekommen haben.
+
+## 167. 60 Fragen aus allen 14 Bereichen, zweite Runde (1.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf in Erde, Tiere, Kultur, Sprache, Technik, Wissenschaft und Geschichte, je vier in Sport, Weltraum, Mathe und Unternehmen, je drei in Kunst, Musik und Wirtschaft. Erde `eg203`–`eg207`: Schneegrenze, Eisblumen, Nebelwald, Lavendel, Wasserhyazinthen. Tiere `ti264`–`ti268`: Hammerhaie, Kofferfische, Nachtigall, Klapperschlangen, Brüllaffen. Kultur `cu196`–`cu200`: Hamam, Geisha, Kachina, Sauerteig, Quilt. Sprache `l241`–`l245`: Farben auf Pirahã, Schrägstrich statt Komma, Jugendwort des Jahres, Zwiebelfisch, Deutsch in Namibia. Technik `t203`–`t207`: Ornithopter, Tauchanzug, Lichtschalter, Gleitschirm, Exoskelett. Wissenschaft `ns186`–`ns190`: Widerlegen statt Beweisen, Koprolith, Flüstergewölbe, Lidschlag, Weisheitszahn. Geschichte `hg161`–`hg165`: Verbotene Stadt, Codex Hammurapi, Herold, Steinmetzzeichen, Stein der Weisen. Sport `sp256`–`sp259`: Neujahrsspringen, Special Olympics, Video-Assistent, Flutlicht. Weltraum `ws245`–`ws248`: Cupola, Kette von Zusammenstößen im All, Mariner 10, Planet Neun. Mathe `m218`–`m221`: Lucas-Folge, Voronoi-Diagramm, Sofja Kowalewskaja, negative Zahlen. Unternehmen `b262`–`b265`: Synchronsprecher, Ehrenamt, Duty-free-Shop, Hofladen. Kunst `kn244`–`kn246`: Scrimshaw, Torso, Airbrush. Musik `mk242`–`mk244`: Notenschrift aus sechs Punkten, Gavotte, Bebop. Wirtschaft `e238`–`e240`: Palmöl, Rückversicherung, Aquakultur.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: Namen von Forschern, die noch leben könnten (Weltraumschrott, Planet Neun), der Verlag hinter dem Jugendwort und die Kriegsjahre beim Neujahrsspringen.
+- **Stand**: 3.967 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-2.json`, die Datenbank holt sie nach dem Deploy selbst ab.
