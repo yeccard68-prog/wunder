@@ -381,6 +381,24 @@ test("a question about a clip comes first: guess, watch, then the result (hints 
   await expect(clip.getByTestId("clip-guess")).toHaveCount(0); // asked once – the answer counts and is kept
 });
 
+test("while the question is open, neither the preview image nor the clip's picture is shown (hint #37)", async ({ page }) => {
+  await signIn(page);
+  await page.goto("/explore/");
+  await page.getByRole("searchbox").fill("Gutenberg");
+  const clip = page.getByTestId("feed-clip").filter({ hasText: "Lettern" }).first();
+  await clip.scrollIntoViewIfNeeded();
+  const player = clip.getByTestId("clip-player");
+  await expect(clip.getByTestId("clip-guess")).toBeVisible();
+  await expect(player).toHaveAttribute("data-status", "ready"); // the clip is loaded, but stays hidden
+  await expect(clip.getByTestId("clip-calm")).toBeVisible();
+  await expect(player.locator("img")).toHaveCount(0);
+  await expect(player.locator("video")).toHaveCSS("opacity", "0");
+  await clip.getByTestId("clip-guess").getByRole("button", { name: /^A\s/ }).click();
+  await expect(player.locator("video")).toHaveCSS("opacity", "1");
+  await expect(clip.getByTestId("clip-calm")).toHaveCount(0);
+  await expect(player.locator("img")).toHaveCount(0); // the finished timeline does not flash up either
+});
+
 test("an animation stops once to ask what happens next, then shows it", async ({ page }) => {
   await signIn(page);
   await page.goto("/explain/?a=a-zahnraeder"); // opened directly, as from a book

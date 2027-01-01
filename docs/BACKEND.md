@@ -1400,3 +1400,9 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: Firmen- und Produktnamen (Vorschlagswesen, Industrieroboter), militärische Vorgeschichten (Himmelsschreiben, Raketenrucksack) und die Angabe, nach wem die Sonnensonde heißt.
 - **Stand**: 3.907 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+
+## 165. Ruhiger Hintergrund hinter der Clip-Frage (1.1.2027)
+
+- **Anlass**: Hinweis #37 – bei den Personen-Clips stand die fertige Zeitleiste (das Standbild) schon hinter der Frage. Der Betreiber hat „ruhiger Hintergrund“ gewählt.
+- **Änderung** (`components/ClipPlayer.tsx`, `calm` und `covered`): Solange die Frage offen ist, zeigt der Clip nur einen dunklen Verlauf in der Farbe des Bereichs (`clip-calm`), weder Standbild noch erstes Videobild. Lädt der Clip nach dem Tipp noch, bleibt der Verlauf stehen, damit das Standbild nicht kurz aufblitzt. Gilt für alle Clips mit offener Frage, im Feed, auf der Clip-Seite und in der Suche. Clips ohne Frage oder mit beantworteter Frage behalten ihr Standbild.
+- Keine Datenbank-Änderung. Test: `e2e/clips.spec.ts` (Hinweis #37).

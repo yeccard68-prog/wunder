@@ -85,7 +85,7 @@ export function ClipCard({ clip, fill }: { clip: Clip; fill?: boolean }) {
   // while the question is open, a title that names the answer gives way to a neutral line
   const heading = guess.phase === "guess" && titleGivesAway(clip.id, state.settings.locale) ? t("Was meinst du? Danach zeigt es der Clip.") : clip.title;
   const saved = state.saves.includes(clip.id);
-  const player = <ClipPlayer src={clip.file} poster={clip.poster} start={clip.start} end={clip.end} title={clip.title} active={active && guess.playing && !quiz} mounted={near} autoplay={autoplay} muted onTime={setTime} onComplete={() => { guess.reveal(); trackClip(clip.id, "complete"); track("clip_complete", clip.id, "clip"); }} onStarted={() => { trackClip(clip.id, "play"); track("clip_start", clip.id, "clip"); }} />;
+  const player = <ClipPlayer src={clip.file} poster={clip.poster} calm={guess.hideAnswer ? categoryById(clip.categoryId).color : undefined} covered={guess.phase === "guess"} start={clip.start} end={clip.end} title={clip.title} active={active && guess.playing && !quiz} mounted={near} autoplay={autoplay} muted onTime={setTime} onComplete={() => { guess.reveal(); trackClip(clip.id, "complete"); track("clip_complete", clip.id, "clip"); }} onStarted={() => { trackClip(clip.id, "play"); track("clip_start", clip.id, "clip"); }} />;
   const review = answered && guess.phase === "done";
 
   const { card, words, height: videoHeight, top: videoTop } = useClipFrame(!!fill, state.settings.captions && clip.captions.length > 0);

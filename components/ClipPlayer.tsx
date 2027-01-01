@@ -58,9 +58,11 @@ export function useClipFrame(enabled = true, captions = false) {
  * a play button when paused, and an explanation with a retry button when the file cannot be
  * loaded – a broken clip never takes the feed down with it.
  */
-export default function ClipPlayer({ src, poster, start = 0, end = null, title, active, mounted, autoplay, muted, onTime, onComplete, onStarted }: {
+export default function ClipPlayer({ src, poster, calm, covered = false, start = 0, end = null, title, active, mounted, autoplay, muted, onTime, onComplete, onStarted }: {
   src: string;
   poster?: string | null;
+  calm?: string; // a colour: a quiet backdrop instead of the preview image, which may already show the answer (hint #37)
+  covered?: boolean; // the question is still open: the backdrop also hides the clip's first picture
   start?: number; // segment of the file that is played (seconds)
   end?: number | null;
   title: string;
@@ -170,7 +172,10 @@ export default function ClipPlayer({ src, poster, start = 0, end = null, title, 
   const fit = cover ? "object-cover" : "object-contain";
   return (
     <div className="absolute inset-0" data-testid="clip-player" data-status={status} data-paused={paused}>
-      {poster && status !== "ready" && (
+      {calm && (covered || status !== "ready") && (
+        <div aria-hidden data-testid="clip-calm" className="absolute inset-0" style={{ background: `radial-gradient(circle at 50% 30%, color-mix(in srgb, ${calm} 26%, #11100e), #11100e 72%)` }} />
+      )}
+      {poster && !calm && status !== "ready" && (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={poster} alt="" aria-hidden className={`absolute inset-0 h-full w-full ${fit} ${status === "error" ? "opacity-25" : ""}`} onError={(e) => (e.currentTarget.style.display = "none")} />
       )}
@@ -194,7 +199,7 @@ export default function ClipPlayer({ src, poster, start = 0, end = null, title, 
           onPause={() => setPaused(true)}
           onError={() => setStatus("error")}
           onClick={toggle}
-          className={`absolute inset-0 h-full w-full ${fit} ${status === "ready" ? "" : "opacity-0"}`}
+          className={`absolute inset-0 h-full w-full ${fit} ${status === "ready" ? "" : "opacity-0"} ${covered ? "pointer-events-none opacity-0" : ""}`}
         />
       )}
       {active && (status === "loading" || (buffering && status === "ready" && !paused)) && (

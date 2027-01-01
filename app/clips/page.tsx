@@ -64,7 +64,7 @@ function ClipView({ clip, index, active, near, autoplay, onActive, open, comment
   return (
     <section ref={section} data-clip-section className="relative h-full snap-start snap-always overflow-hidden bg-[#11100e] text-white" aria-label={label}>
       <div className="absolute inset-x-0" style={{ top, height: height ?? "100%" }} data-testid="clip-frame">
-        <ClipPlayer src={clip.file} poster={clip.poster} start={clip.start} end={clip.end} title={clip.title} active={active && guess.playing} mounted={near} autoplay={autoplay} muted={muted} onTime={setTime} onComplete={() => { guess.reveal(); trackClip(clip.id, "complete"); }} onStarted={() => trackClip(clip.id, "play")} />
+        <ClipPlayer src={clip.file} poster={clip.poster} calm={guess.hideAnswer ? cat.color : undefined} covered={guess.phase === "guess"} start={clip.start} end={clip.end} title={clip.title} active={active && guess.playing} mounted={near} autoplay={autoplay} muted={muted} onTime={setTime} onComplete={() => { guess.reveal(); trackClip(clip.id, "complete"); }} onStarted={() => trackClip(clip.id, "play")} />
       </div>
 
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[46%] bg-gradient-to-t from-black/85 via-black/45 to-transparent" />
