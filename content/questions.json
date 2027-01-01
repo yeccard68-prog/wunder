@@ -140998,5 +140998,2055 @@
         "explanation": "Head first, the neck and shoulders would be under too much strain with several jumps a day. Before that, the professionals show somersaults and twists. Rescue divers wait nearby. Anyone who can do this has trained in diving for years, so it is not something to imitate."
       }
     }
+  },
+  {
+    "id": "m184",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Mathematiker vergleichen gern ihre „Erdős-Zahl“. Wer hat die Zahl 1?",
+    "options": [
+      "Wer in Mathe immer die Note Eins hatte",
+      "Wer den Namen Erdős richtig ausspricht",
+      "Wer eine neue Primzahl entdeckt hat",
+      "Wer mit Paul Erdős etwas veröffentlicht hat"
+    ],
+    "correct_index": 3,
+    "explanation": "Paul Erdős selbst hat die 0. Wer mit einem seiner Mitautoren geschrieben hat, bekommt die 2, und so geht es weiter. Erdős arbeitete mit über 500 Wissenschaftlern zusammen. Auch Albert Einstein hat eine solche Zahl, nämlich die 2. So sieht man, wie eng Forscher miteinander verbunden sind.",
+    "difficulty": 2,
+    "tags": [
+      "Mathematiker",
+      "Netzwerke",
+      "Zahlen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Erdős-Zahl",
+    "source_url": "https://de.wikipedia.org/wiki/Erdős-Zahl",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Mathematicians like to compare their ‘Erdős number’. Who has the number 1?",
+        "options": [
+          "Anyone who always got top marks in maths",
+          "Anyone who pronounces the name Erdős correctly",
+          "Anyone who discovered a new prime number",
+          "Anyone who published something with Paul Erdős"
+        ],
+        "explanation": "Paul Erdős himself has 0. Anyone who wrote with one of his co-authors gets 2, and so on. Erdős worked with more than 500 scientists. Albert Einstein has such a number too, namely 2. It shows how closely researchers are connected with one another."
+      }
+    }
+  },
+  {
+    "id": "m185",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Man nimmt eine Linie und wischt das mittlere Drittel weg. Dann tut man dasselbe mit jedem Rest, unendlich oft. Wie viele Punkte bleiben übrig?",
+    "options": [
+      "Unendlich viele",
+      "Gar keine",
+      "Genau zwei",
+      "Ein Drittel aller Punkte"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Ergebnis heißt Cantor-Menge oder auch „Cantor-Staub“. Ihre Gesamtlänge ist null. Trotzdem enthält sie genauso viele Punkte, wie es reelle Zahlen gibt. Unendliche Mengen verhalten sich eben oft anders, als man erwartet. Außerdem ist sie ein Fraktal: Jeder Teil sieht aus wie das Ganze.",
+    "difficulty": 3,
+    "tags": [
+      "Unendlichkeit",
+      "Fraktale",
+      "Mengen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cantor-Menge",
+    "source_url": "https://de.wikipedia.org/wiki/Cantor-Menge",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Take a line and wipe away the middle third. Then do the same with every remaining piece, infinitely many times. How many points are left?",
+        "options": [
+          "Infinitely many",
+          "None at all",
+          "Exactly two",
+          "A third of all points"
+        ],
+        "explanation": "The result is called the Cantor set or ‘Cantor dust’. Its total length is zero. Even so, it contains just as many points as there are real numbers. Infinite sets often behave differently from what you would expect. It is also a fractal: every part looks like the whole."
+      }
+    }
+  },
+  {
+    "id": "m186",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Wie zwei Himmelskörper umeinander kreisen, lässt sich genau berechnen. Was passiert, wenn ein dritter dazukommt?",
+    "options": [
+      "Alle drei bleiben sofort stehen",
+      "Die Bewegung wird meist chaotisch",
+      "Es ändert sich überhaupt nichts",
+      "Die Anziehungskraft verschwindet"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei drei Körpern muss der Computer die Bahn in kleinen Schritten ausrechnen. Ändert man nur die Länge der Zeitschritte, kommt schon etwas völlig anderes heraus. Dieses „Dreikörperproblem“ galt lange als eine der schwierigsten Aufgaben der Mathematik. Auch Leonhard Euler hat daran gearbeitet.",
+    "difficulty": 2,
+    "tags": [
+      "Chaos",
+      "Planeten",
+      "Berechnung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dreikörperproblem",
+    "source_url": "https://de.wikipedia.org/wiki/Dreikörperproblem",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How two celestial bodies orbit each other can be calculated exactly. What happens when a third one joins them?",
+        "options": [
+          "All three stop at once",
+          "The motion usually becomes chaotic",
+          "Nothing changes at all",
+          "Gravity disappears"
+        ],
+        "explanation": "With three bodies, a computer has to work out the path in small steps. Just changing the length of the time steps gives a completely different result. This ‘three-body problem’ was long considered one of the hardest problems in mathematics. Leonhard Euler worked on it too."
+      }
+    }
+  },
+  {
+    "id": "m187",
+    "kind": "question",
+    "category_id": "math",
+    "question": "In der Mathematik gibt es das „Rucksackproblem“. Worum geht es dabei?",
+    "options": [
+      "Um die beste Farbe für einen Rucksack",
+      "Um den kürzesten Weg zur Schule",
+      "Um die wertvollste Auswahl, die man tragen kann",
+      "Um das Gewicht der Schulbücher"
+    ],
+    "correct_index": 2,
+    "explanation": "Jeder Gegenstand hat ein Gewicht und einen Wert. Zu schwer darf der Rucksack nicht werden. Was packt man ein? Ein beliebtes Beispiel ist ein Dieb, der über seiner Beute grübelt. Vor derselben Frage steht, wer einen Lkw belädt. Für Computer zählt das Problem zu einer berühmten Liste von 21 schwierigen Aufgaben.",
+    "difficulty": 1,
+    "tags": [
+      "Logik",
+      "Computer",
+      "Packen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rucksackproblem",
+    "source_url": "https://de.wikipedia.org/wiki/Rucksackproblem",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In mathematics there is something called the ‘knapsack problem’. What is it about?",
+        "options": [
+          "The best colour for a rucksack",
+          "Finding the shortest way to school",
+          "Choosing the most valuable items you can carry",
+          "The weight of school books"
+        ],
+        "explanation": "Each item has a weight and a value. The knapsack must not become too heavy. What do you pack? A popular example is a thief pondering over the loot. Anyone loading a lorry faces the same question. For computers, the problem belongs to a famous list of 21 hard problems."
+      }
+    }
+  },
+  {
+    "id": "m188",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Im Jahr 1611 vermutete Johannes Kepler: Dichter als Obsthändler ihre Äpfel stapeln, lassen sich Kugeln nicht packen. Wann erschien der endgültige Beweis?",
+    "options": [
+      "Bis heute gar nicht",
+      "Schon im Jahr 1612",
+      "Zu Goethes Zeiten",
+      "Erst im Jahr 2017"
+    ],
+    "correct_index": 3,
+    "explanation": "So gestapelt füllen Kugeln etwas mehr als 74 Prozent des Raums. Schüttet man sie einfach in eine Kiste, sind es nur ungefähr 65 Prozent. Schon 1998 gab es einen Beweis mit Computerhilfe, doch er überzeugte nicht alle. Erst eine neue, streng geprüfte Fassung räumte die Zweifel aus.",
+    "difficulty": 2,
+    "tags": [
+      "Kugeln",
+      "Beweise",
+      "Kepler"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Keplersche Vermutung",
+    "source_url": "https://de.wikipedia.org/wiki/Keplersche Vermutung",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1611 Johannes Kepler suspected that spheres cannot be packed more densely than the way greengrocers stack their apples. When was the final proof published?",
+        "options": [
+          "It still has not been",
+          "As early as 1612",
+          "In Goethe’s day",
+          "Not until 2017"
+        ],
+        "explanation": "Stacked like this, spheres fill a little more than 74 per cent of the space. If you simply pour them into a box, it is only about 65 per cent. There was a computer-aided proof as early as 1998, but it did not convince everyone. Only a new, rigorously checked version removed the doubts."
+      }
+    }
+  },
+  {
+    "id": "m189",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Bei den „Türmen von Hanoi“ setzt man Scheiben einzeln von Stab zu Stab. Welche Regel gilt?",
+    "options": [
+      "Nie eine größere auf eine kleinere legen",
+      "Nie den mittleren Stab benutzen",
+      "Nach jedem Zug den Spieler wechseln",
+      "Nur mit geschlossenen Augen spielen"
+    ],
+    "correct_index": 0,
+    "explanation": "Jede zusätzliche Scheibe verdoppelt ungefähr die Zahl der Züge. Ein französischer Mathematiker brachte das Spiel 1883 heraus und erfand eine Legende dazu: Mönche müssen 64 goldene Scheiben versetzen, und bevor sie fertig sind, geht die Welt unter. Heute ist es eine beliebte Übung beim Programmieren.",
+    "difficulty": 1,
+    "tags": [
+      "Knobelspiele",
+      "Logik",
+      "Programmieren"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Türme von Hanoi",
+    "source_url": "https://de.wikipedia.org/wiki/Türme von Hanoi",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the ‘Tower of Hanoi’, you move discs one at a time from rod to rod. Which rule applies?",
+        "options": [
+          "Never put a larger one on a smaller one",
+          "Never use the middle rod",
+          "Change players after every move",
+          "Only play with your eyes closed"
+        ],
+        "explanation": "Each additional disc roughly doubles the number of moves. A French mathematician brought the game out in 1883 and made up a legend to go with it: monks have to move 64 golden discs, and before they have finished, the world ends. Today it is a popular exercise in programming."
+      }
+    }
+  },
+  {
+    "id": "m190",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Falte einen Papierstreifen mehrmals in dieselbe Richtung und klappe ihn so auf, dass jeder Knick ein rechter Winkel ist. Wie heißt das Muster?",
+    "options": [
+      "Zackenstern",
+      "Schlangenlinie",
+      "Drachenkurve",
+      "Affenschaukel"
+    ],
+    "correct_index": 2,
+    "explanation": "Mit jeder Faltung hat die Linie doppelt so viele Abschnitte. Denkt man sich das endlos weiter, entsteht ein Fraktal. Ein Computer kann die Kurve auch zeichnen, er braucht dafür nur eine Liste aus Rechts- und Linksdrehungen: Nach zwei Faltungen lautet sie „rechts, rechts, links“.",
+    "difficulty": 2,
+    "tags": [
+      "Papier",
+      "Fraktale",
+      "Basteln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Drachenkurve",
+    "source_url": "https://de.wikipedia.org/wiki/Drachenkurve",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Fold a strip of paper several times in the same direction and open it up so that every crease is a right angle. What is the pattern called?",
+        "options": [
+          "Jagged star",
+          "Snake line",
+          "Dragon curve",
+          "Monkey swing"
+        ],
+        "explanation": "With every fold, the line has twice as many sections. If you imagine this going on forever, you get a fractal. A computer can draw the curve too; all it needs is a list of right and left turns: after two folds it reads ‘right, right, left’."
+      }
+    }
+  },
+  {
+    "id": "m191",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Die Zahl 166 ist eine „Smith-Zahl“. Ihre Ziffern ergeben zusammen 13. Was ergibt ebenfalls 13?",
+    "options": [
+      "Ihre Ziffern miteinander malgenommen",
+      "Die Hälfte der Zahl",
+      "Die Anzahl ihrer Teiler",
+      "Die Ziffern ihrer Primfaktoren"
+    ],
+    "correct_index": 3,
+    "explanation": "Denn 166 ist 2 mal 83, und 2 + 8 + 3 ist auch 13. Entdeckt hat das ein Mathematiker an der Telefonnummer seines Schwagers, und der hieß Smith. Es gibt unendlich viele solcher Zahlen. Zwei direkt nebeneinander, etwa 728 und 729, nennt man „Smith-Brüder“.",
+    "difficulty": 2,
+    "tags": [
+      "Primzahlen",
+      "Ziffern",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Smith-Zahl",
+    "source_url": "https://de.wikipedia.org/wiki/Smith-Zahl",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The number 166 is a ‘Smith number’. Its digits add up to 13. What else adds up to 13?",
+        "options": [
+          "Its digits multiplied together",
+          "Half of the number",
+          "The number of its divisors",
+          "The digits of its prime factors"
+        ],
+        "explanation": "Because 166 is 2 times 83, and 2 + 8 + 3 is 13 as well. A mathematician discovered this in his brother-in-law’s telephone number, and the brother-in-law was called Smith. There are infinitely many such numbers. Two right next to each other, such as 728 and 729, are called ‘Smith brothers’."
+      }
+    }
+  },
+  {
+    "id": "m192",
+    "kind": "question",
+    "category_id": "math",
+    "question": "„Deine Freunde haben im Schnitt mehr Freunde als du.“ Warum stimmt das für die meisten Gruppen wirklich?",
+    "options": [
+      "Beliebte Menschen kommen in vielen Freundeslisten vor",
+      "Alle Menschen geben gern ein bisschen an",
+      "Jeder vergisst, sich selbst mitzuzählen",
+      "Man sucht sich nur ältere Freunde aus"
+    ],
+    "correct_index": 0,
+    "explanation": "Wer viele Freunde hat, wird auch besonders oft mitgezählt. Das hebt den Durchschnitt. Das „Freundschaftsparadox“ beschrieb ein Soziologe im Jahr 1991. Für einzelne Menschen kann es auch andersherum sein. Ist in einer Gruppe jeder mit jedem befreundet, sind beide Werte gleich.",
+    "difficulty": 2,
+    "tags": [
+      "Freundschaft",
+      "Durchschnitt",
+      "Paradox"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Freundschaftsparadox",
+    "source_url": "https://de.wikipedia.org/wiki/Freundschaftsparadox",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘On average, your friends have more friends than you do.’ Why is this really true of most groups?",
+        "options": [
+          "Popular people appear on many lists of friends",
+          "Everyone likes to show off a little",
+          "Everyone forgets to count themselves",
+          "People only choose older friends"
+        ],
+        "explanation": "Anyone with many friends is also counted particularly often. This raises the average. A sociologist described the ‘friendship paradox’ in 1991. For individual people it can be the other way round. If everyone in a group is friends with everyone else, both values are equal."
+      }
+    }
+  },
+  {
+    "id": "m193",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Goethes „Hexeneinmaleins“ klingt wie Unsinn: Eine Hexe zaubert mit Zahlen. Womit wird es oft erklärt?",
+    "options": [
+      "Mit einem verlorenen Würfel",
+      "Mit einem magischen Quadrat",
+      "Mit einer Geheimschrift der Ritter",
+      "Mit einem Druckfehler im Buch"
+    ],
+    "correct_index": 1,
+    "explanation": "In einem magischen Quadrat aus drei mal drei Feldern ergibt jede Reihe 15. Andere halten die Verse für eine Mischung aus Tiefsinn und Unsinn. Ob es überhaupt eine richtige Lösung gibt, bleibt offen. Die Szene steht im „Faust“: In der Hexenküche wird ein Trank gebraut, der Faust jünger machen soll.",
+    "difficulty": 2,
+    "tags": [
+      "Goethe",
+      "Magisches Quadrat",
+      "Rätsel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hexeneinmaleins",
+    "source_url": "https://de.wikipedia.org/wiki/Hexeneinmaleins",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘witch’s times table’ in Goethe’s ‘Faust’ sounds like nonsense: a witch casts a spell with numbers. How is it often explained?",
+        "options": [
+          "With a lost dice",
+          "With a magic square",
+          "With a secret script used by knights",
+          "With a misprint in the book"
+        ],
+        "explanation": "In a magic square of three by three fields, each row adds up to 15. Others consider the verses a mixture of profundity and nonsense. Whether there is a right solution at all remains open. In the scene, a potion is being brewed in the witch’s kitchen that is supposed to make Faust younger."
+      }
+    }
+  },
+  {
+    "id": "ti229",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "In der Eishalle glättet eine Maschine das Eis. Womit versiegelt sie es zum Schluss?",
+    "options": [
+      "Mit feinem Salz",
+      "Mit warmem Wasser",
+      "Mit heißem Wachs",
+      "Mit Scheibenwischerflüssigkeit"
+    ],
+    "correct_index": 1,
+    "explanation": "Zuerst hobelt ein Messer die oberste Schicht ab. Dann kommt Wasser darauf, das etwa 30 bis 60 Grad warm ist. Es taut das alte Eis leicht an, sodass beide Schichten fest zusammenfrieren. Außerdem enthält warmes Wasser weniger Luft, und Luft würde das Eis weich machen.",
+    "difficulty": 2,
+    "tags": [
+      "Eishalle",
+      "Maschinen",
+      "Wasser"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Eisbearbeitungsmaschine",
+    "source_url": "https://de.wikipedia.org/wiki/Eisbearbeitungsmaschine",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At the ice rink, a machine smooths the ice. What does it seal the surface with at the end?",
+        "options": [
+          "With fine salt",
+          "With warm water",
+          "With hot wax",
+          "With windscreen washer fluid"
+        ],
+        "explanation": "First, a blade shaves off the top layer. Then water is added that is about 30 to 60 degrees warm. It slightly thaws the old ice, so that both layers freeze together firmly. Warm water also contains less air, and air would make the ice soft."
+      }
+    }
+  },
+  {
+    "id": "ti230",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Warum kann man auf elektronischem Papier auch in der prallen Sonne gut lesen?",
+    "options": [
+      "Es druckt den Text mit Tinte nach",
+      "Es leuchtet heller als die Sonne",
+      "Es wird bei Wärme automatisch größer",
+      "Es wirft das Licht zurück wie echtes Papier"
+    ],
+    "correct_index": 3,
+    "explanation": "Ein gewöhnlicher Bildschirm leuchtet selbst, elektronisches Papier nicht. Deshalb braucht es auch kaum Strom: Ein Bild bleibt stehen, ohne dass dauernd eine Spannung anliegen muss. Erst beim Umblättern wird wieder Energie gebraucht.",
+    "difficulty": 2,
+    "tags": [
+      "Bildschirme",
+      "Licht",
+      "Lesen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Elektronisches Papier",
+    "source_url": "https://de.wikipedia.org/wiki/Elektronisches Papier",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why is electronic paper easy to read even in bright sunshine?",
+        "options": [
+          "It reprints the text with ink",
+          "It shines brighter than the sun",
+          "It automatically gets bigger in the heat",
+          "It reflects light just like real paper"
+        ],
+        "explanation": "An ordinary screen gives off its own light; electronic paper does not. That is why it hardly needs any electricity: an image stays in place without a constant voltage. Only when you turn the page is energy needed again."
+      }
+    }
+  },
+  {
+    "id": "ti231",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der erste Spreizdübel aus der Fabrik wurde 1910 erfunden. Woraus bestand er?",
+    "options": [
+      "Aus Hanfschnur und Tierblut",
+      "Aus Lakritz und Gummi",
+      "Aus altem Zeitungspapier",
+      "Aus gepressten Kirschkernen"
+    ],
+    "correct_index": 0,
+    "explanation": "Erfunden hat ihn ein Brite. Das Blut diente als Klebstoff und hielt die Schnur in Form. Das Prinzip ist bis heute gleich: Die Schraube drückt den Dübel im Bohrloch auseinander. So klemmt er fest in der Wand.",
+    "difficulty": 2,
+    "tags": [
+      "Werkzeug",
+      "Erfindungen",
+      "Bauen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dübel",
+    "source_url": "https://de.wikipedia.org/wiki/Dübel",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The first factory-made expanding wall plug was invented in 1910. What was it made of?",
+        "options": [
+          "Hemp cord and animal blood",
+          "Liquorice and rubber",
+          "Old newspaper",
+          "Pressed cherry stones"
+        ],
+        "explanation": "It was invented by a Briton. The blood served as glue and kept the cord in shape. The principle is still the same today: the screw pushes the plug apart inside the drilled hole. That is how it grips the wall."
+      }
+    }
+  },
+  {
+    "id": "ti232",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Woher hat das Taxi seinen Namen?",
+    "options": [
+      "Vom gelben Lack der ersten Wagen",
+      "Vom Gerät, das den Preis misst",
+      "Von einem Fahrer namens Taxo",
+      "Vom griechischen Wort für Straße"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Taxameter ist der „Gebührenmesser“. Die ersten Geräte saßen Anfang der 1880er-Jahre auf Pferdedroschken und zählten, wie oft sich die Räder drehten. Heute rechnet das Gerät nach Strecke und schaltet beim Warten auf Zeit um.",
+    "difficulty": 1,
+    "tags": [
+      "Taxi",
+      "Wörter",
+      "Messen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Taxameter",
+    "source_url": "https://de.wikipedia.org/wiki/Taxameter",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Where does the taxi get its name from?",
+        "options": [
+          "From the yellow paint of the first cars",
+          "From the device that measures the fare",
+          "From a driver named Taxo",
+          "From the Greek word for road"
+        ],
+        "explanation": "The taximeter is a ‘fee meter’. In the early 1880s, the first devices sat on horse-drawn cabs and counted how often the wheels turned. Today the device charges by distance and switches to time when the taxi is waiting."
+      }
+    }
+  },
+  {
+    "id": "ti233",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Eine Straßenbahn braucht nur einen Fahrdraht über sich, ein Oberleitungsbus aber zwei. Warum?",
+    "options": [
+      "Einer der Drähte ist nur für das Licht",
+      "Er hat doppelt so viele Räder",
+      "Er hat keine Schienen für den Rückweg des Stroms",
+      "Falls ein Draht reißt, hält der andere"
+    ],
+    "correct_index": 2,
+    "explanation": "Strom muss immer im Kreis fließen können. Bei der Straßenbahn geht er durch die Schienen zurück, beim Bus durch den zweiten Draht. Werner Siemens stellte schon 1882 ein solches Fahrzeug vor. Er nannte es „Elektromote“.",
+    "difficulty": 2,
+    "tags": [
+      "Strom",
+      "Busse",
+      "Verkehr"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Oberleitungsbus",
+    "source_url": "https://de.wikipedia.org/wiki/Oberleitungsbus",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A tram needs only one overhead wire, but a trolleybus needs two. Why?",
+        "options": [
+          "One of the wires is only for the lights",
+          "It has twice as many wheels",
+          "It has no rails for the current to flow back",
+          "If one wire breaks, the other one holds"
+        ],
+        "explanation": "Electricity must always be able to flow in a circuit. With a tram, it goes back through the rails; with the bus, through the second wire. Werner Siemens presented a vehicle like this as early as 1882. He called it the ‘Elektromote’."
+      }
+    }
+  },
+  {
+    "id": "ti234",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Im Jahr 1715 baute ein Engländer ein seltsames Tauchgerät. Wie sah es aus?",
+    "options": [
+      "Wie ein Regenschirm aus Blei",
+      "Wie ein riesiger Gummistiefel",
+      "Wie ein Käfig voller Luftballons",
+      "Wie ein Fass mit Löchern für die Arme"
+    ],
+    "correct_index": 3,
+    "explanation": "John Lethbridge legte sich in die rund zwei Meter lange Holztonne. Seine Arme steckten in Öffnungen mit Ledermanschetten, und vor dem Gesicht war ein Fenster. So arbeitete man in Tiefen bis etwa 20 Meter.",
+    "difficulty": 2,
+    "tags": [
+      "Tauchen",
+      "Erfindungen",
+      "Meer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Helmtauchgerät",
+    "source_url": "https://de.wikipedia.org/wiki/Helmtauchgerät",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1715 an Englishman built a strange diving device. What did it look like?",
+        "options": [
+          "Like an umbrella made of lead",
+          "Like a giant rubber boot",
+          "Like a cage full of balloons",
+          "Like a barrel with holes for the arms"
+        ],
+        "explanation": "John Lethbridge lay down inside the wooden barrel, which was about two metres long. His arms went through openings with leather cuffs, and there was a window in front of his face. This made it possible to work at depths of up to about 20 metres."
+      }
+    }
+  },
+  {
+    "id": "ti235",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "In Spanien stand ein Versuchskraftwerk aus einem riesigen Glasdach und einem hohen Kamin. Wie entstand der Strom?",
+    "options": [
+      "Warme Luft stieg auf und drehte eine Turbine",
+      "Im Kamin wurde Holz verbrannt",
+      "Spiegel lenkten Blitze in den Kamin",
+      "Regenwasser fiel auf ein Mühlrad"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Sonne erwärmte die Luft unter dem Dach. Warme Luft steigt nach oben, also strömte sie zum Kamin in der Mitte und trieb dort die Turbine an. Das „Aufwindkraftwerk“ lief mehrere Jahre lang, aber nur in kleinem Maßstab. Durchgesetzt hat sich die Idee nicht.",
+    "difficulty": 2,
+    "tags": [
+      "Sonne",
+      "Energie",
+      "Luft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Aufwindkraftwerk",
+    "source_url": "https://de.wikipedia.org/wiki/Aufwindkraftwerk",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Spain there was an experimental power station made of a huge glass roof and a tall chimney. How was the electricity generated?",
+        "options": [
+          "Warm air rose and turned a turbine",
+          "Wood was burnt in the chimney",
+          "Mirrors directed lightning into the chimney",
+          "Rainwater fell onto a mill wheel"
+        ],
+        "explanation": "The sun warmed the air under the roof. Warm air rises, so it flowed towards the chimney in the middle and drove the turbine there. The ‘solar updraft tower’ ran for several years, but only on a small scale. The idea did not catch on."
+      }
+    }
+  },
+  {
+    "id": "ti236",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Ein Tragflügelboot sieht bei voller Fahrt aus, als würde es schweben. Was hebt es aus dem Wasser?",
+    "options": [
+      "Ein Ballon über dem Deck",
+      "Flügel unter der Wasseroberfläche",
+      "Große Magnete am Meeresboden",
+      "Kräftige Schwimmwesten am Rumpf"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Flügel arbeiten wie bei einem Flugzeug, nur unter Wasser. Je schneller das Boot fährt, desto stärker heben sie es an. Dann bremst kaum noch Wasser am Rumpf. Schon 1906 fuhr ein Italiener mit so einem Boot rund 70 Kilometer pro Stunde schnell über den Lago Maggiore.",
+    "difficulty": 1,
+    "tags": [
+      "Schiffe",
+      "Auftrieb",
+      "Geschwindigkeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tragflügelboot",
+    "source_url": "https://de.wikipedia.org/wiki/Tragflügelboot",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At full speed, a hydrofoil looks as if it were floating in the air. What lifts it out of the water?",
+        "options": [
+          "A balloon above the deck",
+          "Wings below the surface of the water",
+          "Large magnets on the seabed",
+          "Strong life jackets on the hull"
+        ],
+        "explanation": "The wings work like those of an aeroplane, only under water. The faster the boat goes, the more they lift it. Then hardly any water slows down the hull. As early as 1906, an Italian crossed Lake Maggiore in a boat like this at around 70 kilometres per hour."
+      }
+    }
+  },
+  {
+    "id": "ti237",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Die norwegische Förderplattform „Sea Troll“ steht auf dem Meeresgrund. Was wäre, wenn sie neben dem Eiffelturm stünde?",
+    "options": [
+      "Sie ginge ihm bis zur Hälfte",
+      "Sie wäre genau gleich hoch",
+      "Sie wäre deutlich höher",
+      "Sie passte unter seine Bögen"
+    ],
+    "correct_index": 2,
+    "explanation": "Vom Sockel bis zur Spitze misst sie 472 Meter, den Eiffelturm würde sie also weit überragen. Zu sehen ist davon nur der obere Teil, denn das Meer ist dort 303 Meter tief. Andere Bohrinseln stehen gar nicht, sondern schwimmen.",
+    "difficulty": 2,
+    "tags": [
+      "Meer",
+      "Rekorde",
+      "Erdgas"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bohrinsel",
+    "source_url": "https://de.wikipedia.org/wiki/Bohrinsel",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Norwegian production platform ‘Sea Troll’ stands on the seabed. What if it stood next to the Eiffel Tower?",
+        "options": [
+          "It would reach halfway up",
+          "It would be exactly the same height",
+          "It would be much taller",
+          "It would fit under its arches"
+        ],
+        "explanation": "From its base to its tip it measures 472 metres, so it would tower far above the Eiffel Tower. Only the upper part can be seen, because the sea there is 303 metres deep. Other drilling rigs do not stand at all, but float."
+      }
+    }
+  },
+  {
+    "id": "ti238",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Aus einer Sofortbildkamera kommt gleich ein fertiges Foto. Wo wird es entwickelt?",
+    "options": [
+      "Zwischen den Batterien",
+      "In einem Tank im Blitzlicht",
+      "Per Funk in einem Labor",
+      "Im Fotopapier selbst"
+    ],
+    "correct_index": 3,
+    "explanation": "Im Papier steckt eine Paste mit Chemikalien. Beim Herausziehen verteilt sie sich über das Bild, und nach kurzer Zeit wird es sichtbar. Edwin Herbert Land stellte 1947 die erste Kamera dieser Art vor.",
+    "difficulty": 1,
+    "tags": [
+      "Fotografie",
+      "Chemie",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sofortbildkamera",
+    "source_url": "https://de.wikipedia.org/wiki/Sofortbildkamera",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "An instant camera gives you a finished photo right away. Where is it developed?",
+        "options": [
+          "Between the batteries",
+          "In a tank in the flash",
+          "By radio in a laboratory",
+          "In the photo paper itself"
+        ],
+        "explanation": "The paper contains a paste with chemicals. As the picture is pulled out, the paste spreads over it, and after a short time it becomes visible. Edwin Herbert Land introduced the first camera of this kind in 1947."
+      }
+    }
+  },
+  {
+    "id": "cu162",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "2014 brach in Paris ein Stück von einem Brückengeländer ab. Was war schuld daran?",
+    "options": [
+      "Das Gewicht vieler Liebesschlösser",
+      "Ein Schwarm Tauben",
+      "Eine zu schwere Brotlieferung",
+      "Ein Zusammenstoß mit einem Schiff"
+    ],
+    "correct_index": 0,
+    "explanation": "An der Brücke Pont des Arts hingen rund 93 Tonnen Schlösser. Verliebte hängen sie auf und werfen den Schlüssel ins Wasser. In Europa begann der Brauch sehr wahrscheinlich in Italien. Weil die Schlösser teure Schäden anrichten, sind sie inzwischen an vielen Orten verboten.",
+    "difficulty": 1,
+    "tags": [
+      "Paris",
+      "Brücken",
+      "Bräuche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Liebesschloss",
+    "source_url": "https://de.wikipedia.org/wiki/Liebesschloss",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 2014 a section of a bridge railing in Paris broke off. What was to blame?",
+        "options": [
+          "The weight of many love locks",
+          "A flock of pigeons",
+          "An overly heavy bread delivery",
+          "A collision with a ship"
+        ],
+        "explanation": "Around 93 tonnes of locks were hanging on the Pont des Arts bridge. Couples put them up and throw the key into the water. In Europe the custom very probably began in Italy. Because the locks cause expensive damage, they are now banned in many places."
+      }
+    }
+  },
+  {
+    "id": "cu163",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Das Croissant ist nach etwas am Himmel benannt. Wonach?",
+    "options": [
+      "Nach dem Regenbogen",
+      "Nach der Mondsichel",
+      "Nach einer Sternschnuppe",
+      "Nach einer Federwolke"
+    ],
+    "correct_index": 1,
+    "explanation": "Das französische „croissant de lune“ ist die Mondsichel. Um die Erfindung des Gebäcks ranken sich mehrere Legenden, oft mit Wiener Bäckern in der Hauptrolle. Das Wiener Kipferl sieht auch so ähnlich aus, besteht aber aus einfachem Hefeteig. Beim Croissant faltet man Fett in den Teig, das macht es blättrig.",
+    "difficulty": 1,
+    "tags": [
+      "Gebäck",
+      "Frankreich",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Croissant",
+    "source_url": "https://de.wikipedia.org/wiki/Croissant",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The croissant is named after something in the sky. What is it?",
+        "options": [
+          "The rainbow",
+          "The crescent moon",
+          "A shooting star",
+          "A wispy cloud"
+        ],
+        "explanation": "The French ‘croissant de lune’ is the crescent moon. There are several legends about how the pastry was invented, often with Viennese bakers in the leading role. The Viennese kipferl looks similar but is made of plain yeast dough. For a croissant, fat is folded into the dough, which makes it flaky."
+      }
+    }
+  },
+  {
+    "id": "cu164",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was war ein Poncho ursprünglich?",
+    "options": [
+      "Eine Decke nur für Pferde",
+      "Ein Zelt für zwei Personen",
+      "Ein Tuch mit einem Schlitz für den Kopf",
+      "Ein Sack für die Maisernte"
+    ],
+    "correct_index": 2,
+    "explanation": "Steckt man den Kopf durch den Schlitz, liegt das Tuch wie ein Mantel auf den Schultern. Der Poncho kommt von den indigenen Völkern Südamerikas und ist meist kräftig bunt. Ähnliche Umhänge gibt es in vielen Ländern. Schon im alten Rom trug man einen, die Paenula.",
+    "difficulty": 1,
+    "tags": [
+      "Kleidung",
+      "Südamerika",
+      "Mode"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Poncho",
+    "source_url": "https://de.wikipedia.org/wiki/Poncho",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was a poncho originally?",
+        "options": [
+          "A blanket just for horses",
+          "A tent for two people",
+          "A cloth with a slit for the head",
+          "A sack for the maize harvest"
+        ],
+        "explanation": "If you put your head through the slit, the cloth lies on your shoulders like a coat. The poncho comes from the indigenous peoples of South America and is usually brightly coloured. There are similar cloaks in many countries. Even in ancient Rome people wore one, the paenula."
+      }
+    }
+  },
+  {
+    "id": "cu165",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Beim Limbo biegt man sich rückwärts unter einer niedrigen Stange hindurch. Woher kommt der Tanz?",
+    "options": [
+      "Von den Inuit in Grönland",
+      "Aus den Schweizer Alpen",
+      "Aus dem alten China",
+      "Von der Insel Trinidad"
+    ],
+    "correct_index": 3,
+    "explanation": "In der Karibik tanzte man ihn früher eine Woche nach einem Begräbnis. Der Name geht vermutlich auf das englische „limber“ zurück, das heißt biegsam. Die Stange wird immer tiefer gelegt. 1991 schaffte ein Mann aus den USA eine Höhe von nur 15 Zentimetern.",
+    "difficulty": 1,
+    "tags": [
+      "Tanz",
+      "Karibik",
+      "Party"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Limbo (Tanz)",
+    "source_url": "https://de.wikipedia.org/wiki/Limbo (Tanz)",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In limbo you bend over backwards to pass under a low bar. Where does the dance come from?",
+        "options": [
+          "The Inuit of Greenland",
+          "The Swiss Alps",
+          "Ancient China",
+          "The island of Trinidad"
+        ],
+        "explanation": "In the Caribbean it used to be danced a week after a funeral. The name probably goes back to the English word ‘limber’, meaning supple. The bar is placed lower and lower. In 1991 a man from the USA managed a height of just 15 centimetres."
+      }
+    }
+  },
+  {
+    "id": "cu166",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "In Korea gehört Kimchi zu fast jeder Mahlzeit. Was ist das?",
+    "options": [
+      "Vergorenes Gemüse",
+      "Süßer Reispudding",
+      "Getrockneter Tintenfisch",
+      "Heißer Tee mit Butter"
+    ],
+    "correct_index": 0,
+    "explanation": "Meist nimmt man Chinakohl oder Rettich. Wie beim Sauerkraut macht Milchsäure das Gemüse haltbar, so kam man über den Winter. Früher lagerte es in großen Tongefäßen, heute gibt es dafür eigene Kühlschränke. Das gemeinsame Einlegen gehört seit 2013 zum immateriellen Kulturerbe der UNESCO.",
+    "difficulty": 1,
+    "tags": [
+      "Essen",
+      "Korea",
+      "Gemüse"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kimchi",
+    "source_url": "https://de.wikipedia.org/wiki/Kimchi",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Korea, kimchi is part of almost every meal. What is it?",
+        "options": [
+          "Fermented vegetables",
+          "Sweet rice pudding",
+          "Dried squid",
+          "Hot tea with butter"
+        ],
+        "explanation": "It is usually made from Chinese cabbage or radish. As with sauerkraut, lactic acid preserves the vegetables, which helped people get through the winter. It used to be stored in large clay jars; today there are special refrigerators for it. Making it together has been part of UNESCO’s intangible cultural heritage since 2013."
+      }
+    }
+  },
+  {
+    "id": "cu167",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Das Wort „Rikscha“ kommt aus dem Japanischen. Aus welchen drei Teilen besteht es?",
+    "options": [
+      "Pferd, Gold und Straße",
+      "Mensch, Kraft und Fahrzeug",
+      "Wind, Rad und Schirm",
+      "Stadt, Eile und Münze"
+    ],
+    "correct_index": 1,
+    "explanation": "Im Original heißt es „jinrikisha“. Die Rikscha wurde in Japan erfunden. Von Hand gezogene Rikschas sind heute fast überall aus den Straßen verschwunden. In Dhaka in Bangladesch bemalt man Rikschas mit Blumen und Kinohelden. Diese Kunst zählt seit 2023 zum Kulturerbe der UNESCO.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Wörter",
+      "Verkehr"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rikscha",
+    "source_url": "https://de.wikipedia.org/wiki/Rikscha",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘rickshaw’ comes from Japanese. Which three parts is it made of?",
+        "options": [
+          "Horse, gold and road",
+          "Human, power and vehicle",
+          "Wind, wheel and umbrella",
+          "City, hurry and coin"
+        ],
+        "explanation": "The original word is ‘jinrikisha’. The rickshaw was invented in Japan. Hand-pulled rickshaws have now disappeared from the streets almost everywhere. In Dhaka in Bangladesh, rickshaws are painted with flowers and film heroes. This art has been on UNESCO’s heritage list since 2023."
+      }
+    }
+  },
+  {
+    "id": "cu168",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Beim Cosplay verkleidet man sich als Figur aus Manga, Film oder Videospiel. Aus welchen englischen Wörtern entstand der Name?",
+    "options": [
+      "Aus „cost“ und „player“",
+      "Aus „cosmos“ und „display“",
+      "Aus „costume“ und „play“",
+      "Aus „cosy“ und „playground“"
+    ],
+    "correct_index": 2,
+    "explanation": "Zusammen heißt das „Kostümspiel“. Ein japanischer Verleger benutzte das Wort zum ersten Mal 1983 in einer Zeitschrift. Man zieht sich dabei nicht nur wie die Figur an, sondern spielt auch ihr Verhalten nach. Die meisten tun das nur zum Spaß.",
+    "difficulty": 1,
+    "tags": [
+      "Japan",
+      "Kostüme",
+      "Manga"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cosplay",
+    "source_url": "https://de.wikipedia.org/wiki/Cosplay",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In cosplay, people dress up as characters from manga, films or video games. Which English words make up the name?",
+        "options": [
+          "‘Cost’ and ‘player’",
+          "‘Cosmos’ and ‘display’",
+          "‘Costume’ and ‘play’",
+          "‘Cosy’ and ‘playground’"
+        ],
+        "explanation": "A Japanese publisher first used the word in a magazine in 1983. People do not just dress like the character, they also act out its behaviour. Most of them do it purely for fun."
+      }
+    }
+  },
+  {
+    "id": "cu169",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Beim Mikado gab das wertvollste Stäbchen dem Spiel seinen Namen. Wen nannte man früher „Mikado“?",
+    "options": [
+      "Einen Meister im Bogenschießen",
+      "Einen Zauberer am Königshof",
+      "Den Gott des Waldes",
+      "Den Kaiser von Japan"
+    ],
+    "correct_index": 3,
+    "explanation": "Auch andere Stäbchen haben Titel, etwa Samurai oder Mandarin. Ein übliches Spiel besteht aus 41 Stäben, zusammen zählen sie 170 Punkte. Trotz des japanischen Namens entstand das Spiel in Europa. In Deutschland nannte man es auch „Zitterwackel“.",
+    "difficulty": 2,
+    "tags": [
+      "Spiele",
+      "Japan",
+      "Geschicklichkeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mikado (Spiel)",
+    "source_url": "https://de.wikipedia.org/wiki/Mikado (Spiel)",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the game of pick-up sticks called Mikado, the most valuable stick gave the game its name. Who used to be called ‘Mikado’?",
+        "options": [
+          "A master of archery",
+          "A wizard at a royal court",
+          "The god of the forest",
+          "The Emperor of Japan"
+        ],
+        "explanation": "Other sticks have titles too, such as samurai or mandarin. A standard game has 41 sticks, worth 170 points in total. Despite its Japanese name, the game originated in Europe. In Germany it was also called ‘Zitterwackel’, roughly ‘tremble-wobble’."
+      }
+    }
+  },
+  {
+    "id": "cu170",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Nach welchem Tier ist das chinesische Spiel Mah-Jongg benannt?",
+    "options": [
+      "Nach dem Drachen",
+      "Nach dem Sperling",
+      "Nach dem Tiger",
+      "Nach dem Goldfisch"
+    ],
+    "correct_index": 1,
+    "explanation": "Ein Sperling ist auf einem der Spielsteine abgebildet, der „Bambus-Eins“. Gespielt wird zu viert. Manche behaupteten, das Spiel sei 4.000 Jahre alt. In Wahrheit entstand es erst in der zweiten Hälfte des 19. Jahrhunderts. Nach 1920 wurde es auf der ganzen Welt beliebt.",
+    "difficulty": 2,
+    "tags": [
+      "Spiele",
+      "China",
+      "Vögel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mah-Jongg",
+    "source_url": "https://de.wikipedia.org/wiki/Mah-Jongg",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which animal is the Chinese game mah-jong named after?",
+        "options": [
+          "The dragon",
+          "The sparrow",
+          "The tiger",
+          "The goldfish"
+        ],
+        "explanation": "A sparrow is shown on one of the tiles, the ‘one of bamboo’. It is played by four people. Some claimed that the game was 4,000 years old. In fact it was not created until the second half of the 19th century. After 1920 it became popular all over the world."
+      }
+    }
+  },
+  {
+    "id": "cu171",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Womit markiert man bei einer klassischen Schnitzeljagd den Weg?",
+    "options": [
+      "Mit Luftballons",
+      "Mit kleinen Schnitzeln",
+      "Mit Papierschnipseln",
+      "Mit Kerzen"
+    ],
+    "correct_index": 2,
+    "explanation": "Eine Gruppe läuft vor und legt die Spur, die andere folgt etwa 15 Minuten später. Erlaubt sind auch falsche Fährten, die in einer Sackgasse enden. Statt Papier gehen Sägespäne, Kreidepfeile oder Zeichen aus Stöcken und Steinen.",
+    "difficulty": 1,
+    "tags": [
+      "Spiele",
+      "Wald",
+      "Kinder"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schnitzeljagd",
+    "source_url": "https://de.wikipedia.org/wiki/Schnitzeljagd",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is used to mark the trail in a classic paper chase?",
+        "options": [
+          "Balloons",
+          "Small pancakes",
+          "Scraps of paper",
+          "Candles"
+        ],
+        "explanation": "One group runs ahead and lays the trail, the other follows about 15 minutes later. False trails that end in a dead end are allowed too. Instead of paper you can use sawdust, chalk arrows or signs made of sticks and stones."
+      }
+    }
+  },
+  {
+    "id": "e203",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Manche Farbkopierer weigern sich, Geldscheine zu kopieren. Woran erkennen sie das Geld?",
+    "options": [
+      "An einem eingebauten Lautsprecher",
+      "Am Geruch der Druckfarbe",
+      "Am Gewicht des Scheins",
+      "An einem Muster aus kleinen Kreisen"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Muster besteht aus fünf kleinen Kreisen und wiederholt sich auf dem Schein. Es ähnelt entfernt dem Sternbild Orion und heißt deshalb „EURion-Konstellation“. Bekannt wurde es, als ein Forscher 2002 mit einem Kopierer experimentierte. Wie die Erkennung genau arbeitet, wird geheim gehalten.",
+    "difficulty": 2,
+    "tags": [
+      "Geldscheine",
+      "Fälschungsschutz",
+      "Muster"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: EURion-Konstellation",
+    "source_url": "https://de.wikipedia.org/wiki/EURion-Konstellation",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some colour copiers refuse to copy banknotes. How do they recognise the money?",
+        "options": [
+          "By a built-in loudspeaker",
+          "By the smell of the ink",
+          "By the weight of the note",
+          "By a pattern of small circles"
+        ],
+        "explanation": "The pattern consists of five small circles and is repeated across the note. It vaguely resembles the constellation Orion, which is why it is called the ‘EURion constellation’. It became known when a researcher experimented with a copier in 2002. Exactly how the recognition works is kept secret."
+      }
+    }
+  },
+  {
+    "id": "e204",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Im Jahr 1653 erfand Lorenzo de Tonti eine merkwürdige Geldanlage, die „Tontine“. Wer hatte am meisten davon?",
+    "options": [
+      "Wer am längsten lebte",
+      "Wer die meisten Kinder hatte",
+      "Wer als Erster bezahlt hatte",
+      "Wer am besten rechnen konnte"
+    ],
+    "correct_index": 0,
+    "explanation": "Viele Bürger zahlten in einen gemeinsamen Topf ein und bekamen dafür ihr Leben lang jedes Jahr Geld. Starb jemand, erhielten die anderen mehr. Nach dem Tod des Letzten ging der Rest an den Staat. Die Tontine gilt als frühe Form der Rente.",
+    "difficulty": 3,
+    "tags": [
+      "Versicherung",
+      "Rente",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tontine",
+    "source_url": "https://de.wikipedia.org/wiki/Tontine",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1653 Lorenzo de Tonti invented a strange investment, the ‘tontine’. Who benefited from it the most?",
+        "options": [
+          "Whoever lived the longest",
+          "Whoever had the most children",
+          "Whoever had paid first",
+          "Whoever was best at arithmetic"
+        ],
+        "explanation": "Many citizens paid into a common pot and in return received regular payments for the rest of their lives. When someone died, the others received more. After the death of the last one, the rest went to the state. The tontine is regarded as an early form of pension."
+      }
+    }
+  },
+  {
+    "id": "e205",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Bei einer „Niederländischen Auktion“ werden die Preise nicht immer höher. Wie läuft sie ab?",
+    "options": [
+      "Alle bieten flüsternd dieselbe Summe",
+      "Der Preis sinkt, bis jemand zustimmt",
+      "Der Preis wird ausgewürfelt",
+      "Wer am höchsten springt, gewinnt"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Erste, der zugreift, bekommt die Ware zum aktuellen Preis. Das kostet Nerven: Wer zu lange wartet, geht leer aus. Dafür geht es schnell, und große Mengen sind in kurzer Zeit verkauft.",
+    "difficulty": 2,
+    "tags": [
+      "Auktion",
+      "Preise",
+      "Handel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Niederländische Auktion",
+    "source_url": "https://de.wikipedia.org/wiki/Niederländische Auktion",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a ‘Dutch auction’, the prices do not keep going up. How does it work?",
+        "options": [
+          "Everyone whispers the same bid",
+          "The price falls until someone accepts",
+          "The price is decided by rolling dice",
+          "Whoever jumps highest wins"
+        ],
+        "explanation": "The first person to accept gets the goods at the current price. That takes strong nerves: anyone who waits too long goes away empty-handed. On the other hand, it is quick, and large quantities are sold in a short time."
+      }
+    }
+  },
+  {
+    "id": "e206",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Im 19. Jahrhundert erlebte Europa einen „Guanoboom“. Was wurde da so eifrig gekauft?",
+    "options": [
+      "Ein scharfes Gewürz",
+      "Federn für feine Hüte",
+      "Vogelkot als Dünger",
+      "Getrocknete Tropenfrüchte"
+    ],
+    "correct_index": 2,
+    "explanation": "Schon die Inka düngten damit ihre Felder. Alexander von Humboldt brachte 1806 die ersten Proben nach Europa. Bald zählte Guano neben Zucker und Baumwolle zu den bedeutendsten Importgütern, viel davon kam aus Peru. Das Wort stammt aus der Sprache Quechua.",
+    "difficulty": 1,
+    "tags": [
+      "Dünger",
+      "Handel",
+      "Peru"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Guano",
+    "source_url": "https://de.wikipedia.org/wiki/Guano",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century, Europe experienced a ‘guano boom’. What was being bought so eagerly?",
+        "options": [
+          "A hot spice",
+          "Feathers for elegant hats",
+          "Bird droppings as fertiliser",
+          "Dried tropical fruit"
+        ],
+        "explanation": "The Incas were already fertilising their fields with it. Alexander von Humboldt brought the first samples to Europe in 1806. Soon guano was one of the most important imports alongside sugar and cotton, and much of it came from Peru. The word comes from the Quechua language."
+      }
+    }
+  },
+  {
+    "id": "e207",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Im frühen Mittelalter bezahlte man rund um die Ostsee mit „Hacksilber“. Was war das?",
+    "options": [
+      "Silberpapier mit Stempel",
+      "Kleine Beile aus Silber",
+      "Fische mit silbernen Schuppen",
+      "Zerkleinerter Schmuck und zerteilte Münzen"
+    ],
+    "correct_index": 3,
+    "explanation": "Es zählte nur das Gewicht, deshalb wurde das Silber abgewogen. Sogar kunstvolle Arbeiten wurden dafür zerkleinert. Auch Münzen aus Arabien kamen so in Umlauf. In Teilen Ostasiens blieb Hacksilber bis ins 20. Jahrhundert ein Zahlungsmittel.",
+    "difficulty": 2,
+    "tags": [
+      "Silber",
+      "Mittelalter",
+      "Bezahlen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hacksilber",
+    "source_url": "https://de.wikipedia.org/wiki/Hacksilber",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the early Middle Ages, people around the Baltic Sea paid with ‘hacksilver’. What was it?",
+        "options": [
+          "Stamped silver paper",
+          "Small axes made of silver",
+          "Fish with silvery scales",
+          "Chopped-up jewellery and coins"
+        ],
+        "explanation": "Only the weight counted, so the silver was weighed. Even works of art were broken up for this purpose. Coins from Arabia were put into circulation like this too. In parts of East Asia, hacksilver remained a means of payment until the 20th century."
+      }
+    }
+  },
+  {
+    "id": "e208",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Seit Ende der 1960er-Jahre wuchs in Westeuropa ein „Butterberg“. Was war damit gemeint?",
+    "options": [
+      "Viel zu viel Butter in staatlichen Lagern",
+      "Ein Skigebiet mit weichem Schnee",
+      "Ein Kuchen für einen Weltrekord",
+      "Ein Hügel voller Milchkühe"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Bauern bekamen einen garantierten Preis, also wurde immer mehr hergestellt. Was niemand brauchte, kaufte der Staat und lagerte es ein. In der Bundesrepublik gab es deshalb mehrmals verbilligte „Weihnachtsbutter“, höchstens vier Pakete pro Familie.",
+    "difficulty": 2,
+    "tags": [
+      "Landwirtschaft",
+      "Preise",
+      "Europa"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Butterberg",
+    "source_url": "https://de.wikipedia.org/wiki/Butterberg",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "From the late 1960s, a ‘butter mountain’ grew in Western Europe. What did people mean by this?",
+        "options": [
+          "Far too much butter in state warehouses",
+          "A ski resort with soft snow",
+          "A cake for a world record",
+          "A hill full of dairy cows"
+        ],
+        "explanation": "Farmers were paid a guaranteed price, so more and more was produced. Whatever nobody needed was bought and stored by the state. This is why cheaper ‘Christmas butter’ was sold several times in West Germany, with a limit of four packs per family."
+      }
+    }
+  },
+  {
+    "id": "e209",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was meinen Fachleute, wenn sie von „Peak Oil“ sprechen?",
+    "options": [
+      "Den höchsten Preis, den Öl je gekostet hat",
+      "Den Zeitpunkt, an dem am meisten Öl gefördert wird",
+      "Den tiefsten Ölbrunnen der Welt",
+      "Den letzten Tropfen Öl auf der Erde"
+    ],
+    "correct_index": 1,
+    "explanation": "Danach geht die Menge zurück, obwohl noch Öl im Boden steckt. Der Geologe Marion King Hubbert sagte 1956 voraus, dass es um das Jahr 2000 so weit sein werde. Wann der Höhepunkt wirklich kommt, lässt sich schwer bestimmen, auch weil mit neuen Verfahren weiteres Öl gefördert wird.",
+    "difficulty": 3,
+    "tags": [
+      "Erdöl",
+      "Energie",
+      "Vorhersagen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ölfördermaximum",
+    "source_url": "https://de.wikipedia.org/wiki/Ölfördermaximum",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do experts mean when they talk about ‘peak oil’?",
+        "options": [
+          "The highest price oil has ever cost",
+          "The time when the most oil is produced",
+          "The deepest oil well in the world",
+          "The last drop of oil on Earth"
+        ],
+        "explanation": "After that, the amount declines even though there is still oil in the ground. In 1956 the geologist Marion King Hubbert predicted that this would happen around the year 2000. When the peak will really come is hard to determine, partly because new methods are producing additional oil."
+      }
+    }
+  },
+  {
+    "id": "e210",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was das Meer anspülte, durften Küstenbewohner früher oft behalten. Wie halfen manche heimlich nach?",
+    "options": [
+      "Sie stellten Trichter in die Brandung",
+      "Sie zogen mit Magneten an den Schiffen",
+      "Sie gruben lange Kanäle ins Land",
+      "Sie lockten Schiffe mit falschen Lichtern an"
+    ],
+    "correct_index": 3,
+    "explanation": "Dazu wurden Leuchtfeuer versetzt, sodass die Schiffe strandeten. So etwas kam bis ins 19. Jahrhundert an fast allen Küsten Europas vor. Viele Bewohner waren arme Fischer und Kleinbauern, für die Strandgut eine wichtige Einnahme war. Kaiser und Päpste gingen schon im Mittelalter gegen das alte „Strandrecht“ vor.",
+    "difficulty": 2,
+    "tags": [
+      "Küste",
+      "Schiffe",
+      "Recht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Strandrecht",
+    "source_url": "https://de.wikipedia.org/wiki/Strandrecht",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "People living on the coast were often allowed to keep whatever the sea washed up. How did some of them secretly help things along?",
+        "options": [
+          "They put funnels in the surf",
+          "They pulled at the ships with magnets",
+          "They dug long canals inland",
+          "They lured ships with false lights"
+        ],
+        "explanation": "They moved beacons so that the ships ran aground. Such things happened on almost all of Europe’s coasts until the 19th century. Many of the residents were poor fishermen and smallholders for whom flotsam was an important source of income. Emperors and popes were already taking action against the old ‘right of wreck’ in the Middle Ages."
+      }
+    }
+  },
+  {
+    "id": "e211",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "In einer „Zeitbörse“ helfen sich Nachbarn ohne Geld. Wie viel zählt dort eine Stunde Babysitten?",
+    "options": [
+      "Genauso viel wie eine Stunde Programmieren",
+      "Halb so viel wie eine Stunde Rasenmähen",
+      "So viele Punkte, wie das Baby wiegt",
+      "Gar nichts, denn das ist ja keine Arbeit"
+    ],
+    "correct_index": 0,
+    "explanation": "Jede Tätigkeit gilt dort als gleich viel wert, gezählt wird nur die Zeit. Wer hilft, dessen Konto wächst. Wer Hilfe bekommt, dessen Konto schrumpft. Zinsen gibt es nicht. In anderen Tauschringen handelt man den Wert jedes Mal frei aus.",
+    "difficulty": 2,
+    "tags": [
+      "Tauschen",
+      "Zeit",
+      "Nachbarschaft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tauschkreis",
+    "source_url": "https://de.wikipedia.org/wiki/Tauschkreis",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a ‘time bank’, neighbours help each other without money. How much does an hour of babysitting count?",
+        "options": [
+          "Just as much as an hour of programming",
+          "Half as much as an hour of mowing lawns",
+          "As many points as the baby weighs",
+          "Nothing, because that is not work"
+        ],
+        "explanation": "Every activity is considered equally valuable there; only the time counts. If you help someone, your account grows. If you receive help, it shrinks. There is no interest. In other exchange circles, people negotiate the value freely each time."
+      }
+    }
+  },
+  {
+    "id": "e212",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Tee diente früher auch als Tauschmittel, fast wie Geld. In welcher Form?",
+    "options": [
+      "Als heißes Getränk im Krug",
+      "Zu Ziegeln gepresst",
+      "In Goldfolie gewickelt",
+      "Als lebende Teepflanze"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Blätter wurden getrocknet, gemahlen und fest zusammengedrückt. Zum Trinken bricht man einfach ein Stück ab. In der Mongolei kocht man solchen Ziegeltee mit Milch, Fett und etwas Salz. Das Ergebnis erinnert an eine Suppe.",
+    "difficulty": 2,
+    "tags": [
+      "Tee",
+      "Tauschen",
+      "Asien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tee",
+    "source_url": "https://de.wikipedia.org/wiki/Tee",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Tea was once also used for bartering, almost like money. In what form?",
+        "options": [
+          "As a hot drink in a jug",
+          "Pressed into bricks",
+          "Wrapped in gold foil",
+          "As a living tea plant"
+        ],
+        "explanation": "The leaves were dried, ground and firmly pressed together. To drink it, you simply break off a piece. In Mongolia, this brick tea is boiled with milk, fat and a little salt. The result is reminiscent of a soup."
+      }
+    }
+  },
+  {
+    "id": "b228",
+    "kind": "question",
+    "category_id": "business",
+    "question": "An der Supermarktkasse trennt ein Stab die Einkäufe. Wie heißt er auf Plattdeutsch?",
+    "options": [
+      "Kassenknüppel",
+      "Miendientje",
+      "Bandwächter",
+      "Wurstgrenze"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Wort besteht aus „mien“ und „dien“, also „mein“ und „dein“. Auf Hochdeutsch hieße der Stab ungefähr „Meindeinchen“. Im Jahr 2010 wurde das Wort zum aktuellsten plattdeutschen Wort des Jahres gekürt. Ganz sachlich heißt der Stab „Warentrenner“.",
+    "difficulty": 1,
+    "tags": [
+      "Supermarkt",
+      "Plattdeutsch",
+      "Einkaufen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Warentrenner",
+    "source_url": "https://de.wikipedia.org/wiki/Warentrenner",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At the supermarket checkout, a bar separates one person’s shopping from the next. What is it called in Low German?",
+        "options": [
+          "Kassenknüppel",
+          "Miendientje",
+          "Bandwächter",
+          "Wurstgrenze"
+        ],
+        "explanation": "The word is made up of ‘mien’ and ‘dien’, meaning ‘mine’ and ‘yours’. In English, the bar would be something like a ‘little mine-and-yours’. In 2010 it was named the most topical Low German word of the year. The matter-of-fact German term is ‘Warentrenner’, or goods divider."
+      }
+    }
+  },
+  {
+    "id": "b229",
+    "kind": "question",
+    "category_id": "business",
+    "question": "1882 baute ein Korbmacher aus Rostock einen Strandkorb. Wie machte seine Frau daraus ein gutes Geschäft?",
+    "options": [
+      "Sie nahm Eintritt fürs Anschauen",
+      "Sie verkaufte darin heiße Suppe",
+      "Sie vermietete die Körbe am Strand",
+      "Sie bemalte sie mit Werbung"
+    ],
+    "correct_index": 2,
+    "explanation": "Elisabeth Bartelmann merkte, dass sich Strandkörbe nur schlecht verkaufen, weil man sie bloß im Sommer braucht. Also stellte sie 1883 in Warnemünde die ersten Körbe zum Mieten auf und warb dafür in der Zeitung. Bald kamen sechs weitere Ostseebäder dazu.",
+    "difficulty": 2,
+    "tags": [
+      "Strand",
+      "Geschäftsidee",
+      "Ostsee"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Strandkorb",
+    "source_url": "https://de.wikipedia.org/wiki/Strandkorb",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1882 a basket maker from Rostock built a hooded beach chair. How did his wife turn it into a good business?",
+        "options": [
+          "She charged people to look at them",
+          "She sold hot soup in them",
+          "She rented the chairs out on the beach",
+          "She painted them with advertisements"
+        ],
+        "explanation": "Elisabeth Bartelmann realised that the beach chairs did not sell well because people only need them in summer. So in 1883 she put up the first chairs for hire in Warnemünde and advertised them in the newspaper. Six more Baltic seaside resorts soon followed."
+      }
+    }
+  },
+  {
+    "id": "b230",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Kochmützen haben oft viele Falten. Was sollten sie früher verraten?",
+    "options": [
+      "Wie viele Rezepte der Koch beherrscht",
+      "Wie viele Teller er zerbrochen hat",
+      "Wie alt die Küche ist",
+      "Wie scharf er am liebsten kocht"
+    ],
+    "correct_index": 0,
+    "explanation": "Bei 100 Falten kannte ein Koch also angeblich 100 Arten, ein Ei zuzubereiten. Auch die Höhe zeigte den Rang. Der berühmte Koch Marie-Antoine Carême soll eine 46 Zentimeter hohe Mütze getragen haben. Heute sind die meisten höchstens 30 Zentimeter hoch.",
+    "difficulty": 1,
+    "tags": [
+      "Berufe",
+      "Kochen",
+      "Kleidung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kochmütze",
+    "source_url": "https://de.wikipedia.org/wiki/Kochmütze",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Chef’s hats often have many pleats. What were they once supposed to reveal?",
+        "options": [
+          "How many recipes the chef had mastered",
+          "How many plates the chef had broken",
+          "How old the kitchen was",
+          "How spicy the chef liked to cook"
+        ],
+        "explanation": "With 100 pleats, a chef supposedly knew 100 ways of preparing an egg. Height was a sign of rank too. The famous chef Marie-Antoine Carême is said to have worn a hat 46 centimetres tall. Today most are no more than 30 centimetres tall."
+      }
+    }
+  },
+  {
+    "id": "b231",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Im Jahr 1980 brachte in Großbritannien fast überall der Milchmann die Milch. Wie viel kam 2015 noch so ins Haus?",
+    "options": [
+      "Etwa 3 Prozent",
+      "Etwa ein Drittel",
+      "Etwa die Hälfte",
+      "Etwa drei Viertel"
+    ],
+    "correct_index": 0,
+    "explanation": "1980 waren es noch 89 Prozent, im Jahr 2000 schon nur 27 Prozent. Früher war die tägliche Lieferung nötig, weil Milch ohne Kühlschrank schnell verdarb. Ganz verschwunden ist der Beruf aber nicht: In London und Basel gibt es ihn noch, und in Indien ist er üblich.",
+    "difficulty": 2,
+    "tags": [
+      "Berufe",
+      "Milch",
+      "Großbritannien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Milchlieferservice",
+    "source_url": "https://de.wikipedia.org/wiki/Milchlieferservice",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1980 the milkman brought the milk almost everywhere in Britain. How much still came to the door this way in 2015?",
+        "options": [
+          "About 3 per cent",
+          "About a third",
+          "About half",
+          "About three quarters"
+        ],
+        "explanation": "In 1980 it was still 89 per cent, by 2000 only 27 per cent. In the past, daily deliveries were necessary because milk went off quickly without a fridge. But the job has not disappeared completely: it still exists in London and Basel, and in India it is common."
+      }
+    }
+  },
+  {
+    "id": "b232",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Im Fundbüro liegen Schirme, Schlüssel und Fahrräder. Was geschieht, wenn in Deutschland sechs Monate lang niemand danach fragt?",
+    "options": [
+      "Sie kommt ins Heimatmuseum",
+      "Sie wird sofort verbrannt",
+      "Der Finder darf die Sache behalten",
+      "Die Polizei muss sie benutzen"
+    ],
+    "correct_index": 2,
+    "explanation": "Verzichtet der Finder, gehört der Fund der Stadt. Dasselbe gilt für Dinge, die in Bussen, Bahnen oder Ämtern liegen geblieben sind. Solche Sachen werden von Zeit zu Zeit öffentlich versteigert. Der Erlös kommt in die Kasse der Gemeinde.",
+    "difficulty": 2,
+    "tags": [
+      "Fundsachen",
+      "Recht",
+      "Stadt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fundbüro",
+    "source_url": "https://de.wikipedia.org/wiki/Fundbüro",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A lost property office is full of umbrellas, keys and bicycles. What happens in Germany if nobody asks for an item for six months?",
+        "options": [
+          "It goes to the local museum",
+          "It is burnt straight away",
+          "The finder may keep it",
+          "The police have to use it"
+        ],
+        "explanation": "If the finder does not want it, the item belongs to the town. The same applies to things left behind on buses and trains or in public offices. Such items are auctioned off publicly from time to time. The proceeds go to the local council."
+      }
+    }
+  },
+  {
+    "id": "b233",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Manche Firmen prüfen Bewerber mit vielen Übungen hintereinander. Was ist dabei ein „Gabeltest“?",
+    "options": [
+      "Ein Wettlauf durch das Büro",
+      "Eine Fahrt mit dem Gabelstapler",
+      "Eine Frage mit zwei Antworten",
+      "Eine Einladung zum Essen"
+    ],
+    "correct_index": 3,
+    "explanation": "Solche Auswahlverfahren heißen „Assessment-Center“. Geschulte Beobachter schauen zu, wie sich die Bewerber in Rollenspielen und Diskussionen verhalten. Fast alles steht unter Zeitdruck, und manche Tests sind so gebaut, dass kaum jemand fertig wird.",
+    "difficulty": 2,
+    "tags": [
+      "Bewerbung",
+      "Berufe",
+      "Tests"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Assessment-Center",
+    "source_url": "https://de.wikipedia.org/wiki/Assessment-Center",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some companies test applicants with many exercises one after the other. What is a ‘fork test’ in this context?",
+        "options": [
+          "A race through the office",
+          "A ride on a forklift truck",
+          "A question with two answers",
+          "An invitation to a meal"
+        ],
+        "explanation": "Selection procedures like this are called ‘assessment centres’. Trained observers watch how the applicants behave in role plays and discussions. Almost everything is done under time pressure, and some tests are designed so that hardly anyone finishes."
+      }
+    }
+  },
+  {
+    "id": "b234",
+    "kind": "question",
+    "category_id": "business",
+    "question": "1905 öffnete in Los Angeles eine Cafeteria, in der man sich sein Essen selbst holte. Womit warb sie?",
+    "options": [
+      "Man spart sich das Trinkgeld",
+      "Man darf das Geschirr behalten",
+      "Wer aufisst, zahlt nur die Hälfte",
+      "Die Köche singen beim Kochen"
+    ],
+    "correct_index": 0,
+    "explanation": "Denn bedient wurde niemand. Dafür durften die Gäste beim Kochen zusehen. Ein Buffet mit Tabletts gab es in New York schon 1898. Das Wort „Cafeteria“ kam aus dem mexikanischen Spanisch in die USA. Es bezeichnete dort eine Art Kaffeehaus.",
+    "difficulty": 2,
+    "tags": [
+      "Restaurant",
+      "Werbung",
+      "USA"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schnellrestaurant",
+    "source_url": "https://de.wikipedia.org/wiki/Schnellrestaurant",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1905 a cafeteria opened in Los Angeles where people fetched their own food. How did it advertise itself?",
+        "options": [
+          "You save on the tip",
+          "You may keep the crockery",
+          "Clear your plate and pay half",
+          "The cooks sing while they work"
+        ],
+        "explanation": "Because nobody was served. In return, guests could watch their food being cooked. There had been a buffet with trays in New York as early as 1898. The word ‘cafeteria’ came to the USA from Mexican Spanish, where it meant a kind of coffee house."
+      }
+    }
+  },
+  {
+    "id": "b235",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Beim „Schneeballsystem“ verdient man nur, solange immer neue Mitglieder einzahlen. Warum geht das am Ende schief?",
+    "options": [
+      "Im Sommer schmilzt das Geld",
+      "Irgendwann fehlen neue Mitglieder",
+      "Die Mitglieder verdienen zu viel",
+      "Die Banken drucken zu wenig Geld"
+    ],
+    "correct_index": 1,
+    "explanation": "Die angeblichen Gewinne stammen fast nur aus dem Geld der Neuen. Wie ein rollender Schneeball müsste das System ewig weiterwachsen, und das geht nicht. Meist bricht es nach wenigen Jahren zusammen. In den meisten Ländern sind solche Systeme zumindest teilweise verboten.",
+    "difficulty": 2,
+    "tags": [
+      "Betrug",
+      "Geld",
+      "Wachstum"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schneeballsystem",
+    "source_url": "https://de.wikipedia.org/wiki/Schneeballsystem",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a ‘pyramid scheme’, people only earn money as long as new members keep paying in. Why does it go wrong in the end?",
+        "options": [
+          "The money melts in summer",
+          "At some point there are no new members",
+          "The members earn too much",
+          "The banks print too little money"
+        ],
+        "explanation": "The supposed profits come almost entirely from the newcomers’ money. In German it is called a ‘snowball system’: like a rolling snowball, it would have to keep growing forever, and that is impossible. It usually collapses within a few years. In most countries such schemes are at least partly illegal."
+      }
+    }
+  },
+  {
+    "id": "b236",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Manche Leuchtreklame sieht aus wie eine geschwungene Handschrift aus Licht. Wie bekommt sie ihre Form?",
+    "options": [
+      "Viele Spiegel lenken einen Strahl um",
+      "Ein Magnet zieht das Licht krumm",
+      "Ein Glasbläser biegt die Röhren",
+      "Leuchtkäfer werden in Reihen gesetzt"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Glasröhren sind nur 6 bis 22 Millimeter dick und lassen sich in fast jede Form bringen. Innen leuchtet ein Gas, sobald eine hohe Spannung anliegt. Neon leuchtet rot. Andere Farben entstehen durch andere Gase oder durch eine Beschichtung.",
+    "difficulty": 2,
+    "tags": [
+      "Werbung",
+      "Licht",
+      "Handwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Leuchtreklame",
+    "source_url": "https://de.wikipedia.org/wiki/Leuchtreklame",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some illuminated signs look like flowing handwriting made of light. How do they get their shape?",
+        "options": [
+          "Many mirrors redirect a beam",
+          "A magnet pulls the light into curves",
+          "A glassblower bends the tubes",
+          "Fireflies are placed in rows"
+        ],
+        "explanation": "The glass tubes are only 6 to 22 millimetres thick and can be given almost any shape. Inside, a gas glows as soon as a high voltage is applied. Neon glows red. Other colours are created by other gases or by a coating."
+      }
+    }
+  },
+  {
+    "id": "b237",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Auf dem Betriebsausflug ist man in Deutschland versichert wie bei der Arbeit. Für wen gilt das nicht?",
+    "options": [
+      "Für Leute aus dem Büro",
+      "Für die Chefin",
+      "Für neue Mitarbeiter",
+      "Für mitgebrachte Angehörige"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Ausflug zählt als Veranstaltung des Betriebs, deshalb gilt der Schutz der gesetzlichen Unfallversicherung. Obwohl an dem Tag die Arbeit ausfällt, finden viele Arbeitgeber ihn sinnvoll: Er soll das Betriebsklima verbessern und das Team stärken.",
+    "difficulty": 2,
+    "tags": [
+      "Arbeit",
+      "Versicherung",
+      "Team"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Betriebsausflug",
+    "source_url": "https://de.wikipedia.org/wiki/Betriebsausflug",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On a company outing in Germany, employees are insured just as they are at work. Who is not covered?",
+        "options": [
+          "People from the office",
+          "The boss",
+          "New employees",
+          "Family members who come along"
+        ],
+        "explanation": "The outing counts as a company event, so the protection of the statutory accident insurance applies. Although no work is done that day, many employers consider it worthwhile: it is meant to improve the atmosphere at work and strengthen the team."
+      }
+    }
   }
 ]
