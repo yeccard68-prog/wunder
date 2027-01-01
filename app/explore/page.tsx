@@ -5,6 +5,7 @@ import { useMemo, useState, type ReactNode } from "react";
 import { ArrowRight, BookOpen, Clapperboard, FlaskConical, Gamepad2, Lightbulb, Play, Puzzle, Search, Shapes, Swords, Users, X, Zap } from "lucide-react";
 import Feed from "@/components/Feed";
 import { BookCover } from "@/components/books/InsightCard";
+import JourneyLink from "@/components/languages/JourneyLink";
 import { Empty, Ring, tint } from "@/components/ui";
 import { animationsFor } from "@/lib/animations";
 import { booksFor } from "@/lib/books";
@@ -62,6 +63,8 @@ export default function ExplorePage() {
   }, [facts, animations, clips, books]);
 
   const searching = query.trim().length >= 2 || topic !== null;
+  // whoever looks for "Spanisch" or "Vokabeln" is shown the way to the "Sprachreise"
+  const wantsLanguage = query.trim().length >= 4 && norm(t("Sprachreise Sprachen lernen Vokabeln Wörter Spanisch Französisch Englisch")).includes(norm(query.trim()));
   const results = useMemo<FeedEntry[]>(() => {
     if (!searching) return [];
     const q = norm(query.trim());
@@ -104,6 +107,7 @@ export default function ExplorePage() {
               {t(categoryById(topic).name)} <X size={15} />
             </button>
           )}
+          {wantsLanguage && <JourneyLink />}
           {results.length ? (
             <>
               <p className="text-xs font-semibold uppercase tracking-wider text-muted" role="status">{results.length === MAX_RESULTS ? t("Die ersten {n} Treffer", { n: MAX_RESULTS }) : results.length === 1 ? t("1 Treffer") : t("{n} Treffer", { n: results.length })}</p>
@@ -148,6 +152,8 @@ export default function ExplorePage() {
               ))}
             </div>
           </section>
+
+          <JourneyLink />
 
           {/* topics with how much one knows already */}
           <section>

@@ -15,6 +15,7 @@ import { factsFor, rankFacts } from "@/lib/facts";
 import { today } from "@/lib/gamification";
 import { exercisesFor } from "@/lib/exercises";
 import { feedGames } from "@/lib/games";
+import { languageBites } from "@/lib/languages";
 import { stepOf } from "@/lib/skill";
 import { dailyOpen, dailyTasks } from "@/lib/daily";
 import { feedPuzzles } from "@/lib/puzzles";
@@ -52,8 +53,12 @@ export default function HomePage() {
   const puzzles = useMemo(() => feedPuzzles(items, getState(), 6, date), [items.length, date, state.settings.locale, state.ageBand]);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const games = useMemo(() => feedGames(getState(), date, seed), [date]);
+  // three questions of the language someone is learning; what they ask is chosen when the card comes up
+  const learning = state.languages?.feed === false ? undefined : state.languages?.active;
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const feed = useMemo(() => mixFeed(forYou, rankClips(clips, getState()), animations, getState(), insightQueue(books, getState()), visuals, rankFacts(facts, getState()), eventsFor(state.settings.locale, state.ageBand), studiesFor(state.settings.locale, state.ageBand), puzzles, seed, exercisesFor(state.ageBand, state.settings.locale, 40, seed, (k) => stepOf(getState(), k)), games), [forYou, clips, animations, books, visuals, facts, puzzles, games]);
+  const bites = useMemo(() => languageBites(getState().languages, state.settings.locale, seed), [learning, state.settings.locale]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const feed = useMemo(() => mixFeed(forYou, rankClips(clips, getState()), animations, getState(), insightQueue(books, getState()), visuals, rankFacts(facts, getState()), eventsFor(state.settings.locale, state.ageBand), studiesFor(state.settings.locale, state.ageBand), puzzles, seed, exercisesFor(state.ageBand, state.settings.locale, 40, seed, (k) => stepOf(getState(), k)), games, bites), [forYou, clips, animations, books, visuals, facts, puzzles, games, bites]);
   // today’s three puzzles, fixed for this visit (answering a card must not swap the crossword under the finger)
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const daily = useMemo(() => (items.length ? dailyTasks(items, getState(), date) : []), [items.length > 0, date, state.settings.locale, state.ageBand]);

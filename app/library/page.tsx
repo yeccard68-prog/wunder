@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowRight, BookOpen, Bookmark, Check, RotateCcw, Shapes } from "lucide-react";
+import { ArrowRight, BookOpen, Bookmark, Check, Languages, RotateCcw, Shapes } from "lucide-react";
 import Feed from "@/components/Feed";
+import { useJourney } from "@/components/languages/JourneyLink";
 import { Empty, Segmented } from "@/components/ui";
 import { animationsFor } from "@/lib/animations";
 import { bookProgress, booksFor } from "@/lib/books";
@@ -24,7 +25,7 @@ export default function LibraryPage() {
     () => [...books.flatMap((book) => book.ideas.filter((i) => state.books?.saved.includes(i.id)).map((idea): FeedEntry => ({ kind: "insight", book, idea }))), ...clips.filter((c) => state.saves.includes(c.id)).map((clip): FeedEntry => ({ kind: "clip", clip })), ...items.filter((i) => state.saves.includes(i.id)).map((item): FeedEntry => ({ kind: "item", item, reason: "" }))],
     [items, clips, books, state.saves, state.books],
   );
-  const due = dueReviews(items, state).length;
+  const due = dueReviews(items, state).length, journey = useJourney();
   const mistakes = Object.values(state.answers).filter((a) => !a.correct).length;
 
   return (
@@ -60,6 +61,18 @@ export default function LibraryPage() {
             </span>
             <ArrowRight size={18} className="text-muted" />
           </Link>
+          {journey && (
+            <Link href={`/languages/?l=${journey.lang}`} className="press card flex items-center gap-4 p-4" data-testid="library-languages">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-raised">
+                <Languages size={19} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-display text-lg font-semibold leading-tight">{t("Sprachreise")}</span>
+                <span className="block text-sm text-muted">{journey.text}</span>
+              </span>
+              <ArrowRight size={18} className="text-muted" />
+            </Link>
+          )}
           <p className="px-1 pt-2 text-xs font-semibold uppercase tracking-wider text-muted">{t("So funktioniert’s")}</p>
           {animations.map((a) => {
             const done = !!a.quizId && !!state.answers[a.quizId];

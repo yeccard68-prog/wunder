@@ -5,10 +5,11 @@ import { evaluate, type FormatResponse } from "./formats";
 import type { AgeBand, AnswerContext, AnswerRecord, AnswerResult, Item, LogEntry, UserState } from "./types";
 import { forAudience, type Clip, type Content } from "./content";
 import { detectLocale, translate } from "./i18n";
-import { XP, applyActivity, dueAt, isDue, levelInfo, newAchievements, today, weekKey, BOX_MS } from "./gamification";
+import { LANGUAGE_COUNTS, XP, applyActivity, dueAt, isDue, levelInfo, newAchievements, today, weekKey, BOX_MS } from "./gamification";
 import * as api from "./supabase";
 import { deviceRegion } from "./region";
 import { mergeBookState } from "./books";
+import { mergeLanguages } from "./languages";
 import { setApprovals } from "./reviews";
 import { recordView, type EntryKind } from "./engagement";
 import { recordSeen, SEEN_MIN_SECONDS } from "./seen";
@@ -156,6 +157,8 @@ interface Store {
   block: (personId: string) => void;
   recordChallenge: (opponentId: string, mine: number, theirs: number) => void;
   update: (patch: Partial<UserState>) => void;
+  /** A lesson or a round of repetition of the "Sprachreise" is finished: counts towards daily goal, streak and XP. */
+  languageDone: (kind: "lesson" | "review") => Promise<void>;
   share: (text: string) => void;
   registerEmail: (email: string) => Promise<void>;
   signInEmail: (email: string) => Promise<void>;
@@ -291,6 +294,17 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         const merged = mergeBookState(ref.current.books, stored);
         commit((s) => ({ ...s, books: merged }), { silent: true });
         if (JSON.stringify(merged) !== JSON.stringify(mergeBookState(stored, null))) await api.saveBookState(user.id, merged);
+      } catch (e) {
+        console.warn("Sync fehlgeschlagen:", message(e));
+      }
+      // the same for the languages someone is learning
+      try {
+        const stored = await api.fetchLanguageState(user.id);
+        if (stored || ref.current.languages) {
+          const merged = mergeLanguages(ref.current.languages, stored);
+          commit((s) => ({ ...s, languages: merged }), { silent: true });
+          if (JSON.stringify(merged) !== JSON.stringify(mergeLanguages(stored, null))) await api.saveLanguageState(user.id, merged);
+        }
       } catch (e) {
         console.warn("Sync fehlgeschlagen:", message(e));
       }
@@ -477,6 +491,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   // ---------- profile & account ----------
   const bookTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const languageTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const update = useCallback(
     (patch: Partial<UserState>) => {
       const before = ref.current.settings.locale;
@@ -487,6 +502,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         bookTimer.current = setTimeout(() => {
           const uid = authRef.current.userId;
           if (uid) api.saveBookState(uid, ref.current.books).catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
+        }, 1200);
+      }
+      if ("languages" in patch && MODE === "live" && authRef.current.userId) {
+        if (languageTimer.current) clearTimeout(languageTimer.current);
+        languageTimer.current = setTimeout(() => {
+          const uid = authRef.current.userId, mine = ref.current.languages;
+          if (uid && mine) api.saveLanguageState(uid, mine).catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
         }, 1200);
       }
       if ("username" in patch || "interests" in patch || "onboarded" in patch || "goalMinutes" in patch || "motivation" in patch || "settings" in patch || "ageBand" in patch || "heardFrom" in patch) {
@@ -502,6 +524,22 @@ export function StoreProvider({ children }: { children: ReactNode }) {
             })
             .catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
       }
+    },
+    [commit]
+  );
+
+  const languageDone = useCallback(
+    async (kind: "lesson" | "review") => {
+      if (MODE === "live") {
+        try {
+          const res = await api.languageDone(kind, today());
+          commit((s) => ({ ...s, ...fromStats(res.stats) }));
+        } catch (e) {
+          console.warn("Sprachreise zählt gerade nicht für Serie und XP:", message(e)); // the words and the lesson are kept all the same
+        }
+        return;
+      }
+      commit((s) => Array.from({ length: LANGUAGE_COUNTS[kind] }).reduce<UserState>((st) => ({ ...st, ...applyActivity(st) }), s), { addXp: kind === "lesson" ? XP.lesson : XP.languageReview });
     },
     [commit]
   );
@@ -575,7 +613,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   return (
     <Ctx.Provider
-      value={{ status, ready: status === "ready", error, retry: boot, stale, auth, items, clips, state, toasts, launch, setLaunch, getState, toast, answer, toggle, hide, trackClip, trackView, reactFact, addComment, toggleFollow, block, recordChallenge, update, share, registerEmail, signInEmail, signOut, reset, loadMore }}
+      value={{ status, ready: status === "ready", error, retry: boot, stale, auth, items, clips, state, toasts, launch, setLaunch, getState, toast, answer, toggle, hide, trackClip, trackView, reactFact, addComment, toggleFollow, block, recordChallenge, update, languageDone, share, registerEmail, signInEmail, signOut, reset, loadMore }}
     >
       {children}
     </Ctx.Provider>

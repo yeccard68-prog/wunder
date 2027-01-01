@@ -7,6 +7,7 @@ import type { Item } from "./types";
 import type { ChatList, ChatMessage, ChatReason, ChatPlace } from "./chat";
 import type { BotLevel, DuelAnswerResult, DuelQuestion, DuelSummary, DuelView } from "./duel";
 import type { GroupState, GroupSummary } from "./groups";
+import type { LanguageState } from "./languages";
 import { linkOrigin } from "./native";
 import type { AgeBand, UserState } from "./types";
 
@@ -183,6 +184,25 @@ export async function fetchBookState(userId: string): Promise<UserState["books"]
 export async function saveBookState(userId: string, books: UserState["books"]) {
   const { error } = await db().from("book_states").upsert({ user_id: userId, data: books, updated_at: new Date().toISOString() }, { onConflict: "user_id" });
   if (error) throw error;
+}
+
+/** "Sprachreise": finished lessons and the words to repeat, per language (null: nothing stored yet). */
+export async function fetchLanguageState(userId: string): Promise<unknown> {
+  const { data, error } = await db().from("language_states").select("data").eq("user_id", userId).maybeSingle();
+  if (error) throw error;
+  return data?.data ?? null;
+}
+
+export async function saveLanguageState(userId: string, languages: LanguageState) {
+  const { error } = await db().from("language_states").upsert({ user_id: userId, data: languages, updated_at: new Date().toISOString() }, { onConflict: "user_id" });
+  if (error) throw error;
+}
+
+/** A finished lesson or round of repetition: the server adds it to daily goal, streak and XP (with a limit per day). */
+export async function languageDone(kind: "lesson" | "review", localDate: string): Promise<{ xp_earned: number; stats: ServerStats }> {
+  const { data, error } = await db().rpc("language_done", { p_kind: kind, p_local_date: localDate });
+  if (error) throw error;
+  return data as { xp_earned: number; stats: ServerStats };
 }
 
 export async function saveProfile(userId: string, patch: Partial<{ display_name: string; interests: string[]; onboarded: boolean; goal_minutes: number; motivation: string; is_private: boolean; locale: string; age_band: AgeBand | null; heard_from: string }>) {

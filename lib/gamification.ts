@@ -8,6 +8,8 @@ export const XP = {
   first: (correct: boolean, d: Difficulty) => (correct ? 10 * d : 0),
   claim: 5, // true/false card judged correctly (half of an easy question: 50 % guess chance)
   review: 5,
+  lesson: 10, // a finished lesson of the "Sprachreise" …
+  languageReview: 5, // … and a round of repeating words (the server gives at most 60 a day for both)
   dailyPerCorrect: 4, // completion bonus scales with accuracy
   dailyPerfect: 10,
   challengeWin: 15,
@@ -60,6 +62,8 @@ const daysBetween = (a: string, b: string) => Math.round((Date.parse(b) - Date.p
 
 // ---------- daily goal & streak ----------
 export const goalQuestions = (minutes: 3 | 5 | 10) => ({ 3: 5, 5: 10, 10: 15 })[minutes];
+/** What a finished lesson or round of repetition of the "Sprachreise" counts towards the daily goal (as answered questions). */
+export const LANGUAGE_COUNTS = { lesson: 5, review: 3 } as const;
 export const dailyCount = (s: UserState) => (s.daily.date === today() ? s.daily.count : 0);
 
 export function applyActivity(state: UserState): Pick<UserState, "streak" | "daily"> {

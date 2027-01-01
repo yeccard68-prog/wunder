@@ -303,5 +303,60 @@ begin
   exception when insufficient_privilege then out := out || 'ok 71 the guard is closed again after submit_response'::text; end;
   reset role;
 
+  -- ---------- "Sprachreise": the own state, and what a finished lesson counts ----------
+  declare
+    r2 jsonb;
+    i int;
+  begin
+    perform set_config('request.jwt.claims', jsonb_build_object('sub', b, 'role', 'authenticated')::text, true);
+    begin
+      set local role authenticated;
+      insert into public.language_states (user_id, data, updated_at) values (b, '{"active":"es","courses":{}}', now())
+        on conflict (user_id) do update set user_id = excluded.user_id, data = excluded.data, updated_at = excluded.updated_at;
+      r := public.language_done('lesson');
+      r2 := public.language_done('lesson');
+      out := out || (case when (r->>'xp_earned')::int = 10 and (r2->>'xp_earned')::int = 10 and (r2->'stats'->>'xp')::int = (r->'stats'->>'xp')::int + 10
+          and (r2->'stats'->>'today_answered')::int = (r->'stats'->>'today_answered')::int + 5 and (r2->'stats'->>'streak_current')::int >= 1
+        then 'ok' else 'FAIL ' || r::text || r2::text end || ' 72 a finished lesson: 10 XP, counts as five answers for the daily goal and for the streak');
+      r := public.language_done('review', today - 1); -- a day back does not start a new count
+      for i in 1..4 loop r2 := public.language_done('lesson'); end loop;
+      out := out || (case when (r->>'xp_earned')::int = 5 and (r2->>'xp_earned')::int = 5 then 'ok' else 'FAIL ' || r::text || r2::text end || ' 73 a round of repetition: 5 XP; the last lesson is cut to what is left of 60 XP');
+      for i in 1..23 loop r := public.language_done('lesson'); end loop; -- the 30th
+      r2 := public.language_done('lesson');
+      out := out || (case when (r->>'xp_earned')::int = 0 and r->'stats' = r2->'stats' then 'ok' else 'FAIL ' || r::text || r2::text end || ' 74 at most 60 XP a day, and after 30 lessons nothing counts any more');
+      select count(*) into n from public.language_states where user_id = b and data = '{"active":"es","courses":{}}';
+      out := out || (case when n = 1 then 'ok' else 'FAIL' end || ' 75 the own state can be stored and read, and counting leaves it as it is');
+    end;
+    reset role;
+    begin set local role authenticated; update public.language_states set day_xp = 0 where user_id = b; out := out || 'FAIL 76 the count of the day could be reset'::text;
+    exception when insufficient_privilege then out := out || 'ok 76 the count of the day cannot be written by the app'::text; end;
+    reset role;
+    out := out || (case when not has_table_privilege('authenticated', 'public.language_states', 'delete, truncate') then 'ok' else 'FAIL' end || ' 77 the state (and the count with it) cannot be deleted by the app');
+    begin set local role authenticated; perform public.language_done('hack'); out := out || 'FAIL 78 unknown kind accepted'::text;
+    exception when others then out := out || 'ok 78 anything but a lesson or a round of repetition is rejected'::text; end;
+    reset role;
+    perform set_config('request.jwt.claims', jsonb_build_object('sub', a, 'role', 'authenticated')::text, true);
+    begin
+      set local role authenticated;
+      select count(*) into n from public.language_states;
+      update public.language_states set data = '{}' where user_id = b;
+      get diagnostics i = row_count;
+      out := out || (case when n = 0 and i = 0 then 'ok' else 'FAIL (' || n || '/' || i || ')' end || ' 79 nobody sees or changes the state of someone else');
+    end;
+    reset role;
+    begin set local role authenticated; insert into public.language_states (user_id, data) values (b, '{}'); out := out || 'FAIL 80 a state could be created for someone else'::text;
+    exception when insufficient_privilege or unique_violation then out := out || 'ok 80 a state can only be created for oneself'::text; end;
+    reset role;
+    perform set_config('request.jwt.claims', '{"role":"anon"}', true);
+    begin set local role anon; perform 1 from public.language_states limit 1; out := out || 'FAIL 81 anon could read language states'::text;
+    exception when insufficient_privilege then out := out || 'ok 81 anon cannot read language states'::text; end;
+    reset role;
+    begin set local role anon; perform public.language_done('lesson'); out := out || 'FAIL 82 anon could earn XP'::text;
+    exception when insufficient_privilege then out := out || 'ok 82 anon cannot call language_done'::text; end;
+    reset role;
+    select count(*) into n from pg_catalog.pg_constraint where conrelid = 'public.language_states'::regclass and confrelid = 'auth.users'::regclass and confdeltype = 'c';
+    out := out || (case when n = 1 then 'ok' else 'FAIL' end || ' 83 the state goes with the account (on delete cascade)');
+  end;
+
   raise exception E'TEST RESULTS (everything rolled back)\n%', array_to_string(out, E'\n');
 end $$;

@@ -39,6 +39,7 @@ Fällt im Live-Modus eine Anfrage aus, zeigt die App einen Fehlerbildschirm mit 
 | `question_progress` | aktueller Lernstand je Frage (zuletzt richtig, Wiederholungsfach, Fälligkeit) | nur Server |
 | `question_reactions` | Like, Merken, Kein Interesse, Melden je Frage | Nutzer (eigene Zeilen) |
 | `video_progress` | Aufrufe, Abschlüsse, Like, Merken, Ausblenden, Melden je Video | Nutzer (eigene Zeilen) |
+| `language_states` | Sprachreise: geschaffte Lektionen und Wiederholungsfächer der Wörter als JSON (Abschnitt 166) | Nutzer (eigene Zeile); Tageszähler nur Server |
 
 Gesamt-XP und Wochen-XP sind Summen über `daily_activity` – es gibt keinen zweiten XP-Zähler, der abweichen könnte.
 
@@ -50,6 +51,7 @@ Gesamt-XP und Wochen-XP sind Summen über `daily_activity` – es gibt keinen zw
 | `complete_daily_challenge(local_date)` | Bonus (4 XP je richtiger Antwort, +10 bei 5/5) aus den ersten fünf Daily-Antworten des Tages, einmal täglich |
 | `get_my_state(local_date, locale)` | kompletter Stand zum Wiederherstellen auf jedem Gerät; Lösungen nur für bereits beantwortete Fragen |
 | `delete_my_account()` | löscht Konto und alle zugehörigen Zeilen |
+| `language_done(kind, local_date)` | zählt eine geschaffte Lektion oder Wiederholung der Sprachreise für Tagesziel, Streak und XP, mit Obergrenze je Tag (Abschnitt 166) |
 
 XP-Regeln: erste richtige Antwort 10 × Schwierigkeit („Stimmt das?" 5), falsch 0; fällige Wiederholung richtig 5; erneutes Üben 0. Wiederholungen nach 10 Minuten, 1, 3, 7, 21 Tagen. Das mitgeschickte Gerätedatum darf höchstens einen Tag vom Serverdatum abweichen (Zeitzonen), sonst zählt das Serverdatum.
 
@@ -1406,3 +1408,17 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Anlass**: Hinweis #37 – bei den Personen-Clips stand die fertige Zeitleiste (das Standbild) schon hinter der Frage. Der Betreiber hat „ruhiger Hintergrund“ gewählt.
 - **Änderung** (`components/ClipPlayer.tsx`, `calm` und `covered`): Solange die Frage offen ist, zeigt der Clip nur einen dunklen Verlauf in der Farbe des Bereichs (`clip-calm`), weder Standbild noch erstes Videobild. Lädt der Clip nach dem Tipp noch, bleibt der Verlauf stehen, damit das Standbild nicht kurz aufblitzt. Gilt für alle Clips mit offener Frage, im Feed, auf der Clip-Seite und in der Suche. Clips ohne Frage oder mit beantworteter Frage behalten ihr Standbild.
 - Keine Datenbank-Änderung. Test: `e2e/clips.spec.ts` (Hinweis #37).
+
+## 166. Sprachreise: Sprachen lernen (1.1.2027)
+
+- **Was**: neuer Bereich unter Entdecken → „Sprachreise“ (`/languages/`, `app/languages/page.tsx`). Von Deutsch aus lernt man Spanisch, Französisch und Englisch, von Englisch aus Spanisch, Französisch und Deutsch (`coursesFor` in `lib/languages.ts`). Zehn Stationen je Sprache, jede mit einer Stadt und einer Tatsache über sie und vier Lektionen zu je sechs Wörtern und zwei Sätzen. Wer etwas schon kann, überspringt mit einem Test alle Stationen bis zu dieser (zwölf Fragen, höchstens zwei Fehler). Für Englisch gibt es außerdem 24 falsche Freunde und 24 Redewendungen in je vier Lektionen.
+- **Lektion** (`components/languages/Player.tsx` und `Steps.tsx`): 17 bis 21 Schritte, etwa drei Minuten. Ein neues Wort wird mit Bild, Stimme und Beispielsatz gezeigt, dann gefragt: Bedeutung wählen, hören und erkennen, Paare finden, Satz bauen, Lücke füllen, schreiben. Was falsch war, kommt am Ende noch einmal. Beim Schreiben zählen ein fehlender Akzent, ein fehlender Artikel und ein einzelner Tippfehler als richtig, mit Hinweis; ein falscher Artikel oder ein anderes Wort des Kurses nicht (`checkTyped`).
+- **Wiederholung**: dieselben Abstände wie bei den Fragen (`BOX_MS`: 10 Minuten, 1, 3, 7, 21 Tage). In einer Runde wird jede erste Antwort sofort gespeichert, Abbrechen verliert nichts. Fällige Wörter stehen auf der Seite oben, unter Entdecken und in der Bibliothek („Weiterlernen“).
+- **Feed**: eigene Kartenart `language` (`components/languages/LanguageCard.tsx`): drei Fragen, danach eine Tatsache über eine Station. Nur für Leute, die eine Sprache lernen; abschaltbar unten auf der Seite. Antworten zählen für die Wiederholung, nicht für XP. Karte und Wortlisten werden erst geladen, wenn sie gebraucht werden (`lib/languages-content.ts`).
+- **Inhalte** (`content/languages/*.json`): 240 Wörter und 80 Sätze in vier Sprachen, zehn Stationen mit 40 Städten. Eigene Texte, mit KI geschrieben. `scripts/content/verify-languages.mjs` vergleicht sie: `--words` mit dem Wiktionary (705 von 720 Grundformen auf der Seite des deutschen Wortes gefunden; was fehlt, von Hand beurteilt), `--extras` ebenso für falsche Freunde und Redewendungen, `--places` sucht die Belege der Städte wörtlich in der deutschen Wikipedia (40 von 40 gefunden; Belege in `content/_batches/2027-01-sprachreise-orte.mjs`). Muttersprachler haben nichts davon geprüft; das steht auch auf der Seite.
+- **Stimme** (`lib/speech.ts`): Sprachausgabe des Geräts, nur Stimmen, die auf dem Gerät liegen (`localService`). So verlässt kein Text das Gerät. Ohne passende Stimme fallen Vorlesen und Hörübungen weg, die Seite sagt es. Kein Mikrofon.
+- **Bilder**: Emoji des Geräts (sehen deshalb je nach Gerät anders aus), Ziffern und einige kleine eigene Zeichnungen: Fenster, Tisch, Preisschilder, Kalenderblätter (`components/languages/Picture.tsx`).
+- **Geräteübergreifend**: Tabelle `language_states`, gebaut wie `book_states` (ein JSON je Konto, nur die eigene Zeile, höchstens 60 kB). Beim Start werden Gerät und Konto zusammengeführt (`mergeLanguages`: geschaffte Lektionen zählen immer, je Wort die spätere Antwort), Änderungen nach 1,2 s geschrieben. Gespeichert werden Lektionen und Fächer, nie das Getippte; mit dem Konto wird die Zeile gelöscht.
+- **XP**: Funktion `language_done(p_kind, p_local_date)`. Eine neue Lektion bringt 10 XP und zählt wie fünf Antworten für Tagesziel und Streak, eine Wiederholung 5 XP und drei Antworten. Der Server kann die Antworten nicht prüfen (die Wörter liegen auf dem Gerät), deshalb höchstens 60 XP am Tag; nach 30 Lektionen und Runden zählt nichts mehr.
+- **Migration**: `supabase/migrations/20270101150000_language_journey.sql` (nur Ergänzungen: eine Tabelle, eine Funktion).
+- **Tests**: `tests/languages.test.ts` (Inhalte, eindeutige Antworten in allen sechs Kursen, getippte Antworten, Wiederholung, Zusammenführen), `e2e/languages.spec.ts`, Sicherheitstest Punkte 72–83.

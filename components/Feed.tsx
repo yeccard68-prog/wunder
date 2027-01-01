@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { Bookmark, Check, ChevronDown, Clapperboard, HelpCircle, Shapes } from "lucide-react";
 import AnimationPlayer from "@/components/anim/AnimationPlayer";
 import InsightCard from "@/components/books/InsightCard";
@@ -27,6 +27,7 @@ import PuzzleCard from "./PuzzleCard";
 import RoundCard from "./RoundCard";
 
 const PAGE = 6;
+const LanguageCard = lazy(() => import("./languages/LanguageCard")); // only for people who are learning a language
 
 /** True while at least `ratio` of the element is on screen; `near` already a screen earlier. */
 function useOnScreen(ratio: number) {
@@ -210,6 +211,7 @@ function Entry({ entry, fill }: { entry: FeedEntry; fill?: boolean }) {
   if (entry.kind === "exercise") return <ExerciseCard exercise={entry.exercise} />;
   if (entry.kind === "round") return <RoundCard round={entry} />;
   if (entry.kind === "game") return <GameCard game={entry.game} />;
+  if (entry.kind === "language") return <Suspense fallback={<div className="card min-h-80" />}><LanguageCard bite={entry.bite} /></Suspense>;
   if (entry.kind === "item") return <KnowledgeCard item={entry.item} reason={t(entry.reason, entry.vars)} />;
   if (entry.kind === "clip") return <ClipCard clip={entry.clip} fill={fill} />;
   if (entry.kind === "insight") return <InsightCard book={entry.book} idea={entry.idea} standalone />;
