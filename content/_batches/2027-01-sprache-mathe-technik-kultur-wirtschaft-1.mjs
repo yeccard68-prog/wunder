@@ -1,4 +1,4 @@
-// Content batch (1.1.2027): 60 questions – Weltraum ws213–ws224, Musik mk210–mk222, Kunst kn214–kn223, Erde eg177–eg189, Tiere ti239–ti250.
+// Content batch (1.1.2027): 60 questions – Sprache l216–l225, Mathe m194–m203, Technik t179–t188, Kultur cu172–cu181, Wirtschaft e213–e222, Unternehmen b238–b247.
 // Checked against all questions and facts for duplicates. Quotes checked by verify-evidence.mjs.
 //   node scripts/content/verify-evidence.mjs content/_batches/2027-01-sprache-mathe-technik-kultur-wirtschaft-1.mjs && node scripts/content/apply-batch.mjs content/_batches/2027-01-sprache-mathe-technik-kultur-wirtschaft-1.mjs
 import { balance } from "./_balance.mjs";

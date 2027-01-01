@@ -147968,5 +147968,2465 @@
         "explanation": "Martin Löffelholz drew it in 1505 in a book full of technical ideas. In offices, bookkeepers went on working standing up for a long time, probably until the 18th century. Around 1840 there were office chairs with springs, and a chair from 1849 could turn."
       }
     }
+  },
+  {
+    "id": "ws225",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was brachte die Raumsonde „Stardust“ im Januar 2006 zur Erde zurück?",
+    "options": [
+      "Eis vom Südpol des Mondes",
+      "Ein Stück von einem Marsfelsen",
+      "Staub aus der Hülle eines Kometen",
+      "Gas aus der Atmosphäre des Jupiter"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Name ist Englisch und bedeutet „Sternenstaub“. Die Sonde flog durch die Hülle des Kometen Wild 2. Blöcke aus Aerogel, einem federleichten Stoff, fingen dabei winzige Teilchen auf. Auch Staub aus dem Raum zwischen den Sternen wollte man so einsammeln.",
+    "difficulty": 2,
+    "tags": [
+      "Raumsonde",
+      "Komet",
+      "Staub"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Stardust (Raumsonde)",
+    "source_url": "https://de.wikipedia.org/wiki/Stardust (Raumsonde)",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did the Stardust space probe bring back to Earth in January 2006?",
+        "options": [
+          "Ice from the Moon’s south pole",
+          "A piece of Martian rock",
+          "Dust from the cloud around a comet",
+          "Gas from Jupiter’s atmosphere"
+        ],
+        "explanation": "The probe flew through the cloud around comet Wild 2. Blocks of aerogel, a material as light as a feather, caught tiny particles on the way. The plan was also to collect dust from the space between the stars."
+      }
+    }
+  },
+  {
+    "id": "ws226",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was besagt die Idee der Panspermie?",
+    "options": [
+      "Jeder Stern hat einen Zwilling",
+      "Alle Planeten entstanden am selben Tag",
+      "Im Weltall wird es immer wärmer",
+      "Leben kam aus dem All auf die Erde"
+    ],
+    "correct_index": 3,
+    "explanation": "Einfache Lebensformen könnten demnach große Strecken durchs All zurückgelegt haben, zum Beispiel in Gestein. Der Name kommt aus dem Griechischen und heißt so viel wie „All-Saat“. Bewiesen ist das nicht: Die meisten Fachleute halten es für reine Spekulation.",
+    "difficulty": 2,
+    "tags": [
+      "Leben",
+      "Theorie",
+      "Erde"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Panspermie",
+    "source_url": "https://de.wikipedia.org/wiki/Panspermie",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the idea of panspermia say?",
+        "options": [
+          "Every star has a twin",
+          "All the planets formed on the same day",
+          "Space is getting warmer and warmer",
+          "Life came to Earth from space"
+        ],
+        "explanation": "According to this idea, simple forms of life may have travelled great distances through space, for example inside rock. The name comes from Greek and means something like ‘seeds of everything’. It has not been proved: most experts regard it as pure speculation."
+      }
+    }
+  },
+  {
+    "id": "ws227",
+    "kind": "question",
+    "category_id": "space",
+    "question": "2019 wuchs in einem Behälter auf der Rückseite des Mondes etwas. Welche Pflanze keimte dort als Erste?",
+    "options": [
+      "Die Baumwolle",
+      "Die Kartoffel",
+      "Der Raps",
+      "Die Sonnenblume"
+    ],
+    "correct_index": 0,
+    "explanation": "Am 3. Januar 2019 landete die chinesische Sonde Chang’e 4 auf der Rückseite des Mondes. Vier Tage später spross in ihrem Behälter die Baumwolle. Auch Samen von Kartoffeln und Raps waren dabei, dazu Hefe und Eier von Taufliegen.",
+    "difficulty": 2,
+    "tags": [
+      "Mond",
+      "Pflanzen",
+      "Chang’e 4"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Chang’e 4",
+    "source_url": "https://de.wikipedia.org/wiki/Chang’e 4",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 2019 something grew in a container on the far side of the Moon. Which plant was the first to sprout there?",
+        "options": [
+          "Cotton",
+          "Potato",
+          "Rapeseed",
+          "Sunflower"
+        ],
+        "explanation": "On 3 January 2019 the Chinese probe Chang’e 4 landed on the far side of the Moon. Four days later the cotton sprouted in its container. Potato and rapeseed seeds were on board too, along with yeast and fruit fly eggs."
+      }
+    }
+  },
+  {
+    "id": "ws228",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Das Weltall dehnt sich immer schneller aus. Wie nennen Forscher die unbekannte Ursache dafür?",
+    "options": [
+      "Kosmischer Wind",
+      "Dunkle Energie",
+      "Schwarze Strahlung",
+      "Große Leere"
+    ],
+    "correct_index": 1,
+    "explanation": "Was genau dahintersteckt, weiß niemand, und direkt nachgewiesen ist sie auch nicht. In den heutigen Modellen macht sie trotzdem 68,3 Prozent des Universums aus. Sichtbare Materie, aus der auch Sterne und Planeten bestehen, kommt nur auf 4,9 Prozent.",
+    "difficulty": 2,
+    "tags": [
+      "Universum",
+      "Dunkle Energie",
+      "Kosmologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dunkle Energie",
+    "source_url": "https://de.wikipedia.org/wiki/Dunkle Energie",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Space is expanding faster and faster. What do researchers call the unknown cause?",
+        "options": [
+          "Cosmic wind",
+          "Dark energy",
+          "Black radiation",
+          "The great void"
+        ],
+        "explanation": "Nobody knows exactly what it is, and it has not been detected directly. Even so, in today’s models it makes up 68.3 per cent of the universe. Visible matter, which stars and planets are made of, accounts for only 4.9 per cent."
+      }
+    }
+  },
+  {
+    "id": "ws229",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Die Raumsonde Ulysses sollte über die Pole der Sonne fliegen. Warum flog sie zuerst zum Jupiter?",
+    "options": [
+      "Jupiter sollte ihr Schatten spenden",
+      "Auf dem Jupiter wurde sie aufgetankt",
+      "Jupiter lenkte sie in die richtige Bahn",
+      "Man hatte die Planeten verwechselt"
+    ],
+    "correct_index": 2,
+    "explanation": "Beim Vorbeiflug lenkte der Jupiter die Sonde um. So gelangte sie als erste Raumsonde aus der Ebene der Planeten hinaus und über die Pole der Sonne. Ulysses wurde von Europa und den USA gemeinsam betrieben und startete am 6. Oktober 1990.",
+    "difficulty": 3,
+    "tags": [
+      "Sonne",
+      "Jupiter",
+      "Raumsonde"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ulysses (Raumsonde)",
+    "source_url": "https://de.wikipedia.org/wiki/Ulysses (Raumsonde)",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Ulysses space probe was meant to fly over the poles of the Sun. Why did it go to Jupiter first?",
+        "options": [
+          "Jupiter was supposed to give it shade",
+          "It was refuelled on Jupiter",
+          "Jupiter steered it onto the right path",
+          "Someone had mixed up the planets"
+        ],
+        "explanation": "As the probe flew past, Jupiter changed its course. This made Ulysses the first probe to leave the plane of the planets and pass over the Sun’s poles. It was a joint project of Europe and the USA and was launched on 6 October 1990."
+      }
+    }
+  },
+  {
+    "id": "ws230",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was passiert vielen Menschen bei ihrem ersten Flug ins All?",
+    "options": [
+      "Ihnen wird übel",
+      "Ihre Haare werden grün",
+      "Sie werden winzig klein",
+      "Sie vergessen ihren Namen"
+    ],
+    "correct_index": 0,
+    "explanation": "Das heißt Raumkrankheit und ähnelt der Seekrankheit. Der Gleichgewichtssinn kommt in der Schwerelosigkeit durcheinander. Beim Space Shuttle traf es etwa 70 Prozent der Neulinge. Nach einigen Tagen hat sich der Körper meist daran gewöhnt.",
+    "difficulty": 1,
+    "tags": [
+      "Astronauten",
+      "Schwerelosigkeit",
+      "Körper"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Raumkrankheit",
+    "source_url": "https://de.wikipedia.org/wiki/Raumkrankheit",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens to many people on their first flight into space?",
+        "options": [
+          "They feel sick",
+          "Their hair turns green",
+          "They become tiny",
+          "They forget their name"
+        ],
+        "explanation": "It is called space sickness and is similar to seasickness. Without gravity to guide it, the sense of balance gets confused. About 70 per cent of Space Shuttle astronauts had it on their first flight. After a few days the body has usually got used to it."
+      }
+    }
+  },
+  {
+    "id": "ws231",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Wie nennt man eine Sternschnuppe, die heller leuchtet als die Venus?",
+    "options": [
+      "Nordlicht",
+      "Feuerkugel",
+      "Kometenschweif",
+      "Morgenstern"
+    ],
+    "correct_index": 1,
+    "explanation": "Man sagt auch Bolide. Gewöhnliche Sternschnuppen entstehen aus Körnchen, die nur so groß sind wie Staub. Hinter einer Feuerkugel steckt ein dickerer Brocken von mehr als einem Zentimeter. Manchmal fällt ein Teil davon als Meteorit auf die Erde.",
+    "difficulty": 2,
+    "tags": [
+      "Sternschnuppe",
+      "Meteor",
+      "Himmel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bolide (Meteor)",
+    "source_url": "https://de.wikipedia.org/wiki/Bolide (Meteor)",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do we call a shooting star that shines brighter than Venus?",
+        "options": [
+          "A northern light",
+          "A fireball",
+          "A comet tail",
+          "A morning star"
+        ],
+        "explanation": "Another word for it is bolide. Ordinary shooting stars come from grains no bigger than dust. A fireball is caused by a larger chunk, more than a centimetre across. Sometimes part of it falls to Earth as a meteorite."
+      }
+    }
+  },
+  {
+    "id": "ws232",
+    "kind": "question",
+    "category_id": "space",
+    "question": "1977 fing ein Radioteleskop ein rätselhaftes Signal auf. Warum heißt es bis heute „Wow!-Signal“?",
+    "options": [
+      "Das Teleskop trug den Namen „Wow!“",
+      "Es klang im Lautsprecher wie ein „Wow!“",
+      "Ein Forscher schrieb „Wow!“ auf den Ausdruck",
+      "Eine Zeitung hatte dazu ein Rätsel gemacht"
+    ],
+    "correct_index": 2,
+    "explanation": "Er war so verblüfft, dass er die Stelle mit Rotstift umrandete und „Wow!“ an den Rand schrieb. Das Signal kam aus Richtung des Sternbilds Schütze. Woher es wirklich stammt, ist bis heute ungeklärt. Das Teleskop hieß übrigens „Big Ear“, großes Ohr.",
+    "difficulty": 2,
+    "tags": [
+      "Radioteleskop",
+      "Signal",
+      "Rätsel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wow!-Signal",
+    "source_url": "https://de.wikipedia.org/wiki/Wow!-Signal",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1977 a radio telescope picked up a puzzling signal. Why is it still called the ‘Wow! signal’?",
+        "options": [
+          "The telescope was named ‘Wow!’",
+          "It sounded like ‘Wow!’ over the loudspeaker",
+          "A researcher wrote ‘Wow!’ on the printout",
+          "A newspaper had turned it into a riddle"
+        ],
+        "explanation": "He was so amazed that he circled the spot in red pen and wrote ‘Wow!’ in the margin. The signal came from the direction of the constellation Sagittarius. Where it really came from is still unexplained. The telescope, by the way, was called Big Ear."
+      }
+    }
+  },
+  {
+    "id": "ws233",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Auf manchen Nachtfotos ziehen alle Sterne lange Striche über den Himmel. Woran liegt das?",
+    "options": [
+      "Der Mond zieht die Sterne hinter sich her",
+      "Die Sterne fallen in dieser Nacht herunter",
+      "Der Wind verweht das Licht der Sterne",
+      "Die Erde dreht sich während der Aufnahme"
+    ],
+    "correct_index": 3,
+    "explanation": "Bei solchen Bildern steht die Kamera still und nimmt sehr lange auf. Weil sich die Erde dreht, scheinen die Sterne dabei im Kreis zu wandern. Ist die Aufnahme nur kurz, bleiben sie einfache Punkte.",
+    "difficulty": 1,
+    "tags": [
+      "Sterne",
+      "Fotografie",
+      "Erddrehung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Strichspuraufnahme",
+    "source_url": "https://de.wikipedia.org/wiki/Strichspuraufnahme",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In some night photos all the stars draw long streaks across the sky. Why is that?",
+        "options": [
+          "The Moon drags the stars along behind it",
+          "The stars are falling down that night",
+          "The wind blows the starlight away",
+          "The Earth turns while the photo is being taken"
+        ],
+        "explanation": "For pictures like these the camera stands still and records for a very long time. Because the Earth is turning, the stars seem to move in circles. With a short exposure they stay simple dots."
+      }
+    }
+  },
+  {
+    "id": "ws234",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Seit 1971 gibt es auf dem Mond ein kleines Kunstwerk. Was stellt es dar?",
+    "options": [
+      "Einen Menschen im Raumanzug",
+      "Eine Taube mit Ölzweig",
+      "Eine lachende Sonne",
+      "Ein Segelschiff mit Flagge"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Figur heißt „Fallen Astronaut“, gefallener Astronaut. Sie ist aus Aluminium und nur 8,4 Zentimeter groß. Die Besatzung von Apollo 15 ließ sie dort zurück, zusammen mit einer Tafel. Beides erinnert an vierzehn verstorbene Raumfahrer aus den USA und der Sowjetunion.",
+    "difficulty": 2,
+    "tags": [
+      "Mond",
+      "Kunst",
+      "Apollo 15"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fallen Astronaut",
+    "source_url": "https://de.wikipedia.org/wiki/Fallen Astronaut",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Since 1971 there has been a small work of art on the Moon. What does it show?",
+        "options": [
+          "A person in a spacesuit",
+          "A dove with an olive branch",
+          "A laughing sun",
+          "A sailing ship with a flag"
+        ],
+        "explanation": "The figure is called Fallen Astronaut. It is made of aluminium and is only 8.4 centimetres tall. The crew of Apollo 15 left it there together with a plaque. Both commemorate fourteen space travellers from the USA and the Soviet Union who had died."
+      }
+    }
+  },
+  {
+    "id": "ns163",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Die Große Spinnen-Ragwurz ist eine Orchidee. Womit lockt ihre Blüte männliche Sandbienen an?",
+    "options": [
+      "Sie leuchtet in der Dämmerung",
+      "Sie hält besonders viel Nektar bereit",
+      "Sie duftet wie ein Bienenweibchen",
+      "Sie summt leise im Wind"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Blüte ahmt den Lockstoff der Weibchen nach. Auf der Suche nach einem Weibchen landen die Männchen auf ihr und bestäuben sie dabei. Solche Täuschungen heißen Mimikry. Auch harmlose Tiere nutzen sie, wenn sie wehrhafte Tiere nachahmen.",
+    "difficulty": 2,
+    "tags": [
+      "Orchideen",
+      "Bienen",
+      "Mimikry"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mimikry",
+    "source_url": "https://de.wikipedia.org/wiki/Mimikry",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The early spider orchid has a trick for attracting male mining bees. What does its flower do?",
+        "options": [
+          "It glows at dusk",
+          "It offers plenty of nectar",
+          "It smells like a female bee",
+          "It hums softly in the wind"
+        ],
+        "explanation": "The flower copies the scent that females use to attract males. Looking for a female, the males land on the flower and pollinate it. Deceptions like this are called mimicry. Harmless animals use it too when they imitate animals that can defend themselves."
+      }
+    }
+  },
+  {
+    "id": "ns164",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Eine Idee der Evolutionsforschung ist nach der Roten Königin aus „Alice hinter den Spiegeln“ benannt. Was sagt die Königin zu Alice?",
+    "options": [
+      "Man muss schlafen, um etwas zu lernen",
+      "Man muss schrumpfen, um etwas Großes zu sehen",
+      "Man muss schweigen, um gehört zu werden",
+      "Man muss rennen, um am selben Fleck zu bleiben"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Red-Queen-Hypothese überträgt das auf die Natur: Arten müssen sich ständig weiterentwickeln, nur um mit der Konkurrenz mitzuhalten. So entsteht ein Wettrüsten, zum Beispiel zwischen Jägern und ihrer Beute.",
+    "difficulty": 3,
+    "tags": [
+      "Evolution",
+      "Alice",
+      "Wettrüsten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Red-Queen-Hypothese",
+    "source_url": "https://de.wikipedia.org/wiki/Red-Queen-Hypothese",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "An idea in evolutionary research is named after the Red Queen from ‘Through the Looking-Glass’. What does the queen tell Alice?",
+        "options": [
+          "You must sleep to learn something",
+          "You must shrink to see something big",
+          "You must keep quiet to be heard",
+          "You must run to stay in the same place"
+        ],
+        "explanation": "The Red Queen hypothesis applies this to nature: species have to keep evolving just to keep up with the competition. The result is an arms race, for example between hunters and their prey."
+      }
+    }
+  },
+  {
+    "id": "ns165",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Seit 2020 kennt man einen essbaren Stromerzeuger, der eine kleine Lampe zum Leuchten bringt. Woraus besteht er?",
+    "options": [
+      "Aus einem Brötchen mit Salat",
+      "Aus einer Tafel Schokolade",
+      "Aus einer gefrorenen Banane",
+      "Aus einem Teller Nudeln"
+    ],
+    "correct_index": 0,
+    "explanation": "Wenn sich zwei verschiedene Materialien berühren, können sie sich elektrisch aufladen. Reiben muss man sie dafür nicht einmal. Trotzdem spricht man von Reibungselektrizität. Thales von Milet beschrieb sie schon um 550 v. Chr. an Bernstein.",
+    "difficulty": 2,
+    "tags": [
+      "Strom",
+      "Elektrizität",
+      "Brötchen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Reibungselektrizität",
+    "source_url": "https://de.wikipedia.org/wiki/Reibungselektrizität",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Since 2020 we have known about an edible generator that can light up a small lamp. What is it made of?",
+        "options": [
+          "A bread roll with lettuce",
+          "A bar of chocolate",
+          "A frozen banana",
+          "A plate of pasta"
+        ],
+        "explanation": "When two different materials touch, they can become electrically charged. You do not even have to rub them together. Still, the effect is known as frictional electricity. Thales of Miletus described it in amber as early as around 550 BC."
+      }
+    }
+  },
+  {
+    "id": "ns166",
+    "kind": "question",
+    "category_id": "science",
+    "question": "„Königswasser“ ist ein Gemisch aus zwei Säuren. Woher hat es seinen Namen?",
+    "options": [
+      "Ein König ließ es erfinden",
+      "Es löst Gold auf, den „König der Metalle“",
+      "Es färbt Stoffe königsblau",
+      "Nur Könige durften darin baden"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Gemisch besteht aus Salzsäure und Salpetersäure. Entdeckt wurde es auf der Suche nach Trinkgold, also nach trinkbarem Gold. Auf Lateinisch heißt es „aqua regia“.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Gold",
+      "Säuren"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Königswasser",
+    "source_url": "https://de.wikipedia.org/wiki/Königswasser",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Aqua regia’, Latin for ‘royal water’, is a mixture of two acids. Where does its name come from?",
+        "options": [
+          "A king had it invented",
+          "It dissolves gold, the ‘king of metals’",
+          "It dyes fabric royal blue",
+          "Only kings were allowed to bathe in it"
+        ],
+        "explanation": "The mixture consists of hydrochloric acid and nitric acid. It was discovered during the search for drinkable gold. In German it is called Königswasser, ‘king’s water’."
+      }
+    }
+  },
+  {
+    "id": "ns167",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Viele Pflanzen machen sich schon vor Sonnenaufgang für das Licht bereit. Woher wissen sie, dass es bald hell wird?",
+    "options": [
+      "Vom Tau auf den Blättern",
+      "Vom Gesang der Vögel",
+      "Von ihrer inneren Uhr",
+      "Von den Sternen am Himmel"
+    ],
+    "correct_index": 2,
+    "explanation": "Auch Menschen und viele Tiere haben so eine Uhr. Eine Runde dauert je nach Art meist 22 bis 25 Stunden. Damit sie trotzdem richtig geht, wird sie ständig nachgestellt, vor allem durch das Licht. Drei Forscher, die den Mechanismus bei Fruchtfliegen entschlüsselten, bekamen 2017 den Nobelpreis.",
+    "difficulty": 2,
+    "tags": [
+      "Innere Uhr",
+      "Pflanzen",
+      "Licht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Circadiane Rhythmik",
+    "source_url": "https://de.wikipedia.org/wiki/Circadiane Rhythmik",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many plants get ready for the light before the sun rises. How do they know that it will soon be light?",
+        "options": [
+          "From the dew on their leaves",
+          "From the birdsong",
+          "From their internal clock",
+          "From the stars in the sky"
+        ],
+        "explanation": "Humans and many animals have a clock like this too. One cycle usually takes 22 to 25 hours, depending on the species. To keep the right time all the same, it is constantly reset, above all by light. Three researchers who worked out the mechanism in fruit flies received the Nobel Prize in 2017."
+      }
+    }
+  },
+  {
+    "id": "ns168",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Manche Menschen sind blind, weil die Sehrinde im Gehirn nicht arbeitet. Was können einige von ihnen trotzdem?",
+    "options": [
+      "Durch dünne Wände hindurchsehen",
+      "Mit den Fingerspitzen Farben fühlen",
+      "Im Dunkeln eine Zeitung lesen",
+      "Ort oder Farbe von Dingen richtig angeben"
+    ],
+    "correct_index": 3,
+    "explanation": "Bewusst sehen sie dabei nichts. Trotzdem können sie auf das, was man ihnen zeigt, sinnvoll reagieren. Vermutlich gelangen Informationen vom Auge auf einem anderen Weg ins Gehirn. Das Phänomen heißt Blindsehen.",
+    "difficulty": 3,
+    "tags": [
+      "Gehirn",
+      "Sehen",
+      "Wahrnehmung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Blindsehen",
+    "source_url": "https://de.wikipedia.org/wiki/Blindsehen",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some people are blind because the visual cortex in their brain does not work. What can some of them still do?",
+        "options": [
+          "See through thin walls",
+          "Feel colours with their fingertips",
+          "Read a newspaper in the dark",
+          "Say correctly where a thing is or what colour it has"
+        ],
+        "explanation": "They do not consciously see anything. Even so, they can react sensibly to what they are shown. Information from the eye probably reaches the brain by another route. The phenomenon is called blindsight."
+      }
+    }
+  },
+  {
+    "id": "ns169",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Manche Straßenlampen leuchten kräftig orange-gelb. Welcher Stoff sorgt für diese Farbe?",
+    "options": [
+      "Natrium",
+      "Gold",
+      "Kupfer",
+      "Schwefel"
+    ],
+    "correct_index": 0,
+    "explanation": "In diesen Lampen leuchtet Natriumdampf. Für orange-gelbes Licht ist unser Auge besonders empfindlich. Das Licht hat noch einen Vorteil: Es lockt weniger Insekten an.",
+    "difficulty": 2,
+    "tags": [
+      "Licht",
+      "Natrium",
+      "Insekten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Natriumdampflampe",
+    "source_url": "https://de.wikipedia.org/wiki/Natriumdampflampe",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some street lamps give off a strong orange-yellow light. Which substance causes this colour?",
+        "options": [
+          "Sodium",
+          "Gold",
+          "Copper",
+          "Sulphur"
+        ],
+        "explanation": "Sodium vapour glows inside these lamps. Our eyes are particularly sensitive to orange-yellow light. It has another advantage: it attracts fewer insects."
+      }
+    }
+  },
+  {
+    "id": "ns170",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Vögel und Fledermäuse können beide fliegen. Wie sind ihre Flügel entstanden?",
+    "options": [
+      "Vögel erbten sie von Fledermäusen",
+      "Fledermäuse erbten sie von Vögeln",
+      "Unabhängig voneinander",
+      "Beide erbten sie von fliegenden Fischen"
+    ],
+    "correct_index": 2,
+    "explanation": "In der Evolution führen ähnliche Aufgaben oft zu ähnlichen Lösungen. Auch Augen gelten als Beispiel dafür. Dasselbe sieht man bei manchen Pflanzen in trockenen Gegenden: Sie ähneln sich, obwohl sie nicht verwandt sind.",
+    "difficulty": 2,
+    "tags": [
+      "Evolution",
+      "Flügel",
+      "Tiere"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Konvergenztheorie (Evolution)",
+    "source_url": "https://de.wikipedia.org/wiki/Konvergenztheorie (Evolution)",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Birds and bats can both fly. How did their wings come about?",
+        "options": [
+          "Birds inherited them from bats",
+          "Bats inherited them from birds",
+          "Independently of each other",
+          "Both inherited them from flying fish"
+        ],
+        "explanation": "In evolution, similar tasks often lead to similar solutions. Eyes are regarded as another example. The same can be seen in some plants from dry regions: they look alike although they are not related."
+      }
+    }
+  },
+  {
+    "id": "ns171",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Lange vor den ersten Flugzeugen war ein Gegenstand schon schneller als der Schall. Welcher?",
+    "options": [
+      "Der Flügel einer Windmühle",
+      "Die Kugel beim Kegeln",
+      "Das Rad einer Kutsche",
+      "Das Ende einer Peitsche"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Enden von Peitschen und Schleudern waren die ersten von Menschen gemachten Dinge, die die Schallgeschwindigkeit übertrafen. Bewegt sich etwas so schnell durch die Luft, entsteht eine Stoßwelle. Die hören wir als Knall.",
+    "difficulty": 2,
+    "tags": [
+      "Schall",
+      "Peitsche",
+      "Geschwindigkeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Überschallflug",
+    "source_url": "https://de.wikipedia.org/wiki/Überschallflug",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Long before the first aeroplanes, one object was already faster than sound. Which one?",
+        "options": [
+          "The sail of a windmill",
+          "A bowling ball",
+          "The wheel of a carriage",
+          "The tip of a whip"
+        ],
+        "explanation": "The ends of whips and slings were the first things made by people to go faster than the speed of sound. When something moves through the air that fast, it creates a shock wave. We hear it as a bang."
+      }
+    }
+  },
+  {
+    "id": "ns172",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Warum bekommen manche Menschen im Sommer mehr Sommersprossen?",
+    "options": [
+      "Sonne lässt Farbstoff in der Haut entstehen",
+      "Blütenstaub bleibt im Gesicht kleben",
+      "Die Haut setzt im Regen Rost an",
+      "Mücken hinterlassen kleine Punkte"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Farbstoff heißt Melanin. Im Winter verblassen die Flecken bei manchen Menschen oder verschwinden sogar ganz. Besonders oft haben Menschen mit blonden oder rötlichen Haaren Sommersprossen. In Österreich nennt man sie auch Gugerschecken.",
+    "difficulty": 1,
+    "tags": [
+      "Haut",
+      "Sonne",
+      "Sommersprossen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sommersprossen",
+    "source_url": "https://de.wikipedia.org/wiki/Sommersprossen",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why do some people get more freckles in summer?",
+        "options": [
+          "Sunlight makes pigment form in the skin",
+          "Pollen sticks to their faces",
+          "Their skin gets rusty in the rain",
+          "Mosquitoes leave little dots behind"
+        ],
+        "explanation": "The pigment is called melanin. In winter the spots fade in some people or even disappear completely. People with blond or reddish hair have freckles particularly often. In German they are called Sommersprossen, literally ‘summer sprouts’."
+      }
+    }
+  },
+  {
+    "id": "hg138",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im 17. Jahrhundert mussten manche Menschen zur Strafe eine „Schandmaske“ tragen. Wofür standen große Ohren an der Maske?",
+    "options": [
+      "Der Träger hatte gelauscht",
+      "Der Träger hatte verschlafen",
+      "Der Träger hatte falsch gesungen",
+      "Der Träger hatte Äpfel gestohlen"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Masken waren meist aus Metall und erinnerten an Tierköpfe. Eine heraushängende Zunge stand für Geschwätzigkeit. So machte man Leute bei kleineren Vergehen lächerlich. Oft standen sie mit der Maske am Pranger.",
+    "difficulty": 2,
+    "tags": [
+      "Strafe",
+      "Masken",
+      "Neuzeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schandmaske",
+    "source_url": "https://de.wikipedia.org/wiki/Schandmaske",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 17th century some people had to wear a ‘mask of shame’ as a punishment. What did big ears on the mask stand for?",
+        "options": [
+          "The wearer had eavesdropped",
+          "The wearer had overslept",
+          "The wearer had sung out of tune",
+          "The wearer had stolen apples"
+        ],
+        "explanation": "The masks were usually made of metal and looked like animal heads. A tongue hanging out stood for gossiping. This was a way of ridiculing people for minor offences. They often had to stand in the pillory with the mask on."
+      }
+    }
+  },
+  {
+    "id": "hg139",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Warum freuen sich Archäologen, wenn sie eine mittelalterliche Toilettengrube finden?",
+    "options": [
+      "Ritter versteckten dort ihr Gold",
+      "Vieles hat sich darin gut erhalten",
+      "Dort bewahrte man Landkarten auf",
+      "Darunter lagen oft Geheimgänge"
+    ],
+    "correct_index": 1,
+    "explanation": "In solche Latrinen warf man auch anderen Abfall. Weil dort Sauerstoff fehlte, sind selbst Dinge noch da, die sonst verrotten. Für Archäologen sind die Gruben deshalb wichtige Quellen.",
+    "difficulty": 2,
+    "tags": [
+      "Archäologie",
+      "Mittelalter",
+      "Latrine"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Toilette",
+    "source_url": "https://de.wikipedia.org/wiki/Toilette",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why are archaeologists pleased when they find a medieval toilet pit?",
+        "options": [
+          "Knights used to hide their gold there",
+          "Many things have survived well inside it",
+          "Maps were stored there",
+          "There were often secret passages underneath"
+        ],
+        "explanation": "Other rubbish was thrown into these latrines too. Because there was no oxygen, even things that would normally rot are still there. That makes the pits important sources for archaeologists."
+      }
+    }
+  },
+  {
+    "id": "hg140",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im 19. Jahrhundert schliefen Dienstmädchen in Großstädten oft auf einem „Hängeboden“. Was war das?",
+    "options": [
+      "Ein Holzbrett vor dem Küchenfenster",
+      "Eine Hängematte im Innenhof",
+      "Ein Bett im Schaufenster eines Ladens",
+      "Ein enger Raum über einer Zwischendecke"
+    ],
+    "correct_index": 3,
+    "explanation": "In hohen Wohnungen zog man über der Speisekammer, dem Bad oder dem Flur eine zusätzliche Decke ein. Darüber blieb gerade genug Platz zum Schlafen. Der Arbeitstag eines Dienstmädchens konnte mehr als 16 Stunden dauern.",
+    "difficulty": 3,
+    "tags": [
+      "Arbeit",
+      "Wohnen",
+      "Großstadt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dienstbote",
+    "source_url": "https://de.wikipedia.org/wiki/Dienstbote",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century, maids in big German cities often slept in a ‘Hängeboden’, a ‘hanging floor’. What was it?",
+        "options": [
+          "A wooden board outside the kitchen window",
+          "A hammock in the courtyard",
+          "A bed in a shop window",
+          "A cramped space above a false ceiling"
+        ],
+        "explanation": "In flats with high ceilings, an extra ceiling was put in above the larder, the bathroom or the hallway. The space above it was just big enough to sleep in. A maid’s working day could last more than 16 hours."
+      }
+    }
+  },
+  {
+    "id": "hg141",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Viele Taschenmesser haben neben der großen auch eine kleine Klinge. Wofür brauchte man so eine Klinge früher?",
+    "options": [
+      "Zum Nachschneiden von Schreibfedern",
+      "Zum Schälen von Kartoffeln",
+      "Zum Öffnen von Austern",
+      "Zum Spitzen von Zahnstochern"
+    ],
+    "correct_index": 0,
+    "explanation": "Früher schrieb man mit dem Kiel einer Vogelfeder, meist von einer Gans. Er musste immer wieder ein Stück gekürzt werden. Das ging am besten mit einem kleinen, scharfen „Federmesser“. Daran erinnert die kleine Klinge bis heute.",
+    "difficulty": 2,
+    "tags": [
+      "Schreiben",
+      "Werkzeug",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schreibfeder",
+    "source_url": "https://de.wikipedia.org/wiki/Schreibfeder",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many pocket knives have a small blade next to the big one. What was a blade like that once needed for?",
+        "options": [
+          "Trimming quill pens",
+          "Peeling potatoes",
+          "Opening oysters",
+          "Sharpening toothpicks"
+        ],
+        "explanation": "People used to write with the quill of a bird’s feather, usually a goose feather. It had to be cut back again and again. A small, sharp ‘penknife’ was best for the job. The small blade is a reminder of that to this day."
+      }
+    }
+  },
+  {
+    "id": "hg142",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Kamele trugen in der Antike Weihrauch aus Südarabien bis ans Mittelmeer. Wie lange dauerte die Reise?",
+    "options": [
+      "Etwa vier Tage",
+      "Etwa hundert Tage",
+      "Etwa zwei Wochen",
+      "Etwa zehn Jahre"
+    ],
+    "correct_index": 1,
+    "explanation": "So steht es bei antiken Autoren. Die Strecke vom heutigen Oman bis nach Gaza war rund 3.400 Kilometer lang. Der Weg heißt Weihrauchstraße. Auf ihm kamen auch Gewürze und Edelsteine aus Indien nach Norden.",
+    "difficulty": 2,
+    "tags": [
+      "Handel",
+      "Antike",
+      "Karawane"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Weihrauchstraße",
+    "source_url": "https://de.wikipedia.org/wiki/Weihrauchstraße",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In ancient times camels carried frankincense from southern Arabia to the Mediterranean. How long did the journey take?",
+        "options": [
+          "About four days",
+          "About a hundred days",
+          "About two weeks",
+          "About ten years"
+        ],
+        "explanation": "That is what ancient authors report. The route from present-day Oman to Gaza was around 3,400 kilometres long. It is known as the Incense Route. Spices and gemstones from India also travelled north along it."
+      }
+    }
+  },
+  {
+    "id": "hg143",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Nach 1658 wurden an Europas Höfen große Lockenperücken für Männer modern. Was hatte die Mode ausgelöst?",
+    "options": [
+      "Ein besonders kalter Winter",
+      "In ganz Europa fehlte es an Hüten",
+      "Frankreichs König hatte seine Haare verloren",
+      "Ein Gesetz gegen lange Haare"
+    ],
+    "correct_index": 2,
+    "explanation": "In jenem Jahr fielen dem König nach einem Fieber die Haare aus, und er trug fortan Perücke. Vorher hatten das nur Kahlköpfige getan. Nach 1700 puderte man die Perücken mit Mehl weiß. In Preußen gab es sogar eine Perückensteuer.",
+    "difficulty": 2,
+    "tags": [
+      "Mode",
+      "Perücken",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Perücke",
+    "source_url": "https://de.wikipedia.org/wiki/Perücke",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "After 1658 big curly wigs for men came into fashion at the courts of Europe. What had started the trend?",
+        "options": [
+          "A particularly cold winter",
+          "There was a shortage of hats all over Europe",
+          "The king of France had lost his hair",
+          "A law against long hair"
+        ],
+        "explanation": "In that year the king’s hair fell out after a fever, and from then on he wore a wig. Until then only bald men had done so. After 1700 wigs were powdered white with flour. In Prussia there was even a tax on wigs."
+      }
+    }
+  },
+  {
+    "id": "hg144",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Welche ist die längste Wasserstraße der Welt, die Menschen gebaut haben?",
+    "options": [
+      "Der Panamakanal in Mittelamerika",
+      "Der Suezkanal in Ägypten",
+      "Der Canal Grande in Venedig",
+      "Der Kaiserkanal in China"
+    ],
+    "correct_index": 3,
+    "explanation": "Er ist mehr als 1800 Kilometer lang und verband den Norden Chinas mit dem fruchtbaren Mündungsgebiet des Jangtsekiang. Die ältesten Teile entstanden schon vor mehr als 2.400 Jahren. Seit 2014 zählt der Kanal zum Welterbe.",
+    "difficulty": 2,
+    "tags": [
+      "China",
+      "Kanal",
+      "Rekord"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kaiserkanal",
+    "source_url": "https://de.wikipedia.org/wiki/Kaiserkanal",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which is the longest waterway in the world built by people?",
+        "options": [
+          "The Panama Canal in Central America",
+          "The Suez Canal in Egypt",
+          "The Canal Grande in Venice",
+          "The Grand Canal in China"
+        ],
+        "explanation": "It is more than 1,800 kilometres long and linked the north of China with the fertile delta of the Yangtze. The oldest sections were built more than 2,400 years ago. It has been a World Heritage Site since 2014."
+      }
+    }
+  },
+  {
+    "id": "hg145",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Ein Zeitungsartikel löste 1848 in Kalifornien einen Goldrausch aus. Womit verdiente der Verleger der Zeitung sein Geld?",
+    "options": [
+      "Mit Läden für Goldsucher",
+      "Mit einer eigenen Goldmine",
+      "Mit gefälschten Goldmünzen",
+      "Mit Wetten auf Goldfunde"
+    ],
+    "correct_index": 0,
+    "explanation": "Samuel Brannan besaß eine Zeitung und einen Laden. Nach den ersten Funden eröffnete er weitere Läden mit Waren für Goldschürfer. Dann schrieb seine Zeitung über das Gold. In einem einzigen Jahr kamen mehr als 80.000 Menschen.",
+    "difficulty": 2,
+    "tags": [
+      "Goldrausch",
+      "Kalifornien",
+      "Zeitung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Goldrausch",
+    "source_url": "https://de.wikipedia.org/wiki/Goldrausch",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1848 a newspaper article set off a gold rush in California. How did the newspaper’s publisher make his money?",
+        "options": [
+          "With shops for gold diggers",
+          "With a gold mine of his own",
+          "With fake gold coins",
+          "With bets on gold finds"
+        ],
+        "explanation": "Samuel Brannan owned a newspaper and a shop. After the first finds he opened more shops with goods for gold diggers. Then his newspaper wrote about the gold. More than 80,000 people came in a single year."
+      }
+    }
+  },
+  {
+    "id": "hg146",
+    "kind": "question",
+    "category_id": "history",
+    "question": "„Wenn du mich siehst, dann weine“ steht auf einem „Hungerstein“ in der Elbe. Wann taucht so ein Stein auf?",
+    "options": [
+      "Bei starkem Hochwasser",
+      "Bei großer Trockenheit",
+      "Bei Vollmond",
+      "Bei einem Gewitter"
+    ],
+    "correct_index": 1,
+    "explanation": "Hungersteine liegen im Flussbett und sind nur bei niedrigem Wasser zu sehen. Ihr Name erinnert daran, dass bei einer Dürre eine Hungersnot drohte. Viele tragen Jahreszahlen. Ihre Geschichte reicht bis ins 15. Jahrhundert zurück.",
+    "difficulty": 2,
+    "tags": [
+      "Fluss",
+      "Dürre",
+      "Elbe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hungerstein (Wasserstandsmarkierung)",
+    "source_url": "https://de.wikipedia.org/wiki/Hungerstein (Wasserstandsmarkierung)",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘If you see me, weep’ is carved into a ‘hunger stone’ in the River Elbe. When does a stone like this appear?",
+        "options": [
+          "During a big flood",
+          "During a severe drought",
+          "At full moon",
+          "During a thunderstorm"
+        ],
+        "explanation": "Hunger stones lie in the riverbed and can only be seen when the water is low. Their name recalls the famine that threatened people during a drought. Many of them bear dates. Their history goes back to the 15th century."
+      }
+    }
+  },
+  {
+    "id": "hg147",
+    "kind": "question",
+    "category_id": "history",
+    "question": "In Paris gab es schon ab 1617 eine Art Taxi. Wie kam man damit ans Ziel?",
+    "options": [
+      "Man saß in einer Schubkarre",
+      "Man ritt auf einem Mietesel",
+      "Man wurde in einer Sänfte getragen",
+      "Man fuhr auf einem Floß"
+    ],
+    "correct_index": 2,
+    "explanation": "Eine Sänfte ist ein Sitz an langen Stangen, den Träger durch die Straßen tragen. Ab 1688 konnte man sie auch in Berlin nutzen. Das Wort hat tatsächlich mit „sanft“ zu tun.",
+    "difficulty": 1,
+    "tags": [
+      "Verkehr",
+      "Paris",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sänfte",
+    "source_url": "https://de.wikipedia.org/wiki/Sänfte",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "As early as 1617 there was a kind of taxi in Paris. How did it take you where you wanted to go?",
+        "options": [
+          "You sat in a wheelbarrow",
+          "You rode a hired donkey",
+          "You were carried in a sedan chair",
+          "You travelled on a raft"
+        ],
+        "explanation": "A sedan chair is a seat on long poles that bearers carry through the streets. From 1688 they were used in Berlin as well. The German word for it, Sänfte, is related to ‘sanft’, which means ‘gentle’."
+      }
+    }
+  },
+  {
+    "id": "sp233",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Eissegeln sausen Boote auf Kufen über zugefrorene Seen. Warum werden sie dabei so schnell?",
+    "options": [
+      "Über Eis weht immer starker Wind",
+      "Unter dem Rumpf sitzt ein Motor",
+      "Auf dem Eis gibt es kaum Reibung",
+      "Die Seen sind leicht abschüssig"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Ursprünge liegen im Holland des 17. Jahrhunderts. Seeleute wollten ihre Boote auch im Winter nutzen und bauten ihnen Kufen unter den flachen Boden. Erst um 1850 segelten die Leute auch zum Vergnügen über das Eis.",
+    "difficulty": 2,
+    "tags": [
+      "Eis",
+      "Segeln",
+      "Winter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Eissegeln",
+    "source_url": "https://de.wikipedia.org/wiki/Eissegeln",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In ice sailing, boats on runners race across frozen lakes. Why do they go so fast?",
+        "options": [
+          "The wind is always strong over ice",
+          "There is an engine under the hull",
+          "There is hardly any friction on the ice",
+          "The lakes slope slightly downhill"
+        ],
+        "explanation": "Ice sailing goes back to 17th-century Holland. Sailors wanted to use their boats in winter too and fitted runners under the flat bottoms. It was not until around 1850 that people also sailed across the ice for fun."
+      }
+    }
+  },
+  {
+    "id": "sp234",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Mannschaftssport Jugger kämpfen Teams mit gepolsterten Stäben um einen Ball. Woher stammt das Spiel?",
+    "options": [
+      "Aus einem alten Märchen",
+      "Aus einem Ritterturnier",
+      "Aus einer Zirkusnummer",
+      "Aus einem Spielfilm"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Drehbuchautor dachte es sich für einen Film aus dem Jahr 1989 aus. Dort geht es brutal zu. Beim echten Jugger sind die „Pompfen“ genannten Stäbe dick gepolstert. Nach Geschlechtern getrennte Mannschaften gibt es nicht.",
+    "difficulty": 2,
+    "tags": [
+      "Mannschaftssport",
+      "Film",
+      "Jugger"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Jugger",
+    "source_url": "https://de.wikipedia.org/wiki/Jugger",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the team sport of jugger, teams fight over a ball with padded sticks. Where does the game come from?",
+        "options": [
+          "From an old fairy tale",
+          "From a knights’ tournament",
+          "From a circus act",
+          "From a feature film"
+        ],
+        "explanation": "The screenwriter made it up for a film from 1989. In the film the game is brutal. In real jugger the sticks are thickly padded. There are no separate teams for men and women."
+      }
+    }
+  },
+  {
+    "id": "sp235",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Roller Derby fahren zwei Teams auf Rollschuhen über eine ovale Bahn. Wie holt man Punkte?",
+    "options": [
+      "Man überrundet die Gegner",
+      "Man wirft einen Ball ins Tor",
+      "Man tanzt schwierige Figuren",
+      "Man sammelt Fähnchen ein"
+    ],
+    "correct_index": 0,
+    "explanation": "Für jeden überrundeten Gegner gibt es einen Punkt. Das darf aber nur eine Person pro Team, der „Jammer“. Man erkennt sie am Stern auf dem Helm. Beim ersten Rennen 1935 in Chicago gewann noch das Team, das am längsten durchhielt.",
+    "difficulty": 2,
+    "tags": [
+      "Rollschuhe",
+      "Punkte",
+      "Teamsport"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Roller Derby",
+    "source_url": "https://de.wikipedia.org/wiki/Roller Derby",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In roller derby two teams on roller skates race around an oval track. How do you score points?",
+        "options": [
+          "By lapping your opponents",
+          "By throwing a ball into a goal",
+          "By dancing difficult figures",
+          "By collecting little flags"
+        ],
+        "explanation": "There is a point for every opponent who is lapped. But only one person per team can do this, the ‘jammer’. You can tell who it is by the star on the helmet. In the first race, in Chicago in 1935, the winner was still the team that lasted the longest."
+      }
+    }
+  },
+  {
+    "id": "sp236",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Die „Seven Summits“ sind die höchsten Berge der sieben Kontinente. Warum kommen trotzdem mindestens neun Gipfel infrage?",
+    "options": [
+      "Zwei Berge wachsen noch immer",
+      "Die Grenzen der Kontinente sind umstritten",
+      "Zwei Gipfel sind genau gleich hoch",
+      "Zwei Gipfel liegen unter dem Meer"
+    ],
+    "correct_index": 1,
+    "explanation": "Wo hört Europa auf? Und gehört die Insel Neuguinea zu Australien? Je nach Antwort sind andere Berge die höchsten. Manche zählen den Mount Kosciuszko auf dem australischen Festland, andere den Puncak Jaya auf Neuguinea.",
+    "difficulty": 3,
+    "tags": [
+      "Bergsteigen",
+      "Kontinente",
+      "Gipfel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Seven Summits",
+    "source_url": "https://de.wikipedia.org/wiki/Seven Summits",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Seven Summits are the highest mountains on the seven continents. So why are there at least nine candidates?",
+        "options": [
+          "Two mountains are still growing",
+          "The borders of the continents are disputed",
+          "Two peaks are exactly the same height",
+          "Two peaks lie under the sea"
+        ],
+        "explanation": "Where does Europe end? And does the island of New Guinea belong to Australia? Depending on the answer, different mountains are the highest. Some people count Mount Kosciuszko on the Australian mainland, others Puncak Jaya in New Guinea."
+      }
+    }
+  },
+  {
+    "id": "sp237",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Was stapelt man beim Sport Stacking so schnell wie möglich?",
+    "options": [
+      "Stühle",
+      "Bücher",
+      "Becher",
+      "Pfannkuchen"
+    ],
+    "correct_index": 2,
+    "explanation": "Mit zwölf Bechern baut man Pyramiden auf und wieder ab, immer in einer bestimmten Reihenfolge. In den USA machen mehr als 20.000 Schulen dabei mit. Auf Deutsch heißt der Sport auch Sportstapeln.",
+    "difficulty": 1,
+    "tags": [
+      "Geschicklichkeit",
+      "Becher",
+      "Schule"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sport Stacking",
+    "source_url": "https://de.wikipedia.org/wiki/Sport Stacking",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do you stack as fast as you can in sport stacking?",
+        "options": [
+          "Chairs",
+          "Books",
+          "Cups",
+          "Pancakes"
+        ],
+        "explanation": "With twelve cups you build pyramids and take them down again, always in a certain order. In the USA more than 20,000 schools take part. The aim is to be as fast as possible without making mistakes."
+      }
+    }
+  },
+  {
+    "id": "sp238",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Wer erfand in den USA das Fahren mit BMX-Rädern?",
+    "options": [
+      "Zirkusleute, die neue Tricks suchten",
+      "Postboten, die es eilig hatten",
+      "Cowboys, denen die Pferde fehlten",
+      "Jugendliche, die vom Motocross träumten"
+    ],
+    "correct_index": 3,
+    "explanation": "Für ein eigenes Motorrad waren sie zu jung oder hatten nicht genug Geld. Also nahmen sie Fahrräder. BMX steht für „Bicycle Motocross“. Das X ist ein Kreuz, und das heißt auf Englisch „cross“.",
+    "difficulty": 2,
+    "tags": [
+      "Fahrrad",
+      "Motocross",
+      "Jugend"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: BMX",
+    "source_url": "https://de.wikipedia.org/wiki/BMX",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Who came up with riding BMX bikes in the USA?",
+        "options": [
+          "Circus people looking for new tricks",
+          "Postal workers who were in a hurry",
+          "Cowboys who had no horses",
+          "Young people who dreamed of motocross"
+        ],
+        "explanation": "They were too young for a motorbike of their own or did not have enough money for one. So they used bicycles. BMX stands for ‘bicycle motocross’. The X is a cross, just like the word."
+      }
+    }
+  },
+  {
+    "id": "sp239",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Wie hoch hängt der Korb beim Rollstuhlbasketball?",
+    "options": [
+      "Genauso hoch wie beim Basketball zu Fuß",
+      "Einen ganzen Meter tiefer",
+      "So hoch wie ein Küchentisch",
+      "Er steht auf dem Boden"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Korb hängt auf 3,05 Metern, und auch das Spielfeld ist gleich groß. Nur einzelne Regeln wurden an die Rollstühle angepasst. Damit es fair bleibt, werden unterschiedlich starke Behinderungen ausgeglichen.",
+    "difficulty": 1,
+    "tags": [
+      "Basketball",
+      "Rollstuhl",
+      "Regeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rollstuhlbasketball",
+    "source_url": "https://de.wikipedia.org/wiki/Rollstuhlbasketball",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How high is the basket in wheelchair basketball?",
+        "options": [
+          "Just as high as in basketball on foot",
+          "A whole metre lower",
+          "As high as a kitchen table",
+          "It stands on the floor"
+        ],
+        "explanation": "The basket is 3.05 metres high, and the court is the same size too. Only a few rules have been adapted to the wheelchairs. To keep things fair, a classification system evens out players’ different degrees of disability."
+      }
+    }
+  },
+  {
+    "id": "sp240",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Kopfballtischtennis wurde 2006 in einem Freibad erfunden. Wie kam es dazu?",
+    "options": [
+      "Der Bademeister wollte mitspielen",
+      "Die Schläger waren ins Wasser gefallen",
+      "Der Fußballplatz war besetzt",
+      "Das Netz war kaputtgegangen"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Tischtennisplatte daneben war aber frei. Also spielte man den Fußball-Kopfball einfach dort, über das Netz hinweg. Gespielt wird der Ball nur mit dem Kopf. Inzwischen gibt es in dem Sport sogar Weltmeisterschaften.",
+    "difficulty": 1,
+    "tags": [
+      "Tischtennis",
+      "Kopfball",
+      "Erfindung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Headis",
+    "source_url": "https://de.wikipedia.org/wiki/Headis",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Header table tennis was invented at an outdoor swimming pool in 2006. How did it come about?",
+        "options": [
+          "The lifeguard wanted to join in",
+          "The bats had fallen into the water",
+          "The football pitch was taken",
+          "The net had broken"
+        ],
+        "explanation": "But the table-tennis table was free. So the players simply headed the ball back and forth over the net there. The ball is played only with the head. Today the sport even has world championships."
+      }
+    }
+  },
+  {
+    "id": "sp241",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Unterwasserhockey schiebt man einen Puck über den Boden des Schwimmbeckens. Woraus besteht er vor allem?",
+    "options": [
+      "Aus Holz",
+      "Aus Kork",
+      "Aus Eis",
+      "Aus Blei"
+    ],
+    "correct_index": 3,
+    "explanation": "So bleibt der Puck am Grund liegen. Er wiegt etwa 1,3 Kilogramm. Ein Mantel aus Kunststoff macht ihn griffiger und schont die Fliesen. Jedes Team hat sechs Spieler im Wasser, mit Schnorchel, Maske und Flossen.",
+    "difficulty": 2,
+    "tags": [
+      "Hockey",
+      "Tauchen",
+      "Schwimmbad"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Unterwasserhockey",
+    "source_url": "https://de.wikipedia.org/wiki/Unterwasserhockey",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In underwater hockey you push a puck along the bottom of a swimming pool. What is it mainly made of?",
+        "options": [
+          "Wood",
+          "Cork",
+          "Ice",
+          "Lead"
+        ],
+        "explanation": "This keeps the puck on the bottom. It weighs about 1.3 kilograms. A plastic coating makes it easier to grip and protects the tiles. Each team has six players in the water, with snorkels, masks and fins."
+      }
+    }
+  },
+  {
+    "id": "sp242",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "In den 1820er-Jahren ließ ein englischer Lehrer seine Kutsche von großen Lenkdrachen ziehen. Was wollte er sich sparen?",
+    "options": [
+      "Die Steuer auf Pferde",
+      "Das Geld für neue Räder",
+      "Den Lohn für den Kutscher",
+      "Den Weg zur Schule"
+    ],
+    "correct_index": 0,
+    "explanation": "Wer Pferde hatte, musste damals Abgaben zahlen. George Pocock lenkte seine Drachen mit vier Leinen, ganz ähnlich wie es Kitesurfer heute tun. Auch kleine Boote trieb er damit an.",
+    "difficulty": 2,
+    "tags": [
+      "Drachen",
+      "Kitesurfen",
+      "Steuer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kitesurfen",
+    "source_url": "https://de.wikipedia.org/wiki/Kitesurfen",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 1820s an English teacher had his carriage pulled by large steerable kites. What did he want to avoid paying?",
+        "options": [
+          "The tax on horses",
+          "The price of new wheels",
+          "The coachman’s wages",
+          "The fare to school"
+        ],
+        "explanation": "At that time people who kept horses had to pay a tax on them. George Pocock steered his kites with four lines, much as kitesurfers do today. He also used them to drive small boats."
+      }
+    }
+  },
+  {
+    "id": "kn224",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Im 18. Jahrhundert drehten manche Menschen einer schönen Landschaft absichtlich den Rücken zu. Warum?",
+    "options": [
+      "Sie schützten ihre Augen vor der Sonne",
+      "Sie wollten sie aus dem Gedächtnis malen",
+      "Sie betrachteten sie in einem Spiegel",
+      "Sie zeigten damit Respekt vor der Natur"
+    ],
+    "correct_index": 2,
+    "explanation": "Der kleine, getönte Spiegel hieß Claude-Glas. In seinem Rahmen sah die Landschaft aus wie ein Gemälde, und die Abstufungen der Farben traten deutlicher hervor. Benannt ist er nach dem französischen Landschaftsmaler Claude Lorrain.",
+    "difficulty": 3,
+    "tags": [
+      "Spiegel",
+      "Landschaft",
+      "Malerei"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Claude-Glas",
+    "source_url": "https://de.wikipedia.org/wiki/Claude-Glas",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 18th century some people deliberately turned their backs on a beautiful landscape. Why?",
+        "options": [
+          "They were protecting their eyes from the sun",
+          "They wanted to paint it from memory",
+          "They were looking at it in a mirror",
+          "It was a way of showing respect for nature"
+        ],
+        "explanation": "The small tinted mirror was called a Claude glass. Inside its frame the landscape looked like a painting, and the shades of colour stood out more clearly. It is named after the French landscape painter Claude Lorrain."
+      }
+    }
+  },
+  {
+    "id": "kn225",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Die „Camera lucida“ ist ein Zeichengerät mit einem Glasprisma. Wie hilft sie beim Abzeichnen?",
+    "options": [
+      "Sie beleuchtet das Motiv von hinten",
+      "Sie druckt das Motiv auf das Papier",
+      "Sie führt den Stift wie von selbst",
+      "Man sieht Motiv und Papier zugleich"
+    ],
+    "correct_index": 3,
+    "explanation": "Wer durch das Guckloch schaut, sieht die Umrisse auf dem Zeichenblatt und muss sie nur noch nachfahren. Ein Patent gab es 1806. Man zeichnete damit Landschaften und Porträts, später auch das, was unter einem Mikroskop zu sehen war.",
+    "difficulty": 2,
+    "tags": [
+      "Zeichnen",
+      "Prisma",
+      "Optik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Camera lucida",
+    "source_url": "https://de.wikipedia.org/wiki/Camera lucida",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘camera lucida’ is a drawing aid with a glass prism. How does it help you to copy something?",
+        "options": [
+          "It lights up the subject from behind",
+          "It prints the subject onto the paper",
+          "It guides the pencil all by itself",
+          "You see the subject and the paper at once"
+        ],
+        "explanation": "Anyone looking through the peephole sees the outlines on the drawing paper and only has to trace them. It was patented in 1806. People used it to draw landscapes and portraits, and later also what could be seen under a microscope."
+      }
+    }
+  },
+  {
+    "id": "kn226",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wie sollte ein Eisblock sein, aus dem eine Skulptur entstehen soll?",
+    "options": [
+      "Klar und fast ohne Luftblasen",
+      "Weiß und voller Schnee",
+      "Weich und leicht angetaut",
+      "Salzig wie das Meer"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Künstler arbeiten mit Sägen, Hämmern und Feilen. Wie viel Zeit sie haben, hängt von der Temperatur ab. Lange halten solche Werke nicht: Irgendwann schmelzen sie. In manchen Restaurants schmücken kleine Eisfiguren sogar den Tisch.",
+    "difficulty": 1,
+    "tags": [
+      "Eis",
+      "Skulptur",
+      "Winter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Eisskulptur",
+    "source_url": "https://de.wikipedia.org/wiki/Eisskulptur",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What should a block of ice be like if you want to make a sculpture from it?",
+        "options": [
+          "Clear and almost free of air bubbles",
+          "White and full of snow",
+          "Soft and slightly thawed",
+          "Salty like the sea"
+        ],
+        "explanation": "The artists work with saws, hammers and files. How much time they have depends on the temperature. Works like these do not last long: sooner or later they melt. In some restaurants small ice figures even decorate the table."
+      }
+    }
+  },
+  {
+    "id": "kn227",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Im Park Güell in Barcelona steht eine lange, bunte Bank in Schlangenform. Woraus besteht ihr Muster?",
+    "options": [
+      "Aus bemalten Kieselsteinen",
+      "Aus Scherben von Fliesen",
+      "Aus Muscheln vom Strand",
+      "Aus buntem Kunststoff"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Technik heißt Trencadís, auf Katalanisch „das Zerbrechen“. Verwendet wurden Ausschuss aus Fabriken sowie Scherben von Krügen und Flaschen. Der Park wurde zwischen 1900 und 1914 angelegt.",
+    "difficulty": 2,
+    "tags": [
+      "Mosaik",
+      "Barcelona",
+      "Fliesen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Trencadís",
+    "source_url": "https://de.wikipedia.org/wiki/Trencadís",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Park Güell in Barcelona there is a long, colourful bench shaped like a snake. What is its pattern made of?",
+        "options": [
+          "Painted pebbles",
+          "Broken pieces of tile",
+          "Shells from the beach",
+          "Coloured plastic"
+        ],
+        "explanation": "The technique is called trencadís, which is Catalan for ‘breaking up’. Factory rejects were used, along with pieces of broken jugs and bottles. The park was laid out between 1900 and 1914."
+      }
+    }
+  },
+  {
+    "id": "kn228",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Was ist eine „Petroglyphe“?",
+    "options": [
+      "Ein Brief auf Papyrus",
+      "Ein Gemälde mit Ölfarben",
+      "Ein in Fels geritztes Bild",
+      "Ein Abdruck im Schlamm"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Name kommt vom griechischen Wort für „Stein“. Anders als bei einer Felsmalerei wird keine Farbe aufgetragen: Das Bild wird in den Stein geritzt, geschabt oder gepickt. Petroglyphen gibt es auf der ganzen Welt, nur nicht in der Antarktis.",
+    "difficulty": 2,
+    "tags": [
+      "Felsbilder",
+      "Steinzeit",
+      "Griechisch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Petroglyphe",
+    "source_url": "https://de.wikipedia.org/wiki/Petroglyphe",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is a ‘petroglyph’?",
+        "options": [
+          "A letter on papyrus",
+          "A painting in oils",
+          "A picture carved into rock",
+          "An imprint in mud"
+        ],
+        "explanation": "The name comes from the Greek word for ‘stone’. Unlike a rock painting, no paint is applied: the picture is scratched, scraped or pecked into the stone. Petroglyphs are found all over the world except in Antarctica."
+      }
+    }
+  },
+  {
+    "id": "kn229",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Figuren in frühen Computerspielen bestanden aus groben Kästchen. Heute ist das ein Kunststil, die „Pixel-Art“. Warum sah es damals so aus?",
+    "options": [
+      "Runde Formen waren verboten",
+      "Eckige Figuren galten als schöner",
+      "Die Bildschirme waren aus Holz",
+      "Computer hatten kaum Speicher"
+    ],
+    "correct_index": 3,
+    "explanation": "Die ersten Computer konnten nur wenig rechnen und speichern. Anfangs gab es sogar nur schwarze und weiße Punkte. Pixel-Künstler zeigen die Kästchen heute mit Absicht und erinnern damit an die Spiele der 1980er und frühen 1990er Jahre.",
+    "difficulty": 2,
+    "tags": [
+      "Computerspiele",
+      "Pixel",
+      "Digitale Kunst"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pixel-Art",
+    "source_url": "https://de.wikipedia.org/wiki/Pixel-Art",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Characters in early computer games were made of chunky little squares. Today this is an art style called ‘pixel art’. Why did they look like that back then?",
+        "options": [
+          "Round shapes were forbidden",
+          "Angular figures were considered prettier",
+          "The screens were made of wood",
+          "Computers had hardly any memory"
+        ],
+        "explanation": "The first computers could only do a little computing and storing. At first there were only black and white dots. Today pixel artists show the squares on purpose, as a reminder of the games of the 1980s and early 1990s."
+      }
+    }
+  },
+  {
+    "id": "kn230",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Eine Figur aus Knete läuft durch einen Film. Wie geht das?",
+    "options": [
+      "In ihr steckt ein kleiner Motor",
+      "Man fotografiert sie Bild für Bild",
+      "Jemand zieht sie an einer Schnur",
+      "Die Knete bewegt sich bei Wärme"
+    ],
+    "correct_index": 1,
+    "explanation": "Zwischen zwei Bildern wird die Figur ein kleines Stück bewegt. Spielt man alle Bilder schnell hintereinander ab, sieht es aus, als würde sie laufen. Je mehr Bilder es sind, desto flüssiger wirkt der Film. Die Technik heißt Stop-Motion.",
+    "difficulty": 1,
+    "tags": [
+      "Film",
+      "Knete",
+      "Trickfilm"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Stop-Motion",
+    "source_url": "https://de.wikipedia.org/wiki/Stop-Motion",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A modelling-clay figure walks through a film. How does that work?",
+        "options": [
+          "There is a small motor inside it",
+          "It is photographed picture by picture",
+          "Someone pulls it along on a string",
+          "The clay moves when it gets warm"
+        ],
+        "explanation": "Between two pictures the figure is moved a tiny bit. When all the pictures are played quickly one after another, it looks as if it is walking. The more pictures there are, the smoother the film looks. The technique is called stop motion."
+      }
+    }
+  },
+  {
+    "id": "kn231",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Künstler der „Mail Art“ brauchen kein Museum. Wie kommen ihre Werke zu den Leuten?",
+    "options": [
+      "Über Lautsprecher",
+      "Mit Luftballons",
+      "Mit der Post",
+      "Auf Lastwagen"
+    ],
+    "correct_index": 2,
+    "explanation": "Der englische Name bedeutet „Postkunst“. Die Künstler schicken einander Briefe, Karten und kleine Gegenstände. Wichtiger als das einzelne Stück ist das Netzwerk, das beim Verschicken entsteht.",
+    "difficulty": 2,
+    "tags": [
+      "Post",
+      "Briefe",
+      "Netzwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mail Art",
+    "source_url": "https://de.wikipedia.org/wiki/Mail Art",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Artists who make ‘mail art’ do not need a museum. How do their works reach people?",
+        "options": [
+          "Over loudspeakers",
+          "By balloon",
+          "By post",
+          "On lorries"
+        ],
+        "explanation": "The artists send each other letters, cards and small objects. More important than any single piece is the network that grows as things are sent back and forth. In German it is also known as Postkunst."
+      }
+    }
+  },
+  {
+    "id": "kn232",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Decken aus vielen bunten Flicken heißen „Patchwork“. Warum nähten viele Menschen früher so etwas?",
+    "options": [
+      "Flicken hielten angeblich böse Geister fern",
+      "Bunte Decken sollten Diebe abschrecken",
+      "Große Stoffstücke waren gesetzlich verboten",
+      "Stoff war teuer, kein Rest durfte umkommen"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Stoffe waren von Hand gesponnen und gewebt. Auch aus kaputten Kleidern schnitt man die guten Teile heraus. Das englische Wort „patch“ bedeutet „Flicken“. Das älteste bekannte Stück stammt aus Ägypten und ist aus Gazellenhaut.",
+    "difficulty": 2,
+    "tags": [
+      "Nähen",
+      "Stoff",
+      "Handarbeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Patchwork",
+    "source_url": "https://de.wikipedia.org/wiki/Patchwork",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Blankets made of many colourful scraps are called patchwork. Why did many people sew such things in the past?",
+        "options": [
+          "Patches were said to keep evil spirits away",
+          "Colourful blankets were meant to scare off thieves",
+          "Large pieces of cloth were against the law",
+          "Cloth was expensive, so no scrap was wasted"
+        ],
+        "explanation": "The cloth was spun and woven by hand. People also cut the good parts out of worn-out clothes. The oldest known piece comes from Egypt and is made of gazelle skin."
+      }
+    }
+  },
+  {
+    "id": "kn233",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Nur wenige Reiterdenkmäler zeigen ein Pferd, das sich aufbäumt. Warum?",
+    "options": [
+      "Es ist schwer, sie stabil zu bauen",
+      "Aufbäumende Pferde brachten Unglück",
+      "Bildhauer kannten die Haltung nicht",
+      "Solche Figuren galten als unhöflich"
+    ],
+    "correct_index": 0,
+    "explanation": "Zwei der vier Beine fehlen dann als Stütze. Große Reiterfiguren werden meist aus Bronze gegossen, und zwar in mehreren Teilen. Zusammengesetzt werden sie erst an ihrem Platz. Die Idee solcher Denkmäler stammt aus der römischen Antike.",
+    "difficulty": 3,
+    "tags": [
+      "Denkmal",
+      "Pferd",
+      "Bronze"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Reiterstandbild",
+    "source_url": "https://de.wikipedia.org/wiki/Reiterstandbild",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Only a few equestrian statues show a horse rearing up. Why?",
+        "options": [
+          "It is hard to make them stable",
+          "Rearing horses brought bad luck",
+          "Sculptors did not know the pose",
+          "Such figures were considered rude"
+        ],
+        "explanation": "In that pose two of the four legs are missing as supports. Large equestrian figures are usually cast in bronze, in several parts. They are only put together where they are going to stand. The idea of such monuments goes back to ancient Rome."
+      }
+    }
+  },
+  {
+    "id": "mk223",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die „Vuvuzela“ ist eine laute Fantröte aus Südafrika, heute meist aus Kunststoff. Woraus waren ihre Vorläufer in den 1990er-Jahren?",
+    "options": [
+      "Aus Pappe",
+      "Aus Bambus",
+      "Aus Blech",
+      "Aus Kürbis"
+    ],
+    "correct_index": 2,
+    "explanation": "Man bläst sie mit vibrierenden Lippen wie eine Trompete. Deshalb zählt auch die Tröte aus Kunststoff zu den Blechblasinstrumenten. Viele Melodien kann man auf ihr nicht spielen: Sie bringt meist nur wenige Töne hervor.",
+    "difficulty": 2,
+    "tags": [
+      "Südafrika",
+      "Blasinstrument",
+      "Fußball"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vuvuzela",
+    "source_url": "https://de.wikipedia.org/wiki/Vuvuzela",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘vuvuzela’ is a loud fan horn from South Africa, usually made of plastic today. What were its forerunners in the 1990s made of?",
+        "options": [
+          "Cardboard",
+          "Bamboo",
+          "Sheet metal",
+          "Gourds"
+        ],
+        "explanation": "You blow it with buzzing lips, like a trumpet. That is why even the plastic version counts as a brass instrument. You cannot play many tunes on it: as a rule it produces only a few notes."
+      }
+    }
+  },
+  {
+    "id": "mk224",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die berühmteste Musik zum Cancan stammt aus „Orpheus in der Unterwelt“. Wer hat sie komponiert?",
+    "options": [
+      "Georges Bizet",
+      "Johann Strauss",
+      "Giuseppe Verdi",
+      "Jacques Offenbach"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Operette wurde 1858 zum ersten Mal aufgeführt. Den Tanz gab es in Paris da schon fast drei Jahrzehnte. Weil man den Tänzerinnen bei den hohen Beinwürfen unter die Röcke sehen konnte, verbot ihn die Polizei. Beliebt blieb er trotzdem.",
+    "difficulty": 2,
+    "tags": [
+      "Tanz",
+      "Operette",
+      "Paris"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cancan",
+    "source_url": "https://de.wikipedia.org/wiki/Cancan",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The most famous music for the cancan comes from ‘Orpheus in the Underworld’. Who composed it?",
+        "options": [
+          "Georges Bizet",
+          "Johann Strauss",
+          "Giuseppe Verdi",
+          "Jacques Offenbach"
+        ],
+        "explanation": "The operetta was first performed in 1858. By then the dance had been around in Paris for almost three decades. Because people could see under the dancers’ skirts when they kicked their legs high, the police banned it. It remained popular all the same."
+      }
+    }
+  },
+  {
+    "id": "mk225",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Ein „Countertenor“ ist ein Mann, der so hoch singt wie eine Frau mit Altstimme. Wie macht er das?",
+    "options": [
+      "Er singt mit verstärkter Kopfstimme",
+      "Er war noch nie im Stimmbruch",
+      "Er atmet vorher Helium ein",
+      "Er benutzt ein besonderes Mikrofon"
+    ],
+    "correct_index": 0,
+    "explanation": "Die hohe Kopfstimme klingt bei ihm kräftig, weil der Brustraum mitschwingt. Manche Countertenöre singen sogar so hoch wie ein Sopran. Der lateinische Name bedeutet „Gegen-Tenor“.",
+    "difficulty": 2,
+    "tags": [
+      "Gesang",
+      "Stimme",
+      "Oper"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Countertenor",
+    "source_url": "https://de.wikipedia.org/wiki/Countertenor",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A ‘countertenor’ is a man who sings as high as a woman with an alto voice. How does he do it?",
+        "options": [
+          "He sings with a strengthened head voice",
+          "His voice never broke",
+          "He breathes in helium beforehand",
+          "He uses a special microphone"
+        ],
+        "explanation": "His high head voice sounds powerful because the chest resonates too. Some countertenors even sing as high as a soprano. The name comes from Latin and means ‘against the tenor’."
+      }
+    }
+  },
+  {
+    "id": "mk226",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was sollte ein „Orchestrion“ können, ein großer Musikautomat aus dem 19. Jahrhundert?",
+    "options": [
+      "Noten von selbst aufschreiben",
+      "Ein ganzes Orchester nachahmen",
+      "Ein Orchester im Takt halten",
+      "Instrumente automatisch stimmen"
+    ],
+    "correct_index": 1,
+    "explanation": "Die ersten ähnelten Orgeln und ahmten Blasmusik nach. Ab 1883 konnte man sie mit gelochten Papierstreifen steuern, den Notenrollen. Die letzten Orchestrien wurden um 1930 gebaut.",
+    "difficulty": 2,
+    "tags": [
+      "Automat",
+      "Orchester",
+      "Technik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Orchestrion",
+    "source_url": "https://de.wikipedia.org/wiki/Orchestrion",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was an ‘orchestrion’, a large music machine from the 19th century, supposed to do?",
+        "options": [
+          "Write down music by itself",
+          "Imitate a whole orchestra",
+          "Keep an orchestra in time",
+          "Tune instruments automatically"
+        ],
+        "explanation": "The first ones resembled organs and imitated the sound of wind bands. From 1883 they could be controlled by strips of paper with holes in them, known as music rolls. The last orchestrions were built around 1930."
+      }
+    }
+  },
+  {
+    "id": "mk227",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Schon in der Jungsteinzeit blies man auf „Muschelhörnern“. Warum ist dieser Name eigentlich falsch?",
+    "options": [
+      "Sie bestehen in Wahrheit aus Stein",
+      "Sie klingen gar nicht wie ein Horn",
+      "Sie sind aus Schneckenhäusern gemacht",
+      "Man schlägt sie wie eine Trommel"
+    ],
+    "correct_index": 2,
+    "explanation": "Richtig heißen sie Schneckenhörner, denn sie entstehen aus dem Gehäuse großer Meeresschnecken. Man bläst hinein wie in eine Trompete. Benutzt wurden sie für religiöse Feiern und als Signal, zum Beispiel von Fischern.",
+    "difficulty": 2,
+    "tags": [
+      "Schnecke",
+      "Blasinstrument",
+      "Steinzeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schneckenhorn",
+    "source_url": "https://de.wikipedia.org/wiki/Schneckenhorn",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, shell trumpets are often called ‘mussel horns’. Why is that name actually wrong?",
+        "options": [
+          "They are really made of stone",
+          "They do not sound like a horn at all",
+          "They are made from the shells of snails",
+          "You beat them like a drum"
+        ],
+        "explanation": "They are made from the shells of large sea snails, not from mussels. You blow into them like a trumpet. People have used them since the New Stone Age for religious ceremonies and as a signal, for example among fishermen."
+      }
+    }
+  },
+  {
+    "id": "mk228",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die „Cuíca“ ist eine Trommel aus Brasilien, die quietscht. Wie spielt man sie?",
+    "options": [
+      "Man pustet durch ein Loch in der Seite",
+      "Man drückt auf eine Quietsche-Ente im Inneren",
+      "Man schlägt sie mit zwei nassen Schwämmen",
+      "Man reibt mit einem feuchten Tuch an einem Stab"
+    ],
+    "correct_index": 3,
+    "explanation": "Der dünne Bambusstab steckt im Inneren und ist am Trommelfell befestigt. Reibt man daran, schwingt das Fell mit, und es quietscht. Solche Instrumente heißen Reibetrommeln. Die Cuíca hört man vor allem im Samba.",
+    "difficulty": 2,
+    "tags": [
+      "Brasilien",
+      "Trommel",
+      "Samba"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cuíca",
+    "source_url": "https://de.wikipedia.org/wiki/Cuíca",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘cuíca’ is a drum from Brazil that squeaks. How do you play it?",
+        "options": [
+          "You blow through a hole in the side",
+          "You press a squeaky duck inside it",
+          "You hit it with two wet sponges",
+          "You rub a stick with a damp cloth"
+        ],
+        "explanation": "The thin bamboo stick is inside the drum and is attached to the drumhead. When you rub it, the skin vibrates and squeaks. Instruments like this are called friction drums. The cuíca is heard mainly in samba."
+      }
+    }
+  },
+  {
+    "id": "mk229",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Das „Mellotron“ von 1963 klang je nach Wahl wie Geigen oder Trompeten. Was steckte hinter jeder Taste?",
+    "options": [
+      "Ein Stück Tonband",
+      "Eine kleine Schallplatte",
+      "Eine winzige Orgelpfeife",
+      "Eine gespannte Geigensaite"
+    ],
+    "correct_index": 0,
+    "explanation": "Auf den Bändern waren Töne echter Instrumente aufgenommen. Drückte man eine Taste, lief das Band an einem Tonkopf vorbei. Ließ man sie los, zog eine Feder es zurück. Das Mellotron gilt als Vorläufer des Samplers.",
+    "difficulty": 3,
+    "tags": [
+      "Tasteninstrument",
+      "Tonband",
+      "Technik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mellotron",
+    "source_url": "https://de.wikipedia.org/wiki/Mellotron",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘mellotron’ of 1963 could sound like violins or trumpets. What was behind each key?",
+        "options": [
+          "A piece of magnetic tape",
+          "A small record",
+          "A tiny organ pipe",
+          "A stretched violin string"
+        ],
+        "explanation": "Notes played on real instruments were recorded on the tapes. When you pressed a key, the tape ran past a playback head. When you let go, a spring pulled it back. The mellotron is regarded as a forerunner of the sampler."
+      }
+    }
+  },
+  {
+    "id": "mk230",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Woher hat der Tanz „Mazurka“ seinen Namen?",
+    "options": [
+      "Von einer russischen Mütze",
+      "Von einer Sorte Mais",
+      "Von einer Gegend in Polen",
+      "Von einem spanischen Dorf"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Landschaft heißt Masowien. Getanzt wird die Mazurka im Dreiertakt. Als sie sich verbreitete, bekam sie vielerorts eigene Namen: In der Steiermark hieß sie „Flohbeutler“, in Deutschland auch „Flohschüttler“.",
+    "difficulty": 2,
+    "tags": [
+      "Tanz",
+      "Polen",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mazurka",
+    "source_url": "https://de.wikipedia.org/wiki/Mazurka",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Where does the ‘mazurka’ dance get its name from?",
+        "options": [
+          "A Russian hat",
+          "A kind of maize",
+          "A region in Poland",
+          "A Spanish village"
+        ],
+        "explanation": "The region is called Mazovia. The mazurka is danced in triple time. As it spread, it was given its own names in many places: in Germany, for instance, one of them was Flohschüttler, which means ‘flea shaker’."
+      }
+    }
+  },
+  {
+    "id": "mk231",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Der ungarische Tanz „Csárdás“ ist nach einem Ort benannt, an dem man sich traf. Was ist eine „csárda“?",
+    "options": [
+      "Eine Schule",
+      "Ein Bahnhof",
+      "Eine Burg",
+      "Ein Dorfgasthaus"
+    ],
+    "correct_index": 3,
+    "explanation": "Ausgesprochen wird der Tanz ungefähr „Tschardasch“. Er beginnt langsam. Dann wird er immer schneller und wilder. Gespielt wird er meist von Kapellen, in denen eine Geige führt.",
+    "difficulty": 2,
+    "tags": [
+      "Ungarn",
+      "Tanz",
+      "Wirtshaus"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Csárdás",
+    "source_url": "https://de.wikipedia.org/wiki/Csárdás",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Hungarian dance ‘csárdás’ is named after a place where people met. What is a ‘csárda’?",
+        "options": [
+          "A school",
+          "A railway station",
+          "A castle",
+          "A village inn"
+        ],
+        "explanation": "The name of the dance is pronounced roughly ‘char-dash’. It starts slowly. Then it gets faster and faster and wilder and wilder. It is usually played by bands led by a violin."
+      }
+    }
+  },
+  {
+    "id": "mk232",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Wie spielt man das „Zymbal“, ein Saiteninstrument aus Ungarn?",
+    "options": [
+      "Man schlägt die Saiten mit Klöppeln",
+      "Man streicht die Saiten mit einem Bogen",
+      "Man bläst über die Saiten hinweg",
+      "Man dreht an einer Kurbel"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Zymbal ist ein Hackbrett und mit einem Instrument aus Persien verwandt, der Santur. Um 1870 wurde in Budapest eine große Ausführung mit Pedal für Konzerte gebaut. Kleinere zum Tragen gab es schon im 16. Jahrhundert.",
+    "difficulty": 2,
+    "tags": [
+      "Ungarn",
+      "Saiteninstrument",
+      "Hackbrett"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zymbal",
+    "source_url": "https://de.wikipedia.org/wiki/Zymbal",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do you play the ‘cimbalom’, a string instrument from Hungary?",
+        "options": [
+          "You strike the strings with beaters",
+          "You play the strings with a bow",
+          "You blow across the strings",
+          "You turn a crank"
+        ],
+        "explanation": "The cimbalom is a type of hammered dulcimer and is related to an instrument from Persia, the santur. Around 1870 a large version with a pedal was built for concerts in Budapest. Smaller ones that could be carried already existed in the 16th century."
+      }
+    }
   }
 ]
