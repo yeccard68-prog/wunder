@@ -305,13 +305,15 @@ begin
 
   -- ---------- "Sprachreise": the own state, and what a finished lesson counts ----------
   declare
+    c uuid := gen_random_uuid(); -- a user of its own: B has deleted the account above
     r2 jsonb;
     i int;
   begin
-    perform set_config('request.jwt.claims', jsonb_build_object('sub', b, 'role', 'authenticated')::text, true);
+    insert into auth.users (id, aud, role, email) values (c, 'authenticated', 'authenticated', 'c-' || c || '@test.invalid');
+    perform set_config('request.jwt.claims', jsonb_build_object('sub', c, 'role', 'authenticated')::text, true);
     begin
       set local role authenticated;
-      insert into public.language_states (user_id, data, updated_at) values (b, '{"active":"es","courses":{}}', now())
+      insert into public.language_states (user_id, data, updated_at) values (c, '{"active":"es","courses":{}}', now())
         on conflict (user_id) do update set user_id = excluded.user_id, data = excluded.data, updated_at = excluded.updated_at;
       r := public.language_done('lesson');
       r2 := public.language_done('lesson');
@@ -324,11 +326,11 @@ begin
       for i in 1..23 loop r := public.language_done('lesson'); end loop; -- the 30th
       r2 := public.language_done('lesson');
       out := out || (case when (r->>'xp_earned')::int = 0 and r->'stats' = r2->'stats' then 'ok' else 'FAIL ' || r::text || r2::text end || ' 74 at most 60 XP a day, and after 30 lessons nothing counts any more');
-      select count(*) into n from public.language_states where user_id = b and data = '{"active":"es","courses":{}}';
+      select count(*) into n from public.language_states where user_id = c and data = '{"active":"es","courses":{}}';
       out := out || (case when n = 1 then 'ok' else 'FAIL' end || ' 75 the own state can be stored and read, and counting leaves it as it is');
     end;
     reset role;
-    begin set local role authenticated; update public.language_states set day_xp = 0 where user_id = b; out := out || 'FAIL 76 the count of the day could be reset'::text;
+    begin set local role authenticated; update public.language_states set day_xp = 0 where user_id = c; out := out || 'FAIL 76 the count of the day could be reset'::text;
     exception when insufficient_privilege then out := out || 'ok 76 the count of the day cannot be written by the app'::text; end;
     reset role;
     out := out || (case when not has_table_privilege('authenticated', 'public.language_states', 'delete, truncate') then 'ok' else 'FAIL' end || ' 77 the state (and the count with it) cannot be deleted by the app');
@@ -339,12 +341,12 @@ begin
     begin
       set local role authenticated;
       select count(*) into n from public.language_states;
-      update public.language_states set data = '{}' where user_id = b;
+      update public.language_states set data = '{}' where user_id = c;
       get diagnostics i = row_count;
       out := out || (case when n = 0 and i = 0 then 'ok' else 'FAIL (' || n || '/' || i || ')' end || ' 79 nobody sees or changes the state of someone else');
     end;
     reset role;
-    begin set local role authenticated; insert into public.language_states (user_id, data) values (b, '{}'); out := out || 'FAIL 80 a state could be created for someone else'::text;
+    begin set local role authenticated; insert into public.language_states (user_id, data) values (c, '{}'); out := out || 'FAIL 80 a state could be created for someone else'::text;
     exception when insufficient_privilege or unique_violation then out := out || 'ok 80 a state can only be created for oneself'::text; end;
     reset role;
     perform set_config('request.jwt.claims', '{"role":"anon"}', true);
