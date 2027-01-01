@@ -1441,6 +1441,7 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: Namen und Marken rund um die ersten Mountainbikes, die Entdecker des Kometen und der Anteil von 70 Prozent bei den Doppelsternen (nur als Schätzung genannt: mehr als die Hälfte).
 - **Stand**: 4.027 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-3.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit ffd0688, live seit 17:16 Uhr (1.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.027 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest vollständig „ok“.
 
 ## 169. Bildnachweis erst nach der Antwort (1.1.2027)
 
@@ -1449,3 +1450,11 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Lizenzen:** CC BY und CC BY-SA verlangen den Nachweis in angemessener Form. Er bleibt an derselben Stelle der Karte, der Hinweis sagt vorher, wo er steht, und die Lizenzseite `/legal/` erklärt es (Text angepasst).
 - **Grenze:** Die App lädt Nachweis und Wikidata-Nummer weiterhin zusammen mit der Frage. Wer den Datenverkehr mitliest, kann die Lösung dort noch finden (Abschnitt 134).
 - Keine Datenbank-Änderung. Test: `tests/picture-credit.test.ts` zeichnet die Karte offen, beantwortet und zur Wiederholung fällig.
+
+## 170. 60 Fragen aus allen 14 Bereichen, vierte Runde (1.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf in Kunst, Musik, Mathe, Wirtschaft und Unternehmen, drei in Kultur, je vier in den anderen acht Bereichen. Kunst `kn251`–`kn255`: Piktogramme, Selfie eines Affen, Arkaden, Minarett, Häkeln. Musik `mk249`–`mk253`: Stepptanz, Charleston, Cha-Cha-Cha, Melodica, Knabenchor. Mathe `m226`–`m230`: Siebzehneck, zyklische Mehrheiten, Zahlen aus Einsen, Münzproblem, Kopfrechnen. Wirtschaft `e245`–`e249`: Zeitbank, Mindesthaltbarkeitsdatum, Parketthandel, Termingeschäft, Spielkartensteuer. Unternehmen `b270`–`b274`: Parfümeur, Stuntman, Platzanweiser, Müllabfuhr, Bibliothekarin. Tiere `ti274`–`ti277`: Kormoran, Stabschrecken, Tausendfüßer, Seenadeln. Weltraum `ws254`–`ws257`: Gammablitze, Staub aus dem All, Exomonde, Großer Roter Fleck. Geschichte `hg170`–`hg173`: Jahrmarkt auf dem Eis, Nachttopf, Karavelle, Gottesurteil. Technik `t212`–`t215`: Tachometer, magischer Kreisverkehr, Bathyscaph, Hupe. Wissenschaft `ns195`–`ns198`: flüssiger Stickstoff, Bauchnabel, Haihaut, Ohrenschmalz. Sprache `l250`–`l253`: Bidet, Praktikant, Bretonisch, Tocharisch. Erde `eg212`–`eg215`: Flachs, Schachtelhalm, Hopfen, Gezeitentümpel. Sport `sp265`–`sp268`: Startnummer, Gehen, Freistil, Rallye. Kultur `cu206`–`cu208`: Winkekatze, Gebetsmühle, Paella.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: der Name der Siegerin im Kopfrechnen (damals ein Kind), der Markenname der ersten elektrischen Hupe, das bekannte Beispiel zum Münzproblem mit einem Markenprodukt und der Beginn der Kleinen Eiszeit (in der Literatur uneinheitlich).
+- **Stand**: 4.087 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-4.json`, die Datenbank holt sie nach dem Deploy selbst ab.
