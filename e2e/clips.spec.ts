@@ -385,7 +385,7 @@ test("while the question is open, neither the preview image nor the clip's pictu
   await signIn(page);
   await page.goto("/explore/");
   await page.getByRole("searchbox").fill("Gutenberg");
-  const clip = page.getByTestId("feed-clip").filter({ hasText: "Lettern" }).first();
+  const clip = page.getByTestId("feed-clip").filter({ hasText: "Gutenberg: Bücher in Serie statt von Hand" }); // by its heading: it stays after the answer, and the video element only exists once the card is near the screen
   await clip.scrollIntoViewIfNeeded();
   const player = clip.getByTestId("clip-player");
   await expect(clip.getByTestId("clip-guess")).toBeVisible();
