@@ -169,7 +169,7 @@ interface Store {
   loadMore: () => Promise<void>;
 }
 
-const Ctx = createContext<Store | null>(null);
+export const Ctx = createContext<Store | null>(null); // exported for tests that render a component with a given state
 
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [status, setStatus] = useState<Store["status"]>("loading");
