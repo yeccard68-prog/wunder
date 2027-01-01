@@ -5013,8 +5013,13 @@
     "translations": {
       "en": {
         "text": "The Salar de Uyuni in Bolivia is the largest salt pan on Earth: 10,582 square kilometres.",
-        "detail": "That is more than the area of Lower Bavaria. When the salar is dry, its salt crust, up to 30 metres thick, can even carry buses and trucks."
+        "detail": "That is more than the area of Lower Bavaria. When the salar is dry, its salt crust, up to 30 metres thick, can even carry buses and trucks.",
+        "figureSuffix": " km²"
       }
+    },
+    "figure": {
+      "value": 10582,
+      "suffix": " km²"
     }
   },
   {
@@ -6101,6 +6106,177 @@
       "en": {
         "text": "The case of a cuckoo clock is usually modelled on a railway guard's hut.",
         "detail": "This basic shape with a sloping roof has been the norm since the mid-19th century. Cuckoo clocks are traditionally made mainly in the Black Forest."
+      }
+    }
+  },
+  {
+    "id": "f-kanaren-hunde",
+    "category_id": "language",
+    "area": "animals",
+    "min_age": 10,
+    "text": "Für die Römer waren die Kanarischen Inseln die „Inseln der Hunde“.",
+    "detail": "Plinius der Ältere schrieb, die Insel Canaria – das heutige Gran Canaria – heiße so wegen der vielen großen Hunde. Auf den Kanaren lebt übrigens auch der Kanarengirlitz, die wilde Stammform des Kanarienvogels.",
+    "sources": [
+      {
+        "name": "Wikipedia: Kanarische Inseln",
+        "url": "https://de.wikipedia.org/wiki/Kanarische_Inseln"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-01T12:00:00Z",
+    "translations": {
+      "en": {
+        "text": "To the Romans, the Canary Islands were the “Islands of the Dogs”.",
+        "detail": "Pliny the Elder wrote that the island of Canaria – today's Gran Canaria – was named for its great number of large dogs. The Canaries are also home to the Atlantic canary, the wild ancestor of the pet canary."
+      }
+    },
+    "quiz": "truth"
+  },
+  {
+    "id": "f-ampel-flaeschchen",
+    "category_id": "language",
+    "area": "language",
+    "min_age": 10,
+    "text": "Das Wort „Ampel“ geht auf ein „Fläschchen“ zurück.",
+    "detail": "Es stammt vom lateinischen „ampulla“, einer kleinen Flasche für Salben und Öle. Im Mittelalter war eine Ampel vor allem das Ewige Licht in der Kirche. Im 20. Jahrhundert lebte das Wort als Kurzform für die Verkehrsampel neu auf.",
+    "sources": [
+      {
+        "name": "Wikipedia: Ampel",
+        "url": "https://de.wikipedia.org/wiki/Ampel"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-01T11:50:00Z",
+    "translations": {
+      "en": {
+        "text": "The German word for traffic light, “Ampel”, goes back to a “little bottle”.",
+        "detail": "It comes from the Latin “ampulla”, a small bottle for ointments and oils. In the Middle Ages an “Ampel” was above all the eternal light in a church. In the 20th century the word was revived as a short form for the traffic light."
+      }
+    }
+  },
+  {
+    "id": "f-marmelade-quitte",
+    "category_id": "language",
+    "area": "food",
+    "min_age": 10,
+    "text": "In dem Wort „Marmelade“ steckt die Quitte.",
+    "detail": "Es geht auf das portugiesische „marmelada“ für Quittenmus zurück, abgeleitet von „marmelo“, Quitte. Ins Deutsche kam das Wort schließlich über das Französische.",
+    "sources": [
+      {
+        "name": "Wikipedia: Marmelade",
+        "url": "https://de.wikipedia.org/wiki/Marmelade"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-01T11:40:00Z",
+    "translations": {
+      "en": {
+        "text": "The word “marmalade” has a quince hidden in it.",
+        "detail": "It goes back to the Portuguese “marmelada”, a quince purée, derived from “marmelo”, quince. German eventually got the word by way of French."
+      }
+    }
+  },
+  {
+    "id": "f-testaccio",
+    "category_id": "history",
+    "area": "history",
+    "min_age": 10,
+    "text": "In Rom steht ein Hügel, der vollständig aus Tonscherben besteht.",
+    "detail": "Der Monte Testaccio ist heute noch fast 50 Meter hoch. Die Scherben stammen von antiken Amphoren und anderen Gefäßen, mit denen Getreide, Öl und Wein über den Tiber nach Rom transportiert wurden.",
+    "sources": [
+      {
+        "name": "Wikipedia: Monte Testaccio",
+        "url": "https://de.wikipedia.org/wiki/Monte_Testaccio"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-01T11:30:00Z",
+    "translations": {
+      "en": {
+        "text": "In Rome there is a hill made entirely of broken pottery.",
+        "detail": "Monte Testaccio is still almost 50 metres high. The shards come from ancient amphorae and other vessels that carried grain, oil and wine up the Tiber to Rome."
+      }
+    },
+    "quiz": "truth"
+  },
+  {
+    "id": "f-diolkos",
+    "category_id": "history",
+    "area": "history",
+    "min_age": 10,
+    "text": "Im antiken Griechenland wurden Schiffe über Land transportiert – auf einem gepflasterten Weg.",
+    "detail": "Der Diolkos führte 6 bis 8,5 Kilometer weit über die Landenge von Korinth. So ließ sich die gefährliche Fahrt um die Peloponnes vermeiden. Der Weg war von etwa 600 v. Chr. bis zur Mitte des 1. Jahrhunderts n. Chr. in Betrieb.",
+    "sources": [
+      {
+        "name": "Wikipedia: Diolkos",
+        "url": "https://de.wikipedia.org/wiki/Diolkos"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-01T11:20:00Z",
+    "translations": {
+      "en": {
+        "text": "In ancient Greece, ships were carried overland – on a paved road.",
+        "detail": "The Diolkos ran 6 to 8.5 kilometres across the Isthmus of Corinth. It spared ships the dangerous voyage around the Peloponnese. The road was in use from about 600 BC to the middle of the 1st century AD."
+      }
+    },
+    "quiz": "truth"
+  },
+  {
+    "id": "f-plattenmuenze",
+    "category_id": "economy",
+    "area": "money",
+    "min_age": 10,
+    "text": "In Schweden gab es eine Münze, die fast 20 Kilogramm wog.",
+    "detail": "Zwischen 1644 und 1768 stellte Schweden Münzen in Form großer Kupferplatten her. Kupfer gab es reichlich, Gold und Silber eher nicht. Die 10-Taler-Münze misst 33 mal 68 Zentimeter und wiegt 19,75 Kilogramm.",
+    "sources": [
+      {
+        "name": "Wikipedia: Plattenmünze",
+        "url": "https://de.wikipedia.org/wiki/Plattenmünze"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-01T11:10:00Z",
+    "translations": {
+      "en": {
+        "text": "Sweden once had a coin that weighed almost 20 kilograms.",
+        "detail": "Between 1644 and 1768 Sweden made coins in the form of large copper plates. Copper was plentiful, gold and silver rather scarce. The 10-daler coin measures 33 by 68 centimetres and weighs 19.75 kilograms.",
+        "figureSuffix": " kg"
+      }
+    },
+    "quiz": "truth",
+    "figure": {
+      "value": 19.75,
+      "digits": 2,
+      "suffix": " kg"
+    }
+  },
+  {
+    "id": "f-geld-stinkt-nicht",
+    "category_id": "economy",
+    "area": "money",
+    "min_age": 10,
+    "text": "„Geld stinkt nicht“ geht auf eine Steuer auf römische Toiletten zurück.",
+    "detail": "Urin war im alten Rom ein Rohstoff für Gerber und Wäscher. Kaiser Vespasian erhob eine Steuer auf die öffentlichen Latrinen. Seinem Sohn Titus gegenüber soll er sie verteidigt haben: Er hielt ihm Geld aus den ersten Einnahmen unter die Nase und fragte, ob der Geruch ihn störe.",
+    "sources": [
+      {
+        "name": "Wikipedia: Pecunia non olet",
+        "url": "https://de.wikipedia.org/wiki/Pecunia_non_olet"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-01T11:00:00Z",
+    "translations": {
+      "en": {
+        "text": "The saying “money doesn't stink” goes back to a tax on Roman toilets.",
+        "detail": "In ancient Rome urine was a raw material for tanners and launderers. Emperor Vespasian taxed the public latrines. He is said to have defended it to his son Titus by holding money from the first takings under his nose and asking whether the smell bothered him."
       }
     }
   }
