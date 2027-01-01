@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "ti281",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "In Schweden leben rund 300.000 Elche. Wodurch fallen etwa 100 von ihnen besonders auf?",
+    "options": [
+      "Sie tragen zwei Geweihe übereinander.",
+      "Sie haben gestreiftes Fell.",
+      "Sie sind kleiner als ein Reh.",
+      "Sie sind weiß."
+    ],
+    "correct_index": 3,
+    "explanation": "Etwa 100 der schwedischen Elche sind weiß. Der Elch ist die größte heute lebende Hirschart. Das Geweih der Männchen kann mehr als zwei Meter breit werden.",
+    "difficulty": 1,
+    "tags": [
+      "Hirsche",
+      "Schweden",
+      "Fell"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Elch",
+    "source_url": "https://de.wikipedia.org/wiki/Elch",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Around 300,000 elk (moose) live in Sweden. What makes about 100 of them stand out?",
+        "options": [
+          "They carry two sets of antlers, one above the other.",
+          "They have striped coats.",
+          "They are smaller than a roe deer.",
+          "They are white."
+        ],
+        "explanation": "About 100 of Sweden’s elk are white. The elk is the largest living species of deer. The antlers of the males can be more than two metres across."
+      }
+    }
+  },
+  {
+    "id": "ti282",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Polarfüchse tragen im Winter zwei sehr verschiedene Farben. Welche?",
+    "options": [
+      "weiß oder blau",
+      "weiß oder rot",
+      "gelb oder grau",
+      "schwarz oder braun"
+    ],
+    "correct_index": 0,
+    "explanation": "Man unterscheidet „Weißfuchs“ und „Blaufuchs“. Das Winterfell der blauen Variante reicht von Hellgrau über Dunkelblau bis Schwarz. Im Sommer sehen alle Polarfüchse ähnlich aus.",
+    "difficulty": 1,
+    "tags": [
+      "Raubtiere",
+      "Arktis",
+      "Fell"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Polarfuchs",
+    "source_url": "https://de.wikipedia.org/wiki/Polarfuchs",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Arctic foxes come in two very different winter colours. Which ones?",
+        "options": [
+          "white or blue",
+          "white or red",
+          "yellow or grey",
+          "black or brown"
+        ],
+        "explanation": "People speak of ‘white foxes’ and ‘blue foxes’. The winter coat of the blue variety ranges from light grey through dark blue to black. In summer all Arctic foxes look alike."
+      }
+    }
+  },
+  {
+    "id": "ti283",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Erwachsene Seepocken sind festgewachsen. Womit fischen sie ihre Nahrung aus dem Wasser?",
+    "options": [
+      "mit der Zunge",
+      "mit den Beinen",
+      "mit einem Rüssel",
+      "mit klebrigen Fäden"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Krebstiere sitzen mit dem Vorderkopf am Untergrund fest. Ihre Beine ragen nach oben und filtern das Wasser. Bei Störung ziehen sie sich ganz in ihre Hülle aus Kalkplatten zurück.",
+    "difficulty": 2,
+    "tags": [
+      "Meerestiere",
+      "Krebstiere",
+      "Ernährung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Seepocken",
+    "source_url": "https://de.wikipedia.org/wiki/Seepocken",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Adult barnacles are fixed to one spot. What do they use to catch their food from the water?",
+        "options": [
+          "their tongue",
+          "their legs",
+          "a trunk",
+          "sticky threads"
+        ],
+        "explanation": "These crustaceans are attached to the ground by the front of their heads. Their legs point upwards and filter the water. When disturbed, they withdraw completely into their shell of chalky plates."
+      }
+    }
+  },
+  {
+    "id": "ti284",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Krillkrebse können leuchten. Welchem Gegenstand ähnelt der Aufbau ihrer Leuchtorgane?",
+    "options": [
+      "einer Leuchtstoffröhre",
+      "einer Kerze",
+      "einer Taschenlampe",
+      "einem Feuerzeug"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Organe haben einen Reflektor und eine Linse, geben blaues Licht ab und lassen sich mit Muskeln bewegen. Wozu der Antarktische Krill leuchtet, ist noch nicht vollständig geklärt.",
+    "difficulty": 2,
+    "tags": [
+      "Krebstiere",
+      "Antarktis",
+      "Licht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Antarktischer Krill",
+    "source_url": "https://de.wikipedia.org/wiki/Antarktischer Krill",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Krill can glow. Which object are their light organs built like?",
+        "options": [
+          "a fluorescent tube",
+          "a candle",
+          "a torch (flashlight)",
+          "a lighter"
+        ],
+        "explanation": "The organs have a reflector and a lens, give off blue light and can be moved by muscles. Why Antarctic krill glow has not yet been fully explained."
+      }
+    }
+  },
+  {
+    "id": "ti285",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Einige Mangusten erlegen sogar giftige Schlangen. Was hilft ihnen dabei vor allem?",
+    "options": [
+      "ein übler Geruch",
+      "ein dicker Panzer",
+      "laute Schreie",
+      "blitzschnelle Bewegungen"
+    ],
+    "correct_index": 3,
+    "explanation": "So weichen sie aus, wenn die Schlange zustößt. Gegen viele Gifte sind sie außerdem ziemlich unempfindlich: Auch Skorpione fressen sie ohne Schaden. Zu den Mangusten gehören Mungos und Erdmännchen.",
+    "difficulty": 2,
+    "tags": [
+      "Raubtiere",
+      "Schlangen",
+      "Jagd"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mangusten",
+    "source_url": "https://de.wikipedia.org/wiki/Mangusten",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some mongooses even kill venomous snakes. What helps them most?",
+        "options": [
+          "a foul smell",
+          "thick armour",
+          "loud screams",
+          "lightning-fast movements"
+        ],
+        "explanation": "This is how they dodge when the snake strikes. They are also rather insensitive to many toxins: they eat scorpions without coming to harm. Meerkats belong to the mongoose family too."
+      }
+    }
+  },
+  {
+    "id": "eg221",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Yardangs sind tafelförmige Erhebungen in der Wüste. Wie bekommen sie ihre Form?",
+    "options": [
+      "Sand im Wind schmirgelt sie zurecht.",
+      "Kamele treten sie flach.",
+      "Der Sand friert nachts zusammen.",
+      "Nomaden schaufeln sie auf."
+    ],
+    "correct_index": 0,
+    "explanation": "Weht der Wind stets aus einer Richtung, schleift der mitgeführte Sand die Formen aus dem Untergrund heraus. Der Name geht auf ein uigurisches Wort zurück, das „steiler Sandwall“ bedeutet.",
+    "difficulty": 2,
+    "tags": [
+      "Wüste",
+      "Wind",
+      "Erosion"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Yardang",
+    "source_url": "https://de.wikipedia.org/wiki/Yardang",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Yardangs are table-shaped rises in the desert. How do they get their shape?",
+        "options": [
+          "Sand in the wind grinds them into shape.",
+          "Camels trample them flat.",
+          "The sand freezes together at night.",
+          "Nomads shovel them up."
+        ],
+        "explanation": "When the wind always blows from one direction, the sand it carries grinds the shapes out of the ground. The name goes back to a Uyghur word meaning ‘steep bank of sand’."
+      }
+    }
+  },
+  {
+    "id": "eg222",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Wozu nutzt man in Indien und Südostasien seit jeher Laterit, ein Verwitterungsprodukt der Tropen?",
+    "options": [
+      "zum Würzen",
+      "zum Bauen",
+      "zum Heizen",
+      "zum Haarefärben"
+    ],
+    "correct_index": 1,
+    "explanation": "An der Luft getrocknet, wird Laterit zum Baustoff. Auch Tempel im kambodschanischen Angkor bestehen aus Lateritsteinen. Der Name kommt vom lateinischen Wort für Ziegelstein, die rotbraune Farbe von Eisenoxiden.",
+    "difficulty": 2,
+    "tags": [
+      "Gestein",
+      "Tropen",
+      "Baustoffe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Laterit",
+    "source_url": "https://de.wikipedia.org/wiki/Laterit",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What have people in India and Southeast Asia always used laterite, a product of weathering in the tropics, for?",
+        "options": [
+          "seasoning food",
+          "building",
+          "heating",
+          "dyeing hair"
+        ],
+        "explanation": "Dried in the air, laterite becomes a building material. Temples at Angkor in Cambodia were built of laterite blocks. The name comes from the Latin word for brick, the red-brown colour from iron oxides."
+      }
+    }
+  },
+  {
+    "id": "eg223",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Schwarzerde gehört zu den fruchtbarsten Böden der Welt. Was färbt sie so dunkel?",
+    "options": [
+      "Asche",
+      "Kohle",
+      "Humus",
+      "Erdöl"
+    ],
+    "correct_index": 2,
+    "explanation": "Die mächtige obere Schicht ist von Humus schwarz gefärbt. Schwarzerde ist der vorherrschende Boden im Steppengürtel der Nordhalbkugel. Nach dem russischen Wort heißt sie auch Tschernosem.",
+    "difficulty": 1,
+    "tags": [
+      "Boden",
+      "Landwirtschaft",
+      "Steppe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schwarzerde",
+    "source_url": "https://de.wikipedia.org/wiki/Schwarzerde",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Black earth is one of the most fertile soils in the world. What makes it so dark?",
+        "options": [
+          "ash",
+          "coal",
+          "humus",
+          "crude oil"
+        ],
+        "explanation": "The thick upper layer is coloured black by humus. Black earth is the dominant soil in the steppe belt of the northern hemisphere. It is also called chernozem, from the Russian word."
+      }
+    }
+  },
+  {
+    "id": "hg179",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Wozu brachte man ab dem 5. Jahrhundert an Kirchentüren in Arles und Trier Marmorbecken an?",
+    "options": [
+      "Man konnte sich darin die Füße waschen.",
+      "Man konnte unerwünschte Kinder hineinlegen.",
+      "Man konnte darin Münzen spenden.",
+      "Man konnte daraus Pferde tränken."
+    ],
+    "correct_index": 1,
+    "explanation": "Trotz kirchlicher Strafen wurden häufig Kinder ausgesetzt. Waisenkinder standen unter dem Schutz des Bischofs. Oft zogen Witwen sie auf, die dafür von der Kirche unterstützt wurden.",
+    "difficulty": 3,
+    "tags": [
+      "Kinder",
+      "Kirche",
+      "Spätantike"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Waisenhaus",
+    "source_url": "https://de.wikipedia.org/wiki/Waisenhaus",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "From the 5th century, marble basins were fixed by church doors in Arles and Trier. What for?",
+        "options": [
+          "People could wash their feet in them.",
+          "Unwanted children could be left in them.",
+          "People could donate coins in them.",
+          "Horses could drink from them."
+        ],
+        "explanation": "Despite penalties imposed by the Church, children were often abandoned. Orphans were under the protection of the bishop. Many were brought up by widows who were supported by the Church."
+      }
+    }
+  },
+  {
+    "id": "hg180",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Womit wuschen die Menschen in Europa, bevor sie das Seifensieden kennenlernten?",
+    "options": [
+      "mit Kreide",
+      "mit Sägemehl",
+      "mit Honig",
+      "mit Holzasche"
+    ],
+    "correct_index": 3,
+    "explanation": "Man nahm Holzasche oder deren Lauge. Seifensieder schmelzen Fette oder Öle und mischen sie mit einer alkalischen Lösung. Das konnten schon die Sumerer. In Augsburg, Wien und Ulm gab es ab dem 14. Jahrhundert Zünfte dafür.",
+    "difficulty": 2,
+    "tags": [
+      "Seife",
+      "Handwerk",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Seifensieder",
+    "source_url": "https://de.wikipedia.org/wiki/Seifensieder",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did people in Europe wash with before they learned how to boil soap?",
+        "options": [
+          "chalk",
+          "sawdust",
+          "honey",
+          "wood ash"
+        ],
+        "explanation": "They used wood ash or lye made from it. Soap boilers melt fats or oils and mix them with an alkaline solution. The Sumerians already knew how. In Augsburg, Vienna and Ulm there were guilds for this craft from the 14th century."
+      }
+    }
+  },
+  {
+    "id": "hg181",
+    "kind": "question",
+    "category_id": "history",
+    "question": "An welche Flüchtlinge erinnert der Name des Berliner Ortsteils Moabit?",
+    "options": [
+      "an die Hugenotten",
+      "an die Wikinger",
+      "an die Azteken",
+      "an die Kosaken"
+    ],
+    "correct_index": 0,
+    "explanation": "Hugenotten nannte man die Protestanten in Frankreich. Vor allem um 1685 flohen 40.000 bis 50.000 von ihnen nach Deutschland, etwa 20.000 gingen nach Brandenburg-Preußen.",
+    "difficulty": 2,
+    "tags": [
+      "Hugenotten",
+      "Berlin",
+      "Migration"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hugenotten",
+    "source_url": "https://de.wikipedia.org/wiki/Hugenotten",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which refugees does the name of the Berlin district of Moabit recall?",
+        "options": [
+          "the Huguenots",
+          "the Vikings",
+          "the Aztecs",
+          "the Cossacks"
+        ],
+        "explanation": "Huguenots was the name for the Protestants of France. Around 1685 in particular, 40,000 to 50,000 of them fled to Germany; about 20,000 went to Brandenburg-Prussia."
+      }
+    }
+  },
+  {
+    "id": "kn260",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Mit welchem Kniff liefert ein normales Objektiv bei extremen Nahaufnahmen bessere Bilder?",
+    "options": [
+      "Man klebt es halb ab.",
+      "Man kühlt es im Eisfach.",
+      "Man setzt es umgekehrt an.",
+      "Man haucht es vorher an."
+    ],
+    "correct_index": 2,
+    "explanation": "Normale Objektive sind nicht für den Nahbereich berechnet. Umgekehrt angeschraubt bilden sie besser ab. Im engeren Sinn beginnt Makrofotografie, wenn das Bild auf dem Sensor so groß ist wie das Motiv selbst.",
+    "difficulty": 3,
+    "tags": [
+      "Fotografie",
+      "Kamera",
+      "Technik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Makrofotografie",
+    "source_url": "https://de.wikipedia.org/wiki/Makrofotografie",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which trick makes an ordinary lens deliver better pictures in extreme close-ups?",
+        "options": [
+          "You tape over half of it.",
+          "You chill it in the freezer.",
+          "You mount it back to front.",
+          "You breathe on it first."
+        ],
+        "explanation": "Ordinary lenses are not designed for very short distances. Mounted in reverse, they perform better. In the strict sense, macro photography begins when the image on the sensor is as large as the subject itself."
+      }
+    }
+  },
+  {
+    "id": "kn261",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Im 1. Jahrhundert gab es erste einfache Bücher aus Pergament. Woraus war ihr Einband?",
+    "options": [
+      "aus Blei",
+      "aus gebranntem Ton",
+      "aus Fischhaut",
+      "aus zwei Holztäfelchen"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Bücher hatten nur wenige Lagen Pergament, die mit Schnüren im Falz zusammenhielten. Gegen die Schriftrolle setzte sich diese Buchform erst im 4. Jahrhundert durch.",
+    "difficulty": 2,
+    "tags": [
+      "Buch",
+      "Antike",
+      "Handwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Einband",
+    "source_url": "https://de.wikipedia.org/wiki/Einband",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The first simple parchment books appeared in the 1st century. What were their covers made of?",
+        "options": [
+          "lead",
+          "fired clay",
+          "fish skin",
+          "two small wooden boards"
+        ],
+        "explanation": "The books had only a few layers of parchment, held together by cords in the fold. This form of book did not prevail over the scroll until the 4th century."
+      }
+    }
+  },
+  {
+    "id": "kn262",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wer früher ein Gesicht in Gips abformte, legte einen Faden in die frische Schicht. Wozu?",
+    "options": [
+      "um die Form damit zu teilen",
+      "um sie später aufzuhängen",
+      "um das Gesicht auszumessen",
+      "um den Gips zu kühlen"
+    ],
+    "correct_index": 0,
+    "explanation": "So entstanden Totenmasken. Bevor der Gips ganz hart war, zog man den Faden heraus. Entlang dieser Naht ließ sich die Form in zwei Teilen vom Gesicht nehmen und danach wieder zusammenfügen.",
+    "difficulty": 3,
+    "tags": [
+      "Bildhauerei",
+      "Gips",
+      "Porträt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Totenmaske",
+    "source_url": "https://de.wikipedia.org/wiki/Totenmaske",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "When people used to take a plaster mould of a face, they laid a thread in the fresh layer. Why?",
+        "options": [
+          "to divide the mould with it",
+          "to hang it up later",
+          "to measure the face",
+          "to cool the plaster"
+        ],
+        "explanation": "This is how death masks were made. Before the plaster had fully set, the thread was pulled out. Along this seam, the mould could be taken off the face in two parts and then put back together."
+      }
+    }
+  },
+  {
+    "id": "kn263",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Figuren aus Biskuitporzellan erinnern an Marmor. Was fehlt diesem Porzellan?",
+    "options": [
+      "der Feldspat",
+      "die Glasur",
+      "der Brand im Ofen",
+      "der Sockel"
+    ],
+    "correct_index": 1,
+    "explanation": "Ohne Glasur spiegelt es das Licht weniger. Biskuitporzellan wurde 1753 in Vincennes erfunden. In dem Wort stecken „zweimal“ und „gebrannt“.",
+    "difficulty": 2,
+    "tags": [
+      "Porzellan",
+      "Keramik",
+      "Skulptur"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Biskuitporzellan",
+    "source_url": "https://de.wikipedia.org/wiki/Biskuitporzellan",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Figures made of biscuit porcelain look like marble. What is missing from this porcelain?",
+        "options": [
+          "the feldspar",
+          "the glaze",
+          "the firing in the kiln",
+          "the base"
+        ],
+        "explanation": "Without a glaze it reflects less light. Biscuit porcelain was invented in Vincennes in 1753. The word contains ‘twice’ and ‘fired’."
+      }
+    }
+  },
+  {
+    "id": "kn264",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Woher hat der Kreuzgang im Kloster seinen Namen?",
+    "options": [
+      "von zwei Wegen, die sich schneiden",
+      "von seinem kreuzförmigen Grundriss",
+      "von Prozessionen mit einem Kreuz",
+      "von einem Baumeister namens Kreuz"
+    ],
+    "correct_index": 2,
+    "explanation": "Bei solchen Umzügen wurde ein Kreuz vorangetragen. Der Name ging auf den Ort über, an dem sie stattfanden: einen überdachten Bogengang um einen meist quadratischen Innenhof.",
+    "difficulty": 3,
+    "tags": [
+      "Architektur",
+      "Kloster",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kreuzgang",
+    "source_url": "https://de.wikipedia.org/wiki/Kreuzgang",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, a cloister is called a ‘Kreuzgang’ (‘cross walk’). Where does the name come from?",
+        "options": [
+          "from two paths that intersect",
+          "from its cross-shaped ground plan",
+          "from processions with a cross",
+          "from a master builder called Kreuz"
+        ],
+        "explanation": "A cross was carried at the head of these processions. The name passed to the place where they were held: a covered arcade around an inner courtyard that is usually square."
+      }
+    }
+  },
+  {
+    "id": "mk258",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Aus welchem Land stammt die Laute Bouzouki, von der es sogar eine irische Abwandlung gibt?",
+    "options": [
+      "aus Griechenland",
+      "aus Portugal",
+      "aus Russland",
+      "aus Finnland"
+    ],
+    "correct_index": 0,
+    "explanation": "Die griechische Bouzouki hat drei oder vier Doppelsaiten aus Metall und ist mit der türkischen Saz verwandt. Die „Irish bouzouki“ hat im Unterschied zu ihr einen flachen Boden.",
+    "difficulty": 1,
+    "tags": [
+      "Saiteninstrumente",
+      "Griechenland",
+      "Irland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bouzouki",
+    "source_url": "https://de.wikipedia.org/wiki/Bouzouki",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which country does the bouzouki come from, a lute that even has an Irish offshoot?",
+        "options": [
+          "Greece",
+          "Portugal",
+          "Russia",
+          "Finland"
+        ],
+        "explanation": "The Greek bouzouki has three or four pairs of metal strings and is related to the Turkish saz. Unlike the original, the ‘Irish bouzouki’ has a flat back."
+      }
+    }
+  },
+  {
+    "id": "mk259",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Warum kamen in der Country-Musik Instrumente wie die E-Gitarre hinzu?",
+    "options": [
+      "Gitarren aus Holz waren verboten.",
+      "Man kam gegen den Lärm im Lokal nicht an.",
+      "Geigen waren zu teuer geworden.",
+      "Das Publikum sollte mitspielen."
+    ],
+    "correct_index": 1,
+    "explanation": "Traditioneller Country kommt mit Instrumenten wie Gitarre, Banjo und Fiddle aus, einer einfachen Geige. In den „Honkytonks“ musste man sie aber verstärken, um das Publikum zu übertönen.",
+    "difficulty": 2,
+    "tags": [
+      "Country",
+      "Musikgeschichte",
+      "USA"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Country-Musik",
+    "source_url": "https://de.wikipedia.org/wiki/Country-Musik",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why were instruments such as the electric guitar added to country music?",
+        "options": [
+          "Wooden guitars were banned.",
+          "Bands could not be heard over the noise in the bars.",
+          "Violins had become too expensive.",
+          "The audience was meant to play along."
+        ],
+        "explanation": "Traditional country gets by with instruments such as guitar, banjo and fiddle. In the ‘honky-tonks’, however, they had to be amplified to drown out the audience."
+      }
+    }
+  },
+  {
+    "id": "mk260",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was bezeichnete das Wort „Rumba“ ursprünglich?",
+    "options": [
+      "einen Hafen auf Kuba",
+      "eine große Trommel",
+      "ein weites Tanzkleid",
+      "Treffen, bei denen musiziert wurde"
+    ],
+    "correct_index": 3,
+    "explanation": "So hießen im 19. Jahrhundert musikalische Zusammenkünfte in den Städten Kubas. Der Paartanz Rumba zählt heute zu den lateinamerikanischen Tänzen.",
+    "difficulty": 2,
+    "tags": [
+      "Tanz",
+      "Kuba",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rumba",
+    "source_url": "https://de.wikipedia.org/wiki/Rumba",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did the word ‘rumba’ originally mean?",
+        "options": [
+          "a harbour in Cuba",
+          "a large drum",
+          "a wide dance dress",
+          "gatherings where people made music"
+        ],
+        "explanation": "In the 19th century this was the name for musical get-togethers in the towns of Cuba. Today the couple dance called rumba is one of the Latin American dances."
+      }
+    }
+  },
+  {
+    "id": "mk261",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Worauf weist in der Peking-Oper die Farbe der Gesichtsbemalung hin?",
+    "options": [
+      "auf den Charakter der Figur",
+      "auf das Alter des Darstellers",
+      "auf die Tageszeit im Stück",
+      "auf den Preis der Plätze"
+    ],
+    "correct_index": 0,
+    "explanation": "Auch die Bühne arbeitet mit Andeutungen: Meist stehen dort nur ein Tisch und zwei Stühle. Trotz ihres Namens ist die Peking-Oper nicht in Peking entstanden, sondern in den Provinzen Anhui, Hubei und Shaanxi.",
+    "difficulty": 2,
+    "tags": [
+      "Oper",
+      "China",
+      "Theater"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Peking-Oper",
+    "source_url": "https://de.wikipedia.org/wiki/Peking-Oper",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Peking opera, what does the colour of the painted faces hint at?",
+        "options": [
+          "the character’s nature",
+          "the performer’s age",
+          "the time of day in the play",
+          "the price of the seats"
+        ],
+        "explanation": "The stage works with hints too: usually there are only a table and two chairs on it. Despite its name, Peking opera did not originate in Peking but in the provinces of Anhui, Hubei and Shaanxi."
+      }
+    }
+  },
+  {
+    "id": "mk262",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Bei welchen Anlässen wird Klezmer vor allem gespielt?",
+    "options": [
+      "bei Pferderennen",
+      "bei Hochzeiten und anderen Festen",
+      "bei der Arbeit auf dem Feld",
+      "bei Gerichtsverhandlungen"
+    ],
+    "correct_index": 1,
+    "explanation": "Klezmer ist eine jüdische Volksmusik. Wörtlich bedeutet der Name „Gefäß des Liedes“. Ursprünglich bezeichnete er nicht die Musik, sondern die Musiker.",
+    "difficulty": 2,
+    "tags": [
+      "Volksmusik",
+      "Judentum",
+      "Hochzeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Klezmer",
+    "source_url": "https://de.wikipedia.org/wiki/Klezmer",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On what occasions is klezmer mainly played?",
+        "options": [
+          "at horse races",
+          "at weddings and other celebrations",
+          "during work in the fields",
+          "at court hearings"
+        ],
+        "explanation": "Klezmer is a Jewish folk music. Literally, the name means ‘vessel of song’. Originally it referred not to the music but to the musicians."
+      }
+    }
+  },
+  {
+    "id": "e254",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Waren in welchem Wert verschwinden im deutschen Einzelhandel jedes Jahr, vor allem durch Ladendiebe?",
+    "options": [
+      "rund 400 Milliarden Euro",
+      "rund 40 Millionen Euro",
+      "rund 400.000 Euro",
+      "rund 4 Milliarden Euro"
+    ],
+    "correct_index": 3,
+    "explanation": "Ladendiebstähle machen den größten Teil dieser „Inventurdifferenzen“ aus. Dazu kommen zum Beispiel Betrug bei der Warenannahme und falsche Preisschilder.",
+    "difficulty": 2,
+    "tags": [
+      "Handel",
+      "Diebstahl",
+      "Einzelhandel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ladendiebstahl",
+    "source_url": "https://de.wikipedia.org/wiki/Ladendiebstahl",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the value of the goods that disappear from German shops every year, mainly because of shoplifters?",
+        "options": [
+          "around 400 billion euros",
+          "around 40 million euros",
+          "around 400,000 euros",
+          "around 4 billion euros"
+        ],
+        "explanation": "Shoplifting accounts for the largest share of these ‘inventory shortages’. Other causes include fraud when goods are delivered and tampering with price labels."
+      }
+    }
+  },
+  {
+    "id": "e255",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was stellt man in einem Haushaltsbuch einander gegenüber?",
+    "options": [
+      "Einnahmen und Ausgaben",
+      "Preise und Rabatte",
+      "Steuern und Strafen",
+      "Wünsche und Geschenke"
+    ],
+    "correct_index": 0,
+    "explanation": "Übersichtlich wird es, wenn man nach Monaten und nach Bereichen wie Lebensmittel, Haushaltsartikel und Auto ordnet.",
+    "difficulty": 1,
+    "tags": [
+      "Geld",
+      "Haushalt",
+      "Sparen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Haushaltsbuch",
+    "source_url": "https://de.wikipedia.org/wiki/Haushaltsbuch",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do you compare in a household budget book?",
+        "options": [
+          "income and spending",
+          "prices and discounts",
+          "taxes and fines",
+          "wishes and presents"
+        ],
+        "explanation": "It is easiest to follow when sorted by month and by area, such as food, household goods and car."
+      }
+    }
+  },
+  {
+    "id": "e256",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Jemand verkauft sein Haus gegen eine Leibrente. Wie lange zahlt der Käufer jeden Monat?",
+    "options": [
+      "genau zehn Jahre lang",
+      "bis zum Tod des Verkäufers",
+      "bis zum nächsten Umzug",
+      "bis das Haus verfällt"
+    ],
+    "correct_index": 1,
+    "explanation": "Ein Teil des Kaufpreises wird meist sofort bezahlt, der Rest als monatliche Rente. So sichert sich der Verkäufer für den Rest seines Lebens einen Teil seines Einkommens.",
+    "difficulty": 2,
+    "tags": [
+      "Immobilien",
+      "Rente",
+      "Vertrag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Leibrente",
+    "source_url": "https://de.wikipedia.org/wiki/Leibrente",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Someone sells their house in return for a life annuity. How long does the buyer pay every month?",
+        "options": [
+          "for exactly ten years",
+          "until the seller dies",
+          "until the next house move",
+          "until the house falls down"
+        ],
+        "explanation": "Part of the purchase price is usually paid at once, the rest as a monthly pension. This secures part of the seller’s income for the rest of their life."
+      }
+    }
+  },
+  {
+    "id": "e257",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was kommt in den Postleitzahlen Kanadas, Maltas und der Niederlande außer Ziffern noch vor?",
+    "options": [
+      "Farben",
+      "Brüche",
+      "Buchstaben",
+      "Smileys"
+    ],
+    "correct_index": 2,
+    "explanation": "Eine kanadische Postleitzahl hat die Form „A0A 0A0“, eine niederländische „1234 AB“. In Deutschland gibt es dafür Postleitzahlen, die mit einer Null beginnen.",
+    "difficulty": 2,
+    "tags": [
+      "Post",
+      "Adresse",
+      "Zahlen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Postleitzahl",
+    "source_url": "https://de.wikipedia.org/wiki/Postleitzahl",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Besides digits, what else appears in the postcodes of Canada, Malta and the Netherlands?",
+        "options": [
+          "colours",
+          "fractions",
+          "letters",
+          "smileys"
+        ],
+        "explanation": "A Canadian postcode has the form ‘A0A 0A0’, a Dutch one ‘1234 AB’. In Germany, on the other hand, there are postcodes that begin with a zero."
+      }
+    }
+  },
+  {
+    "id": "e258",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Ein Unternehmen macht beim „Aktiensplit“ aus jeder Aktie vier. Was passiert rechnerisch mit dem Wert eines Aktienpakets?",
+    "options": [
+      "Er fällt an den Staat.",
+      "Er vervierfacht sich.",
+      "Er sinkt auf ein Viertel.",
+      "Er bleibt gleich."
+    ],
+    "correct_index": 3,
+    "explanation": "Es gibt zwar mehr Aktien, doch jede ist entsprechend weniger wert. Kostete eine Aktie vorher 400 Euro, so sinkt ihr Kurs nach der Teilung durch vier rechnerisch auf 100 Euro.",
+    "difficulty": 2,
+    "tags": [
+      "Aktien",
+      "Börse",
+      "Rechnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Aktiensplit",
+    "source_url": "https://de.wikipedia.org/wiki/Aktiensplit",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a ‘stock split’, a company turns every share into four. In purely arithmetical terms, what happens to the value of a block of shares?",
+        "options": [
+          "It goes to the state.",
+          "It quadruples.",
+          "It falls to a quarter.",
+          "It stays the same."
+        ],
+        "explanation": "There are more shares, but each is worth correspondingly less. If a share cost 400 euros before, its price falls arithmetically to 100 euros when it is split into four."
+      }
+    }
+  },
+  {
+    "id": "b280",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Was gehört neben dem Schminken noch zu den Aufgaben von Maskenbildnern?",
+    "options": [
+      "Bühnenbilder malen",
+      "Kostüme nähen",
+      "Scheinwerfer einstellen",
+      "Perücken und Bärte herstellen"
+    ],
+    "correct_index": 3,
+    "explanation": "Maskenbildner fertigen auch künstliche Gesichts- und Körperteile an und formen aus Modelliermasse zum Beispiel Narben. In Deutschland ist der Beruf seit 2002 staatlich anerkannt.",
+    "difficulty": 1,
+    "tags": [
+      "Berufe",
+      "Theater",
+      "Film"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Maskenbildner",
+    "source_url": "https://de.wikipedia.org/wiki/Maskenbildner",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Besides applying make-up, what else do theatre and film make-up artists do?",
+        "options": [
+          "paint stage sets",
+          "sew costumes",
+          "adjust the spotlights",
+          "make wigs and beards"
+        ],
+        "explanation": "They also craft artificial parts of the face and body and use modelling compound to create scars, for example. In Germany, the profession has been officially recognised since 2002."
+      }
+    }
+  },
+  {
+    "id": "b281",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Was wurde um die Jahrtausendwende bei vielen deutschen Friseursalons Mode?",
+    "options": [
+      "Namen mit Wortspielen",
+      "Haarschnitte im Dunkeln",
+      "Bezahlung nach Haarlänge",
+      "Salons ohne Spiegel"
+    ],
+    "correct_index": 0,
+    "explanation": "Seitdem gibt es Salons, die zum Beispiel „Vier Haareszeiten“ heißen, besonders in Großstädten. Vorher trugen die meisten einfach den Namen des Betreibers.",
+    "difficulty": 1,
+    "tags": [
+      "Berufe",
+      "Wortspiel",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Friseur",
+    "source_url": "https://de.wikipedia.org/wiki/Friseur",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What became fashionable among many German hairdressing salons around the turn of the millennium?",
+        "options": [
+          "names with puns",
+          "haircuts in the dark",
+          "paying by hair length",
+          "salons without mirrors"
+        ],
+        "explanation": "Since then, there have been salons with names such as ‘Vier Haareszeiten’, a pun on ‘four seasons’ with the word for hair in it. Before that, most simply bore the owner’s name."
+      }
+    }
+  },
+  {
+    "id": "b282",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Worum kümmert sich bei Dreharbeiten der „Focus Puller“?",
+    "options": [
+      "um das Essen am Set",
+      "um die Schärfe des Bildes",
+      "um die Pünktlichkeit der Stars",
+      "um den Ton"
+    ],
+    "correct_index": 1,
+    "explanation": "Er ist ein Assistent an der Kamera, auf Deutsch ein „Schärfenzieher“. Für das gesamte Licht und die Stimmung der Bilder ist im Englischen der „Director of Photography“ zuständig.",
+    "difficulty": 2,
+    "tags": [
+      "Berufe",
+      "Film",
+      "Kamera"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kameramann",
+    "source_url": "https://de.wikipedia.org/wiki/Kameramann",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the ‘focus puller’ look after on a film set?",
+        "options": [
+          "the food on set",
+          "the sharpness of the picture",
+          "the punctuality of the stars",
+          "the sound"
+        ],
+        "explanation": "The focus puller is a camera assistant. The person responsible for all the lighting and the mood of the pictures is the ‘director of photography’."
+      }
+    }
+  },
+  {
+    "id": "ns204",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Nach welcher Farbe ist das chemische Element Iod benannt?",
+    "options": [
+      "nach Grün",
+      "nach Gelb",
+      "nach Violett",
+      "nach Rosa"
+    ],
+    "correct_index": 2,
+    "explanation": "Das griechische Wort hinter dem Namen bedeutet „veilchenfarbig“, denn beim Erhitzen entstehen violette Dämpfe. Bemerkt wurde das 1811 beim Reinigen von Töpfen: Plötzlich bildete sich eine violette Wolke.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Elemente",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Iod",
+    "source_url": "https://de.wikipedia.org/wiki/Iod",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which colour is the chemical element iodine named after?",
+        "options": [
+          "green",
+          "yellow",
+          "violet",
+          "pink"
+        ],
+        "explanation": "The Greek word behind the name means ‘violet-coloured’, because heating iodine produces violet vapours. This was first noticed in 1811 while some pots were being cleaned: suddenly a violet cloud formed."
+      }
+    }
+  },
+  {
+    "id": "ns205",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Wie kam der Zahnarzt Horace Wells 1844 darauf, Lachgas als Narkosemittel zu verwenden?",
+    "options": [
+      "durch einen Versuch mit Ballons",
+      "durch einen Traum",
+      "durch ein altes Kochbuch",
+      "durch Zufall bei einer Vergnügungsschau"
+    ],
+    "correct_index": 3,
+    "explanation": "Dort sah er, dass das Gas Schmerzen stillt. Schon am Tag darauf ließ er sich unter Lachgas selbst einen Zahn ziehen. Auf Jahrmärkten kannte man das Gas damals bereits.",
+    "difficulty": 2,
+    "tags": [
+      "Medizingeschichte",
+      "Chemie",
+      "Entdeckungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Distickstoffmonoxid",
+    "source_url": "https://de.wikipedia.org/wiki/Distickstoffmonoxid",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How did the dentist Horace Wells come to use laughing gas as an anaesthetic in 1844?",
+        "options": [
+          "through an experiment with balloons",
+          "through a dream",
+          "through an old cookbook",
+          "by chance at an entertainment show"
+        ],
+        "explanation": "There he saw that the gas relieves pain. The very next day, he had one of his own teeth pulled under laughing gas. At the time, the gas was already known from fairgrounds."
+      }
+    }
+  },
+  {
+    "id": "ns206",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Warum steckt im Namen des Metalls Wolfram ein Wolf?",
+    "options": [
+      "Sein Erz „fraß“ beim Schmelzen das Zinn.",
+      "Sein Erz lag meist in Wolfshöhlen.",
+      "Es heult, wenn man es erhitzt.",
+      "Ein Forscher namens Wolf fand es."
+    ],
+    "correct_index": 0,
+    "explanation": "War Wolframerz dabei, blieb ein Teil des Zinns in der Schlacke gebunden. Georgius Agricola nannte das Erz „Wolfsschaum“. Kein anderes Element hat einen höheren Schmelzpunkt als Wolfram.",
+    "difficulty": 3,
+    "tags": [
+      "Chemie",
+      "Metalle",
+      "Bergbau"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wolfram",
+    "source_url": "https://de.wikipedia.org/wiki/Wolfram",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German, tungsten is called ‘Wolfram’. Why is there a wolf in the name?",
+        "options": [
+          "Its ore ‘devoured’ the tin during smelting.",
+          "Its ore was mostly found in wolves’ dens.",
+          "It howls when it is heated.",
+          "A researcher named Wolf found it."
+        ],
+        "explanation": "When tungsten ore was present, part of the tin remained trapped in the slag. Georgius Agricola called the ore ‘wolf’s foam’. No other element has a higher melting point than tungsten."
+      }
+    }
+  },
+  {
+    "id": "t220",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Was trieb 1908 den ersten Skilift Deutschlands an?",
+    "options": [
+      "vier Pferde",
+      "eine Dampflok",
+      "ein Windrad",
+      "ein Mühlrad"
+    ],
+    "correct_index": 3,
+    "explanation": "Ein Gastwirt baute den 280 Meter langen Lift in Schollach im Hochschwarzwald. Die Fahrgäste hielten sich mit besonderen Zangen am Zugseil fest.",
+    "difficulty": 2,
+    "tags": [
+      "Wintersport",
+      "Wasserkraft",
+      "Schwarzwald"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Skilift",
+    "source_url": "https://de.wikipedia.org/wiki/Skilift",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What powered Germany’s first ski lift in 1908?",
+        "options": [
+          "four horses",
+          "a steam locomotive",
+          "a wind turbine",
+          "a mill wheel"
+        ],
+        "explanation": "An innkeeper built the 280-metre lift in Schollach in the High Black Forest. Passengers held on to the towing rope with special tongs."
+      }
+    }
+  },
+  {
+    "id": "t221",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Wozu dienten die ersten Laufbänder um 1875?",
+    "options": [
+      "Tiere trieben damit Pumpen an.",
+      "Kellner brachten damit Speisen.",
+      "Läufer übten darauf im Winter.",
+      "Reisende kamen damit zum Zug."
+    ],
+    "correct_index": 0,
+    "explanation": "Tragtiere hielten die Bänder in Bewegung und setzten so Wasserpumpen und Räderwerke in Gang. Laufbänder für Menschen wurden erst Mitte des 20. Jahrhunderts entwickelt.",
+    "difficulty": 2,
+    "tags": [
+      "Erfindungen",
+      "Tiere",
+      "Maschinen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Laufband",
+    "source_url": "https://de.wikipedia.org/wiki/Laufband",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What were the first treadmills used for around 1875?",
+        "options": [
+          "Animals drove pumps with them.",
+          "Waiters delivered food with them.",
+          "Runners trained on them in winter.",
+          "Travellers used them to reach their trains."
+        ],
+        "explanation": "Pack animals kept the belts moving and so powered water pumps and gearing. Treadmills for people were not developed until the middle of the 20th century."
+      }
+    }
+  },
+  {
+    "id": "t222",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Was zog die Wagen der Einschienenbahn, die sich ein Brite 1821 patentieren ließ?",
+    "options": [
+      "ein Segel",
+      "ein Pferd",
+      "eine Dampfmaschine",
+      "ein Heißluftballon"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Fahrzeuge hingen unter der einzigen Schiene. Auch die Wuppertaler Schwebebahn, gebaut zwischen 1898 und 1903, ist eine hängende Einschienenbahn.",
+    "difficulty": 2,
+    "tags": [
+      "Eisenbahn",
+      "Patente",
+      "Verkehr"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Einschienenbahn",
+    "source_url": "https://de.wikipedia.org/wiki/Einschienenbahn",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What pulled the cars of the monorail that a Briton patented in 1821?",
+        "options": [
+          "a sail",
+          "a horse",
+          "a steam engine",
+          "a hot-air balloon"
+        ],
+        "explanation": "The vehicles hung below the single rail. The Wuppertal Suspension Railway, built between 1898 and 1903, is a suspended monorail too."
+      }
+    }
+  },
+  {
+    "id": "t223",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Die Berliner AVUS gilt als erste autobahnähnliche Straße der Welt. Was brauchte man dort ab 1921 zum Fahren?",
+    "options": [
+      "einen Rennfahrerschein",
+      "einen Adelstitel",
+      "ein Abo oder eine Tageskarte",
+      "ein Auto aus Berlin"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Strecke war privat finanziert und gebührenpflichtig. Sie erlaubte mehr als 100 km/h, was damals sehr schnell war, und diente auch als Renn- und Teststrecke.",
+    "difficulty": 2,
+    "tags": [
+      "Straßen",
+      "Autos",
+      "Berlin"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Autobahn",
+    "source_url": "https://de.wikipedia.org/wiki/Autobahn",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Berlin’s AVUS is regarded as the world’s first motorway-like road. What did you need in order to drive there from 1921?",
+        "options": [
+          "a racing licence",
+          "a title of nobility",
+          "a subscription or a day ticket",
+          "a car from Berlin"
+        ],
+        "explanation": "The road was privately financed and there was a toll. It allowed speeds of more than 100 km/h, which was very fast at the time, and also served as a racing and test track."
+      }
+    }
+  },
+  {
+    "id": "t224",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Für wen war der erste Motorroller, der 1915 in New York gebaut wurde, ursprünglich gedacht?",
+    "options": [
+      "für Golfspieler",
+      "für Briefträger",
+      "für Ärzte",
+      "für Kinder"
+    ],
+    "correct_index": 3,
+    "explanation": "Der erste Motorroller aus deutscher Produktion folgte 1919. Er war nur 130 Zentimeter lang und hatte Vorderradantrieb.",
+    "difficulty": 2,
+    "tags": [
+      "Fahrzeuge",
+      "Erfindungen",
+      "Verkehr"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Motorroller",
+    "source_url": "https://de.wikipedia.org/wiki/Motorroller",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Who was the first motor scooter, built in New York in 1915, originally meant for?",
+        "options": [
+          "golfers",
+          "postal workers",
+          "doctors",
+          "children"
+        ],
+        "explanation": "The first motor scooter made in Germany followed in 1919. It was only 130 centimetres long and had front-wheel drive."
+      }
+    }
+  },
+  {
+    "id": "ws262",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Beim Projekt „Mars-500“ verbrachten sechs Menschen 520 Tage auf einem „Marsflug“. Wo waren sie wirklich?",
+    "options": [
+      "in einem U-Boot",
+      "in einer Raumstation",
+      "auf einer Insel im Eismeer",
+      "in einer Anlage nahe Moskau"
+    ],
+    "correct_index": 3,
+    "explanation": "Von 2010 bis 2011 spielte man die lange Reise auf der Erde durch. Ein Problem solcher Flüge könnte die Langeweile sein, denn unterwegs fällt meist nur Routinearbeit an.",
+    "difficulty": 2,
+    "tags": [
+      "Mars",
+      "Raumfahrt",
+      "Experimente"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mars-500",
+    "source_url": "https://de.wikipedia.org/wiki/Mars-500",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the ‘Mars-500’ project, six people spent 520 days on a ‘flight to Mars’. Where were they really?",
+        "options": [
+          "in a submarine",
+          "in a space station",
+          "on an island in the Arctic Ocean",
+          "in a facility near Moscow"
+        ],
+        "explanation": "From 2010 to 2011, the long journey was simulated on Earth. One problem on such flights could be boredom, because there is mostly only routine work to do on the way."
+      }
+    }
+  },
+  {
+    "id": "ws263",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was entdeckte man 1993 beim Asteroiden Ida zum ersten Mal?",
+    "options": [
+      "den Mond eines Asteroiden",
+      "einen Vulkan auf einem Asteroiden",
+      "Wolken über einem Asteroiden",
+      "einen Fluss auf einem Asteroiden"
+    ],
+    "correct_index": 0,
+    "explanation": "Idas Mond heißt Dactyl. Fotografiert hat ihn die Raumsonde Galileo auf ihrem Weg zum Jupiter. Entdeckt wurde Ida selbst schon 1884 an der Wiener Sternwarte.",
+    "difficulty": 2,
+    "tags": [
+      "Asteroiden",
+      "Monde",
+      "Raumsonden"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (243) Ida",
+    "source_url": "https://de.wikipedia.org/wiki/(243) Ida",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was discovered for the first time at the asteroid Ida in 1993?",
+        "options": [
+          "the moon of an asteroid",
+          "a volcano on an asteroid",
+          "clouds above an asteroid",
+          "a river on an asteroid"
+        ],
+        "explanation": "Ida’s moon is called Dactyl. It was photographed by the Galileo space probe on its way to Jupiter. Ida itself had been discovered back in 1884 at the Vienna observatory."
+      }
+    }
+  },
+  {
+    "id": "ws264",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Warum blickte das Infrarot-Teleskop SOFIA aus einem fliegenden Flugzeug ins All?",
+    "options": [
+      "So war es viel näher an den Sternen.",
+      "So lag störender Wasserdampf unter ihm.",
+      "So blieb es immer auf der Nachtseite.",
+      "So störte die Schwerkraft nicht."
+    ],
+    "correct_index": 1,
+    "explanation": "In 12 bis 15 Kilometern Höhe hatte es 99 Prozent des Wasserdampfs unter sich. Die unterste Luftschicht verschluckt einen Großteil der Infrarotstrahlung. Im Einsatz war es von 2010 bis 2022.",
+    "difficulty": 3,
+    "tags": [
+      "Teleskope",
+      "Infrarot",
+      "Flugzeuge"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Stratosphären-Observatorium für Infrarot-Astronomie",
+    "source_url": "https://de.wikipedia.org/wiki/Stratosphären-Observatorium für Infrarot-Astronomie",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why did the infrared telescope SOFIA look into space from a flying aeroplane?",
+        "options": [
+          "It was much closer to the stars.",
+          "It left disruptive water vapour below.",
+          "It always stayed on the night side.",
+          "It was not affected by gravity."
+        ],
+        "explanation": "At an altitude of 12 to 15 kilometres, 99 per cent of the water vapour was below it. The lowest layer of the air absorbs much of the infrared radiation. It was in use from 2010 to 2022."
+      }
+    }
+  },
+  {
+    "id": "ws265",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was ist der „Kohlensack“ am Südhimmel?",
+    "options": [
+      "ein verglühter Komet",
+      "ein Krater auf dem Mond",
+      "eine Dunkelwolke in der Milchstraße",
+      "ein ausgebrannter Satellit"
+    ],
+    "correct_index": 2,
+    "explanation": "Zwischen den vielen Sternen wirkt er wie ein Loch. Die Aborigines sehen in einer Reihe von Dunkelwolken einen Emu. Der Kohlensack ist sein Kopf.",
+    "difficulty": 2,
+    "tags": [
+      "Milchstraße",
+      "Nebel",
+      "Sternhimmel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kohlensack",
+    "source_url": "https://de.wikipedia.org/wiki/Kohlensack",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the ‘Coalsack’ in the southern sky?",
+        "options": [
+          "a burnt-up comet",
+          "a crater on the Moon",
+          "a dark cloud in the Milky Way",
+          "a burnt-out satellite"
+        ],
+        "explanation": "Among all the stars, it looks like a hole. Aboriginal Australians see an emu in a row of dark clouds. The Coalsack is its head."
+      }
+    }
+  },
+  {
+    "id": "ws266",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was ist das größte Bauwerk der alten Sternwarte Jantar Mantar in Jaipur?",
+    "options": [
+      "ein Teich als Himmelsspiegel",
+      "ein Fernrohr aus Bronze",
+      "ein Turm mit Glaskuppel",
+      "eine 27 Meter hohe Sonnenuhr"
+    ],
+    "correct_index": 3,
+    "explanation": "Sie zeigt die Zeit auf etwa zwei Sekunden genau an. Ein Maharadscha ließ zwischen 1724 und 1734 fünf solche Sternwarten in Indien errichten. Ihre Skalen machte man riesig, um Winkel genauer abzulesen.",
+    "difficulty": 2,
+    "tags": [
+      "Sternwarten",
+      "Indien",
+      "Sonnenuhr"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Jantar Mantar",
+    "source_url": "https://de.wikipedia.org/wiki/Jantar Mantar",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the largest structure at the old Jantar Mantar observatory in Jaipur?",
+        "options": [
+          "a pond that mirrors the sky",
+          "a bronze telescope",
+          "a tower with a glass dome",
+          "a sundial 27 metres high"
+        ],
+        "explanation": "It shows the time to within about two seconds. A maharaja had five such observatories built in India between 1724 and 1734. Their scales were made huge so that angles could be read more precisely."
+      }
+    }
+  },
+  {
+    "id": "m235",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Beim „Alabama-Paradoxon“ geht es um Sitze im Parlament. Was ist daran so merkwürdig?",
+    "options": [
+      "Jede Partei bekommt gleich viele Sitze.",
+      "Die Partei ohne Stimmen gewinnt.",
+      "Es gibt mehr Sitze, aber eine Partei verliert einen.",
+      "Nach jeder Wahl bleibt ein Sitz frei."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei manchen Rechenverfahren kann das trotz gleichem Wahlergebnis geschehen. In einem Beispiel werden 324 statt 323 Sitze verteilt, und Partei C fällt dadurch von 14 auf 13.",
+    "difficulty": 3,
+    "tags": [
+      "Wahlen",
+      "Paradoxon",
+      "Rechnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Alabama-Paradoxon",
+    "source_url": "https://de.wikipedia.org/wiki/Alabama-Paradoxon",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘Alabama paradox’ is about seats in parliament. What is so strange about it?",
+        "options": [
+          "Every party gets the same number of seats.",
+          "The party with no votes wins.",
+          "There are more seats in all, yet one party loses one.",
+          "One seat stays empty after every election."
+        ],
+        "explanation": "With some methods of calculation, this can happen even though the election result is the same. In one example, 324 seats are distributed instead of 323, and party C drops from 14 to 13 as a result."
+      }
+    }
+  },
+  {
+    "id": "m236",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Du fährst 100 Kilometer mit 50 km/h und dann 100 Kilometer mit 100 km/h. Wie hoch ist dein Durchschnittstempo?",
+    "options": [
+      "genau 50 km/h",
+      "genau 75 km/h",
+      "etwa 80 km/h",
+      "knapp 67 km/h"
+    ],
+    "correct_index": 3,
+    "explanation": "Für 200 Kilometer brauchst du 3 Stunden, das sind 66,67 km/h. Für gleich lange Strecken gilt das harmonische Mittel. Auf 75 km/h kämst du nur, wenn du mit jedem Tempo eine Stunde fahren würdest.",
+    "difficulty": 3,
+    "tags": [
+      "Mittelwert",
+      "Geschwindigkeit",
+      "Rechnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Harmonisches Mittel",
+    "source_url": "https://de.wikipedia.org/wiki/Harmonisches Mittel",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "You drive 100 kilometres at 50 km/h and then 100 kilometres at 100 km/h. What is your average speed?",
+        "options": [
+          "exactly 50 km/h",
+          "exactly 75 km/h",
+          "about 80 km/h",
+          "just under 67 km/h"
+        ],
+        "explanation": "You need 3 hours for 200 kilometres, which makes 66.67 km/h. For equal distances, the harmonic mean applies. You would only reach 75 km/h if you drove for an hour at each speed."
+      }
+    }
+  },
+  {
+    "id": "m237",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Drei Halbkreise begrenzen die Figur „Arbelos“. Was bedeutet der griechische Name?",
+    "options": [
+      "Schustermesser",
+      "Bischofsmütze",
+      "Ohrring",
+      "Fischflosse"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Figur heißt auch „Sichel des Archimedes“. Der berühmte griechische Mathematiker soll ihre Eigenschaften untersucht und in einem Buch beschrieben haben.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Kreis",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Arbelos",
+    "source_url": "https://de.wikipedia.org/wiki/Arbelos",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Three semicircles enclose the figure called an ‘arbelos’. What does the Greek name mean?",
+        "options": [
+          "shoemaker’s knife",
+          "bishop’s mitre",
+          "earring",
+          "fish fin"
+        ],
+        "explanation": "In German, the figure is also known as the ‘sickle of Archimedes’. The famous Greek mathematician is said to have studied its properties and described them in a book."
+      }
+    }
+  },
+  {
+    "id": "m238",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Wofür wurde die mathematische Theorie der Warteschlangen 1909 zum ersten Mal genutzt?",
+    "options": [
+      "für Supermarktkassen",
+      "für Telefonvermittlungen",
+      "für Freizeitparks",
+      "für Zollstationen"
+    ],
+    "correct_index": 1,
+    "explanation": "Agner Krarup Erlang berechnete damit, wie groß Vermittlungsanlagen sein müssen. In der Theorie kann ein „Auftrag“ ein Telefonanruf sein, aber auch ein Autofahrer an der Tankstelle.",
+    "difficulty": 2,
+    "tags": [
+      "Wahrscheinlichkeit",
+      "Telefon",
+      "Warten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Warteschlangentheorie",
+    "source_url": "https://de.wikipedia.org/wiki/Warteschlangentheorie",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was the mathematical theory of queues first used for in 1909?",
+        "options": [
+          "supermarket checkouts",
+          "telephone exchanges",
+          "amusement parks",
+          "customs posts"
+        ],
+        "explanation": "Agner Krarup Erlang used it to work out how large exchanges had to be. In the theory, a ‘job’ can be a phone call, but also a driver at a petrol station."
+      }
+    }
+  },
+  {
+    "id": "m239",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Wie viele besondere Punkte eines Dreiecks liegen auf seinem „Feuerbachkreis“?",
+    "options": [
+      "fünf",
+      "drei",
+      "neun",
+      "zwölf"
+    ],
+    "correct_index": 2,
+    "explanation": "Es sind die drei Seitenmitten, die drei Fußpunkte der Höhen und die Mittelpunkte der drei oberen Höhenabschnitte. Benannt ist der Kreis nach Karl Wilhelm Feuerbach.",
+    "difficulty": 3,
+    "tags": [
+      "Geometrie",
+      "Dreieck",
+      "Kreis"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Feuerbachkreis",
+    "source_url": "https://de.wikipedia.org/wiki/Feuerbachkreis",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How many special points of a triangle lie on its ‘Feuerbach circle’?",
+        "options": [
+          "five",
+          "three",
+          "nine",
+          "twelve"
+        ],
+        "explanation": "They are the midpoints of the three sides, the feet of the three altitudes and the midpoints of the three upper sections of the altitudes. The circle is named after Karl Wilhelm Feuerbach."
+      }
+    }
+  },
+  {
+    "id": "l258",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Wie teilt man jemandem beim „Lormen“ etwas mit?",
+    "options": [
+      "Man tastet es ihm in die Hand.",
+      "Man klopft es an die Wand.",
+      "Man blinzelt es ihm zu.",
+      "Man pfeift es ihm vor."
+    ],
+    "correct_index": 0,
+    "explanation": "So verständigen sich taubblinde Menschen. Bestimmte Finger und Stellen der Hand stehen für Buchstaben. Entwickelt hat das Alphabet im 19. Jahrhundert ein selbst taubblinder Schriftsteller unter dem Namen Hieronymus Lorm.",
+    "difficulty": 2,
+    "tags": [
+      "Verständigung",
+      "Alphabet",
+      "Inklusion"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lormen",
+    "source_url": "https://de.wikipedia.org/wiki/Lormen",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do you tell someone something using the ‘Lorm alphabet’?",
+        "options": [
+          "You touch it onto their hand.",
+          "You knock it on the wall.",
+          "You blink it at them.",
+          "You whistle it to them."
+        ],
+        "explanation": "This is how deafblind people communicate. Certain fingers and spots on the hand stand for letters. The alphabet was developed in the 19th century by a writer who was deafblind himself and used the name Hieronymus Lorm."
+      }
+    }
+  },
+  {
+    "id": "l259",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Nach einer Übersetzerin haben Comic-Wörter wie „seufz“ und „grübel“ einen Scherznamen. Welchen?",
+    "options": [
+      "Idalativ",
+      "Erikativ",
+      "Gretativ",
+      "Helgativ"
+    ],
+    "correct_index": 1,
+    "explanation": "Erika Fuchs machte die Form mit ihren Comic-Übersetzungen im Deutschen beliebt. Die Fachleute sagen Inflektiv: Man lässt beim Verb einfach die Endung -en oder -n weg.",
+    "difficulty": 2,
+    "tags": [
+      "Comics",
+      "Grammatik",
+      "Verben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Inflektiv",
+    "source_url": "https://de.wikipedia.org/wiki/Inflektiv",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "German comic words such as ‘seufz’ (sigh) and ‘grübel’ (ponder) have a joke name that comes from a translator. What is it?",
+        "options": [
+          "Idalativ",
+          "Erikativ",
+          "Gretativ",
+          "Helgativ"
+        ],
+        "explanation": "Erika Fuchs made the form popular in German with her translations of comics. Experts call it the inflective: you simply leave off the verb ending -en or -n."
+      }
+    }
+  },
+  {
+    "id": "l260",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Welches erfundene Tier hat in einem medizinischen Wörterbuch einen eigenen Artikel?",
+    "options": [
+      "der Nasenwurm",
+      "der Gipsfloh",
+      "die Kniespinne",
+      "die Steinlaus"
+    ],
+    "correct_index": 3,
+    "explanation": "Ausgedacht hat sich das Tier der Humorist Loriot. Erfundene Artikel sind nicht immer nur ein Scherz, sie können auch als Falle dienen: Wer ein Lexikon heimlich abschreibt, übernimmt sie mit und verrät sich.",
+    "difficulty": 2,
+    "tags": [
+      "Lexikon",
+      "Humor",
+      "Urheberrecht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fingierter Lexikonartikel",
+    "source_url": "https://de.wikipedia.org/wiki/Fingierter Lexikonartikel",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which invented animal has an entry of its own in a German medical dictionary?",
+        "options": [
+          "the nose worm",
+          "the plaster flea",
+          "the knee spider",
+          "the stone louse"
+        ],
+        "explanation": "The animal was thought up by the humorist Loriot. Made-up entries are not always just a joke; they can also serve as a trap: anyone who secretly copies a reference work copies them too and gives themselves away."
+      }
+    }
+  },
+  {
+    "id": "l261",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Wofür steht im Internet die Zahl 1337?",
+    "options": [
+      "für das Wort „leet“",
+      "für einen Notruf",
+      "für „bis später“",
+      "für Mitternacht"
+    ],
+    "correct_index": 0,
+    "explanation": "Beim „Leetspeak“ ersetzt man Buchstaben durch Ziffern, die ihnen ähnlich sehen. „Leet“ ist aus dem englischen Wort „Elite“ entstanden.",
+    "difficulty": 2,
+    "tags": [
+      "Internet",
+      "Ziffern",
+      "Jugendsprache"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Leetspeak",
+    "source_url": "https://de.wikipedia.org/wiki/Leetspeak",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On the internet, what does the number 1337 stand for?",
+        "options": [
+          "the word ‘leet’",
+          "an emergency call",
+          "‘see you later’",
+          "midnight"
+        ],
+        "explanation": "In ‘leetspeak’, letters are replaced by digits that look similar. ‘Leet’ developed from the English word ‘elite’."
+      }
+    }
+  },
+  {
+    "id": "l262",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Warum schrieb man in Telegrammen so knapp wie „Ankomme Freitag 17 Uhr“?",
+    "options": [
+      "Ganze Sätze galten als unhöflich.",
+      "Bezahlt wurde nach Wörtern.",
+      "Das Papier war sehr klein.",
+      "Die Technik kannte keine Verben."
+    ],
+    "correct_index": 1,
+    "explanation": "Jedes Wort kostete Geld. Große Firmen hatten sogar eine Telegrammadresse aus nur einem Wort. So zahlte der Absender nicht extra für Name, Straße und Hausnummer.",
+    "difficulty": 1,
+    "tags": [
+      "Telegramm",
+      "Post",
+      "Stil"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Telegramm",
+    "source_url": "https://de.wikipedia.org/wiki/Telegramm",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why were telegrams written as tersely as ‘Arriving Friday 5 pm’?",
+        "options": [
+          "Full sentences were considered rude.",
+          "People paid by the word.",
+          "The paper was very small.",
+          "The technology had no verbs."
+        ],
+        "explanation": "Every word cost money. Large companies even had a telegram address consisting of a single word. That way the sender did not have to pay extra for name, street and house number."
+      }
+    }
+  },
+  {
+    "id": "sp273",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Was geben die Läufer beim japanischen Langstreckenlauf „Ekiden“ einander weiter?",
+    "options": [
+      "einen Brief",
+      "einen Stab",
+      "ein Band",
+      "eine Fackel"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Band heißt „tasuki“ und ersetzt eine Botschaft. Denn der Wettkampf entwickelte sich aus einem System, das im 17. Jahrhundert Nachrichten zwischen Edo, dem heutigen Tokio, und Kyōto beförderte.",
+    "difficulty": 2,
+    "tags": [
+      "Laufen",
+      "Japan",
+      "Staffel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ekiden",
+    "source_url": "https://de.wikipedia.org/wiki/Ekiden",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do the runners in the Japanese long-distance race called ‘ekiden’ pass on to one another?",
+        "options": [
+          "a letter",
+          "a baton",
+          "a sash",
+          "a torch"
+        ],
+        "explanation": "The sash is called a ‘tasuki’ and takes the place of a message. The competition developed from a system that carried messages between Edo, today’s Tokyo, and Kyoto in the 17th century."
+      }
+    }
+  },
+  {
+    "id": "sp274",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Welches Wintervergnügen ist in Japan als „Yukigassen“ ein richtiger Mannschaftssport?",
+    "options": [
+      "das Eisangeln",
+      "das Schneemannbauen",
+      "das Rodeln",
+      "die Schneeballschlacht"
+    ],
+    "correct_index": 3,
+    "explanation": "Zwei Teams mit je sieben Spielern haben je 90 Schneebälle, die von Maschinen geformt werden. Man wirft Gegner ab oder erobert ihre Fahne. Zum Schutz tragen alle einen Helm.",
+    "difficulty": 1,
+    "tags": [
+      "Japan",
+      "Schnee",
+      "Mannschaftssport"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Yukigassen",
+    "source_url": "https://de.wikipedia.org/wiki/Yukigassen",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which winter pastime is a proper team sport in Japan called ‘yukigassen’?",
+        "options": [
+          "ice fishing",
+          "building snowmen",
+          "sledging",
+          "the snowball fight"
+        ],
+        "explanation": "Two teams of seven players each have 90 snowballs, which are shaped by machines. You hit opponents or capture their flag. Everyone wears a helmet for protection."
+      }
+    }
+  },
+  {
+    "id": "sp275",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Aus dem Sommertraining welcher Sportler entstand Nordic Walking?",
+    "options": [
+      "der Skiläufer",
+      "der Ruderer",
+      "der Radfahrer",
+      "der Reiter"
+    ],
+    "correct_index": 0,
+    "explanation": "Als eigene Sportart beschrieb es zuerst ein finnischer Trainer. Durch die beiden Stöcke trainiert man beim schnellen Gehen auch die Muskeln des Oberkörpers.",
+    "difficulty": 2,
+    "tags": [
+      "Gehen",
+      "Finnland",
+      "Training"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nordic Walking",
+    "source_url": "https://de.wikipedia.org/wiki/Nordic Walking",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which athletes’ summer training gave rise to Nordic walking?",
+        "options": [
+          "skiers",
+          "rowers",
+          "cyclists",
+          "horse riders"
+        ],
+        "explanation": "A Finnish coach was the first to describe it as a sport in its own right. Thanks to the two poles, brisk walking also trains the muscles of the upper body."
+      }
+    }
+  },
+  {
+    "id": "sp276",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Wie schreiben Kunstflieger das Programm für einen Wettbewerb auf?",
+    "options": [
+      "mit Musiknoten",
+      "mit Zeichen für jede Figur",
+      "mit Morsezeichen",
+      "mit gereimten Versen"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Symbole erfand ein spanischer Graf namens Aresti. Jede Figur, zum Beispiel Looping oder Rolle, hat einen Schwierigkeitsgrad, der in die Bewertung eingeht.",
+    "difficulty": 2,
+    "tags": [
+      "Fliegen",
+      "Zeichen",
+      "Wettkampf"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kunstflug",
+    "source_url": "https://de.wikipedia.org/wiki/Kunstflug",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do aerobatic pilots write down their programme for a competition?",
+        "options": [
+          "with musical notes",
+          "with signs for each figure",
+          "in Morse code",
+          "in rhyming verse"
+        ],
+        "explanation": "The symbols were invented by a Spanish count named Aresti. Every figure, such as a loop or a roll, has a degree of difficulty that counts towards the score."
+      }
+    }
+  },
+  {
+    "id": "sp277",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Was macht einen Klettersteig aus?",
+    "options": [
+      "farbige Griffe aus Kunststoff",
+      "ein Netz unter der Felswand",
+      "fest im Fels eingebautes Eisen",
+      "eine Seilbahn zum Gipfel"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Eisen bietet zusätzliche Griffe und Tritte, und man kann sich daran sichern. Im Alpenraum gab es 2022 schon weit über 1000 Klettersteige.",
+    "difficulty": 1,
+    "tags": [
+      "Klettern",
+      "Berge",
+      "Alpen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Klettersteig",
+    "source_url": "https://de.wikipedia.org/wiki/Klettersteig",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What makes a climbing route a ‘via ferrata’?",
+        "options": [
+          "coloured plastic holds",
+          "a net below the rock face",
+          "iron fixed permanently in the rock",
+          "a cable car to the summit"
+        ],
+        "explanation": "The iron provides extra holds and steps, and climbers can secure themselves to it. In 2022 there were already well over 1,000 via ferratas in the Alps."
+      }
+    }
+  },
+  {
+    "id": "cu214",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was bedeutet das arabische Wort „Hummus“?",
+    "options": [
+      "Kichererbse",
+      "Olivenöl",
+      "Löffel",
+      "Sonntag"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Brei besteht meist aus pürierten Kichererbsen, Sesammus, Olivenöl und Zitronensaft. Das älteste bekannte Rezept steht in einem arabischen Kochbuch aus dem 10. Jahrhundert.",
+    "difficulty": 1,
+    "tags": [
+      "Essen",
+      "Arabisch",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hummus",
+    "source_url": "https://de.wikipedia.org/wiki/Hummus",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the Arabic word ‘hummus’ mean?",
+        "options": [
+          "chickpea",
+          "olive oil",
+          "spoon",
+          "Sunday"
+        ],
+        "explanation": "The dip is usually made of puréed chickpeas, sesame paste, olive oil and lemon juice. The oldest known recipe is in an Arabic cookbook from the 10th century."
+      }
+    }
+  },
+  {
+    "id": "cu215",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Auf welches Verkehrsmittel soll der Name „Espresso“ zurückgehen?",
+    "options": [
+      "auf die Postkutsche",
+      "auf den Schnellzug",
+      "auf das Motorrad",
+      "auf das Dampfschiff"
+    ],
+    "correct_index": 1,
+    "explanation": "Im 19. Jahrhundert gab es „Kaffeelokomotiven“, die Kaffee mit Dampf zubereiteten. Daran knüpfte Luigi Bezzera aus Mailand an, als er 1901 die erste Maschine für „caffè espresso“ patentieren ließ.",
+    "difficulty": 3,
+    "tags": [
+      "Kaffee",
+      "Italien",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Espresso",
+    "source_url": "https://de.wikipedia.org/wiki/Espresso",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which means of transport is the name ‘espresso’ said to go back to?",
+        "options": [
+          "the mail coach",
+          "the express train",
+          "the motorcycle",
+          "the steamship"
+        ],
+        "explanation": "In the 19th century there were ‘coffee locomotives’ that made coffee with steam. Luigi Bezzera from Milan built on this idea when he patented the first machine for ‘caffè espresso’ in 1901."
+      }
+    }
+  },
+  {
+    "id": "cu216",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was fand man auf der Haut der 5300 Jahre alten Gletschermumie Ötzi?",
+    "options": [
+      "Federn",
+      "Goldstaub",
+      "Tätowierungen",
+      "Schriftzeichen"
+    ],
+    "correct_index": 2,
+    "explanation": "Vielleicht sollten sie Schmerzen lindern, ähnlich wie eine Akupunktur. Die ältesten bekannten Tätowierungen fand man inzwischen auf zwei Mumien aus Oberägypten.",
+    "difficulty": 2,
+    "tags": [
+      "Körperschmuck",
+      "Steinzeit",
+      "Mumien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tätowierung",
+    "source_url": "https://de.wikipedia.org/wiki/Tätowierung",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was found on the skin of Ötzi, the 5,300-year-old glacier mummy?",
+        "options": [
+          "feathers",
+          "gold dust",
+          "tattoos",
+          "written characters"
+        ],
+        "explanation": "Perhaps they were meant to relieve pain, much like acupuncture. The oldest known tattoos have since been found on two mummies from Upper Egypt."
+      }
+    }
+  }
+]
