@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "ti278",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Auf Türkisch heißt diese Wildkatze „Schwarzohr“. Daraus wurde ihr Name im Deutschen. Welche ist es?",
+    "options": [
+      "Der Schneeleopard",
+      "Der Gepard",
+      "Der Puma",
+      "Der Karakal"
+    ],
+    "correct_index": 3,
+    "explanation": "Das türkische Wort lautet „karakulak“ und meint die schwarz gefärbten Ohren. Weil der Karakal einem Luchs ähnelt, nennt man ihn manchmal auch Wüstenluchs.",
+    "difficulty": 2,
+    "tags": [
+      "Katzen",
+      "Wortherkunft",
+      "Ohren"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Karakal",
+    "source_url": "https://de.wikipedia.org/wiki/Karakal",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Turkish, this wild cat is called ‘black ear’. That is where its name comes from. Which one is it?",
+        "options": [
+          "The snow leopard",
+          "The cheetah",
+          "The puma",
+          "The caracal"
+        ],
+        "explanation": "The Turkish word is ‘karakulak’ and refers to the black colour of its ears. Because the caracal resembles a lynx, it is sometimes also called the desert lynx."
+      }
+    }
+  },
+  {
+    "id": "ti279",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Welche Katze hat im Verhältnis zu ihrem Körper die längsten Beine?",
+    "options": [
+      "Der Serval",
+      "Der Löwe",
+      "Der Tiger",
+      "Die Hauskatze"
+    ],
+    "correct_index": 0,
+    "explanation": "Keine andere Katzenart kommt an ihn heran. Der Serval lebt in Afrika und jagt vor allem kleine Nagetiere. Er spürt sie mit seinem sehr guten Gehör auf.",
+    "difficulty": 2,
+    "tags": [
+      "Katzen",
+      "Afrika",
+      "Beine"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Serval",
+    "source_url": "https://de.wikipedia.org/wiki/Serval",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which cat has the longest legs in proportion to its body?",
+        "options": [
+          "The serval",
+          "The lion",
+          "The tiger",
+          "The domestic cat"
+        ],
+        "explanation": "No other species of cat comes close. The serval lives in Africa and mainly hunts small rodents. It tracks them down with its very good hearing."
+      }
+    }
+  },
+  {
+    "id": "ti280",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Was kann der Schwanz eines Totenkopfaffen nur, solange das Tier noch jung ist?",
+    "options": [
+      "Nachwachsen",
+      "Im Dunkeln leuchten",
+      "Sich festhalten",
+      "Die Farbe wechseln"
+    ],
+    "correct_index": 2,
+    "explanation": "Bei Jungtieren ist der Schwanz noch greiffähig, bei erwachsenen nicht mehr. Den Namen haben die kleinen Affen aus Mittel- und Südamerika von der maskenartigen Zeichnung im Gesicht.",
+    "difficulty": 2,
+    "tags": [
+      "Affen",
+      "Jungtiere",
+      "Südamerika"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Totenkopfaffen",
+    "source_url": "https://de.wikipedia.org/wiki/Totenkopfaffen",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What can a squirrel monkey’s tail do only while the animal is still young?",
+        "options": [
+          "Grow back",
+          "Glow in the dark",
+          "Hold on to things",
+          "Change colour"
+        ],
+        "explanation": "In young animals the tail can still grip, but in adults it no longer can. In German these small monkeys from Central and South America are called ‘skull monkeys’, because of the mask-like markings on their faces."
+      }
+    }
+  },
+  {
+    "id": "eg216",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Die Silberdistel heißt auch Wetterdistel. Was macht sie, wenn Regen zu erwarten ist?",
+    "options": [
+      "Sie duftet besonders stark",
+      "Sie färbt sich dunkelblau",
+      "Sie schließt ihre Hüllblätter",
+      "Sie wirft ihre Blüte ab"
+    ],
+    "correct_index": 2,
+    "explanation": "In feuchter Luft nehmen die abgestorbenen Hüllblätter unten mehr Wasser auf als oben. Dadurch krümmen sie sich nach innen und schützen die Blüten vor dem Regen.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Wetter",
+      "Alpen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Silberdistel",
+    "source_url": "https://de.wikipedia.org/wiki/Silberdistel",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German the silver thistle is also called the ‘weather thistle’. What does it do when rain is to be expected?",
+        "options": [
+          "It gives off a very strong scent",
+          "It turns dark blue",
+          "It closes its bracts",
+          "It drops its flower"
+        ],
+        "explanation": "In damp air the dead bracts around the flower take up more water on the underside than on top. This makes them curl inwards and protect the flowers from the rain."
+      }
+    }
+  },
+  {
+    "id": "eg217",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Legt man die vertrocknete Echte Rose von Jericho ins Wasser, öffnet sie sich wieder. Was steckt dahinter?",
+    "options": [
+      "Ein Tier im Inneren bewegt sie",
+      "Die Pflanze erwacht aus dem Schlaf",
+      "Es wachsen sofort neue Blätter",
+      "Die tote Pflanze saugt sich voll"
+    ],
+    "correct_index": 3,
+    "explanation": "Das klappt beliebig oft, darum heißt sie auch Auferstehungspflanze. In der Natur hilft ihr der Trick beim Vermehren: Wird sie nass, gibt sie ihre Samen frei.",
+    "difficulty": 3,
+    "tags": [
+      "Pflanzen",
+      "Wüste",
+      "Wasser"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Echte Rose von Jericho",
+    "source_url": "https://de.wikipedia.org/wiki/Echte Rose von Jericho",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "If you put the dried-up true rose of Jericho into water, it opens again. What is behind this?",
+        "options": [
+          "An animal inside moves it",
+          "The plant wakes up from its sleep",
+          "New leaves grow at once",
+          "The dead plant soaks up water"
+        ],
+        "explanation": "This works as often as you like, which is why it is also called the resurrection plant. In nature the trick helps it to spread: when it gets wet, it releases its seeds."
+      }
+    }
+  },
+  {
+    "id": "eg218",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Woraus bestand das Floß „Kon-Tiki“ des Norwegers Thor Heyerdahl zum größten Teil?",
+    "options": [
+      "Aus Balsaholz",
+      "Aus Eichenholz",
+      "Aus Schilf",
+      "Aus Kork"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Holz des Balsabaums ist sehr leicht. Oft hat es nur etwa ein Drittel der Dichte von Fichtenholz. Der Baum wächst unter anderem im Süden Mexikos und in Zentralamerika.",
+    "difficulty": 2,
+    "tags": [
+      "Bäume",
+      "Holz",
+      "Expedition"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Balsabaum",
+    "source_url": "https://de.wikipedia.org/wiki/Balsabaum",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was the raft ‘Kon-Tiki’ of the Norwegian Thor Heyerdahl mostly made of?",
+        "options": [
+          "Balsa wood",
+          "Oak",
+          "Reeds",
+          "Cork"
+        ],
+        "explanation": "The wood of the balsa tree is very light. Often it has only about a third of the density of spruce. The tree grows in southern Mexico and Central America, among other places."
+      }
+    }
+  },
+  {
+    "id": "eg219",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "In Rumänien verarbeitet man das Innere eines Baumpilzes, des Zunderschwamms, zu einem weichen Material. Was entsteht daraus?",
+    "options": [
+      "Teller und Tassen",
+      "Hüte und Taschen",
+      "Brot und Kuchen",
+      "Fenster und Türen"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Material ähnelt Leder. Menschen nutzen den Pilz schon seit etwa 10.000 Jahren: Auch der Gletschermann Ötzi trug Zunderschwamm bei sich.",
+    "difficulty": 2,
+    "tags": [
+      "Pilze",
+      "Handwerk",
+      "Rumänien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zunderschwamm",
+    "source_url": "https://de.wikipedia.org/wiki/Zunderschwamm",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Romania, the inside of a tree fungus called tinder fungus is turned into a soft material. What is made from it?",
+        "options": [
+          "Plates and cups",
+          "Hats and bags",
+          "Bread and cakes",
+          "Windows and doors"
+        ],
+        "explanation": "The material resembles leather. People have been using the fungus for about 10,000 years: even Ötzi the Iceman carried some tinder fungus with him."
+      }
+    }
+  },
+  {
+    "id": "eg220",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Die Alraune galt früher oft als Zauberpflanze. Woran erinnert ihre dicke Wurzel?",
+    "options": [
+      "An ein Schneckenhaus",
+      "An einen Fisch mit Flossen",
+      "An ein aufgeschlagenes Buch",
+      "An eine menschliche Gestalt"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Pfahlwurzel ist oft gegabelt, sodass es aussieht, als hätte sie Beine. Eine der drei Arten wächst in Europa, und zwar im Mittelmeerraum.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Aberglaube",
+      "Wurzeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Alraunen",
+    "source_url": "https://de.wikipedia.org/wiki/Alraunen",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The mandrake was often regarded as a magic plant in the past. What does its thick root remind people of?",
+        "options": [
+          "A snail shell",
+          "A fish with fins",
+          "An open book",
+          "A human figure"
+        ],
+        "explanation": "The taproot is often forked, so it looks as if it had legs. One of the three species grows in Europe, in the Mediterranean region."
+      }
+    }
+  },
+  {
+    "id": "hg174",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Vor der Pazifikinsel Pohnpei liegt die Ruinenstadt Nan Madol. Worauf wurde sie errichtet?",
+    "options": [
+      "Auf künstlich angelegten Inseln",
+      "Auf Pfählen in einem Bergsee",
+      "Auf einem erloschenen Vulkan",
+      "Auf Flößen aus Bambus"
+    ],
+    "correct_index": 0,
+    "explanation": "Es sind 92 Inseln auf einem Korallenriff, im Mittel so groß wie ein Fußballfeld. Ihre Mauern wurden aus Basaltsteinen geschichtet und innen mit Korallenschutt aufgefüllt.",
+    "difficulty": 3,
+    "tags": [
+      "Pazifik",
+      "Ruinen",
+      "Inseln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nan Madol",
+    "source_url": "https://de.wikipedia.org/wiki/Nan Madol",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ruined city of Nan Madol lies off the Pacific island of Pohnpei. What was it built on?",
+        "options": [
+          "On artificial islands",
+          "On stilts in a mountain lake",
+          "On an extinct volcano",
+          "On bamboo rafts"
+        ],
+        "explanation": "There are 92 islands on a coral reef, on average the size of a football pitch. Their walls were stacked up from basalt stones and filled with coral rubble inside."
+      }
+    }
+  },
+  {
+    "id": "hg175",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Das Oseberg-Schiff aus Norwegen gilt als reichster Fund der Wikingerzeit. Wer war darin begraben?",
+    "options": [
+      "Ein König mit seinem Sohn",
+      "Zwei Frauen",
+      "Ein Händler aus Arabien",
+      "Zwölf Ruderer"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Grabkammer wurde im Jahr 834 angelegt. Auf dem Schiff lagen auch vier verzierte Schlitten und der einzige Wagen, der bisher aus der Wikingerzeit gefunden wurde.",
+    "difficulty": 3,
+    "tags": [
+      "Wikinger",
+      "Archäologie",
+      "Norwegen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Oseberg-Schiff",
+    "source_url": "https://de.wikipedia.org/wiki/Oseberg-Schiff",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Oseberg ship from Norway is regarded as the richest find from the Viking Age. Who was buried in it?",
+        "options": [
+          "A king and his son",
+          "Two women",
+          "A merchant from Arabia",
+          "Twelve rowers"
+        ],
+        "explanation": "The burial chamber was built in the year 834. On board there were also four decorated sledges and the only wagon from the Viking Age found so far."
+      }
+    }
+  },
+  {
+    "id": "hg176",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Welche Frisur trugen im Europa des 18. Jahrhunderts vor allem Männer?",
+    "options": [
+      "Den Irokesenschnitt",
+      "Die Glatze",
+      "Den Zopf",
+      "Den Bürstenschnitt"
+    ],
+    "correct_index": 2,
+    "explanation": "Zusammen mit der Perücke war er damals die Haartracht der Männer schlechthin. Sonst trugen ihn in Europa seit dem Mittelalter meist Frauen – anders als in vielen anderen Teilen der Welt.",
+    "difficulty": 2,
+    "tags": [
+      "Mode",
+      "Haare",
+      "Barock"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zopf",
+    "source_url": "https://de.wikipedia.org/wiki/Zopf",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which hairstyle was worn above all by men in 18th-century Europe?",
+        "options": [
+          "The mohawk",
+          "The bald head",
+          "The braid",
+          "The crew cut"
+        ],
+        "explanation": "Together with the wig, it was the men’s hairstyle of the time. Otherwise it was mostly women who wore it in Europe from the Middle Ages on – unlike in many other parts of the world."
+      }
+    }
+  },
+  {
+    "id": "hg177",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Beginen lebten seit dem Mittelalter in frommen Frauengemeinschaften. Worin unterschieden sie sich von Nonnen?",
+    "options": [
+      "Sie mussten verheiratet sein",
+      "Sie durften nicht beten",
+      "Sie lebten auf Schiffen",
+      "Sie legten kein Gelübde ab"
+    ],
+    "correct_index": 3,
+    "explanation": "Trotzdem verpflichteten sie sich zu einem einfachen Leben. Sie kümmerten sich vor allem um Kranke, Arme und Sterbende. Beim Eintritt zahlte jede Frau eine Geldsumme.",
+    "difficulty": 3,
+    "tags": [
+      "Mittelalter",
+      "Frauen",
+      "Religion"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Beginen und Begarden",
+    "source_url": "https://de.wikipedia.org/wiki/Beginen und Begarden",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "From the Middle Ages on, beguines lived in devout communities of women. How did they differ from nuns?",
+        "options": [
+          "They had to be married",
+          "They were not allowed to pray",
+          "They lived on ships",
+          "They did not take any vows"
+        ],
+        "explanation": "Even so, they committed themselves to a simple life. Above all they looked after the sick, the poor and the dying. On joining, each woman paid a sum of money."
+      }
+    }
+  },
+  {
+    "id": "hg178",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Früher zogen Lumpensammler über die Dörfer und holten alte Stoffe ab. Was gaben sie den Leuten dafür?",
+    "options": [
+      "Geschirr und Kurzwaren",
+      "Silbermünzen",
+      "Fertige Bücher",
+      "Brot und Käse"
+    ],
+    "correct_index": 0,
+    "explanation": "Geld bekam der Lumpensammler selbst erst in der Papiermühle, wo er die Lumpen ablieferte. Damit bezahlte er dann die Waren, die er unterwegs eintauschte.",
+    "difficulty": 2,
+    "tags": [
+      "Handel",
+      "Papier",
+      "Berufe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lumpensammler",
+    "source_url": "https://de.wikipedia.org/wiki/Lumpensammler",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the past, rag-and-bone men went from village to village collecting old cloth. What did they give people in return?",
+        "options": [
+          "Crockery and haberdashery",
+          "Silver coins",
+          "Finished books",
+          "Bread and cheese"
+        ],
+        "explanation": "The rag-and-bone man himself only got money at the paper mill, where he delivered the rags. With it he then paid for the goods he had traded on his way."
+      }
+    }
+  },
+  {
+    "id": "kn256",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wo fanden Forscher 1947 den ältesten heute bekannten Knüpfteppich?",
+    "options": [
+      "In einer Moschee in Istanbul",
+      "In einem Fürstengrab in Sibirien",
+      "In einer Pyramide in Ägypten",
+      "In einem Kloster in Tibet"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Grab der Skythen liegt in einem Hochtal im Altaigebirge. Der Teppich stammt wahrscheinlich aus dem 5. Jahrhundert v. Chr.",
+    "difficulty": 3,
+    "tags": [
+      "Teppiche",
+      "Archäologie",
+      "Handwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Orientteppich",
+    "source_url": "https://de.wikipedia.org/wiki/Orientteppich",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Where did researchers find the oldest knotted carpet known today, in 1947?",
+        "options": [
+          "In a mosque in Istanbul",
+          "In a prince’s grave in Siberia",
+          "In a pyramid in Egypt",
+          "In a monastery in Tibet"
+        ],
+        "explanation": "The Scythian grave lies in a high valley in the Altai Mountains. The carpet probably dates from the 5th century BC."
+      }
+    }
+  },
+  {
+    "id": "kn257",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Blockbücher druckte man in China schon Jahrhunderte vor Gutenberg. Wie entstand die Druckform für eine Seite?",
+    "options": [
+      "Mit einer Feder auf Papier geschrieben",
+      "Aus einzelnen Buchstaben aus Blei gesetzt",
+      "Als Ganzes aus einer Holztafel geschnitten",
+      "Mit Schablonen auf Leder gemalt"
+    ],
+    "correct_index": 2,
+    "explanation": "Für jede Seite brauchte man also eine eigene Tafel, egal ob mit Bild oder Text. Ein berühmtes chinesisches Beispiel, das Diamantsutra, entstand im Jahr 868.",
+    "difficulty": 3,
+    "tags": [
+      "Buchdruck",
+      "Holzschnitt",
+      "Mittelalter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Blockbuch",
+    "source_url": "https://de.wikipedia.org/wiki/Blockbuch",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Block books were printed in China centuries before Gutenberg. How was the printing form for a page made?",
+        "options": [
+          "Written on paper with a quill",
+          "Set from single letters made of lead",
+          "Cut as a whole from a wooden board",
+          "Painted on leather with stencils"
+        ],
+        "explanation": "So every page needed its own board, whether it showed a picture or text. A famous Chinese example, the Diamond Sutra, was made in the year 868."
+      }
+    }
+  },
+  {
+    "id": "kn258",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Womit bemalten sich Menschen schon in der Steinzeit?",
+    "options": [
+      "Mit Nagellack",
+      "Mit Filzstiften",
+      "Mit Farbe aus Erdöl",
+      "Mit farbiger Erde und Holzkohle"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Farbpulver mischten sie zum Beispiel mit Wasser. Aufgetragen wurde die Farbe mit der Hand oder mit Tierhaaren, die an Stöcke gebunden waren.",
+    "difficulty": 2,
+    "tags": [
+      "Steinzeit",
+      "Farben",
+      "Körper"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Körperbemalung",
+    "source_url": "https://de.wikipedia.org/wiki/Körperbemalung",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did people paint themselves with as early as the Stone Age?",
+        "options": [
+          "With nail varnish",
+          "With felt-tip pens",
+          "With paint made from crude oil",
+          "With coloured earth and charcoal"
+        ],
+        "explanation": "They mixed the coloured powders with water, for example. The paint was put on with the hand or with animal hair tied to sticks."
+      }
+    }
+  },
+  {
+    "id": "kn259",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In Weilburg steht ein besonders großes Gebäude aus gestampftem Lehm. Was ist es?",
+    "options": [
+      "Ein Wohnhaus mit sechs Geschossen",
+      "Eine Kirche ohne Fenster",
+      "Eine Scheune mit Strohdach",
+      "Ein runder Wachturm"
+    ],
+    "correct_index": 0,
+    "explanation": "Es stammt schon aus dem Jahr 1836 und gilt als größtes Lehmgebäude in Deutschland. Für solche Wände stampft man erdfeuchten Lehm meist in eine Schalung aus Holz.",
+    "difficulty": 2,
+    "tags": [
+      "Architektur",
+      "Lehm",
+      "Bauen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lehmbau",
+    "source_url": "https://de.wikipedia.org/wiki/Lehmbau",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the German town of Weilburg there is a particularly large building made of rammed earth. What is it?",
+        "options": [
+          "A block of flats with six storeys",
+          "A church without windows",
+          "A barn with a thatched roof",
+          "A round watchtower"
+        ],
+        "explanation": "It was built as early as 1836 and is regarded as the largest earth building in Germany. For walls like this, moist earth is usually rammed into a wooden mould."
+      }
+    }
+  },
+  {
+    "id": "mk254",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die Musikrichtung Bluegrass verdankt ihren Namen dem Beinamen eines US-Bundesstaats. Welcher heißt „Bluegrass State“?",
+    "options": [
+      "Kentucky",
+      "Texas",
+      "Alaska",
+      "Florida"
+    ],
+    "correct_index": 0,
+    "explanation": "Dort wächst ein Gras mit blaugrünen Blättern. Zum typischen Klang der Musik gehören Banjo, Fiddle, Mandoline, Gitarre und Kontrabass.",
+    "difficulty": 2,
+    "tags": [
+      "USA",
+      "Volksmusik",
+      "Banjo"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bluegrass",
+    "source_url": "https://de.wikipedia.org/wiki/Bluegrass",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The music style bluegrass owes its name to the nickname of a US state. Which one is called the ‘Bluegrass State’?",
+        "options": [
+          "Kentucky",
+          "Texas",
+          "Alaska",
+          "Florida"
+        ],
+        "explanation": "A grass with blue-green leaves grows there. The typical sound of the music includes banjo, fiddle, mandolin, guitar and double bass."
+      }
+    }
+  },
+  {
+    "id": "mk255",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Zwischen zwei benachbarten Klaviertasten liegt ein Halbton. Wie spielten Komponisten trotzdem noch kleinere Schritte?",
+    "options": [
+      "Mit halb gedrückten Tasten",
+      "Mit zwei verschieden gestimmten Klavieren",
+      "Mit nassen Tüchern auf den Saiten",
+      "Mit besonders schnellen Trillern"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Klaviere waren um 50 Cent gegeneinander verschoben, also um einen Viertelton. So hat eine Oktave 24 Tonstufen statt zwölf.",
+    "difficulty": 3,
+    "tags": [
+      "Klavier",
+      "Tonleiter",
+      "Neue Musik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Viertelton-Musik",
+    "source_url": "https://de.wikipedia.org/wiki/Viertelton-Musik",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "There is a semitone between two neighbouring piano keys. How did composers still play even smaller steps?",
+        "options": [
+          "With half-pressed keys",
+          "With two pianos tuned differently",
+          "With wet cloths on the strings",
+          "With very fast trills"
+        ],
+        "explanation": "The pianos were shifted against each other by 50 cents, in other words by a quarter tone. This gives an octave 24 steps instead of twelve."
+      }
+    }
+  },
+  {
+    "id": "mk256",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was bedeutet das spanische Wort „Salsa“, nach dem ein Tanz benannt ist?",
+    "options": [
+      "Sprung",
+      "Sonne",
+      "Soße",
+      "Straße"
+    ],
+    "correct_index": 2,
+    "explanation": "In New York trafen Menschen aus Kuba, Puerto Rico, Kolumbien und Venezuela zusammen. Sie mischten ihre Tänze wie die Zutaten einer Soße.",
+    "difficulty": 1,
+    "tags": [
+      "Tanz",
+      "Spanisch",
+      "New York"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Salsa (Tanz)",
+    "source_url": "https://de.wikipedia.org/wiki/Salsa (Tanz)",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the Spanish word ‘salsa’ mean, after which a dance is named?",
+        "options": [
+          "Jump",
+          "Sun",
+          "Sauce",
+          "Street"
+        ],
+        "explanation": "In New York, people from Cuba, Puerto Rico, Colombia and Venezuela came together. They mixed their dances like the ingredients of a sauce."
+      }
+    }
+  },
+  {
+    "id": "mk257",
+    "kind": "question",
+    "category_id": "music",
+    "question": "„Treulich geführt“ aus Wagners Oper „Lohengrin“ erklingt gern bei Hochzeiten. Was geschieht in der Oper mit dem Brautpaar?",
+    "options": [
+      "Es flieht gemeinsam auf eine Insel",
+      "Es regiert glücklich fünfzig Jahre lang",
+      "Es heiratet drei Mal hintereinander",
+      "Es wird schon am nächsten Tag getrennt"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Chor steht am Beginn des dritten Akts. Er begleitet Elsa und Lohengrin unter dem Jubel des Volkes ins Brautgemach.",
+    "difficulty": 3,
+    "tags": [
+      "Oper",
+      "Hochzeit",
+      "Wagner"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hochzeitsmarsch",
+    "source_url": "https://de.wikipedia.org/wiki/Hochzeitsmarsch",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Here Comes the Bride’ from Wagner’s opera ‘Lohengrin’ is popular at weddings. What happens to the couple in the opera?",
+        "options": [
+          "They flee to an island together",
+          "They reign happily for fifty years",
+          "They get married three times in a row",
+          "They are parted the very next day"
+        ],
+        "explanation": "The chorus comes at the start of the third act. It accompanies Elsa and Lohengrin to the bridal chamber amid the cheers of the people."
+      }
+    }
+  },
+  {
+    "id": "e250",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Schon 1865 gründeten Frankreich, Belgien, Italien, die Schweiz und Griechenland eine Union. Worum ging es?",
+    "options": [
+      "Um ihre Sprachen",
+      "Um ihre Eisenbahnen",
+      "Um ihre Schulferien",
+      "Um ihre Münzen"
+    ],
+    "correct_index": 3,
+    "explanation": "Sie hieß Lateinische Münzunion und hielt bis 1927. Schon vorher gab es eine deutsch-österreichische Münzunion, sie bestand aber nur zehn Jahre.",
+    "difficulty": 3,
+    "tags": [
+      "Geld",
+      "Münzen",
+      "Europa"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Währungsunion",
+    "source_url": "https://de.wikipedia.org/wiki/Währungsunion",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "As early as 1865, France, Belgium, Italy, Switzerland and Greece founded a union. What was it about?",
+        "options": [
+          "Their languages",
+          "Their railways",
+          "Their school holidays",
+          "Their coins"
+        ],
+        "explanation": "It was called the Latin Monetary Union and lasted until 1927. Before that there had already been a German-Austrian one, but it only existed for ten years."
+      }
+    }
+  },
+  {
+    "id": "e251",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Was findet man in einem „Fairteiler“?",
+    "options": [
+      "Lebensmittel zum Mitnehmen",
+      "Gebrauchte Fahrräder",
+      "Verlorene Schlüssel",
+      "Münzen aus aller Welt"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Wortspiel steht für offene Regale und Kühlschränke, an denen Menschen Essen teilen. So soll weniger davon verschwendet werden.",
+    "difficulty": 2,
+    "tags": [
+      "Lebensmittel",
+      "Teilen",
+      "Umwelt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Foodsharing.de",
+    "source_url": "https://de.wikipedia.org/wiki/Foodsharing.de",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany some public shelves are called ‘Fairteiler’. What can you find in them?",
+        "options": [
+          "Food to take away",
+          "Used bicycles",
+          "Lost keys",
+          "Coins from all over the world"
+        ],
+        "explanation": "The word is a pun on ‘fair’ and the German for ‘distributor’. It means open shelves and fridges where people share food, so that less of it is wasted."
+      }
+    }
+  },
+  {
+    "id": "e252",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "In Äthiopien war ein Bodenschatz traditionell auch ein Zahlungsmittel. Welcher?",
+    "options": [
+      "Kohle",
+      "Salz",
+      "Marmor",
+      "Sand"
+    ],
+    "correct_index": 1,
+    "explanation": "Dieses Geld nannte man Amole. Das Salz stammt aus dem Afar-Dreieck, wo große Gebiete bis zu 125 Meter unter dem Meeresspiegel liegen.",
+    "difficulty": 2,
+    "tags": [
+      "Geld",
+      "Afrika",
+      "Salz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Afar-Dreieck",
+    "source_url": "https://de.wikipedia.org/wiki/Afar-Dreieck",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Ethiopia, something dug out of the ground was traditionally also used as money. What was it?",
+        "options": [
+          "Coal",
+          "Salt",
+          "Marble",
+          "Sand"
+        ],
+        "explanation": "This money was called amole. The salt comes from the Afar Triangle, where large areas lie up to 125 metres below sea level."
+      }
+    }
+  },
+  {
+    "id": "e253",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "In der Kirche wird Geld in einem Klingelbeutel gesammelt. 2018 wurde ein neues Modell zum Patent angemeldet. Was kann es?",
+    "options": [
+      "Den Betrag laut ansagen",
+      "Münzen zählen und sortieren",
+      "Spenden per Karte annehmen",
+      "Kirchenlieder abspielen"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Beutel aus Stoff hat ein Display. Bargeld passt weiterhin hinein, mit der Karte klappt es ohne PIN.",
+    "difficulty": 2,
+    "tags": [
+      "Kirche",
+      "Spenden",
+      "Bezahlen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kollekte",
+    "source_url": "https://de.wikipedia.org/wiki/Kollekte",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German churches, money is collected in a cloth bag with a little bell. In 2018 a patent was filed for a new model. What can it do?",
+        "options": [
+          "Say the amount out loud",
+          "Count and sort coins",
+          "Accept donations by card",
+          "Play hymns"
+        ],
+        "explanation": "The cloth bag has a display. You can still put cash in, and paying by card works without a PIN."
+      }
+    }
+  },
+  {
+    "id": "b275",
+    "kind": "question",
+    "category_id": "business",
+    "question": "1988 wollten Erfinder von Brettspielen in Nürnberg so anerkannt werden wie Buchautoren. Was verlangten sie?",
+    "options": [
+      "Ihr Foto auf jeder Spielkarte",
+      "Ihren Namen auf der Schachtel",
+      "Ein eigenes Museum",
+      "Kürzere Spielregeln"
+    ],
+    "correct_index": 1,
+    "explanation": "Ihre Erklärung nannte man „Bierdeckel-Proklamation“. Darin vereinbarten sie, nur noch Verträge mit dieser Zusage anzunehmen.",
+    "difficulty": 2,
+    "tags": [
+      "Spiele",
+      "Autoren",
+      "Nürnberg"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spieleautor",
+    "source_url": "https://de.wikipedia.org/wiki/Spieleautor",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Nuremberg in 1988, inventors of board games wanted to be recognised in the same way as authors of books. What did they demand?",
+        "options": [
+          "Their photo on every card",
+          "Their name on the box",
+          "A museum of their own",
+          "Shorter rules"
+        ],
+        "explanation": "Their declaration was called the ‘beer mat proclamation’. In it they agreed to accept only contracts that included this promise."
+      }
+    }
+  },
+  {
+    "id": "b276",
+    "kind": "question",
+    "category_id": "business",
+    "question": "In der Rösterei werden Kaffeebohnen heiß gemacht. Was passiert dabei mit ihnen?",
+    "options": [
+      "Sie werden weich wie Butter",
+      "Sie schrumpfen auf die Hälfte",
+      "Sie werden etwa doppelt so groß",
+      "Sie verlieren ihre Farbe"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Wasser in den Bohnen verdampft, und sie blähen sich auf. Dabei platzen auch die feinen Häutchen ab. Geröstet wird bei 100 bis 260 Grad Celsius.",
+    "difficulty": 2,
+    "tags": [
+      "Kaffee",
+      "Lebensmittel",
+      "Handwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kaffeerösterei",
+    "source_url": "https://de.wikipedia.org/wiki/Kaffeerösterei",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At a roastery, coffee beans are heated. What happens to them?",
+        "options": [
+          "They become as soft as butter",
+          "They shrink to half the size",
+          "They grow to about twice the size",
+          "They lose their colour"
+        ],
+        "explanation": "The water in the beans evaporates and they puff up. The thin skins burst off as well. Roasting takes place at 100 to 260 degrees Celsius."
+      }
+    }
+  },
+  {
+    "id": "b277",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Am Theater besorgt jemand alle beweglichen Dinge für ein Stück, von der Büroklammer bis zum Möbelstück. Wie heißt der Beruf?",
+    "options": [
+      "Kartenabreißer",
+      "Souffleur",
+      "Dirigent",
+      "Requisiteur"
+    ],
+    "correct_index": 3,
+    "explanation": "In diesem Beruf sollte man auch wissen, wie ein Gegenstand früher benutzt wurde. Aufbewahrt wird alles in der Requisitenkammer oder im Fundus.",
+    "difficulty": 2,
+    "tags": [
+      "Theater",
+      "Film",
+      "Berufe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Requisiteur",
+    "source_url": "https://de.wikipedia.org/wiki/Requisiteur",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a theatre, someone gets hold of all the movable things for a play, from a paper clip to a piece of furniture. What is the job called?",
+        "options": [
+          "Ticket collector",
+          "Prompter",
+          "Conductor",
+          "Props master"
+        ],
+        "explanation": "In this job you should also know how an object was used in the past. Everything is kept in the props room or props store."
+      }
+    }
+  },
+  {
+    "id": "b278",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Was brauchen Türsteher, die in Deutschland für eine Sicherheitsfirma vor einer Diskothek arbeiten?",
+    "options": [
+      "Eine Sachkundeprüfung",
+      "Einen Meisterbrief im Boxen",
+      "Eine Mindestgröße von zwei Metern",
+      "Einen Führerschein für Lastwagen"
+    ],
+    "correct_index": 0,
+    "explanation": "Das schreibt die Gewerbeordnung vor. Abgelegt wird die Prüfung bei der zuständigen Industrie- und Handelskammer, kurz IHK.",
+    "difficulty": 2,
+    "tags": [
+      "Berufe",
+      "Sicherheit",
+      "Prüfung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Türsteher",
+    "source_url": "https://de.wikipedia.org/wiki/Türsteher",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do bouncers need if they work outside a nightclub for a security firm in Germany?",
+        "options": [
+          "To pass a test of expert knowledge",
+          "A master’s certificate in boxing",
+          "A minimum height of two metres",
+          "A lorry driving licence"
+        ],
+        "explanation": "This is required by the trade regulations. The test is taken at the local chamber of industry and commerce, IHK for short."
+      }
+    }
+  },
+  {
+    "id": "b279",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Wie lautete in Deutschland bis Ende 2019 die Berufsbezeichnung für Männer, die als Hebamme arbeiten?",
+    "options": [
+      "Geburtsmeister",
+      "Entbindungspfleger",
+      "Wiegenwärter",
+      "Storchenhelfer"
+    ],
+    "correct_index": 1,
+    "explanation": "Seit dem 1. Januar 2020 heißt der Beruf für alle Hebamme, egal ob Frau oder Mann. Der alte Name galt als irreführend.",
+    "difficulty": 2,
+    "tags": [
+      "Berufe",
+      "Geburt",
+      "Sprache"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hebamme",
+    "source_url": "https://de.wikipedia.org/wiki/Hebamme",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Hebamme’ is the German word for midwife. What was the official job title for men doing this work in Germany until the end of 2019?",
+        "options": [
+          "‘Geburtsmeister’ (birth master)",
+          "‘Entbindungspfleger’ (birth carer)",
+          "‘Wiegenwärter’ (cradle keeper)",
+          "‘Storchenhelfer’ (stork helper)"
+        ],
+        "explanation": "Since 1 January 2020 the job has been called ‘Hebamme’ for everyone, whether woman or man. The old name was considered misleading."
+      }
+    }
+  },
+  {
+    "id": "ns199",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Was geschieht mit einem Eiswürfel aus sogenanntem schwerem Wasser, wenn man ihn in ein Glas normales Wasser gibt?",
+    "options": [
+      "Er schwimmt besonders hoch",
+      "Er geht unter",
+      "Er beginnt zu leuchten",
+      "Er zerplatzt sofort"
+    ],
+    "correct_index": 1,
+    "explanation": "In schwerem Wasser steckt statt des normalen Wasserstoffs das schwerere Deuterium. Dadurch ist sogar sein Eis dichter als flüssiges normales Wasser.",
+    "difficulty": 2,
+    "tags": [
+      "Wasser",
+      "Eis",
+      "Chemie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schweres Wasser",
+    "source_url": "https://de.wikipedia.org/wiki/Schweres Wasser",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens to an ice cube made of so-called heavy water if you put it into a glass of ordinary water?",
+        "options": [
+          "It floats especially high",
+          "It sinks",
+          "It starts to glow",
+          "It bursts at once"
+        ],
+        "explanation": "Heavy water contains the heavier deuterium instead of ordinary hydrogen. This makes even its ice denser than ordinary liquid water."
+      }
+    }
+  },
+  {
+    "id": "ns200",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Im Wort „Ammoniak“ steckt der antike Name der Oase Siwa. Nach wem war sie benannt?",
+    "options": [
+      "Nach der Göttin Athene",
+      "Nach dem Gott Thor",
+      "Nach dem Gott Amun",
+      "Nach Kaiser Nero"
+    ],
+    "correct_index": 2,
+    "explanation": "In der Nähe der Oase gab es große Vorkommen an Salz. Ammoniak ist ein stechend riechendes, giftiges Gas. Man nutzt es unter anderem in großen Kälteanlagen.",
+    "difficulty": 3,
+    "tags": [
+      "Wortherkunft",
+      "Chemie",
+      "Ägypten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ammoniak",
+    "source_url": "https://de.wikipedia.org/wiki/Ammoniak",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘ammonia’ contains the ancient name of the Siwa Oasis. Who was the oasis named after?",
+        "options": [
+          "The goddess Athena",
+          "The god Thor",
+          "The god Amun",
+          "Emperor Nero"
+        ],
+        "explanation": "There were large salt deposits near the oasis. Ammonia is a pungent, poisonous gas. Among other things it is used in large refrigeration plants."
+      }
+    }
+  },
+  {
+    "id": "ns201",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Warum klopft und rattert es so laut, wenn ein Kernspintomograf Bilder aus dem Körper macht?",
+    "options": [
+      "Ein Hammer gibt den Takt vor",
+      "Die Röhre dreht sich sehr schnell",
+      "Eine Kamera schießt Serienbilder",
+      "Stromleiter vibrieren im Magnetfeld"
+    ],
+    "correct_index": 3,
+    "explanation": "In den Spulen des Geräts werden die Ströme extrem schnell umgeschaltet. Darum bekommt man während der Messung einen Gehörschutz.",
+    "difficulty": 3,
+    "tags": [
+      "Medizintechnik",
+      "Magnetismus",
+      "Schall"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Magnetresonanztomographie",
+    "source_url": "https://de.wikipedia.org/wiki/Magnetresonanztomographie",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why is there such loud knocking and rattling when an MRI scanner takes pictures of the inside of the body?",
+        "options": [
+          "A hammer sets the beat",
+          "The tube spins very fast",
+          "A camera takes a burst of pictures",
+          "Electrical conductors vibrate in the magnetic field"
+        ],
+        "explanation": "The currents in the coils of the machine are switched extremely quickly. That is why you are given ear protection during the scan."
+      }
+    }
+  },
+  {
+    "id": "ns202",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Kohlenstoffnanoröhren sind unvorstellbar dünne Röhrchen. Wie sind die Atome in ihrer Wand angeordnet?",
+    "options": [
+      "Wie Bienenwaben",
+      "Wie Dachziegel",
+      "Wie Jahresringe",
+      "Kreuz und quer, ohne Muster"
+    ],
+    "correct_index": 0,
+    "explanation": "Ihr Durchmesser liegt im Bereich von Nanometern. Rechnerisch sind sie bei gleichem Gewicht viel reißfester als Stahl. Solche Beispiele sind bisher aber nur Theorie.",
+    "difficulty": 3,
+    "tags": [
+      "Kohlenstoff",
+      "Atome",
+      "Materialien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kohlenstoffnanoröhre",
+    "source_url": "https://de.wikipedia.org/wiki/Kohlenstoffnanoröhre",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Carbon nanotubes are unimaginably thin little tubes. How are the atoms in their walls arranged?",
+        "options": [
+          "Like honeycombs",
+          "Like roof tiles",
+          "Like tree rings",
+          "Criss-cross, without a pattern"
+        ],
+        "explanation": "Their diameter is in the range of nanometres. On paper they are much harder to tear than steel of the same weight. So far, however, such examples are only theory."
+      }
+    }
+  },
+  {
+    "id": "ns203",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Mit welchem Edelstein begann Anfang des 20. Jahrhunderts die industrielle Züchtung von Kristallen?",
+    "options": [
+      "Mit dem Opal",
+      "Mit dem Rubin",
+      "Mit dem Türkis",
+      "Mit dem Bernstein"
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Verneuil-Verfahren schmilzt ein Brenner feines Pulver, das dann auf einen kleinen Impfkristall tropft. Heute züchtet man vor allem Silicium, und zwar Tausende Tonnen im Jahr.",
+    "difficulty": 3,
+    "tags": [
+      "Kristalle",
+      "Edelsteine",
+      "Industrie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kristallzüchtung",
+    "source_url": "https://de.wikipedia.org/wiki/Kristallzüchtung",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "With which gemstone did the industrial growing of crystals begin at the start of the 20th century?",
+        "options": [
+          "Opal",
+          "Ruby",
+          "Turquoise",
+          "Amber"
+        ],
+        "explanation": "In the Verneuil process, a burner melts fine powder, which then drips onto a small seed crystal. Today it is mainly silicon that is grown, thousands of tonnes of it a year."
+      }
+    }
+  },
+  {
+    "id": "t216",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Eine sehr alte Prothese wurde in einer Mumie aus Ägypten entdeckt. Welchen Körperteil ersetzte sie?",
+    "options": [
+      "Ein Ohr",
+      "Die Nase",
+      "Die große Zehe",
+      "Einen Ellenbogen"
+    ],
+    "correct_index": 2,
+    "explanation": "Man baute sie nach, und im Experiment erfüllte sie tatsächlich ihren Zweck. Sie stammt aus der Zeit um 600 v. Chr. oder ist sogar noch älter.",
+    "difficulty": 2,
+    "tags": [
+      "Medizintechnik",
+      "Ägypten",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Prothese",
+    "source_url": "https://de.wikipedia.org/wiki/Prothese",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A very old prosthesis was discovered in a mummy from Egypt. Which part of the body did it replace?",
+        "options": [
+          "An ear",
+          "The nose",
+          "The big toe",
+          "An elbow"
+        ],
+        "explanation": "It was rebuilt, and in experiments it really did its job. It dates from around 600 BC or is even older."
+      }
+    }
+  },
+  {
+    "id": "t217",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Bevor es Dreschmaschinen gab, schlug man die Körner mit Dreschflegeln aus dem Getreide. Wie lange dauerte das nach der Ernte?",
+    "options": [
+      "Etwa 30 Wochen",
+      "Etwa drei Tage",
+      "Etwa zwei Wochen",
+      "Etwa zwei Jahre"
+    ],
+    "correct_index": 0,
+    "explanation": "Gedroschen wurde von Ende September bis Anfang Mai. Die Tagelöhner hatten so den ganzen Winter Arbeit und bekamen einen Teil des Korns.",
+    "difficulty": 2,
+    "tags": [
+      "Landwirtschaft",
+      "Maschinen",
+      "Getreide"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dreschmaschine",
+    "source_url": "https://de.wikipedia.org/wiki/Dreschmaschine",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Before there were threshing machines, grain was beaten out of the ears with flails. How long did that take after the harvest?",
+        "options": [
+          "About 30 weeks",
+          "About three days",
+          "About two weeks",
+          "About two years"
+        ],
+        "explanation": "Threshing went on from the end of September to the beginning of May. This gave day labourers work all winter, and they received part of the grain."
+      }
+    }
+  },
+  {
+    "id": "t218",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "In langen Röhrenlampen entsteht zuerst unsichtbare UV-Strahlung. Was macht daraus sichtbares Licht?",
+    "options": [
+      "Eine Beschichtung innen in der Röhre",
+      "Ein glühender Draht in der Mitte",
+      "Ein Spiegel an der Decke",
+      "Ein kleiner Motor in der Fassung"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Strahlung kommt vom Quecksilberdampf in der Lampe. Trifft sie auf die Beschichtung, leuchtet diese. Daher der Name Leuchtstofflampe.",
+    "difficulty": 3,
+    "tags": [
+      "Licht",
+      "Lampen",
+      "UV-Strahlung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Leuchtstofflampe",
+    "source_url": "https://de.wikipedia.org/wiki/Leuchtstofflampe",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Long tube lamps first produce invisible UV radiation. What turns it into visible light?",
+        "options": [
+          "A coating on the inside of the tube",
+          "A glowing wire in the middle",
+          "A mirror on the ceiling",
+          "A small motor in the socket"
+        ],
+        "explanation": "The radiation comes from the mercury vapour in the lamp. When it hits the coating, the coating lights up. That is why it is called a fluorescent lamp."
+      }
+    }
+  },
+  {
+    "id": "t219",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der älteste erhaltene Trinkhalm lag in einem Grab der Sumerer. Woraus ist er gemacht?",
+    "options": [
+      "Aus Glas und Silber",
+      "Aus Gold und Lapislazuli",
+      "Aus Bambus",
+      "Aus Papier"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Grab stammt aus der Zeit um 3000 v. Chr. Die Sumerer tranken Bier durch Halme. Vermutlich wollten sie nicht mittrinken, was sich am Boden absetzte.",
+    "difficulty": 2,
+    "tags": [
+      "Mesopotamien",
+      "Alltag",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Trinkhalm",
+    "source_url": "https://de.wikipedia.org/wiki/Trinkhalm",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The oldest surviving drinking straw was found in a Sumerian grave. What is it made of?",
+        "options": [
+          "Glass and silver",
+          "Gold and lapis lazuli",
+          "Bamboo",
+          "Paper"
+        ],
+        "explanation": "The grave dates from around 3000 BC. The Sumerians drank beer through straws. They probably did not want to drink what settled at the bottom."
+      }
+    }
+  },
+  {
+    "id": "ws258",
+    "kind": "question",
+    "category_id": "space",
+    "question": "2023 warf die NASA-Sonde OSIRIS-REx eine Kapsel über der Erde ab. Was war darin?",
+    "options": [
+      "Gestein vom Mond",
+      "Wasser vom Mars",
+      "Proben von einem Asteroiden",
+      "Briefe aus einer Raumstation"
+    ],
+    "correct_index": 2,
+    "explanation": "Es waren 121,6 Gramm Material vom Asteroiden Bennu. Die Sonde selbst landete nicht: Sie fliegt weiter zum Asteroiden Apophis.",
+    "difficulty": 2,
+    "tags": [
+      "Raumfahrt",
+      "Asteroiden",
+      "NASA"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: OSIRIS-REx",
+    "source_url": "https://de.wikipedia.org/wiki/OSIRIS-REx",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 2023 the NASA probe OSIRIS-REx dropped a capsule over the Earth. What was inside?",
+        "options": [
+          "Rock from the Moon",
+          "Water from Mars",
+          "Samples from an asteroid",
+          "Letters from a space station"
+        ],
+        "explanation": "It contained 121.6 grams of material from the asteroid Bennu. The probe itself did not land: it is flying on to the asteroid Apophis."
+      }
+    }
+  },
+  {
+    "id": "ws259",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Ein Wurmloch wäre ein Tunnel, der zwei Orte im Universum verbindet. Welches Bild steckt hinter dem Namen?",
+    "options": [
+      "Ein Wurm ringelt sich zu einem Knoten",
+      "Ein Wurm gräbt sich in die Erde",
+      "Ein Wurm hängt an einem Angelhaken",
+      "Ein Wurm frisst sich durch einen Apfel"
+    ],
+    "correct_index": 3,
+    "explanation": "So kommt der Wurm auf kurzem Weg von einer Seite der Schale zur anderen. Hinweise darauf, dass es Wurmlöcher wirklich gibt, hat man bisher nicht gefunden.",
+    "difficulty": 2,
+    "tags": [
+      "Universum",
+      "Physik",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wurmloch",
+    "source_url": "https://de.wikipedia.org/wiki/Wurmloch",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A wormhole would be a tunnel connecting two places in the universe. What image is behind the name?",
+        "options": [
+          "A worm curls up into a knot",
+          "A worm digs into the ground",
+          "A worm hangs on a fish hook",
+          "A worm eats its way through an apple"
+        ],
+        "explanation": "That way the worm takes a short cut from one side of the skin to the other. So far, no evidence has been found that wormholes really exist."
+      }
+    }
+  },
+  {
+    "id": "ws260",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Roboterarm des Space Shuttles bewegte im All bis zu 29 Tonnen. Was hätte er auf der Erde geschafft?",
+    "options": [
+      "Genau dieselbe Last",
+      "Nicht einmal sich selbst",
+      "Etwa die Hälfte davon",
+      "Sogar das Doppelte"
+    ],
+    "correct_index": 1,
+    "explanation": "Gegen die normale Schwerkraft wären seine Motoren viel zu schwach gewesen. Der Arm wog 410 Kilogramm. Im All fing er sogar Satelliten ein.",
+    "difficulty": 2,
+    "tags": [
+      "Raumfahrt",
+      "Roboter",
+      "Schwerkraft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Remote Manipulator System",
+    "source_url": "https://de.wikipedia.org/wiki/Remote Manipulator System",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In space, the Space Shuttle’s robotic arm moved up to 29 tonnes. What could it have managed on Earth?",
+        "options": [
+          "Exactly the same load",
+          "Not even itself",
+          "About half of that",
+          "Even twice as much"
+        ],
+        "explanation": "Its motors would have been far too weak against normal gravity. The arm weighed 410 kilograms. In space it even caught satellites."
+      }
+    }
+  },
+  {
+    "id": "ws261",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Manche Planeten treiben allein durchs All und kreisen um keinen Stern. Warum sind sie so schwer zu entdecken?",
+    "options": [
+      "Sie bestehen aus durchsichtigem Eis",
+      "Sie sind schneller als das Licht",
+      "Sie leuchten nicht und spiegeln kaum Licht",
+      "Sie liegen alle hinter der Sonne"
+    ],
+    "correct_index": 2,
+    "explanation": "Einige davon wurden vermutlich aus ihrem Planetensystem herausgeschleudert. Infrarotteleskope haben mögliche Kandidaten an ihrer Wärmestrahlung erkannt.",
+    "difficulty": 3,
+    "tags": [
+      "Planeten",
+      "Astronomie",
+      "Teleskope"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Objekt planetarer Masse",
+    "source_url": "https://de.wikipedia.org/wiki/Objekt planetarer Masse",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some planets drift through space on their own and do not orbit any star. Why are they so hard to discover?",
+        "options": [
+          "They are made of transparent ice",
+          "They are faster than light",
+          "They do not shine and hardly reflect any light",
+          "They are all behind the Sun"
+        ],
+        "explanation": "Some of them were probably flung out of their planetary system. Infrared telescopes have spotted possible candidates by the heat they give off."
+      }
+    }
+  },
+  {
+    "id": "m231",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Du hast drei Stäbe: 3, 4 und 8 Zentimeter lang. Kannst du daraus ein Dreieck legen?",
+    "options": [
+      "Nein, die beiden kurzen reichen nicht",
+      "Ja, und es hat einen rechten Winkel",
+      "Ja, und alle Seiten sind gleich lang",
+      "Ja, aber nur auf einer Kugel"
+    ],
+    "correct_index": 0,
+    "explanation": "In einem Dreieck ist jede Seite kürzer als die beiden anderen zusammen. Die zwei kurzen Stäbe kommen aber nur auf 7 Zentimeter.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Dreieck",
+      "Knobeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dreiecksungleichung",
+    "source_url": "https://de.wikipedia.org/wiki/Dreiecksungleichung",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "You have three sticks: 3, 4 and 8 centimetres long. Can you make a triangle with them?",
+        "options": [
+          "No, the two short ones do not reach",
+          "Yes, and it has a right angle",
+          "Yes, and all sides are equal",
+          "Yes, but only on a sphere"
+        ],
+        "explanation": "In a triangle, each side is shorter than the other two put together. But the two short sticks only add up to 7 centimetres."
+      }
+    }
+  },
+  {
+    "id": "m232",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Grahams Zahl ist unvorstellbar groß. Was kann man trotzdem über sie herausfinden?",
+    "options": [
+      "Wie groß ihre Quersumme ist",
+      "Mit welcher Ziffer sie beginnt",
+      "Wie viele Ziffern sie genau hat",
+      "Wie ihre letzten Ziffern lauten"
+    ],
+    "correct_index": 3,
+    "explanation": "Ihre letzten 500 Stellen sind bekannt. Laut Guinness-Buch ist sie die größte Zahl, die je in einem mathematischen Beweis vorkam. Inzwischen gibt es aber noch viel größere.",
+    "difficulty": 3,
+    "tags": [
+      "Zahlen",
+      "Rekorde",
+      "Beweise"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Grahams Zahl",
+    "source_url": "https://de.wikipedia.org/wiki/Grahams Zahl",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Graham’s number is unimaginably large. What can still be found out about it?",
+        "options": [
+          "What its digit sum is",
+          "Which digit it starts with",
+          "Exactly how many digits it has",
+          "What its last digits are"
+        ],
+        "explanation": "Its last 500 digits are known. According to the Guinness Book of Records, it is the largest number ever used in a mathematical proof. By now, however, there are much larger ones."
+      }
+    }
+  },
+  {
+    "id": "m233",
+    "kind": "question",
+    "category_id": "math",
+    "question": "1931 zeigte der Mathematiker Kurt Gödel eine Grenze der Mathematik. Welche?",
+    "options": [
+      "Manches ist weder beweisbar noch widerlegbar",
+      "Die Null ist eigentlich keine Zahl",
+      "Es gibt nur endlich viele Primzahlen",
+      "Kein Dreieck hat drei gleiche Seiten"
+    ],
+    "correct_index": 0,
+    "explanation": "Solche Aussagen gibt es in jedem genügend starken System, zum Beispiel in der Arithmetik. Damit war auch der Plan von David Hilbert gescheitert, die Mathematik vollständig abzusichern.",
+    "difficulty": 3,
+    "tags": [
+      "Logik",
+      "Beweise",
+      "Kurt Gödel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gödelscher Unvollständigkeitssatz",
+    "source_url": "https://de.wikipedia.org/wiki/Gödelscher Unvollständigkeitssatz",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1931 the mathematician Kurt Gödel revealed a limit of mathematics. What was it?",
+        "options": [
+          "Some things can be neither proved nor disproved",
+          "Zero is not really a number",
+          "There are only finitely many primes",
+          "No triangle has three equal sides"
+        ],
+        "explanation": "Such statements exist in every system that is powerful enough, for example in arithmetic. This also meant the failure of David Hilbert’s plan to put mathematics on a completely secure footing."
+      }
+    }
+  },
+  {
+    "id": "m234",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Viele Straßenkurven werden erst nach und nach enger. Wozu rechnen Planer sie so aus?",
+    "options": [
+      "Damit die Straße billiger wird",
+      "Damit man das Lenkrad gleichmäßig dreht",
+      "Damit man das Ende nicht sieht",
+      "Damit alle Autos gleich schnell fahren"
+    ],
+    "correct_index": 1,
+    "explanation": "Die passende Linie heißt Klothoide. Ihre Krümmung nimmt gleichmäßig zu, deshalb gibt es keinen plötzlichen Ruck. Auch bei Achterbahnen wird sie verwendet.",
+    "difficulty": 2,
+    "tags": [
+      "Kurven",
+      "Verkehr",
+      "Geometrie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Klothoide",
+    "source_url": "https://de.wikipedia.org/wiki/Klothoide",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many bends in the road only get tighter bit by bit. Why do planners calculate them that way?",
+        "options": [
+          "So that the road costs less",
+          "So that drivers can turn the wheel evenly",
+          "So that you cannot see the end",
+          "So that all cars go at the same speed"
+        ],
+        "explanation": "The right line for this is called a clothoid. Its curvature increases evenly, so there is no sudden jolt. It is also used for roller coasters."
+      }
+    }
+  },
+  {
+    "id": "l254",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Das Wort „Yoga“ kommt aus dem Sanskrit und hängt mit einem Gerät für Zugtiere zusammen. Mit welchem?",
+    "options": [
+      "Mit dem Joch",
+      "Mit dem Pflug",
+      "Mit dem Wagenrad",
+      "Mit dem Hufeisen"
+    ],
+    "correct_index": 0,
+    "explanation": "Das verwandte Wort „yuj“ bedeutet anjochen, zusammenbinden oder anspannen. Yoga ist eine Lehre aus Indien mit geistigen und körperlichen Übungen.",
+    "difficulty": 2,
+    "tags": [
+      "Wortherkunft",
+      "Indien",
+      "Sanskrit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Yoga",
+    "source_url": "https://de.wikipedia.org/wiki/Yoga",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The word ‘yoga’ comes from Sanskrit and is connected with a piece of equipment for draught animals. Which one?",
+        "options": [
+          "The yoke",
+          "The plough",
+          "The cartwheel",
+          "The horseshoe"
+        ],
+        "explanation": "The related word ‘yuj’ means to yoke, to bind together or to harness. Yoga is a teaching from India with mental and physical exercises."
+      }
+    }
+  },
+  {
+    "id": "l255",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Mit den Bliss-Symbolen sollten sich Menschen aller Sprachen verstehen. Wem halfen sie am Ende besonders?",
+    "options": [
+      "Kapitänen auf hoher See",
+      "Menschen, die kaum sprechen können",
+      "Händlern an der Börse",
+      "Touristen in der Wüste"
+    ],
+    "correct_index": 1,
+    "explanation": "Seit 1971 zeigt man damit auf Tafeln, was man sagen möchte. Angeregt wurde der Erfinder Charles Bliss von den chinesischen Schriftzeichen.",
+    "difficulty": 3,
+    "tags": [
+      "Schrift",
+      "Symbole",
+      "Verständigung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bliss-Symbol",
+    "source_url": "https://de.wikipedia.org/wiki/Bliss-Symbol",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Blissymbols were meant to help people of all languages understand each other. Who did they end up helping most of all?",
+        "options": [
+          "Captains on the high seas",
+          "People who can hardly speak",
+          "Traders at the stock exchange",
+          "Tourists in the desert"
+        ],
+        "explanation": "Since 1971 they have been used on boards to point out what you want to say. Their inventor, Charles Bliss, was inspired by Chinese characters."
+      }
+    }
+  },
+  {
+    "id": "l256",
+    "kind": "question",
+    "category_id": "language",
+    "question": "In Deutschland wird jedes Jahr ein „Unwort des Jahres“ gewählt. Was war bei der Wahl für 2020 zum ersten Mal so?",
+    "options": [
+      "Es war ein Wort aus nur drei Buchstaben",
+      "Es gab kein Unwort",
+      "Es gab zwei Unwörter",
+      "Es war der Name eines Tieres"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Aktion gibt es seit 1991. Sie macht auf öffentlichen Sprachgebrauch aufmerksam und will das Bewusstsein für Sprache fördern. Entschieden wird von einer Jury.",
+    "difficulty": 2,
+    "tags": [
+      "Wörter",
+      "Deutschland",
+      "Sprachkritik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Unwort des Jahres (Deutschland)",
+    "source_url": "https://de.wikipedia.org/wiki/Unwort des Jahres (Deutschland)",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany a ‘non-word of the year’ is chosen every year to criticise bad use of language. What happened for the first time with the choice for 2020?",
+        "options": [
+          "It was a word of only three letters",
+          "There was no non-word",
+          "There were two non-words",
+          "It was the name of an animal"
+        ],
+        "explanation": "The campaign has existed since 1991. It draws attention to the way language is used in public and wants to raise awareness of language. A jury makes the decision."
+      }
+    }
+  },
+  {
+    "id": "l257",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Welchen Kosenamen gaben sich Paare in Deutschland laut einer Studie von 2013 am häufigsten?",
+    "options": [
+      "Bär",
+      "Hase",
+      "Maus",
+      "Schatz"
+    ],
+    "correct_index": 3,
+    "explanation": "Hase, Maus und Bär kamen auf die Plätze zwei bis vier. Im Südwesten sagt man eher „Maus“, im Nordosten lieber „Hase“.",
+    "difficulty": 1,
+    "tags": [
+      "Namen",
+      "Liebe",
+      "Deutsch"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kosename",
+    "source_url": "https://de.wikipedia.org/wiki/Kosename",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "According to a study from 2013, which pet name did couples in Germany use most often?",
+        "options": [
+          "‘Bär’ (bear)",
+          "‘Hase’ (bunny)",
+          "‘Maus’ (mouse)",
+          "‘Schatz’ (treasure)"
+        ],
+        "explanation": "Bunny, mouse and bear came second to fourth. People in the south-west tend to say ‘Maus’, while those in the north-east prefer ‘Hase’."
+      }
+    }
+  },
+  {
+    "id": "sp269",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Footbag hält man ein kleines Säckchen mit den Füßen in der Luft. Was benutzten die Erfinder in den 1970er Jahren als Ball?",
+    "options": [
+      "Eine Orange im Netz",
+      "Eine Socke voller Reis",
+      "Einen Stein im Tuch",
+      "Ein Wollknäuel"
+    ],
+    "correct_index": 1,
+    "explanation": "Einer der beiden hatte eine Knieoperation hinter sich und suchte ein einfaches Training. Heute sind die Säckchen aus Stoff und mit Granulat oder Sand gefüllt.",
+    "difficulty": 2,
+    "tags": [
+      "Ballspiele",
+      "Füße",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Footbag",
+    "source_url": "https://de.wikipedia.org/wiki/Footbag",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In footbag you keep a little bag in the air with your feet. What did the inventors use as a ball in the 1970s?",
+        "options": [
+          "An orange in a net",
+          "A sock full of rice",
+          "A stone in a cloth",
+          "A ball of wool"
+        ],
+        "explanation": "One of the two had had a knee operation and was looking for a simple way to train. Today the little bags are made of fabric and filled with granules or sand."
+      }
+    }
+  },
+  {
+    "id": "sp270",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Inlineskates wurden erst in den 1990er Jahren richtig beliebt. Seit wann gibt es Schuhe mit Rollen hintereinander?",
+    "options": [
+      "Seit rund 2000 Jahren",
+      "Seit rund 40 Jahren",
+      "Seit rund 80 Jahren",
+      "Seit rund 200 Jahren"
+    ],
+    "correct_index": 3,
+    "explanation": "Lange setzten sie sich nicht durch, weil die Leute lieber mit zweispurigen Rollschuhen fuhren. Erst als Trendsport wurden sie Anfang der 1990er Jahre bekannt.",
+    "difficulty": 2,
+    "tags": [
+      "Rollen",
+      "Trendsport",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Inlineskaten",
+    "source_url": "https://de.wikipedia.org/wiki/Inlineskaten",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Inline skates only became really popular in the 1990s. How long have there been shoes with wheels one behind the other?",
+        "options": [
+          "For around 2,000 years",
+          "For around 40 years",
+          "For around 80 years",
+          "For around 200 years"
+        ],
+        "explanation": "For a long time they did not catch on, because people preferred roller skates with two rows of wheels. Only as a trend sport did they become well known in the early 1990s."
+      }
+    }
+  },
+  {
+    "id": "sp271",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Im Fußball spricht man seit der Saison 1996/97 nicht mehr vom Linienrichter. Wie heißt er jetzt offiziell?",
+    "options": [
+      "Schiedsrichterassistent",
+      "Seitenaufseher",
+      "Abseitswächter",
+      "Fahnenmeister"
+    ],
+    "correct_index": 0,
+    "explanation": "Der neue Name soll zeigen, dass die Person an der Linie mehr Verantwortung trägt als früher: Sie hilft dem Schiedsrichter im gesamten Spiel.",
+    "difficulty": 1,
+    "tags": [
+      "Fußball",
+      "Regeln",
+      "Schiedsrichter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Linienrichter",
+    "source_url": "https://de.wikipedia.org/wiki/Linienrichter",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In football, people have officially stopped using the word ‘linesman’. What is this person called now?",
+        "options": [
+          "Assistant referee",
+          "Side supervisor",
+          "Offside guard",
+          "Flag master"
+        ],
+        "explanation": "In Germany the new name has been used since the 1996/97 season. It is meant to show that the person on the line has more responsibility than before: they help the referee throughout the game."
+      }
+    }
+  },
+  {
+    "id": "sp272",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Wie beginnt ein Wettkampf im Rückenschwimmen?",
+    "options": [
+      "Man springt kopfüber vom Startblock",
+      "Man stößt sich in Rückenlage ab",
+      "Man macht einen Salto vom Beckenrand",
+      "Man rutscht über eine Rampe ins Becken"
+    ],
+    "correct_index": 1,
+    "explanation": "Auch nach jeder Wende stößt man sich in Rückenlage ab. Zwischendurch darf sich der Körper höchstens um 90 Grad zur Seite drehen.",
+    "difficulty": 1,
+    "tags": [
+      "Schwimmen",
+      "Start",
+      "Regeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rückenschwimmen",
+    "source_url": "https://de.wikipedia.org/wiki/Rückenschwimmen",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How does a backstroke race begin?",
+        "options": [
+          "Swimmers dive head first from the block",
+          "Swimmers push off on their backs",
+          "Swimmers somersault from the edge of the pool",
+          "Swimmers slide down a ramp into the pool"
+        ],
+        "explanation": "After every turn, too, they push off on their backs. In between, the body may roll to the side by no more than 90 degrees."
+      }
+    }
+  },
+  {
+    "id": "cu209",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was gehörte in Indien zu den Zeichen eines Königs, so wie Krone und Thron?",
+    "options": [
+      "Ein Spiegel aus Silber",
+      "Ein Paar rote Schuhe",
+      "Ein verzierter Sonnenschirm",
+      "Eine Sanduhr"
+    ],
+    "correct_index": 2,
+    "explanation": "Man nannte ihn „Schirmjuwel“. Als Zeichen des Königs zählt er auch zu den acht Glückssymbolen in Tibet.",
+    "difficulty": 2,
+    "tags": [
+      "Indien",
+      "Könige",
+      "Symbole"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sonnenschirm",
+    "source_url": "https://de.wikipedia.org/wiki/Sonnenschirm",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In India, what was one of the symbols of a king, just like the crown and the throne?",
+        "options": [
+          "A silver mirror",
+          "A pair of red shoes",
+          "A decorated parasol",
+          "An hourglass"
+        ],
+        "explanation": "It was called the ‘umbrella jewel’. As a symbol of the king, it is also one of the eight lucky symbols in Tibet."
+      }
+    }
+  },
+  {
+    "id": "cu210",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Wie wird Couscous traditionell gegart?",
+    "options": [
+      "Über Dampf",
+      "In heißem Fett",
+      "In der Glut",
+      "Mit Eis und Salz"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Grieß wird nicht gekocht. Er gart über kochendem Wasser oder über einem Gericht, das gerade kocht. Seit 2020 gehört Couscous zum immateriellen Kulturerbe der UNESCO.",
+    "difficulty": 2,
+    "tags": [
+      "Essen",
+      "Nordafrika",
+      "UNESCO"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Couscous",
+    "source_url": "https://de.wikipedia.org/wiki/Couscous",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How is couscous traditionally cooked?",
+        "options": [
+          "Over steam",
+          "In hot fat",
+          "In the embers",
+          "With ice and salt"
+        ],
+        "explanation": "The semolina is not boiled. It cooks above boiling water or above a dish that is on the boil. Since 2020, couscous has been part of UNESCO’s intangible cultural heritage."
+      }
+    }
+  },
+  {
+    "id": "cu211",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Die Nudeln für Ramen, die japanische Nudelsuppe, sind gelblich. Oft ist aber gar kein Ei im Teig. Was färbt sie?",
+    "options": [
+      "Gemahlener Safran",
+      "Alkalisches Wasser",
+      "Gelbe Paprika",
+      "Reife Bananen"
+    ],
+    "correct_index": 1,
+    "explanation": "Man nennt es Kansui. Es enthält Kaliumcarbonat und Natriumcarbonat und gibt auch Geschmack. Die Suppe hat ihre Wurzeln in China, Japan übernahm sie im 19. Jahrhundert.",
+    "difficulty": 3,
+    "tags": [
+      "Essen",
+      "Japan",
+      "Chemie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ramen",
+    "source_url": "https://de.wikipedia.org/wiki/Ramen",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The noodles for ramen, the Japanese noodle soup, are yellowish. But often there is no egg in the dough at all. What gives them their colour?",
+        "options": [
+          "Ground saffron",
+          "Alkaline water",
+          "Yellow peppers",
+          "Ripe bananas"
+        ],
+        "explanation": "It is called kansui. It contains potassium carbonate and sodium carbonate and adds flavour too. The soup has its roots in China; Japan adopted it in the 19th century."
+      }
+    }
+  },
+  {
+    "id": "cu212",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Ein katholischer Rosenkranz hat 59 Perlen oder Knoten. Wobei helfen sie?",
+    "options": [
+      "Beim Bezahlen im Kloster",
+      "Beim Ablesen der Uhrzeit",
+      "Beim Zählen der Gebete",
+      "Beim Lernen von Noten"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Perlen sind auf einer Schnur aufgereiht oder mit Kettengliedern verbunden. So weiß man immer, an welcher Stelle man gerade ist.",
+    "difficulty": 2,
+    "tags": [
+      "Religion",
+      "Gebet",
+      "Zählen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rosenkranz",
+    "source_url": "https://de.wikipedia.org/wiki/Rosenkranz",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A Catholic rosary has 59 beads or knots. What do they help with?",
+        "options": [
+          "Paying at the monastery",
+          "Telling the time",
+          "Counting prayers",
+          "Learning to read music"
+        ],
+        "explanation": "The beads are strung on a cord or joined by chain links. That way you always know which point you have reached."
+      }
+    }
+  },
+  {
+    "id": "cu213",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Der italienische Weihnachtskuchen Panettone ist oben rund wie eine Kuppel. Woher bekommt er diese Form?",
+    "options": [
+      "Er wird zwischen Steinen gepresst",
+      "Er wird um eine Flasche gewickelt",
+      "Er wird aus einem Block geschnitzt",
+      "Er wird in einer Papiermanschette gebacken"
+    ],
+    "correct_index": 3,
+    "explanation": "Der weiche Teig aus Weizensauerteig geht lange auf und wird etwa 20 Zentimeter hoch. Hinein kommen Rosinen und kandierte Früchte. Der Kuchen stammt aus Mailand.",
+    "difficulty": 2,
+    "tags": [
+      "Weihnachten",
+      "Italien",
+      "Backen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Panettone",
+    "source_url": "https://de.wikipedia.org/wiki/Panettone",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Italian Christmas cake panettone is rounded like a dome on top. What gives it this shape?",
+        "options": [
+          "It is pressed between stones",
+          "It is wrapped around a bottle",
+          "It is carved out of a block",
+          "It is baked in a paper collar"
+        ],
+        "explanation": "The soft dough made from wheat sourdough rises for a long time and ends up about 20 centimetres high. Raisins and candied fruit go into it. The cake comes from Milan."
+      }
+    }
+  }
+]
