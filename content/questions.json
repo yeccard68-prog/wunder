@@ -143048,5 +143048,2465 @@
         "explanation": "The outing counts as a company event, so the protection of the statutory accident insurance applies. Although no work is done that day, many employers consider it worthwhile: it is meant to improve the atmosphere at work and strengthen the team."
       }
     }
+  },
+  {
+    "id": "ws213",
+    "kind": "question",
+    "category_id": "space",
+    "question": "1997 rollte der kleine Rover „Sojourner“ über den Mars. Nach wem wurde er benannt?",
+    "options": [
+      "Nach dem Schiff eines Entdeckers",
+      "Nach der Frauenrechtlerin Sojourner Truth",
+      "Nach dem Hund des Erfinders",
+      "Nach einem Stern im Großen Bären"
+    ],
+    "correct_index": 1,
+    "explanation": "Sojourner Truth kämpfte in den USA für Freiheit und Frauenrechte, ihr Name bedeutet „Gast“. Der Rover wog nur 10,6 Kilogramm. Er kam am 4. Juli 1997 mit der Sonde „Mars Pathfinder“ an. Später brach der Kontakt ab. Vermutlich sind die Batterien in den eiskalten Marsnächten eingefroren.",
+    "difficulty": 2,
+    "tags": [
+      "Mars",
+      "Raumfahrt",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mars Pathfinder",
+    "source_url": "https://de.wikipedia.org/wiki/Mars Pathfinder",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1997 the little rover ‘Sojourner’ rolled across Mars. Who was it named after?",
+        "options": [
+          "An explorer’s ship",
+          "The women’s rights campaigner Sojourner Truth",
+          "The inventor’s dog",
+          "A star in the Great Bear"
+        ],
+        "explanation": "Sojourner Truth fought for freedom and women’s rights in the USA; her name means ‘guest’. The rover weighed only 10.6 kilograms. It arrived on 4 July 1997 with the ‘Mars Pathfinder’ probe. Later, contact was lost. The batteries probably froze in the bitterly cold Martian nights."
+      }
+    }
+  },
+  {
+    "id": "ws214",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Im Jahr 2005 ließ die NASA ein schweres Geschoss auf einen Kometen prallen. Warum?",
+    "options": [
+      "Um Gold aus ihm herauszuschlagen",
+      "Um ihn von der Erde abzulenken",
+      "Um in sein Inneres schauen zu können",
+      "Um seinen Schweif zu löschen"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Sonde hieß „Deep Impact“. Ihr Projektil wog 372 Kilogramm und schlug am 4. Juli 2005 ein. Ein großer Teil davon war Kupfer, denn das gibt es auf dem Kometen wohl nicht: So störte es die Messungen nicht. Im Inneren steckt noch Material aus der Zeit, als das Sonnensystem entstand.",
+    "difficulty": 2,
+    "tags": [
+      "Kometen",
+      "Raumfahrt",
+      "Forschung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Deep Impact (Raumsonde)",
+    "source_url": "https://de.wikipedia.org/wiki/Deep Impact (Raumsonde)",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 2005 NASA crashed a heavy projectile into a comet. Why?",
+        "options": [
+          "To knock gold out of it",
+          "To steer it away from Earth",
+          "To be able to look inside it",
+          "To put out its tail"
+        ],
+        "explanation": "The probe was called ‘Deep Impact’. Its projectile weighed 372 kilograms and struck on 4 July 2005. Much of it was copper, because copper is probably not found on the comet: that way it did not disturb the measurements. Inside there is still material from the time when the solar system formed."
+      }
+    }
+  },
+  {
+    "id": "ws215",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Zwergplanet Makemake hatte zuerst nur einen lustigen Arbeitsnamen. Welchen?",
+    "options": [
+      "Pfannkuchen",
+      "Schneemann",
+      "Gartenzwerg",
+      "Osterhase"
+    ],
+    "correct_index": 3,
+    "explanation": "Entdeckt wurde er am 31. März 2005, und die Forscher nannten ihn „Easterbunny“. Der richtige Name passt dazu: Makemake ist der Schöpfergott der Osterinsel. Für eine Runde um die Sonne braucht er 306 Jahre. Auf alten Fotos ließ er sich später bis ins Jahr 1955 zurück finden.",
+    "difficulty": 1,
+    "tags": [
+      "Zwergplaneten",
+      "Namen",
+      "Osterinsel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (136472) Makemake",
+    "source_url": "https://de.wikipedia.org/wiki/(136472) Makemake",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At first the dwarf planet Makemake only had a funny working name. What was it?",
+        "options": [
+          "Pancake",
+          "Snowman",
+          "Garden Gnome",
+          "Easter Bunny"
+        ],
+        "explanation": "It was discovered on 31 March 2005, and the researchers called it ‘Easterbunny’. Its real name fits: Makemake is the creator god of Easter Island. One trip around the Sun takes it 306 years. It was later found in old photographs going back as far as 1955."
+      }
+    }
+  },
+  {
+    "id": "ws216",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der „Große Attraktor“ zieht ganze Galaxien zu sich hin. Warum ist er so schwer zu beobachten?",
+    "options": [
+      "Die Milchstraße verdeckt ihn",
+      "Er steht immer hinter der Sonne",
+      "Er ist nur alle hundert Jahre da",
+      "Er ist kleiner als unser Mond"
+    ],
+    "correct_index": 0,
+    "explanation": "Von uns aus liegt er fast genau in der Ebene der Milchstraße. Er ist etwa 150 bis 250 Millionen Lichtjahre entfernt, seine Masse schätzt man auf rund 10 Billiarden Sonnen. Mit einem Radioteleskop kam man weiter: 2016 meldete ein Team dort 883 Galaxien, die vorher verborgen waren.",
+    "difficulty": 3,
+    "tags": [
+      "Galaxien",
+      "Schwerkraft",
+      "Milchstraße"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Großer Attraktor",
+    "source_url": "https://de.wikipedia.org/wiki/Großer Attraktor",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘Great Attractor’ pulls whole galaxies towards it. Why is it so hard to observe?",
+        "options": [
+          "The Milky Way blocks the view",
+          "It is always behind the Sun",
+          "It only appears every hundred years",
+          "It is smaller than our Moon"
+        ],
+        "explanation": "From where we are, it lies almost exactly in the plane of the Milky Way. It is about 150 to 250 million light years away, and its mass is estimated at around 10 quadrillion Suns. A radio telescope helped: in 2016 a team reported 883 galaxies there that had been hidden before."
+      }
+    }
+  },
+  {
+    "id": "ws217",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Mit bloßem Auge sieht Alpha Centauri aus wie ein einziger heller Stern. Was ist es wirklich?",
+    "options": [
+      "Ein sehr naher Planet",
+      "Ein System aus drei Sternen",
+      "Eine weit entfernte Galaxie",
+      "Ein Komet ohne Schweif"
+    ],
+    "correct_index": 1,
+    "explanation": "Zusammen leuchten sie als dritthellster Stern am Nachthimmel. Von Deutschland aus sieht man sie nie, sie stehen zu weit im Süden. Dort sind sie ein guter Wegweiser: Eine Linie durch Alpha und Beta Centauri zeigt auf das berühmte Kreuz des Südens.",
+    "difficulty": 2,
+    "tags": [
+      "Sterne",
+      "Sternbilder",
+      "Südhimmel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Alpha Centauri",
+    "source_url": "https://de.wikipedia.org/wiki/Alpha Centauri",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "To the naked eye, Alpha Centauri looks like a single bright star. What is it really?",
+        "options": [
+          "A planet very close to us",
+          "A system of three stars",
+          "A distant galaxy",
+          "A comet without a tail"
+        ],
+        "explanation": "Together they shine as the third-brightest star in the night sky. They are never visible from Germany because they are too far south. Down there they are a good signpost: a line through Alpha and Beta Centauri points to the famous Southern Cross."
+      }
+    }
+  },
+  {
+    "id": "ws218",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Im Asteroidengürtel gibt es Bahnen, auf denen fast keine Brocken fliegen. Wer hat dort aufgeräumt?",
+    "options": [
+      "Raumsonden auf der Durchreise",
+      "Der Mars mit seinen Stürmen",
+      "Jupiter mit seiner Schwerkraft",
+      "Die Sonne mit ihrer Hitze"
+    ],
+    "correct_index": 2,
+    "explanation": "Auf diesen Bahnen zieht Jupiter regelmäßig an den Brocken, bis sie nach innen oder außen abgelenkt werden. Die Lücken heißen nach dem US-Astronomen Daniel Kirkwood. Er entdeckte sie 1866 nicht mit dem Fernrohr, sondern beim Auswerten von Zahlen.",
+    "difficulty": 3,
+    "tags": [
+      "Asteroiden",
+      "Jupiter",
+      "Schwerkraft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kirkwoodlücke",
+    "source_url": "https://de.wikipedia.org/wiki/Kirkwoodlücke",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the asteroid belt there are orbits with almost no rocks. Who cleared them out?",
+        "options": [
+          "Space probes passing through",
+          "Mars with its storms",
+          "Jupiter with its gravity",
+          "The Sun with its heat"
+        ],
+        "explanation": "On these orbits Jupiter tugs at the rocks regularly until they are deflected inwards or outwards. The gaps are named after the US astronomer Daniel Kirkwood. He discovered them in 1866 not with a telescope, but by analysing numbers."
+      }
+    }
+  },
+  {
+    "id": "ws219",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Forscher und Science-Fiction-Fans träumen von der „Dyson-Sphäre“. Was wäre das?",
+    "options": [
+      "Ein Tunnel durch die Erde",
+      "Ein Aufzug bis zum Mond",
+      "Eine Stadt am Grund des Meeres",
+      "Eine Hülle um einen ganzen Stern"
+    ],
+    "correct_index": 3,
+    "explanation": "Sie soll möglichst viel von der Energie des Sterns auffangen. Die Menschheit kann so etwas nicht bauen. 1960 stand die Idee in der Zeitschrift „Science“: Man könne nach solchen seltsamen Sternen suchen, um fremde Zivilisationen zu finden. 2003 nannte der Erfinder sie in einem Interview einen Scherz.",
+    "difficulty": 2,
+    "tags": [
+      "Science-Fiction",
+      "Energie",
+      "Außerirdische"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dyson-Sphäre",
+    "source_url": "https://de.wikipedia.org/wiki/Dyson-Sphäre",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Researchers and science fiction fans dream of the ‘Dyson sphere’. What would it be?",
+        "options": [
+          "A tunnel through the Earth",
+          "A lift to the Moon",
+          "A city at the bottom of the sea",
+          "A shell around a whole star"
+        ],
+        "explanation": "It is meant to capture as much of the star’s energy as possible. Humanity cannot build such a thing. In 1960 the idea appeared in the journal ‘Science’: one could search for strange stars like this in order to find alien civilisations. In 2003 its inventor called it a joke in an interview."
+      }
+    }
+  },
+  {
+    "id": "ws220",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Am 13. April 2029 fliegt der Asteroid Apophis dicht an der Erde vorbei. Was ist daran besonders?",
+    "options": [
+      "Er landet sanft auf dem Mond",
+      "Man kann ihn ohne Fernrohr sehen",
+      "Er verdunkelt einen Tag lang die Sonne",
+      "Er bringt Schnee aus dem All mit"
+    ],
+    "correct_index": 1,
+    "explanation": "Mit bloßem Auge erkennen ihn Menschen auf der östlichen Halbkugel. Er fliegt nur etwa 31.750 Kilometer über der Erdoberfläche vorbei. So nah kommt uns ein Brocken dieser Größe nur etwa alle 7.500 Jahre. Keine Sorge: Dass er 2029 einschlägt, ist ausgeschlossen.",
+    "difficulty": 1,
+    "tags": [
+      "Asteroiden",
+      "Beobachten",
+      "Erde"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (99942) Apophis",
+    "source_url": "https://de.wikipedia.org/wiki/(99942) Apophis",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On 13 April 2029 the asteroid Apophis will fly close past the Earth. What is special about it?",
+        "options": [
+          "It will land softly on the Moon",
+          "It can be seen without a telescope",
+          "It will darken the Sun for a whole day",
+          "It will bring snow from space"
+        ],
+        "explanation": "People in the eastern hemisphere will be able to see it with the naked eye. It will pass only about 31,750 kilometres above the Earth’s surface. A rock of this size comes that close only about every 7,500 years. Don’t worry: an impact in 2029 has been ruled out."
+      }
+    }
+  },
+  {
+    "id": "ws221",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Astronom Tycho Brahe trug eine Nase aus Metall. Wie hatte er einen Teil seiner echten verloren?",
+    "options": [
+      "Durch den Biss eines Hundes",
+      "Beim Sturz von seinem Fernrohr",
+      "In einem Duell wegen einer Matheformel",
+      "Bei einer Explosion im Labor"
+    ],
+    "correct_index": 2,
+    "explanation": "Er war 20 Jahre alt, als er sich in Rostock mit seinem Cousin stritt. Die Ersatznase klebte er mit Salbe fest. Man erzählte, sie sei aus Gold und Silber. Als man 1901 sein Grab öffnete, fand man aber Reste von Kupfer. Ein Fernrohr besaß er nie, das gab es zu seiner Zeit noch nicht.",
+    "difficulty": 2,
+    "tags": [
+      "Astronomen",
+      "Renaissance",
+      "Kurioses"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tycho Brahe",
+    "source_url": "https://de.wikipedia.org/wiki/Tycho Brahe",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The astronomer Tycho Brahe wore a metal nose. How had he lost part of his real one?",
+        "options": [
+          "Bitten by a dog",
+          "Falling off his telescope",
+          "In a duel over a maths formula",
+          "In an explosion in his laboratory"
+        ],
+        "explanation": "He was 20 years old when he quarrelled with his cousin in Rostock. He stuck the false nose on with ointment. People said it was made of gold and silver. But when his grave was opened in 1901, traces of copper were found. He never owned a telescope: they did not exist in his day."
+      }
+    }
+  },
+  {
+    "id": "ws222",
+    "kind": "question",
+    "category_id": "space",
+    "question": "1963 flog die erste Katze ins Weltall. Woher kam Félicette?",
+    "options": [
+      "Aus dem Palast eines Königs",
+      "Aus einem Zirkus in Moskau",
+      "Von einer Farm in Texas",
+      "Von den Straßen von Paris"
+    ],
+    "correct_index": 3,
+    "explanation": "Am 18. Oktober 1963 stieg ihre Rakete 157 Kilometer hoch, fünf Minuten lang war Félicette schwerelos. Sie kam lebend zurück und ist bis heute die einzige Katze, die einen Flug ins All überlebt hat. Ein Happy End gab es trotzdem nicht: Nach weiteren Tests im Labor wurde sie eingeschläfert.",
+    "difficulty": 2,
+    "tags": [
+      "Raumfahrt",
+      "Katzen",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Félicette",
+    "source_url": "https://de.wikipedia.org/wiki/Félicette",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1963 the first cat flew into space. Where did Félicette come from?",
+        "options": [
+          "The palace of a king",
+          "A circus in Moscow",
+          "A farm in Texas",
+          "The streets of Paris"
+        ],
+        "explanation": "On 18 October 1963 her rocket climbed to 157 kilometres, and for five minutes Félicette was weightless. She came back alive and is still the only cat to have survived a flight into space. There was no happy ending, though: after more tests in the laboratory she was put down."
+      }
+    }
+  },
+  {
+    "id": "ws223",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Um den Stern Trappist-1 kreisen sieben Planeten. Wie lange dauert ein Jahr auf dem innersten?",
+    "options": [
+      "Etwa eineinhalb Tage",
+      "Etwa drei Monate",
+      "Etwa zwölf Jahre",
+      "Etwa hundert Jahre"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Stern ist winzig, seine Planeten ziehen darum sehr enge Kreise. Selbst der siebte braucht für eine Runde nur ungefähr 20 Tage. Trappist-1 hat etwa ein Zwölftel der Masse und ein Neuntel des Durchmessers unserer Sonne. Er ist rund 40 Lichtjahre von uns entfernt.",
+    "difficulty": 2,
+    "tags": [
+      "Exoplaneten",
+      "Sterne",
+      "Zeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Trappist-1",
+    "source_url": "https://de.wikipedia.org/wiki/Trappist-1",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Seven planets orbit the star Trappist-1. How long does a year last on the innermost one?",
+        "options": [
+          "About a day and a half",
+          "About three months",
+          "About twelve years",
+          "About a hundred years"
+        ],
+        "explanation": "The star is tiny, so its planets move in very tight circles. Even the seventh needs only about 20 days for one lap. Trappist-1 has about one twelfth of the mass and one ninth of the diameter of our Sun. It is around 40 light years away from us."
+      }
+    }
+  },
+  {
+    "id": "ws224",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Auf der Flagge von Portugal ist ein altes Gerät aus Ringen zu sehen. Wozu brauchte man es?",
+    "options": [
+      "Um Oliven zu Öl zu pressen",
+      "Um die Position von Sternen zu bestimmen",
+      "Um Anker vom Meeresgrund zu heben",
+      "Um bei Festen damit zu jonglieren"
+    ],
+    "correct_index": 1,
+    "explanation": "Es heißt Armillarsphäre, nach dem lateinischen Wort für „Armreif“. In der Antike war es ein Messgerät. Im Mittelalter baute man Modelle mit Ringen, die zeigten, wie sich die Himmelskörper bewegen. Deshalb nannte man sie auch „Weltmaschinen“.",
+    "difficulty": 2,
+    "tags": [
+      "Messgeräte",
+      "Flaggen",
+      "Antike"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Armillarsphäre",
+    "source_url": "https://de.wikipedia.org/wiki/Armillarsphäre",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The flag of Portugal shows an old device made of rings. What was it used for?",
+        "options": [
+          "To press olives into oil",
+          "To work out the position of stars",
+          "To lift anchors from the seabed",
+          "To juggle with at festivals"
+        ],
+        "explanation": "It is called an armillary sphere, from the Latin word for ‘bracelet’. In ancient times it was a measuring instrument. In the Middle Ages people built models with rings that showed how the heavenly bodies move. That is why they were also called ‘world machines’."
+      }
+    }
+  },
+  {
+    "id": "mk210",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die chinesische Zither Guqin spielt man meistens allein. Warum passt sie schlecht in eine laute Gruppe?",
+    "options": [
+      "Ihr Ton ist zu zart",
+      "Sie ist zu schwer zum Tragen",
+      "Sie hat nur eine einzige Saite",
+      "Sie klingt nur bei Regen"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Guqin hat sieben Saiten und eine Geschichte von mehr als 3000 Jahren. Sie war das Instrument der Gelehrten, Maler und Dichter. Für kein anderes Instrument hat man so früh Musik aufgeschrieben. Manche der alten Melodien bringt man sogar mit Konfuzius in Verbindung.",
+    "difficulty": 2,
+    "tags": [
+      "Instrumente",
+      "China",
+      "Zither"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Guqin",
+    "source_url": "https://de.wikipedia.org/wiki/Guqin",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Chinese zither called guqin is usually played alone. Why does it fit badly into a loud group?",
+        "options": [
+          "Its tone is too delicate",
+          "It is too heavy to carry",
+          "It has only a single string",
+          "It only sounds when it rains"
+        ],
+        "explanation": "The guqin has seven strings and a history of more than 3000 years. It was the instrument of scholars, painters and poets. For no other instrument was music written down so early. Some of the old melodies are even linked to Confucius."
+      }
+    }
+  },
+  {
+    "id": "mk211",
+    "kind": "question",
+    "category_id": "music",
+    "question": "In den Luray-Höhlen in den USA steht eine Orgel ohne Pfeifen. Was klingt dort?",
+    "options": [
+      "Fledermäuse, die auf Befehl rufen",
+      "Tropfsteine, an die Hämmerchen schlagen",
+      "Wind, der durch Spalten pfeift",
+      "Wassertropfen, die auf Töpfe fallen"
+    ],
+    "correct_index": 1,
+    "explanation": "Die „Steinorgel“ gibt es seit 1956. Eine elektronische Steuerung lässt kleine Hämmer anschlagen, und riesige Tropfsteine beginnen zu schwingen. Musik auf Steinen ist nichts Neues: 1883 spielte ein Franzose auf der Weltausstellung in Amsterdam ein „Klavier“ aus gestimmten Feuersteinen.",
+    "difficulty": 2,
+    "tags": [
+      "Instrumente",
+      "Höhlen",
+      "Steine"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lithophon",
+    "source_url": "https://de.wikipedia.org/wiki/Lithophon",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the Luray Caverns in the USA there is an organ without pipes. What makes the sound there?",
+        "options": [
+          "Bats that call on command",
+          "Dripstones struck by little hammers",
+          "Wind whistling through cracks",
+          "Drops of water falling on pots"
+        ],
+        "explanation": "The ‘stone organ’ has existed since 1956. An electronic control makes small hammers strike, and huge dripstones begin to vibrate. Music on stones is nothing new: in 1883 a Frenchman played a ‘piano’ made of tuned flints at the world exhibition in Amsterdam."
+      }
+    }
+  },
+  {
+    "id": "mk212",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die Vorgänger der Jukebox spielten ab 1889 Musik gegen Münzen. Was konnte man bei ihnen noch nicht?",
+    "options": [
+      "Geld einwerfen",
+      "Die Musik hören",
+      "Sich ein Lied aussuchen",
+      "Dabei etwas essen"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Musik kam von einer Wachswalze, und der Automat bekam den Spitznamen „Groschengrab“. Vorgeführt wurde er am 23. November 1889 in einem Restaurant in San Francisco. In den 1950er-Jahren sahen Jukeboxen dann fast aus wie Autos: mit Heckflossen, Panoramascheiben und Rücklichtern.",
+    "difficulty": 2,
+    "tags": [
+      "Erfindungen",
+      "Automaten",
+      "USA"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Jukebox",
+    "source_url": "https://de.wikipedia.org/wiki/Jukebox",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "From 1889 the forerunners of the jukebox played music for coins. What could you not do with them yet?",
+        "options": [
+          "Put money in",
+          "Hear the music",
+          "Choose a song",
+          "Eat something at the same time"
+        ],
+        "explanation": "The music came from a wax cylinder, and the machine was nicknamed the ‘penny grave’. It was first shown on 23 November 1889 in a restaurant in San Francisco. In the 1950s jukeboxes almost looked like cars, with tail fins, panoramic windows and rear lights."
+      }
+    }
+  },
+  {
+    "id": "mk213",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Erik Saties ruhige Klavierstücke heißen „Gymnopédies“. Woher kommt dieses Wort?",
+    "options": [
+      "Von einem russischen Tanzlehrer",
+      "Von einer Turnhalle in Paris",
+      "Von einem französischen Kuchen",
+      "Von Festspielen im alten Sparta"
+    ],
+    "correct_index": 3,
+    "explanation": "Bei diesem Fest maßen sich junge Männer im Sport und führten Tänze auf. Warum Satie das Wort wählte, ist nicht ganz geklärt. Die drei Stücke entstanden um 1888. Sein Freund Claude Debussy war so begeistert, dass er 1896 zwei davon für Orchester bearbeitete.",
+    "difficulty": 3,
+    "tags": [
+      "Klavier",
+      "Satie",
+      "Antike"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gymnopédies",
+    "source_url": "https://de.wikipedia.org/wiki/Gymnopédies",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Erik Satie’s calm piano pieces are called ‘Gymnopédies’. Where does this word come from?",
+        "options": [
+          "From a Russian dance teacher",
+          "From a gym in Paris",
+          "From a French cake",
+          "From a festival in ancient Sparta"
+        ],
+        "explanation": "At this festival young men competed in sports and performed dances. Why Satie chose the word is not entirely clear. The three pieces were written around 1888. His friend Claude Debussy was so enthusiastic that he arranged two of them for orchestra in 1896."
+      }
+    }
+  },
+  {
+    "id": "mk214",
+    "kind": "question",
+    "category_id": "music",
+    "question": "In Pariser Theatern konnte man früher „Claqueure“ mieten. Was war ihre Aufgabe?",
+    "options": [
+      "Für Geld zu klatschen",
+      "Die Kronleuchter zu putzen",
+      "Den Vorhang zu ziehen",
+      "Die Eintrittskarten zu prüfen"
+    ],
+    "correct_index": 0,
+    "explanation": "Um 1820 konnte man dort sogar einen sicheren Erfolg kaufen. Für jede Stimmung gab es Fachleute: „Rieurs“ steckten andere mit ihrem Lachen an, „Pleureurs“ schluchzten an traurigen Stellen, „Bisseurs“ riefen nach einer Zugabe. Im Spaß hießen sie alle „Ritter des Kronleuchters“.",
+    "difficulty": 2,
+    "tags": [
+      "Theater",
+      "Paris",
+      "Berufe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Claqueur",
+    "source_url": "https://de.wikipedia.org/wiki/Claqueur",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Paris theatres people used to be able to hire ‘claqueurs’. What was their job?",
+        "options": [
+          "To clap for money",
+          "To clean the chandeliers",
+          "To pull the curtain",
+          "To check the tickets"
+        ],
+        "explanation": "Around 1820 it was even possible to buy guaranteed success there. There were specialists for every mood: ‘rieurs’ infected others with their laughter, ‘pleureurs’ sobbed at sad moments and ‘bisseurs’ shouted for an encore. Jokingly, they were all called ‘knights of the chandelier’."
+      }
+    }
+  },
+  {
+    "id": "mk215",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was stimmt nicht am Namen „Flohwalzer“?",
+    "options": [
+      "Flöhe haben es erfunden",
+      "Das Stück ist gar kein Walzer",
+      "Man kann es nicht spielen",
+      "Es dauert drei Stunden"
+    ],
+    "correct_index": 1,
+    "explanation": "Es hat einen geraden Takt und ist eher eine Polka. Auf dem Klavier braucht man dafür vor allem die schwarzen Tasten. Das macht es leichter, die richtigen zu finden. Wer den Flohwalzer erfunden hat, weiß niemand. In der Schweiz heißt er auch „Kotelett-Walzer“.",
+    "difficulty": 1,
+    "tags": [
+      "Klavier",
+      "Kinder",
+      "Tanz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Flohwalzer",
+    "source_url": "https://de.wikipedia.org/wiki/Flohwalzer",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The little piano piece that Germans call the ‘Flea Waltz’ has the wrong name. Why?",
+        "options": [
+          "Fleas invented it",
+          "It is not a waltz at all",
+          "Nobody can play it",
+          "It takes three hours"
+        ],
+        "explanation": "It is in two-four or four-four time, so it is more like a polka. On the piano it is played mostly on the black keys. That makes it easier to find the right ones. Nobody knows who invented the Flea Waltz. In Switzerland it is also called the ‘Cutlet Waltz’."
+      }
+    }
+  },
+  {
+    "id": "mk216",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Vor rund hundert Jahren spielten im Kino große Orgeln zu den Stummfilmen. Was konnten sie außer Musik noch?",
+    "options": [
+      "Die Stimmen der Schauspieler abspielen",
+      "Den Film schneller drehen",
+      "Telefonklingeln und Donner nachmachen",
+      "Den Saal mit Nebel füllen"
+    ],
+    "correct_index": 2,
+    "explanation": "Auch Hufgetrappel und die Pfeife einer Dampflok gehörten dazu. Die Kinoorgel sollte ein ganzes Orchester ersetzen. Jede Pfeife ließ sich einzeln elektrisch ansteuern, darum genügten wenige Pfeifen für sehr viele Klänge. In den USA gab es etwa 7000 solcher Orgeln, in Deutschland nur etwa 300.",
+    "difficulty": 2,
+    "tags": [
+      "Orgel",
+      "Kino",
+      "Geräusche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kinoorgel",
+    "source_url": "https://de.wikipedia.org/wiki/Kinoorgel",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "About a hundred years ago, large organs in cinemas accompanied silent films. What else could they do besides music?",
+        "options": [
+          "Play back the actors’ voices",
+          "Make the film run faster",
+          "Imitate ringing telephones and thunder",
+          "Fill the hall with fog"
+        ],
+        "explanation": "Clattering hooves and the whistle of a steam engine were also included. The cinema organ was meant to replace a whole orchestra. Every pipe could be controlled electrically on its own, so a few pipes were enough for a great many sounds. There were about 7000 such organs in the USA, but only about 300 in Germany."
+      }
+    }
+  },
+  {
+    "id": "mk217",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Ein altes Streichinstrument heißt „Nonnengeige“. Warum spielten gerade Nonnen darauf?",
+    "options": [
+      "Ein Papst hatte es ihnen geschenkt",
+      "Es war leiser als ein Gebet",
+      "Es passte unter ihre Haube",
+      "Blasinstrumente waren ihnen verboten"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Trumscheit ist etwa zwei Meter lang und hat nur eine einzige Saite. Sein Steg schnarrt beim Spielen gegen das Holz. Dadurch klingt es fast wie eine Trompete und war ein guter Ersatz. Etwa 200 alte Instrumente sind erhalten, fast die Hälfte davon fand man in Frauenklöstern.",
+    "difficulty": 3,
+    "tags": [
+      "Instrumente",
+      "Mittelalter",
+      "Kloster"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Trumscheit",
+    "source_url": "https://de.wikipedia.org/wiki/Trumscheit",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "An old bowed instrument is called the ‘nun’s fiddle’. Why did nuns in particular play it?",
+        "options": [
+          "A pope had given it to them",
+          "It was quieter than a prayer",
+          "It fitted under their bonnets",
+          "They were forbidden to play wind instruments"
+        ],
+        "explanation": "The tromba marina is about two metres long and has only a single string. Its bridge rattles against the wood as it is played. This makes it sound almost like a trumpet, so it was a good substitute. About 200 old instruments survive, and almost half of them were found in convents."
+      }
+    }
+  },
+  {
+    "id": "mk218",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Bei einer „Silent Disco“ tanzen alle, aber im Raum ist es still. Wie geht das?",
+    "options": [
+      "Alle tragen Kopfhörer",
+      "Die Musik kommt aus den Schuhen",
+      "Alle denken an dasselbe Lied",
+      "Die Musiker spielen in der Luft"
+    ],
+    "correct_index": 0,
+    "explanation": "Oft legen zwei oder drei DJs gleichzeitig auf. Jeder stellt an seinem Kopfhörer ein, welches Lied er hören will. Auch wie laut es ist, darf jeder selbst bestimmen. So stört die Party die Nachbarn nicht.",
+    "difficulty": 1,
+    "tags": [
+      "Tanzen",
+      "Party",
+      "Technik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Silent Disco",
+    "source_url": "https://de.wikipedia.org/wiki/Silent Disco",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "At a ‘silent disco’ everyone dances, but the room is quiet. How does that work?",
+        "options": [
+          "Everyone wears headphones",
+          "The music comes out of their shoes",
+          "Everyone thinks of the same song",
+          "The musicians play in the air"
+        ],
+        "explanation": "Often two or three DJs play at the same time. Everyone sets their headphones to the song they want to hear. They can also decide for themselves how loud it is. That way the party does not disturb the neighbours."
+      }
+    }
+  },
+  {
+    "id": "mk219",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Welches Haushaltsgerät war in Skiffle-Bands der 1950er-Jahre ein beliebtes Rhythmusinstrument?",
+    "options": [
+      "Das Bügeleisen",
+      "Das Waschbrett",
+      "Die Nähmaschine",
+      "Die Kaffeemühle"
+    ],
+    "correct_index": 1,
+    "explanation": "Eigentlich rubbelt man darauf schmutzige Wäsche sauber. Musiker legen es auf die Knie oder hängen es sich vor die Brust. Dann reiben oder schlagen sie mit Stöcken, Besen oder der Hand über die Rippen. Schon im Jazz der 1920er-Jahre war das Waschbrett beliebt.",
+    "difficulty": 1,
+    "tags": [
+      "Rhythmus",
+      "Jazz",
+      "Haushalt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Waschbrett",
+    "source_url": "https://de.wikipedia.org/wiki/Waschbrett",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which household item was a popular rhythm instrument in the skiffle bands of the 1950s?",
+        "options": [
+          "The iron",
+          "The washboard",
+          "The sewing machine",
+          "The coffee grinder"
+        ],
+        "explanation": "It is really meant for rubbing dirty laundry clean. Musicians place it on their knees or hang it in front of their chest. Then they rub or strike the ridges with sticks, brushes or a hand. The washboard was already popular in the jazz of the 1920s."
+      }
+    }
+  },
+  {
+    "id": "mk220",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Matrosen sangen auf alten Segelschiffen „Shantys“. Wobei halfen ihnen diese Lieder?",
+    "options": [
+      "Sie vertrieben die Haie",
+      "Sie lockten Fische an",
+      "Sie riefen den Wind herbei",
+      "Alle zogen im selben Takt"
+    ],
+    "correct_index": 3,
+    "explanation": "Anker lichten oder Segel setzen ging nur gemeinsam. Ein Vorsänger, der „Shantyman“, gab den Takt vor und dachte sich beim Singen neue Texte aus. Instrumente waren damals nicht dabei. Die ersten Berichte sprachen sogar von „wilden Schreien“ an Deck.",
+    "difficulty": 1,
+    "tags": [
+      "Seefahrt",
+      "Lieder",
+      "Arbeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Shanty",
+    "source_url": "https://de.wikipedia.org/wiki/Shanty",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Sailors on old sailing ships sang ‘shanties’. What did these songs help them with?",
+        "options": [
+          "They drove away the sharks",
+          "They attracted fish",
+          "They called up the wind",
+          "Everyone pulled in time"
+        ],
+        "explanation": "Raising the anchor or setting the sails could only be done together. A lead singer, the ‘shantyman’, set the beat and made up new words as he sang. There were no instruments in those days. The first reports even spoke of ‘wild screams’ on deck."
+      }
+    }
+  },
+  {
+    "id": "mk221",
+    "kind": "question",
+    "category_id": "music",
+    "question": "In der alten „Kindersinfonie“ spielen zum Orchester auch Spielzeuge mit. Welche Tiere ahmen sie nach?",
+    "options": [
+      "Kuckuck und Wachtel",
+      "Löwe und Elefant",
+      "Hund und Katze",
+      "Frosch und Grille"
+    ],
+    "correct_index": 0,
+    "explanation": "Dazu kommen Ratsche, Trommel und Trompete. Solche Kinderinstrumente stellte man früher im Berchtesgadener Land her. Von wem die Musik stammt, ist umstritten: Mal hielt man Joseph Haydn für den Komponisten, mal seinen Bruder Michael, mal Leopold Mozart, den Vater von Wolfgang Amadeus.",
+    "difficulty": 2,
+    "tags": [
+      "Orchester",
+      "Spielzeug",
+      "Mozart"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kindersinfonie",
+    "source_url": "https://de.wikipedia.org/wiki/Kindersinfonie",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the old ‘Toy Symphony’, toys play along with the orchestra. Which animals do they imitate?",
+        "options": [
+          "Cuckoo and quail",
+          "Lion and elephant",
+          "Dog and cat",
+          "Frog and cricket"
+        ],
+        "explanation": "There are also a rattle, a drum and a trumpet. Children’s instruments like these used to be made in the Berchtesgaden area. Who wrote the music is disputed: at times people thought it was Joseph Haydn, at times his brother Michael, and at times Leopold Mozart, the father of Wolfgang Amadeus."
+      }
+    }
+  },
+  {
+    "id": "mk222",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die Djembé ist eine Trommel aus Westafrika. Wer baute sie nach alter Tradition?",
+    "options": [
+      "Die Kinder",
+      "Die Schmiede",
+      "Die Fischer",
+      "Die Könige"
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Volk der Malinke war das allein ihre Aufgabe. Der Körper der Trommel besteht aus einem ausgehöhlten Baumstamm und sieht aus wie ein Becher. Bespannt ist sie nur auf einer Seite. Gespielt wird sie mit den bloßen Händen. Besonders verbreitet ist die Djembé in Mali und Guinea.",
+    "difficulty": 2,
+    "tags": [
+      "Trommeln",
+      "Afrika",
+      "Handwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Djembé",
+    "source_url": "https://de.wikipedia.org/wiki/Djembé",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The djembe is a drum from West Africa. Who made it according to old tradition?",
+        "options": [
+          "The children",
+          "The blacksmiths",
+          "The fishermen",
+          "The kings"
+        ],
+        "explanation": "Among the Malinke people this was their job alone. The body of the drum is a hollowed-out tree trunk and looks like a goblet. Only one side is covered with a skin. It is played with bare hands. The djembe is especially widespread in Mali and Guinea."
+      }
+    }
+  },
+  {
+    "id": "kn214",
+    "kind": "question",
+    "category_id": "art",
+    "question": "An gotischen Kirchen hocken manchmal freche Steinfiguren, die man „Zanner“ nennt. Was tun sie?",
+    "options": [
+      "Sie lesen in einem steinernen Buch",
+      "Sie tragen Kerzen durch die Kirche",
+      "Sie halten das Dach mit beiden Händen fest",
+      "Sie ziehen Grimassen oder zeigen die Zähne"
+    ],
+    "correct_index": 3,
+    "explanation": "Solche Figuren heißen „Drolerien“, das kommt vom französischen Wort für „drollig“. Viele sind Wasserspeier am Rand des Daches. Auch in Büchern des Mittelalters gibt es sie, dort waren sie eine Art Karikatur. Noch frecher als die Zanner sind die „Blecker“: Sie strecken einem das nackte Hinterteil entgegen.",
+    "difficulty": 2,
+    "tags": [
+      "Mittelalter",
+      "Skulptur",
+      "Humor"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Drolerie",
+    "source_url": "https://de.wikipedia.org/wiki/Drolerie",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On Gothic churches there are sometimes cheeky stone figures called ‘Zanner’ in German. What do they do?",
+        "options": [
+          "They read a stone book",
+          "They carry candles through the church",
+          "They hold on to the roof with both hands",
+          "They pull faces or show their teeth"
+        ],
+        "explanation": "Figures like these are called ‘drolleries’, from the French word for ‘funny’. Many are waterspouts on the edge of the roof. They also appear in medieval books, where they were a kind of caricature. Even cheekier than the Zanner are the ‘Blecker’: they stick out their bare bottoms."
+      }
+    }
+  },
+  {
+    "id": "kn215",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Auf einem „Totentanz“ tanzt der Tod mit Papst und Kaiser, aber auch mit Bauer und Kind. Was soll das zeigen?",
+    "options": [
+      "Der Tod verschont niemanden",
+      "Wer gut tanzt, lebt länger",
+      "Nur Könige dürfen tanzen",
+      "Kinder sollen früh tanzen lernen"
+    ],
+    "correct_index": 0,
+    "explanation": "Solche Bilder kamen im 14. Jahrhundert auf. Man malte sie an Friedhofsmauern und in Kirchen, oft standen Verse dabei. Bekannte Beispiele gab es in Basel, Lübeck und Paris. Später machte Hans Holbein der Jüngere daraus kleine Szenen, in denen der Tod die Menschen mitten bei der Arbeit überrascht.",
+    "difficulty": 2,
+    "tags": [
+      "Mittelalter",
+      "Malerei",
+      "Symbole"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Totentanz",
+    "source_url": "https://de.wikipedia.org/wiki/Totentanz",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In a ‘Dance of Death’, Death dances with pope and emperor, but also with farmer and child. What is this meant to show?",
+        "options": [
+          "Death spares no one",
+          "Good dancers live longer",
+          "Only kings are allowed to dance",
+          "Children should learn to dance early"
+        ],
+        "explanation": "Pictures like this appeared in the 14th century. They were painted on cemetery walls and in churches, often with verses. There were well-known examples in Basel, Lübeck and Paris. Later Hans Holbein the Younger turned them into small scenes in which Death surprises people in the middle of their work."
+      }
+    }
+  },
+  {
+    "id": "kn216",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Schon die alten Römer schnitten Bäume in Form. Was konnte man laut Plinius aus Zypressen bestaunen?",
+    "options": [
+      "Uhren mit beweglichen Zeigern",
+      "Ganze Flotten von Schiffen",
+      "Wendeltreppen für die Kinder",
+      "Brücken über den Tiber"
+    ],
+    "correct_index": 1,
+    "explanation": "Plinius der Ältere schrieb das im Jahr 70 nach Christus. Auch Jagdszenen gab es. Die Kunst heißt „Formschnitt“, in England „Topiary“. Im Mittelalter legte man die Äste mancher Linden flach und baute darauf einen Tanzboden. Solche „Tanzlinden“ stehen heute noch, zum Beispiel in Peesten.",
+    "difficulty": 2,
+    "tags": [
+      "Garten",
+      "Antike",
+      "Pflanzen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Formschnitt",
+    "source_url": "https://de.wikipedia.org/wiki/Formschnitt",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Even the ancient Romans cut trees into shapes. According to Pliny, what could be admired in cypress form?",
+        "options": [
+          "Clocks with moving hands",
+          "Whole fleets of ships",
+          "Spiral staircases for children",
+          "Bridges across the Tiber"
+        ],
+        "explanation": "Pliny the Elder wrote this in the year 70 AD. There were hunting scenes too. The art is called topiary. In the Middle Ages the branches of some lime trees were bent flat and a dance floor was built on top. ‘Dancing limes’ like these still stand today, for example in the German village of Peesten."
+      }
+    }
+  },
+  {
+    "id": "kn217",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In alten Gemälden entdeckt man manchmal „Reuestriche“. Was ist das?",
+    "options": [
+      "Tränen, die auf die Leinwand fielen",
+      "Kratzer von wütenden Besuchern",
+      "Stellen, die der Maler noch geändert hat",
+      "Striche für jeden verkauften Abzug"
+    ],
+    "correct_index": 2,
+    "explanation": "Auf Italienisch heißen sie „Pentimenti“, das kommt von „Reue“. Ölfarbe wird mit der Zeit durchscheinend, dann kommt Übermaltes wieder zum Vorschein. Anderes zeigen erst Röntgenstrahlen: Auf einem Bild von Rembrandt versteckt sich hinter den Federn einer Pfauenpastete eine Lautenspielerin.",
+    "difficulty": 2,
+    "tags": [
+      "Malerei",
+      "Rembrandt",
+      "Forschung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pentimenti",
+    "source_url": "https://de.wikipedia.org/wiki/Pentimenti",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In old paintings you can sometimes discover ‘strokes of regret’. What are they?",
+        "options": [
+          "Tears that fell onto the canvas",
+          "Scratches made by angry visitors",
+          "Places that the painter changed",
+          "Marks for every copy sold"
+        ],
+        "explanation": "The Italian word is ‘pentimenti’, which comes from ‘repentance’. Oil paint becomes translucent over time, and then what was painted over shows through again. Other things are only revealed by X-rays: in a picture by Rembrandt, a lute player is hidden behind the feathers of a peacock pie."
+      }
+    }
+  },
+  {
+    "id": "kn218",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Ein Wiener wollte eine hellere Lampe für Chirurgen bauen. Auf welche Idee brachten ihn seine Versuche?",
+    "options": [
+      "Auf die Seifenblase",
+      "Auf das Aquarium",
+      "Auf die Christbaumkugel",
+      "Auf die Schneekugel"
+    ],
+    "correct_index": 3,
+    "explanation": "Erwin Perzy mischte Glasspäne in eine Kugel voller Wasser, damit sie das Licht besser zurückwirft. Das Wirbeln erinnerte ihn an Schnee. Also setzte er eine winzige Kirche hinein und nahm Grieß als Schnee. Schon 1878 war in Paris eine Schneekugel zu sehen: Darin stand ein Mann mit Regenschirm.",
+    "difficulty": 1,
+    "tags": [
+      "Erfindungen",
+      "Handwerk",
+      "Wien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schneekugel",
+    "source_url": "https://de.wikipedia.org/wiki/Schneekugel",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A man from Vienna wanted to build a brighter lamp for surgeons. What idea did his experiments give him?",
+        "options": [
+          "The soap bubble",
+          "The aquarium",
+          "The Christmas bauble",
+          "The snow globe"
+        ],
+        "explanation": "Erwin Perzy mixed glass shavings into a globe full of water so that it would reflect light better. The swirling reminded him of snow. So he put a tiny church inside and used semolina as snow. A snow globe had already been shown in Paris in 1878: in it stood a man with an umbrella."
+      }
+    }
+  },
+  {
+    "id": "kn219",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Farbige Phantombilder wären heute kein Problem. Warum zeigt die Polizei sie trotzdem meist in Schwarz-Weiß?",
+    "options": [
+      "Damit niemand denkt, der Täter sei schon gefasst",
+      "Weil sich niemand an Farben erinnern darf",
+      "Weil bunte Bilder verboten sind",
+      "Damit sie in jede Hosentasche passen"
+    ],
+    "correct_index": 0,
+    "explanation": "Ein farbiges Bild sähe aus wie ein echtes Foto. Früher legte man Folien mit Nasen, Augen und Mündern übereinander. Zerlegt man ein Gesicht in fünf Streifen und hat für jeden 200 Bilder zur Auswahl, sind 320 Milliarden Kombinationen möglich. In der Schweiz sagt man „Robotbild“.",
+    "difficulty": 2,
+    "tags": [
+      "Zeichnen",
+      "Gesichter",
+      "Polizei"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Phantombild",
+    "source_url": "https://de.wikipedia.org/wiki/Phantombild",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Composite pictures of suspects in colour would be no problem today. Why do the police still usually show them in black and white?",
+        "options": [
+          "So that nobody thinks the culprit has already been caught",
+          "Because nobody is allowed to remember colours",
+          "Because colourful pictures are banned",
+          "So that they fit into any trouser pocket"
+        ],
+        "explanation": "A colour picture would look like a real photo. In the past, transparent sheets with noses, eyes and mouths were laid on top of each other. If a face is divided into five strips with 200 pictures to choose from for each, 320 billion combinations are possible. In Switzerland it is called a ‘robot picture’."
+      }
+    }
+  },
+  {
+    "id": "kn220",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wie werden riesige Figuren aus Sand so fest, dass sie nicht gleich umfallen?",
+    "options": [
+      "Man backt den Sand im Ofen",
+      "Man rührt Honig und Zucker hinein",
+      "Man presst nassen Sand in Kisten aus Holz",
+      "Man steckt einen Baum in die Mitte"
+    ],
+    "correct_index": 2,
+    "explanation": "Aus den festen Blöcken schnitzen die Künstler dann ihre Figuren. Stapelt man mehrere Blöcke übereinander, kann das Kunstwerk höher werden als ein Haus. Die ersten Wettbewerbe gab es an der Westküste von Amerika.",
+    "difficulty": 1,
+    "tags": [
+      "Sand",
+      "Skulptur",
+      "Strand"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sandskulptur",
+    "source_url": "https://de.wikipedia.org/wiki/Sandskulptur",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do huge sand sculptures become so firm that they do not fall over straight away?",
+        "options": [
+          "The sand is baked in an oven",
+          "Honey and sugar are stirred in",
+          "Wet sand is pressed into wooden boxes",
+          "A tree is put in the middle"
+        ],
+        "explanation": "The artists then carve their figures out of the solid blocks. If several blocks are stacked on top of each other, the work of art can become taller than a house. The first competitions were held on the west coast of America."
+      }
+    }
+  },
+  {
+    "id": "kn221",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In den 1960er-Jahren malte Edward Tingatinga in Tansania leuchtend bunte Tiere. Welche Farbe nahm er dafür?",
+    "options": [
+      "Zahnpasta",
+      "Saft von roten Beeren",
+      "Kreide mit Milch",
+      "Lack für Fahrräder"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Lack war leicht zu bekommen und glänzte schön. Gemalt wurde auf quadratischen Platten, denn so blieb von den großen Bauplatten nichts übrig. Verwandte und Freunde lernten bei ihm und malten weiter. Heute ist „Tingatinga“ der Name für einen ganzen Malstil.",
+    "difficulty": 1,
+    "tags": [
+      "Afrika",
+      "Malerei",
+      "Tiere"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tingatinga-Malerei",
+    "source_url": "https://de.wikipedia.org/wiki/Tingatinga-Malerei",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 1960s Edward Tingatinga painted brightly coloured animals in Tanzania. What paint did he use?",
+        "options": [
+          "Toothpaste",
+          "Juice from red berries",
+          "Chalk with milk",
+          "Bicycle paint"
+        ],
+        "explanation": "The paint was easy to get and had a nice shine. He painted on square boards, because that way nothing was left over from the large building boards. Relatives and friends learned from him and carried on painting. Today ‘Tingatinga’ is the name of a whole style of painting."
+      }
+    }
+  },
+  {
+    "id": "kn222",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Einen Schattenriss nennt man auch „Silhouette“. Nach wem ist sie benannt?",
+    "options": [
+      "Nach einem Finanzminister",
+      "Nach einer Schneiderin",
+      "Nach einem Zauberkünstler",
+      "Nach einer Tänzerin"
+    ],
+    "correct_index": 0,
+    "explanation": "Étienne de Silhouette kümmerte sich in Frankreich um die Staatskasse und liebte Scherenschnitte. Die Kunst stammt ursprünglich aus China und gehört dort zu den ältesten Volkskünsten. Auch der Märchendichter Hans Christian Andersen griff gern zur Schere.",
+    "difficulty": 2,
+    "tags": [
+      "Papier",
+      "Wörter",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Scherenschnitt",
+    "source_url": "https://de.wikipedia.org/wiki/Scherenschnitt",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A shadow outline is also called a ‘silhouette’. Who is it named after?",
+        "options": [
+          "A finance minister",
+          "A dressmaker",
+          "A magician",
+          "A dancer"
+        ],
+        "explanation": "Étienne de Silhouette looked after the state coffers in France and loved paper cuttings. The art originally comes from China, where it is one of the oldest folk arts. The fairy-tale writer Hans Christian Andersen also liked to reach for the scissors."
+      }
+    }
+  },
+  {
+    "id": "kn223",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Kurz nach Sonnenuntergang kommt die „blaue Stunde“. Warum ist sie bei Fotografen so beliebt?",
+    "options": [
+      "Alle Menschen sehen dann jünger aus",
+      "Himmel und Straßenlampen sind gleich hell",
+      "Die Kamera braucht dann keinen Strom",
+      "Am Himmel sind dann keine Wolken"
+    ],
+    "correct_index": 1,
+    "explanation": "So sind auf einem Foto der tiefblaue Himmel und die Lichter der Stadt zugleich gut zu sehen. Das Blau entsteht anders als am Tag: Das Licht legt einen langen Weg durch die Ozonschicht zurück, und Ozon schluckt Gelb, Orange und Rot. Die blaue Stunde gibt es auch am Morgen.",
+    "difficulty": 2,
+    "tags": [
+      "Fotografie",
+      "Licht",
+      "Himmel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Blaue Stunde",
+    "source_url": "https://de.wikipedia.org/wiki/Blaue Stunde",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Shortly after sunset comes the ‘blue hour’. Why is it so popular with photographers?",
+        "options": [
+          "Everyone looks younger then",
+          "The sky and the street lamps are equally bright",
+          "The camera needs no electricity then",
+          "There are no clouds in the sky then"
+        ],
+        "explanation": "This means that both the deep blue sky and the lights of the city show up well in one photo. The blue is created differently from during the day: the light travels a long way through the ozone layer, and ozone swallows yellow, orange and red. There is a blue hour in the morning too."
+      }
+    }
+  },
+  {
+    "id": "eg177",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Manche Dünen in der Wüste „singen“. Wie entsteht ihr tiefes Brummen?",
+    "options": [
+      "Sand rutscht in Lawinen den Hang hinab",
+      "Wind pfeift durch hohle Dünen",
+      "Käfer trommeln unter dem Sand",
+      "Wasser gluckert tief im Boden"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Luft gerät dabei ins Schwingen. Das Brummen ist manchmal mehr als zehn Kilometer weit zu hören und kann bis zu 15 Minuten dauern. Es wird bis zu 100 Dezibel laut. Marco Polo erzählte von bösen Wüstengeistern in der Gobi, die die Luft mit dem Klang von Instrumenten füllten.",
+    "difficulty": 2,
+    "tags": [
+      "Wüste",
+      "Geräusche",
+      "Sand"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Düne",
+    "source_url": "https://de.wikipedia.org/wiki/Düne",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some desert dunes ‘sing’. What causes their deep hum?",
+        "options": [
+          "Sand sliding down the slope in avalanches",
+          "Wind whistling through hollow dunes",
+          "Beetles drumming under the sand",
+          "Water gurgling deep in the ground"
+        ],
+        "explanation": "This makes the air vibrate. The hum can sometimes be heard more than ten kilometres away and can last up to 15 minutes. It gets as loud as 100 decibels. Marco Polo told of evil desert spirits in the Gobi that filled the air with the sound of instruments."
+      }
+    }
+  },
+  {
+    "id": "eg178",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Du gräbst in Spanien einen Tunnel genau durch den Mittelpunkt der Erde. Wo kämst du heraus?",
+    "options": [
+      "In China",
+      "In Neuseeland",
+      "In Südafrika",
+      "In Kanada"
+    ],
+    "correct_index": 1,
+    "explanation": "Zwei solche Orte heißen „Antipoden“, das ist Griechisch für „Gegenfüßer“. Meistens käme man aber im Wasser heraus: Den meisten Landflächen liegt ein Ozean gegenüber. Im Altertum stritten die Gelehrten noch darüber, ob es Menschen auf der anderen Seite der Erde überhaupt geben kann.",
+    "difficulty": 2,
+    "tags": [
+      "Globus",
+      "Spanien",
+      "Neuseeland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Antipode",
+    "source_url": "https://de.wikipedia.org/wiki/Antipode",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "You dig a tunnel in Spain exactly through the centre of the Earth. Where would you come out?",
+        "options": [
+          "In China",
+          "In New Zealand",
+          "In South Africa",
+          "In Canada"
+        ],
+        "explanation": "Two places like this are called ‘antipodes’, which is Greek for ‘opposite feet’. But most of the time you would come out in the water: most land areas have an ocean on the other side. In ancient times scholars still argued about whether there could be people on the other side of the Earth at all."
+      }
+    }
+  },
+  {
+    "id": "eg179",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Manche Höhlen hat ein Vulkan gebaut. Wie entsteht so ein langer Tunnel aus Lava?",
+    "options": [
+      "Große Steine rollen den Hang hinunter",
+      "Ein Fluss spült die Lava langsam weg",
+      "Außen wird die Lava fest, innen fließt sie ab",
+      "Heißer Dampf bläst ein Loch in den Berg"
+    ],
+    "correct_index": 2,
+    "explanation": "Am Rand und an der Oberfläche kühlt der Lavastrom zuerst ab. So wächst ein Dach. Darunter läuft die heiße Lava weiter bergab, bis nichts mehr nachkommt. Die längste Lavaröhre der Welt ist die Kazumura Cave auf Hawaii: 65,5 Kilometer! Auch Rillen auf dem Mond könnten eingestürzte Lavaröhren sein.",
+    "difficulty": 2,
+    "tags": [
+      "Vulkane",
+      "Höhlen",
+      "Hawaii"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lavaröhre",
+    "source_url": "https://de.wikipedia.org/wiki/Lavaröhre",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some caves were built by a volcano. How does such a long tunnel of lava form?",
+        "options": [
+          "Big rocks roll down the slope",
+          "A river slowly washes the lava away",
+          "The outside sets hard, the inside drains away",
+          "Hot steam blows a hole in the mountain"
+        ],
+        "explanation": "The lava stream cools first at the edges and on the surface. That is how a roof grows. Beneath it the hot lava keeps running downhill until no more follows. The longest lava tube in the world is Kazumura Cave on Hawaii: 65.5 kilometres! Grooves on the Moon could also be collapsed lava tubes."
+      }
+    }
+  },
+  {
+    "id": "eg180",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Tief im Meer stehen „Schwarze Raucher“. Woraus besteht ihr Rauch in Wirklichkeit?",
+    "options": [
+      "Aus winzigen Körnchen von Mineralen",
+      "Aus Ruß von brennendem Öl",
+      "Aus der Tinte von Kraken",
+      "Aus schwarzem Nebel"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Wasser kommt mit über 300 Grad aus dem Boden und trifft auf Meerwasser von nur 2 Grad. Dabei fallen die gelösten Minerale aus. Sie bauen Schornsteine, die meist 20 bis 25 Meter hoch sind. Obwohl kein Sonnenlicht hinkommt, gibt es dort viel Leben: Am Anfang der Nahrungskette stehen Bakterien.",
+    "difficulty": 3,
+    "tags": [
+      "Tiefsee",
+      "Vulkane",
+      "Bakterien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Raucher (Hydrothermie)",
+    "source_url": "https://de.wikipedia.org/wiki/Raucher (Hydrothermie)",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Black smokers’ stand deep down in the sea. What is their smoke really made of?",
+        "options": [
+          "Tiny grains of minerals",
+          "Soot from burning oil",
+          "Octopus ink",
+          "Black fog"
+        ],
+        "explanation": "The water comes out of the ground at over 300 degrees and meets seawater of only 2 degrees. The dissolved minerals then drop out. They build chimneys that are mostly 20 to 25 metres high. Although no sunlight gets there, there is plenty of life: bacteria are at the start of the food chain."
+      }
+    }
+  },
+  {
+    "id": "eg181",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "An Land findet man manchmal runde „Kissenlava“. Wo muss der Vulkan damals ausgebrochen sein?",
+    "options": [
+      "Mitten in der Wüste",
+      "Unter Wasser",
+      "In einem dichten Wald",
+      "Hoch über den Wolken"
+    ],
+    "correct_index": 1,
+    "explanation": "Im Wasser kühlt die Lava rasend schnell ab und bekommt eine glasige Haut. Drückt neue Lava nach, reißt die Hülle auf, und das nächste Kissen quillt heraus. Die Kissen werden bis zu einem Meter groß. Auch Vulkane unter einem Gletscher können sie bilden.",
+    "difficulty": 2,
+    "tags": [
+      "Vulkane",
+      "Meer",
+      "Gestein"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kissenlava",
+    "source_url": "https://de.wikipedia.org/wiki/Kissenlava",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Round ‘pillow lava’ is sometimes found on land. Where must the volcano have erupted back then?",
+        "options": [
+          "In the middle of the desert",
+          "Under water",
+          "In a dense forest",
+          "High above the clouds"
+        ],
+        "explanation": "In water the lava cools at breakneck speed and gets a glassy skin. When new lava pushes from behind, the shell tears open and the next pillow swells out. The pillows grow up to one metre in size. Volcanoes under a glacier can form them too."
+      }
+    }
+  },
+  {
+    "id": "eg182",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "In Norwegen liegt der stärkste Gezeitenstrom der Welt, der Saltstraumen. Was bildet sich an seinem Rand?",
+    "options": [
+      "Hohe Türme aus Eis",
+      "Heiße Quellen",
+      "Große Strudel",
+      "Kleine Inseln aus Salz"
+    ],
+    "correct_index": 2,
+    "explanation": "Bei Ebbe und Flut drängen fast 400 Millionen Kubikmeter Wasser durch einen Sund, der nur etwa 150 Meter breit ist. Das Wasser wird dabei bis zu 40 km/h schnell. Die Strudel können zehn Meter breit und über vier Meter tief sein. Angler freut es: Die Strömung lockt viele Fische an.",
+    "difficulty": 2,
+    "tags": [
+      "Gezeiten",
+      "Norwegen",
+      "Meer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Saltstraumen",
+    "source_url": "https://de.wikipedia.org/wiki/Saltstraumen",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The strongest tidal current in the world, the Saltstraumen, is in Norway. What forms at its edge?",
+        "options": [
+          "Tall towers of ice",
+          "Hot springs",
+          "Large whirlpools",
+          "Small islands of salt"
+        ],
+        "explanation": "At ebb and flow almost 400 million cubic metres of water push through a strait that is only about 150 metres wide. The water reaches speeds of up to 40 km/h. The whirlpools can be ten metres wide and more than four metres deep. Anglers are pleased: the current attracts many fish."
+      }
+    }
+  },
+  {
+    "id": "eg183",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Ein einziger Banyanbaum kann aussehen wie ein kleiner Wald. Warum?",
+    "options": [
+      "Er wächst jede Nacht ein Stück zur Seite",
+      "Seine Samen keimen noch am selben Tag",
+      "Vögel stecken seine Zweige in die Erde",
+      "Seine Luftwurzeln werden zu neuen Stämmen"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Wurzeln wachsen von den Ästen herab, werden im Boden dick und stützen die Krone. So bedeckt ein Baum mehrere Hundert Quadratmeter. Sein Leben beginnt er hoch oben auf einem anderen Baum, den er später erdrückt. In Indien ist er vielen Hindus heilig. Sein Name geht auf hinduistische Händler zurück.",
+    "difficulty": 2,
+    "tags": [
+      "Bäume",
+      "Indien",
+      "Wurzeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Banyan-Feige",
+    "source_url": "https://de.wikipedia.org/wiki/Banyan-Feige",
+    "created_at": "2026-12-12T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A single banyan tree can look like a small forest. Why?",
+        "options": [
+          "It grows a little sideways every night",
+          "Its seeds sprout on the very same day",
+          "Birds stick its twigs into the soil",
+          "Its aerial roots turn into new trunks"
+        ],
+        "explanation": "The roots grow down from the branches, thicken in the ground and support the crown. In this way one tree can cover several hundred square metres. It begins its life high up on another tree, which it later crushes. In India it is sacred to many Hindus. Its name goes back to Hindu traders."
+      }
+    }
+  },
+  {
+    "id": "eg184",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Auf manchen Karten heißt der Ort mit den Koordinaten 0 und 0 „Null Island“. Was ist dort wirklich?",
+    "options": [
+      "Nur offenes Meer",
+      "Eine Insel voller Palmen",
+      "Ein Dorf mit null Einwohnern",
+      "Ein versunkenes Schiff aus Gold"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Punkt liegt im Golf von Guinea vor Westafrika, 570 Kilometer von der nächsten Landmasse entfernt. In Datenbanken landen dort alle Orte, bei denen versehentlich 0 und 0 eingetragen ist. Zum Spaß bekam die erfundene Insel eine Flagge, eine Sprache und angeblich 4000 Einwohner.",
+    "difficulty": 2,
+    "tags": [
+      "Landkarten",
+      "Computer",
+      "Inseln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Null Island",
+    "source_url": "https://de.wikipedia.org/wiki/Null Island",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On some maps the place with the coordinates 0 and 0 is called ‘Null Island’. What is really there?",
+        "options": [
+          "Nothing but open sea",
+          "An island full of palm trees",
+          "A village with zero inhabitants",
+          "A sunken ship made of gold"
+        ],
+        "explanation": "The point lies in the Gulf of Guinea off West Africa, 570 kilometres from the nearest land. In databases it is where all places end up that were given 0 and 0 by mistake. Just for fun, the invented island was given a flag, a language and supposedly 4000 inhabitants."
+      }
+    }
+  },
+  {
+    "id": "eg185",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Im „Altweibersommer“ schweben oft silbrige Fäden durch die Luft. Woher kommen sie?",
+    "options": [
+      "Von Schafen auf der Weide",
+      "Von jungen Spinnen",
+      "Von verblühtem Löwenzahn",
+      "Von den Federn der Zugvögel"
+    ],
+    "correct_index": 1,
+    "explanation": "Kleine Spinnen lassen sich an ihrem Flugfaden vom Wind durch den Herbst tragen. Die Fäden erinnerten die Menschen an das graue Haar alter Frauen. „Weiben“ war außerdem ein altes Wort für das Knüpfen von Spinnweben. In Nordamerika heißt dieses milde Wetter „Indian Summer“.",
+    "difficulty": 1,
+    "tags": [
+      "Herbst",
+      "Wetter",
+      "Spinnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Altweibersommer",
+    "source_url": "https://de.wikipedia.org/wiki/Altweibersommer",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the mild autumn days that Germans call ‘old wives’ summer’, silvery threads often float through the air. Where do they come from?",
+        "options": [
+          "From sheep in the meadow",
+          "From young spiders",
+          "From faded dandelions",
+          "From the feathers of migrating birds"
+        ],
+        "explanation": "Little spiders let the wind carry them through the autumn on their thread. The threads reminded people of the grey hair of old women. ‘Weiben’ was also an old German word for knotting spider webs. In North America this mild weather is called ‘Indian summer’."
+      }
+    }
+  },
+  {
+    "id": "eg186",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Manche Wolken sehen aus wie ein Ufo. Was ist an diesen Linsenwolken noch seltsam?",
+    "options": [
+      "Sie bestehen nur aus Staub",
+      "Sie leuchten nachts von innen",
+      "Sie stehen still, obwohl der Wind weht",
+      "Sie fallen abends auf den Boden"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Luft strömt einfach durch die Wolke hindurch. Oft entstehen sie bei Föhn, deshalb heißen sie auch „Föhnfisch“. Fachleute sagen „Lenticularis“, das bedeutet „linsenförmig“. Segelflieger fliegen sie gern an, denn dort geht es für sie nach oben.",
+    "difficulty": 2,
+    "tags": [
+      "Wolken",
+      "Wind",
+      "Fliegen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lenticularis",
+    "source_url": "https://de.wikipedia.org/wiki/Lenticularis",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some clouds look like a UFO. What else is strange about these lens-shaped clouds?",
+        "options": [
+          "They consist only of dust",
+          "They glow from the inside at night",
+          "They stand still although the wind is blowing",
+          "They fall to the ground in the evening"
+        ],
+        "explanation": "The air simply flows through the cloud. They often form when a warm wind called the foehn is blowing, which is why Germans also call them ‘foehn fish’. Experts say ‘lenticularis’, which means ‘lens-shaped’. Glider pilots like to fly to them because that is where they can climb."
+      }
+    }
+  },
+  {
+    "id": "eg187",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Ammoniten sind Versteinerungen, die wie eingerollte Hörner aussehen. An welchen Gott erinnert ihr Name?",
+    "options": [
+      "An Quetzalcoatl aus Mexiko",
+      "An Thor aus dem Norden",
+      "An Neptun aus Rom",
+      "An Amun aus Ägypten"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Gott Amun wurde oft als Widder dargestellt. Schon Plinius der Ältere sprach von „Ammonshörnern“. Die Tiere selbst waren keine Schnecken, sondern gehörten zu den Kopffüßern. Die meisten Schalen waren 1 bis 30 Zentimeter groß, die größte bekannte Art brachte es auf etwa 1,80 Meter.",
+    "difficulty": 2,
+    "tags": [
+      "Fossilien",
+      "Ägypten",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ammoniten",
+    "source_url": "https://de.wikipedia.org/wiki/Ammoniten",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Ammonites are fossils that look like coiled horns. Which god does their name recall?",
+        "options": [
+          "Quetzalcoatl from Mexico",
+          "Thor from the north",
+          "Neptune from Rome",
+          "Amun from Egypt"
+        ],
+        "explanation": "The god Amun was often shown as a ram. Pliny the Elder already spoke of ‘horns of Ammon’. The animals themselves were not snails but belonged to the cephalopods. Most shells were 1 to 30 centimetres in size, while the largest known species reached about 1.80 metres."
+      }
+    }
+  },
+  {
+    "id": "eg188",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Der älteste botanische Garten der Welt liegt in Padua. Nach wem ist dort eine Palme von 1585 benannt?",
+    "options": [
+      "Nach Johann Wolfgang von Goethe",
+      "Nach Christoph Kolumbus",
+      "Nach Leonardo da Vinci",
+      "Nach Marco Polo"
+    ],
+    "correct_index": 0,
+    "explanation": "Goethe schrieb über die Palme, als er von seinen Pflanzenstudien erzählte. Sie ist die älteste Pflanze im Garten und steht in einem kleinen Gewächshaus. Angelegt wurde der Garten 1545. Das runde Gelände in der Mitte ist von einem Ring aus Wasser umgeben. Seit 1997 gehört es zum Welterbe.",
+    "difficulty": 2,
+    "tags": [
+      "Garten",
+      "Goethe",
+      "Italien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Botanischer Garten Padua",
+    "source_url": "https://de.wikipedia.org/wiki/Botanischer Garten Padua",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The oldest botanical garden in the world is in Padua. Who is a palm tree from 1585 there named after?",
+        "options": [
+          "Johann Wolfgang von Goethe",
+          "Christopher Columbus",
+          "Leonardo da Vinci",
+          "Marco Polo"
+        ],
+        "explanation": "Goethe wrote about the palm when he described his studies of plants. It is the oldest plant in the garden and stands in a small greenhouse. The garden was laid out in 1545. The round area in the middle is surrounded by a ring of water. It has been a World Heritage Site since 1997."
+      }
+    }
+  },
+  {
+    "id": "eg189",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Junge Sonnenblumen drehen sich mit der Sonne. Was machen sie, wenn sie blühen?",
+    "options": [
+      "Sie drehen sich doppelt so schnell",
+      "Sie schauen meistens nach Osten",
+      "Sie schauen immer auf den Boden",
+      "Sie folgen dem Mond"
+    ],
+    "correct_index": 1,
+    "explanation": "Im Osten geht die Sonne auf. Die jungen Knospen wandern tagsüber mit der Sonne mit und drehen sich nachts zurück. Später bleiben die Köpfe stehen. Jeder Kopf ist ein ganzer Blumenstrauß: Er besteht oft aus über 15.000 winzigen Blüten.",
+    "difficulty": 1,
+    "tags": [
+      "Pflanzen",
+      "Sonne",
+      "Blumen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sonnenblume",
+    "source_url": "https://de.wikipedia.org/wiki/Sonnenblume",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Young sunflowers turn with the Sun. What do they do once they are in bloom?",
+        "options": [
+          "They turn twice as fast",
+          "They mostly face east",
+          "They always look at the ground",
+          "They follow the Moon"
+        ],
+        "explanation": "The Sun rises in the east. The young buds travel along with the Sun during the day and turn back at night. Later the heads stay still. Each head is a whole bunch of flowers: it often consists of more than 15,000 tiny blossoms."
+      }
+    }
+  },
+  {
+    "id": "ti239",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Schneeleopard hat einen sehr langen, dicken Schwanz. Wozu nimmt er ihn beim Schlafen?",
+    "options": [
+      "Als Decke für die Nase",
+      "Als Kissen für seine Kinder",
+      "Als Seil zum Festhalten",
+      "Als Fächer gegen Mücken"
+    ],
+    "correct_index": 0,
+    "explanation": "Er rollt sich ein und legt das Ende über die Nase, das hält warm. Beim Springen hilft ihm der Schwanz, im Gleichgewicht zu bleiben. Seine großen Pfoten sind wie Schneeschuhe. So lebt er hoch in den Bergen. Brüllen wie andere Großkatzen kann man ihn nie hören.",
+    "difficulty": 1,
+    "tags": [
+      "Raubkatzen",
+      "Berge",
+      "Winter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schneeleopard",
+    "source_url": "https://de.wikipedia.org/wiki/Schneeleopard",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The snow leopard has a very long, thick tail. What does it use it for when it sleeps?",
+        "options": [
+          "As a blanket for its nose",
+          "As a pillow for its cubs",
+          "As a rope to hold on to",
+          "As a fan against mosquitoes"
+        ],
+        "explanation": "It curls up and puts the end over its nose, which keeps it warm. When it jumps, the tail helps it keep its balance. Its big paws are like snowshoes. That is how it lives high up in the mountains. You will never hear it roar like other big cats."
+      }
+    }
+  },
+  {
+    "id": "ti240",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Ein großes Raubtier hat den Honigdachs schon gepackt. Warum kann er sich trotzdem noch wehren?",
+    "options": [
+      "Er bläst sich auf wie ein Ballon",
+      "Er wirft einfach seinen Schwanz ab",
+      "Er dreht sich in seiner losen Haut um",
+      "Er klebt dem Gegner das Maul mit Honig zu"
+    ],
+    "correct_index": 2,
+    "explanation": "Dann beißt er zurück und schlägt mit den Krallen zu. Seine Haut ist außerdem so dick, dass Zähne von Raubkatzen und Stacheln von Stachelschweinen kaum hindurchkommen. Honigdachse gelten als furchtlos. Sie gehören zur Familie der Marder und leben in Afrika und Asien.",
+    "difficulty": 2,
+    "tags": [
+      "Raubtiere",
+      "Afrika",
+      "Verteidigung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Honigdachs",
+    "source_url": "https://de.wikipedia.org/wiki/Honigdachs",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A big predator has already grabbed the honey badger. Why can it still defend itself?",
+        "options": [
+          "It puffs itself up like a balloon",
+          "It simply drops its tail",
+          "It turns around inside its loose skin",
+          "It glues its enemy’s mouth shut with honey"
+        ],
+        "explanation": "Then it bites back and strikes with its claws. Its skin is also so thick that the teeth of big cats and the quills of porcupines hardly get through. Honey badgers are considered fearless. They belong to the weasel family and live in Africa and Asia."
+      }
+    }
+  },
+  {
+    "id": "ti241",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Bevor ein Stinktier spritzt, warnt es seinen Gegner. Wie macht es das?",
+    "options": [
+      "Es wirft mit Steinen",
+      "Es bellt wie ein Hund",
+      "Es wird am ganzen Körper rot",
+      "Es stampft mit den Vorderpfoten"
+    ],
+    "correct_index": 3,
+    "explanation": "Dazu hebt es den Schwanz. Hilft das nicht, spritzt es eine stinkende Flüssigkeit, und zwar bis zu 6 Meter weit. Manche Stinktiere machen dafür sogar einen Handstand. Stinktiere heißen auch Skunks.",
+    "difficulty": 1,
+    "tags": [
+      "Verteidigung",
+      "Geruch",
+      "Amerika"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Skunks",
+    "source_url": "https://de.wikipedia.org/wiki/Skunks",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Before a skunk sprays, it warns its enemy. How does it do that?",
+        "options": [
+          "It throws stones",
+          "It barks like a dog",
+          "It turns red all over",
+          "It stamps its front paws"
+        ],
+        "explanation": "It also lifts its tail. If that does not help, it sprays a smelly liquid up to 6 metres away. Some skunks even do a handstand for this."
+      }
+    }
+  },
+  {
+    "id": "ti242",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Koboldmaki ist ein winziger Waldbewohner mit riesigen Augen. Was ist bei ihm kleiner als ein einzelnes Auge?",
+    "options": [
+      "Sein Gehirn",
+      "Sein Kopf",
+      "Sein Bauch",
+      "Sein Schwanz"
+    ],
+    "correct_index": 0,
+    "explanation": "Ein Augapfel misst rund 16 Millimeter. Bewegen kann er die Augen nicht. Dafür ist sein Hals sehr gelenkig: Der Kopf lässt sich nach beiden Seiten um fast 180 Grad drehen. Mit seinen langen Hinterbeinen springt der Koboldmaki von Ast zu Ast und jagt Insekten.",
+    "difficulty": 2,
+    "tags": [
+      "Augen",
+      "Regenwald",
+      "Nachttiere"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Koboldmakis",
+    "source_url": "https://de.wikipedia.org/wiki/Koboldmakis",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The tarsier is a tiny forest dweller with huge eyes. What does it have that is smaller than a single eye?",
+        "options": [
+          "Its brain",
+          "Its head",
+          "Its belly",
+          "Its tail"
+        ],
+        "explanation": "One eyeball measures around 16 millimetres. It cannot move its eyes. But its neck is very flexible: it can turn its head almost 180 degrees to either side. With its long hind legs the tarsier leaps from branch to branch and hunts insects."
+      }
+    }
+  },
+  {
+    "id": "ti243",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Papageitaucher ist berühmt für seinen bunten Schnabel. Was passiert damit bei der Mauser?",
+    "options": [
+      "Der Schnabel wird doppelt so lang",
+      "Die bunte Hülle fällt ab",
+      "Er färbt sich grün",
+      "Er klappt für Wochen zu"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Scheide aus Horn wird abgeworfen und später neu gebildet. Ohne sie sieht der Schnabel blass aus. Seine Fische trägt der Papageitaucher quer im Schnabel nach Hause. Er brütet in Höhlen, die er oft selbst gräbt. Forscher haben Tauchgänge bis in 68 Meter Tiefe gemessen.",
+    "difficulty": 1,
+    "tags": [
+      "Vögel",
+      "Meer",
+      "Farben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Papageitaucher",
+    "source_url": "https://de.wikipedia.org/wiki/Papageitaucher",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The puffin is famous for its colourful beak. What happens to it when the bird moults?",
+        "options": [
+          "The beak grows twice as long",
+          "The colourful cover falls off",
+          "It turns green",
+          "It snaps shut for weeks"
+        ],
+        "explanation": "The horny sheath is shed and grows again later. Without it, the beak looks pale. The puffin carries its fish home crossways in its beak. It nests in burrows that it often digs itself. Researchers have measured dives as deep as 68 metres."
+      }
+    }
+  },
+  {
+    "id": "ti244",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Basstölpel ist ein Meeresvogel. Wie fängt er seine Fische?",
+    "options": [
+      "Er angelt sie mit Zweigen aus den Wellen",
+      "Er watet langsam durch flaches Wasser",
+      "Er stürzt sich mit bis zu 100 km/h ins Meer",
+      "Er klaut sie nachts von Fischerbooten"
+    ],
+    "correct_index": 2,
+    "explanation": "Nach dem Sturz bleibt er meist nur fünf bis sieben Sekunden unter Wasser. Seinen Namen hat er von der Felseninsel Bass Rock vor Schottland, wo sehr viele Basstölpel brüten. Seit 1991 nistet er auch in Deutschland, und zwar auf Helgoland.",
+    "difficulty": 2,
+    "tags": [
+      "Vögel",
+      "Meer",
+      "Schottland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Basstölpel",
+    "source_url": "https://de.wikipedia.org/wiki/Basstölpel",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The gannet is a seabird. How does it catch its fish?",
+        "options": [
+          "It fishes them out of the waves with twigs",
+          "It wades slowly through shallow water",
+          "It plunges into the sea at up to 100 km/h",
+          "It steals them from fishing boats at night"
+        ],
+        "explanation": "After the plunge it usually stays under water for only five to seven seconds. Its German name ‘Basstölpel’ comes from the rocky island of Bass Rock off Scotland, where a great many gannets breed. Since 1991 it has also been nesting in Germany, on the island of Heligoland."
+      }
+    }
+  },
+  {
+    "id": "ti245",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Männliche Webervögel flechten oft mehrere Nester auf einmal. Warum?",
+    "options": [
+      "Damit Vorräte für den Winter hineinpassen",
+      "Damit jedes Küken ein eigenes Zimmer hat",
+      "Damit sie jede Nacht umziehen können",
+      "Damit dem Weibchen eines davon gefällt"
+    ],
+    "correct_index": 3,
+    "explanation": "Die kunstvollen Nester hängen von den Ästen und bestehen aus Pflanzenfasern, Federn oder Wolle. Viele sind rund wie eine Kugel oder geformt wie eine Flasche. Der Eingang liegt an der Seite oder unten. Gefällt dem Weibchen ein Nest, baut es das Innere selbst fertig.",
+    "difficulty": 1,
+    "tags": [
+      "Vögel",
+      "Nester",
+      "Baukunst"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Webervögel",
+    "source_url": "https://de.wikipedia.org/wiki/Webervögel",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Male weaver birds often weave several nests at once. Why?",
+        "options": [
+          "So that there is room for winter supplies",
+          "So that every chick has its own room",
+          "So that they can move house every night",
+          "So that the female will like one of them"
+        ],
+        "explanation": "The elaborate nests hang from the branches and are made of plant fibres, feathers or wool. Many are round like a ball or shaped like a bottle. The entrance is at the side or at the bottom. If the female likes a nest, she finishes the inside herself."
+      }
+    }
+  },
+  {
+    "id": "ti246",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Am Strand heben Hunderte Krabben im gleichen Takt ihre riesige Schere. Warum tun Winkerkrabben das?",
+    "options": [
+      "Die Männchen locken Weibchen an",
+      "Sie fächeln sich kühle Luft zu",
+      "Sie begrüßen die Flut",
+      "Sie vertreiben Regenwolken"
+    ],
+    "correct_index": 0,
+    "explanation": "Nur die Männchen haben so eine große Schere. Geht sie im Kampf verloren, wächst bei den nächsten Häutungen die kleine zur neuen großen heran. Gegessen wird mit der kleinen Schere. Die Bewegung dabei erinnert an einen Geigenspieler, deshalb heißen die Tiere auf Englisch „fiddler crabs“.",
+    "difficulty": 2,
+    "tags": [
+      "Krebse",
+      "Strand",
+      "Balz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Winkerkrabben",
+    "source_url": "https://de.wikipedia.org/wiki/Winkerkrabben",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On the beach, hundreds of crabs raise their huge claw in time with each other. Why do fiddler crabs do this?",
+        "options": [
+          "The males are attracting females",
+          "They are fanning themselves with cool air",
+          "They are greeting the tide",
+          "They are driving away rain clouds"
+        ],
+        "explanation": "Only the males have such a big claw. If it is lost in a fight, the small one grows into the new big one over the next moults. They eat with the small claw. This movement is a little like playing the fiddle, which gave the animals their English name."
+      }
+    }
+  },
+  {
+    "id": "ti247",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Palmendieb ist der größte Krebs, der an Land lebt. Was kann er mit seinen starken Scheren öffnen?",
+    "options": [
+      "Konservendosen",
+      "Kokosnüsse",
+      "Schatzkisten",
+      "Eisschollen"
+    ],
+    "correct_index": 1,
+    "explanation": "Er kann sogar senkrecht an Bäumen hochklettern. Ausgewachsen wiegt er bis zu 4 Kilogramm. Mit den Scheren hebt er Dinge, die bis zu 28 Kilogramm schwer sind. Junge Palmendiebe schützen ihren weichen Hinterleib mit einem Schneckenhaus oder einem Stück Kokosnuss.",
+    "difficulty": 1,
+    "tags": [
+      "Krebse",
+      "Inseln",
+      "Kraft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Palmendieb",
+    "source_url": "https://de.wikipedia.org/wiki/Palmendieb",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The coconut crab is the largest crab that lives on land. What can it open with its strong claws?",
+        "options": [
+          "Tin cans",
+          "Coconuts",
+          "Treasure chests",
+          "Ice floes"
+        ],
+        "explanation": "It can even climb straight up trees. Fully grown, it weighs up to 4 kilograms. With its claws it lifts things that weigh up to 28 kilograms. Young coconut crabs protect their soft rear end with a snail shell or a piece of coconut."
+      }
+    }
+  },
+  {
+    "id": "ti248",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der „Schiffsbohrwurm“ durchlöcherte früher viele Holzschiffe. Zu welcher Tiergruppe gehört er?",
+    "options": [
+      "Zu den Käfern",
+      "Zu den Würmern",
+      "Zu den Muscheln",
+      "Zu den Fischen"
+    ],
+    "correct_index": 2,
+    "explanation": "Sein Körper ist weich, dünn und bis zu 50 Zentimeter lang, deshalb hält man ihn für einen Wurm. Vorn sitzt ein winziges Gehäuse, und damit bohrt er sich ins Holz. Er lebt auch in Brücken, Stegen und Treibholz. Die Schiffe selbst haben ihn über die ganze Welt verteilt.",
+    "difficulty": 2,
+    "tags": [
+      "Muscheln",
+      "Schiffe",
+      "Holz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schiffsbohrwurm",
+    "source_url": "https://de.wikipedia.org/wiki/Schiffsbohrwurm",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ‘shipworm’ used to drill holes in many wooden ships. Which group of animals does it belong to?",
+        "options": [
+          "The beetles",
+          "The worms",
+          "The clams and mussels",
+          "The fish"
+        ],
+        "explanation": "Its body is soft, thin and up to 50 centimetres long, which is why people take it for a worm. At the front there is a tiny shell, and it uses this to bore into the wood. It also lives in bridges, jetties and driftwood. The ships themselves spread it all over the world."
+      }
+    }
+  },
+  {
+    "id": "ti249",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Tüpfelhyänen können „lachen“. Was sagt ein Tier damit den anderen?",
+    "options": [
+      "„Kommt, wir spielen Fangen“",
+      "„Ich habe einen Witz gehört“",
+      "„Hier gibt es frisches Wasser“",
+      "„Du stehst im Rang über mir“"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Lachen bedeutet, dass sich ein Tier unterordnet. In einer Gruppe können bis zu 130 Hyänen leben, und die Weibchen bestimmen. Viele halten sie nur für Aasfresser. Dabei sind sie geschickte Jäger: Zwischen 60 und 95 Prozent ihrer Beute erlegen sie selbst.",
+    "difficulty": 2,
+    "tags": [
+      "Afrika",
+      "Laute",
+      "Rangordnung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tüpfelhyäne",
+    "source_url": "https://de.wikipedia.org/wiki/Tüpfelhyäne",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Spotted hyenas can ‘laugh’. What is an animal telling the others?",
+        "options": [
+          "‘Come on, let’s play tag’",
+          "‘I have heard a joke’",
+          "‘There is fresh water here’",
+          "‘You rank above me’"
+        ],
+        "explanation": "The laugh means that an animal is submitting. Up to 130 hyenas can live in one group, and the females are in charge. Many people think they only eat dead animals. Yet they are skilful hunters: they kill between 60 and 95 per cent of their prey themselves."
+      }
+    }
+  },
+  {
+    "id": "ti250",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Welches Tier gilt als bester Schwimmer unter allen Affen und Halbaffen?",
+    "options": [
+      "Der Schimpanse",
+      "Der Nasenaffe",
+      "Der Pavian",
+      "Der Gorilla"
+    ],
+    "correct_index": 1,
+    "explanation": "Zwischen den Zehen hat er Schwimmhäute, und er kann 20 Meter weit tauchen. Er lebt nur auf der Insel Borneo und frisst vor allem Blätter und Früchte. Die Männchen werden etwa doppelt so schwer wie die Weibchen. Ihre lange Nase macht die Rufe vermutlich lauter.",
+    "difficulty": 1,
+    "tags": [
+      "Affen",
+      "Borneo",
+      "Schwimmen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nasenaffe",
+    "source_url": "https://de.wikipedia.org/wiki/Nasenaffe",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which animal is considered the best swimmer of all primates?",
+        "options": [
+          "The chimpanzee",
+          "The proboscis monkey",
+          "The baboon",
+          "The gorilla"
+        ],
+        "explanation": "It has webbed toes and can dive for 20 metres. It lives only on the island of Borneo and eats mainly leaves and fruit. The males grow to about twice the weight of the females. Their long nose probably makes their calls louder."
+      }
+    }
   }
 ]
