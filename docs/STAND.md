@@ -69,6 +69,7 @@ Ideen aus Hinweisen der App:
 - Animation „Photosynthese“ (a-photosynthese): Das Blatt wirkt „komisch“ (Hinweis #26, 26.10.2026) – die Mittelrippe läuft als gerade Linie über das ganze Blatt hinaus; ein Blattstiel nur auf einer Seite und eine leicht gewölbte Blattform wären natürlicher.
 - Animation „Drehorgel“ (a-drehorgel): Melodie schneller abspielen und die ganze Melodie statt nur des Anfangs (Hinweis #36, 20.11.2026). Die „Ode an die Freude“ ist gemeinfrei; eine längere Walze (mehr als 16 Schläge je Umdrehung) und ein höheres Tempo wären eine Änderung in components/anim/Drehorgel.tsx und drehorgel.json, der Text in Schritt 4 („den Anfang“) müsste dann mit angepasst werden.
 - Flächenvergleiche (cmp-area-…, gemeldet bei cmp-area-Q221): Die ganze Kategorie spannender darstellen (Hinweis #38, 31.12.2026). Denkbar: erst schätzen lassen, wie oft ein Land in ein anderes passt, dann die Umrisse übereinanderschieben. Das wäre eine neue Darstellung für alle Vergleiche, kein Textfix.
+- Bergvergleiche (cmp-peak-…, gemeldet bei cmp-peak-Q668): Die Grafik schöner und fesselnder gestalten (Hinweis #39, 1.1.2027). Denkbar: erst die Höhe schätzen lassen, dann wachsen die Berge nebeneinander in die Höhe. Gehört zur selben Überarbeitung der Vergleiche wie Hinweis #38.
 
 ## Vorschlag: Zeitplan bis zur Veröffentlichung (Stand 19.10.2026)
 

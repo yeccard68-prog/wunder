@@ -170,10 +170,10 @@ const drawings = {
     ${[[56, 226], [74, 222], [92, 228], [304, 112], [330, 111]].map(([x, y]) => `<rect x="${x}" y="${y}" width="12" height="5" rx="2.5" fill="${ACCENT}"/>`).join("")}
     ${[[62, 80], [98, 64], [118, 100], [344, 94]].map(([x, y]) => `<ellipse cx="${x - 4}" cy="${y - 5}" rx="6" ry="3.5" fill="${GREY}" opacity="0.85"/><ellipse cx="${x + 4}" cy="${y - 5}" rx="6" ry="3.5" fill="${GREY}" opacity="0.85"/><ellipse cx="${x}" cy="${y}" rx="7" ry="4.5" fill="${INK}"/>`).join("")}`),
   // Torricelli: a glass tube closed at the top in a basin of mercury – the column stays at about 76 cm, the air presses on the basin
-  "s-torricelli": svg(`<path d="M80 226 h240 v44 a8 8 0 0 1 -8 8 h-224 a8 8 0 0 1 -8 -8 z" fill="${WHITE}" stroke="${INK}" stroke-width="4"/><rect x="84" y="240" width="232" height="34" fill="#9aa3ab"/>
-    <rect x="186" y="36" width="28" height="226" rx="14" fill="${WHITE}" stroke="${INK}" stroke-width="4"/><rect x="190" y="98" width="20" height="160" fill="#9aa3ab"/>
+  "s-torricelli": svg(`<path d="M80 240 h240 v30 a8 8 0 0 1 -8 8 h-224 a8 8 0 0 1 -8 -8 z" fill="#9aa3ab"/>${line("M80 222 V270 a8 8 0 0 0 8 8 h224 a8 8 0 0 0 8 -8 V222")}
+    <rect x="186" y="60" width="28" height="196" fill="#9aa3ab"/><path d="M186 98 V50 a14 14 0 0 1 28 0 V98 z" fill="${WHITE}"/>${line("M186 256 V50 a14 14 0 0 1 28 0 V256")}
     ${line("M244 98 V240", GREY, 3, 'stroke-dasharray="5 6"')}${line("M236 98 h16", GREY, 3)}${line("M236 240 h16", GREY, 3)}
-    ${[110, 145, 255, 290].map((x) => arrow(`M${x} 160 V226`)).join("")}`),
+    ${[110, 145, 255, 290].map((x) => arrow(`M${x} 160 V230`)).join("")}`),
   // Fizeau: a lamp, a half mirror, a toothed wheel – light out to a far mirror and back through the next gap or onto a tooth
   "s-fizeau": svg(`<path d="M0 252 C70 226 130 236 190 252 S320 232 400 246 V300 H0 Z" fill="#e2d9cc"/>
     <circle cx="60" cy="88" r="13" fill="${GOLD}"/><rect x="52" y="100" width="16" height="8" fill="${INK}"/>${line("M60 112 V140", ACCENT, 4)}${line("M46 162 L74 136", GREY, 4)}
