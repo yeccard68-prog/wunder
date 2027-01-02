@@ -35,6 +35,17 @@ test("combined feed: watched clips and finished animations move to the back, hid
   assert.ok(!hidden.some((e) => entryId(e) === clip.clip.id));
 });
 
+test("interactive graphics: a new order per visit, and one just seen rests for two weeks (hint #41)", async () => {
+  const { visualsFor } = await import("../lib/visuals");
+  const visuals = visualsFor("de", "16+"), now = Math.round(Date.now() / 1000);
+  const shown = (s: UserState, seed: string) => mixFeed(ranked, clips, animations, s, [], visuals, [], [], [], [], seed).flatMap((e) => (e.kind === "visual" ? [e.visual.id] : []));
+  const firsts = new Set(Array.from({ length: 20 }, (_, i) => shown(state(), `visit-${i}`)[0]));
+  assert.ok(firsts.size >= 6, [...firsts].join());
+  const id = visuals[0].id;
+  assert.ok(!shown({ ...state(), seen: { [id]: now - 86400 } }, "a").includes(id));
+  assert.ok(shown({ ...state(), seen: { [id]: now - 15 * 86400 } }, "a").includes(id));
+});
+
 test("combined feed: every interactive visualisation is in it; tried ones move to the back", async () => {
   const { visualsFor } = await import("../lib/visuals");
   const visuals = visualsFor("de", "16+");

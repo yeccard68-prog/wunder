@@ -2,6 +2,8 @@
 
 Neueste zuerst. Jede Zeile: Datum · Hinweis-ID · Inhalt · Grund · Ergebnis · was geändert wurde. Ablauf: `docs/HINTS-ROUTINE.md`.
 
+- 2027-01-02 · #42 · Flächenvergleich Mali (cmp-area-Q912) · Idee: Grafik nicht ansprechend, Kategorie besser aufbauen · behoben (Betreiber im Chat: bearbeiten) · Alle Größenvergleiche neu: erst schätzen, dann wachsen echte Länderumrisse auf ihre Größe und liegen zum Schluss übereinander; Berge und Planeten ebenso neu (BACKEND.md §182). Erledigt auch die Ideen aus #38 und #39.
+- 2027-01-02 · #41 · Grafik „Zinseszins“ (v-zinseszins) · sonstiges: wird zu oft angezeigt · behoben · Grafiken im Feed bei jedem Besuch in neuer Reihenfolge, gesehene pausieren 14 Tage (BACKEND.md §182).
 - 2027-01-02 · #35 · Grafik „Blick ins Innere: das Ohr“ (v-ohr-innen) · unklar: Bild sehr unrealistisch · behoben (Entscheidung des Betreibers im Chat: neu zeichnen; keine Mail mehr nötig) · Außen- und Innenansicht neu gezeichnet, der Steigbügel sitzt jetzt am Innenohr (BACKEND.md §181). Texte unverändert.
 - 2027-01-02 · #40 · Studie „Torricellis Quecksilbersäule“ (s-torricelli) · Fehler: Röhre im Bild unten falsch · behoben · In der Zeichnung war das Rohr unten geschlossen und das Becken oben zu; beides ist jetzt offen, wie im Text beschrieben (scripts/content/study-drawings.mjs). Texte unverändert.
 - 2027-01-02 · #39 · Vergleich „Berge“ (cmp-peak-Q668) · Idee: Grafik schöner und interessanter gestalten · bleibt · als Idee in docs/STAND.md notiert.

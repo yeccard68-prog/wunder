@@ -24,7 +24,10 @@ test("comparisons: the prediction's answer is the largest, the last step names i
       const v = a.compare!.values;
       assert.equal(a.predict!.correct, v.indexOf(Math.max(...v)), row.id);
       assert.equal(a.steps.length, 6, row.id);
-      assert.equal(a.labels.length, 8, row.id);
+      assert.equal(a.labels.length, 9, row.id);
+      // the steps go from the smallest to the largest
+      const order = v.map((_, i) => i).sort((x, y) => v[x] - v[y] || x - y);
+      order.forEach((i, s) => assert.ok(a.steps[s + 1].text.includes(a.labels[i]) && a.steps[s + 1].text.includes(a.labels[4 + i]), `${row.id}: step ${s + 1}`));
       assert.ok(a.steps[5].text.includes(a.predict!.options[a.predict!.correct]) || row.kind === "peak", row.id);
       assert.equal(a.sources.length, 4, row.id);
     }
@@ -32,6 +35,23 @@ test("comparisons: the prediction's answer is the largest, the last step names i
   const de = comparisonAnimation(compareRows.find((r) => r.kind === "area")!, "de");
   assert.match(de.steps[1].text, /km²$/);
   assert.match(de.steps[5].text, /^Am größten: .+ – rund [\d,]+-mal so viel Fläche/);
+});
+
+test("country outlines: almost every area comparison has all four, and the drawn area fits the stated one", async () => {
+  const fs = await import("node:fs");
+  const outlines = JSON.parse(fs.readFileSync("public/map/outlines.json", "utf8")) as Record<string, { w: number; h: number; a: number; d: string }>;
+  const areas = compareRows.filter((r) => r.kind === "area");
+  assert.ok(areas.every((r) => r.items.every((i) => /^[A-Z]{2}$/.test(i.iso ?? ""))));
+  assert.ok(areas.filter((r) => r.items.every((i) => outlines[i.iso!])).length >= areas.length * 0.95);
+  for (const r of areas) for (const i of r.items) {
+    const o = outlines[i.iso!];
+    if (!o) continue;
+    assert.ok(Math.abs(o.a / i.value - 1) <= 0.2, `${i.de}: ${o.a} / ${i.value}`);
+    // the path really has that area, in square kilometres (islands add up, lakes and enclaves take away – within a few per cent)
+    const rings = o.d.split("Z").filter(Boolean).map((ring) => [...ring.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)].map((m) => [+m[1], +m[2]]));
+    const sum = rings.reduce((s, pts) => s + Math.abs(pts.reduce((n, [x, y], j) => { const [x2, y2] = pts[(j + 1) % pts.length]; return n + x * y2 - x2 * y; }, 0) / 2), 0);
+    assert.ok(Math.abs(sum / o.a - 1) < 0.08, `${i.de}: path ${Math.round(sum)}, area ${o.a}`);
+  }
 });
 
 test("comparisons in the feed: hand-made and comparisons alternate, the learner's country comes first", () => {

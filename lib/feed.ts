@@ -21,7 +21,7 @@ import type { Study } from "./studies";
 import { withSeries } from "./series";
 import type { Ranked } from "./ranking";
 import type { UserState } from "./types";
-import { freshFirst } from "./seen";
+import { freshFirst, lastSeen } from "./seen";
 import { makeRounds, type Round } from "./rounds";
 import type { Visual } from "./visuals";
 
@@ -59,6 +59,8 @@ export const asEntries = (ranked: Ranked[]): FeedEntry[] => ranked.map((r) => ({
 export const START_ODDS: Record<Exclude<EntryKind, "series">, number> = { item: 45, round: 5, fact: 13, clip: 10, animation: 7, insight: 4, visual: 3, study: 3, puzzle: 4, exercise: 5, day: 3, game: 8, language: 8 };
 /** How strongly behaviour moves the odds: engagement −1 … +1 → odds × 1/MOVE … × MOVE. */
 const MOVE = 3;
+/** An interactive graphic that was on screen stays out of the feed this long (seconds). */
+export const VISUAL_REST = 14 * 86400;
 /** Topics someone keeps skipping come up this much less (they never disappear – interests change). */
 const TOPIC_MOVE = 2;
 
@@ -75,6 +77,12 @@ export function mixFeed(ranked: Ranked[], clips: Clip[], animations: Animation[]
   const animQueue = freshFirst(animations, (a) => a.id, state, (a) => !!a.quizId && !!state.answers[a.quizId]);
   const withAnimation = new Set(animQueue.map((a) => a.quizId));
   const solved = new Set(state.puzzles?.done ?? []);
+  // There are only a few interactive graphics: always in file order, the first one came up again and again (hint #41) – on
+  // every new device, after every reset. So: a new order per visit, and one that was on screen rests (they stay in /lab/).
+  const visualChance = rng(`visual-${seed}`);
+  const rested = visuals
+    .filter((v) => { const at = lastSeen(state, v.id); return at === null || Date.now() / 1000 - at > VISUAL_REST; })
+    .map((v) => ({ v, k: visualChance() })).sort((a, b) => a.k - b.k).map((x) => x.v);
   const { cards, rounds } = makeRounds(ranked.filter((x) => !withAnimation.has(x.item.id)), state);
   const queues: Record<keyof typeof START_ODDS, FeedEntry[]> = {
     item: cards.map((x): FeedEntry => ({ kind: "item", ...x })),
@@ -85,7 +93,7 @@ export function mixFeed(ranked: Ranked[], clips: Clip[], animations: Animation[]
     clip: freshFirst(clips.filter((c) => !hidden.has(c.id)), (c) => c.id, state, (c) => (state.clipStats[c.id]?.completed ?? 0) > 0).map((clip): FeedEntry => ({ kind: "clip", clip })),
     animation: animQueue.map((animation): FeedEntry => ({ kind: "animation", animation })),
     insight: insights.map((x): FeedEntry => ({ kind: "insight", ...x })), // already ordered: unread first, spread over the books
-    visual: freshFirst(visuals, (v) => v.id, state, (v) => (state.visuals ?? []).includes(v.id)).map((visual): FeedEntry => ({ kind: "visual", visual })),
+    visual: freshFirst(rested, (v) => v.id, state, (v) => (state.visuals ?? []).includes(v.id)).map((visual): FeedEntry => ({ kind: "visual", visual })),
     study: freshFirst(studies, (s) => s.id, state).map((study): FeedEntry => ({ kind: "study", study })),
     puzzle: puzzles.filter((p) => !solved.has(p.id)).map((puzzle): FeedEntry => ({ kind: "puzzle", puzzle })),
     day: days.filter((d) => state.seen?.[d.id] === undefined).slice(0, 1).map((event): FeedEntry => ({ kind: "day", event })),

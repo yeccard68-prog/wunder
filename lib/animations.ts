@@ -51,7 +51,7 @@ export interface Animation {
   sources: { name: string; url: string }[];
   quizId: string | null;
   verification: AnimationRow["verification_status"];
-  compare?: { shape: "square" | "peak" | "disc"; values: number[] }; // size comparisons (lib/compare.ts): what the scene draws to scale
+  compare?: { shape: "square" | "peak" | "disc"; values: number[]; isos?: string[] }; // size comparisons (lib/compare.ts): what the scene draws to scale
   countries?: string[]; // ISO codes the animation is about (size comparisons, country portraits)
   portrait?: { iso: string; flag: string; steps: ("map" | "flag" | "capital" | "area" | "peak" | "domain")[] }; // country portraits (lib/portraits.ts)
 }

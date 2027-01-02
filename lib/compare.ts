@@ -16,7 +16,7 @@ interface CompareRow {
   cont?: string;
   focus?: Name;
   countries?: string[];
-  items: (Name & { value: number; qid: string; sub?: Name })[];
+  items: (Name & { value: number; qid: string; sub?: Name; iso?: string })[];
 }
 export const compareRows = compareJson as unknown as CompareRow[];
 
@@ -55,15 +55,15 @@ export function comparisonAnimation(row: CompareRow, locale: string): Animation 
     title = de ? `Flächenvergleich: ${L(row.focus!)}` : `Area compared: ${L(row.focus!)}`;
     summary = de ? `Vier Länder aus ${cont}, maßstabsgetreu nebeneinander.` : `Four countries in ${cont}, drawn to scale.`;
     goal = de ? "Du kannst die Fläche der vier Länder ungefähr einordnen." : "You can roughly rank the four countries by area.";
-    ask = de ? `Vier Länder aus ${cont}. Was schätzt du: Welches hat die größte Fläche?` : `Four countries in ${cont}. Your guess: which one has the largest area?`;
+    ask = de ? `Vier Länder aus ${cont}, hier alle gleich groß gezeichnet. Was schätzt du: Welches hat die größte Fläche?` : `Four countries in ${cont}, all drawn the same size here. Your guess: which one has the largest area?`;
     guess = de ? "Welches Land hat die größte Fläche?" : "Which country has the largest area?";
     step = (i) => `${L(items[i])}: ${shown[i]}`;
-    last = de ? `Am größten: ${L(items[top])} – rund ${k}-mal so viel Fläche wie das kleinste Land hier (${L(items[low])}). Die Quadrate sind maßstabsgetreu.` : `Largest: ${L(items[top])} – about ${k} times the area of the smallest country here (${L(items[low])}). The squares are to scale.`;
+    last = de ? `Am größten: ${L(items[top])} – rund ${k}-mal so viel Fläche wie das kleinste Land hier (${L(items[low])}). Jetzt liegen alle vier im selben Maßstab übereinander.` : `Largest: ${L(items[top])} – about ${k} times the area of the smallest country here (${L(items[low])}). Now all four lie on top of each other at the same scale.`;
   } else if (row.kind === "peak") {
     title = de ? `Gipfelvergleich: ${L(row.focus!)}` : `Peaks compared: ${L(row.focus!)}`;
     summary = de ? `Die höchsten Punkte von vier Ländern aus ${cont}, maßstabsgetreu.` : `The highest points of four countries in ${cont}, drawn to scale.`;
     goal = de ? "Du kannst die höchsten Gipfel der vier Länder der Höhe nach ordnen." : "You can rank the highest peaks of the four countries by height.";
-    ask = de ? `Der höchste Punkt von vier Ländern aus ${cont}. Was schätzt du: Wo steht der höchste Gipfel?` : `The highest point of four countries in ${cont}. Your guess: where is the tallest peak?`;
+    ask = de ? `Die höchsten Gipfel von vier Ländern aus ${cont}, noch im Nebel. Was schätzt du: Wo steht der höchste Gipfel?` : `The highest peaks of four countries in ${cont}, still in the mist. Your guess: where is the tallest peak?`;
     guess = de ? "In welchem Land steht der höchste Gipfel?" : "Which country has the tallest peak?";
     step = (i) => `${L(items[i])}: ${L(items[i].sub!)}, ${shown[i]}`;
     last = de ? `Am höchsten: ${L(items[top].sub!)} (${L(items[top])}) – rund ${k}-mal so hoch wie der niedrigste Gipfel hier (${L(items[low].sub!)}). Höhen über dem Meer, maßstabsgetreu.` : `Tallest: ${L(items[top].sub!)} (${L(items[top])}) – about ${k} times as high as the lowest peak here (${L(items[low].sub!)}). Heights above sea level, to scale.`;
@@ -71,22 +71,24 @@ export function comparisonAnimation(row: CompareRow, locale: string): Animation 
     title = L(PLANET_TITLE[row.id] ?? { de: "Planeten im Größenvergleich", en: "Planets compared" });
     summary = de ? "Vier Planeten, maßstabsgetreu nebeneinander." : "Four planets, drawn to scale.";
     goal = de ? "Du kannst die vier Planeten der Größe nach ordnen." : "You can rank the four planets by size.";
-    ask = de ? "Vier Planeten. Was schätzt du: Welcher ist am größten?" : "Four planets. Your guess: which one is the largest?";
+    ask = de ? "Vier Planeten, hier alle gleich groß gezeichnet. Was schätzt du: Welcher ist am größten?" : "Four planets, all drawn the same size here. Your guess: which one is the largest?";
     guess = de ? "Welcher Planet ist am größten?" : "Which planet is the largest?";
     step = (i) => (de ? `${L(items[i])}: rund ${shown[i]} Durchmesser` : `${L(items[i])}: about ${shown[i]} across`);
     last = de ? `Am größten: ${L(items[top])} – Durchmesser rund ${k}-mal so groß wie beim kleinsten hier (${L(items[low])}). Die Kreise sind maßstabsgetreu.` : `Largest: ${L(items[top])} – about ${k} times the diameter of the smallest here (${L(items[low])}). The circles are to scale.`;
   }
-  const texts = [ask, ...items.map((_, i) => step(i)), last];
+  // the smallest first, so it stays open to the end which one is the largest (the scene reveals them in the same order)
+  const order = items.map((_, i) => i).sort((a, b) => values[a] - values[b] || a - b);
+  const texts = [ask, ...order.map(step), last];
   const steps = texts.map((text, i) => ({ text, seconds: Math.round(Math.max(TIMING.minStep, SECONDS[i] * TIMING.pace) * 10) / 10 }));
   return {
     id: row.id, categoryId: row.kind === "planet" ? "science" : "earth", minAge: 10, difficulty: 2,
     scene: "compare", renderer: "svg-scene", fallback: null, title, summary, goal,
-    labels: [...items.map((i) => L(i)), ...shown],
+    labels: [...items.map((i) => L(i)), ...shown, `${k} ×`],
     steps, seconds: Math.round(steps.reduce((n, s) => n + s.seconds, 0)), motion: 1,
     predict: { step: 1, question: guess, options: items.map((i) => L(i)), correct: top },
     sources: items.map((i) => ({ name: `Wikidata: ${L(i.sub ?? i)}`, url: `https://www.wikidata.org/wiki/${i.qid}` })),
     quizId: null, verification: "ai_checked",
-    compare: { shape: row.kind === "area" ? "square" : row.kind === "peak" ? "peak" : "disc", values },
+    compare: { shape: row.kind === "area" ? "square" : row.kind === "peak" ? "peak" : "disc", values, ...(row.kind === "area" ? { isos: items.map((i) => i.iso!) } : {}) },
     countries: row.countries,
   };
 }

@@ -1,7 +1,7 @@
 // Size comparisons for the explainer player (scene "compare"): four things drawn to scale side by side – country areas,
 // the highest points of countries, planet diameters. Numbers from Wikidata (CC0), every item linked as a source.
 // Output: content/compare.json (compact rows; texts are built in lib/compare.ts), shipped with the app.
-//   node scripts/content/compare.mjs
+//   node scripts/content/compare.mjs   (then node scripts/build-outlines.mjs for the country outlines)
 //
 // Quality rules: only best-rank values in the expected unit, exactly one value per item (or values within 1 %),
 // only countries on exactly one continent, no disputed territories, no two items with the same mountain, and the
@@ -115,7 +115,7 @@ for (const e of known) {
   const set = partners(e, known.filter((x) => x.cont === e.cont), (x) => x.area, 25, r);
   if (!set) continue;
   rows.push({ id: `cmp-area-${e.id}`, kind: "area", cont: e.cont, focus: { de: e.de, en: e.en }, countries: [e.iso],
-    items: mixed(set, r).map((x) => ({ de: x.de, en: x.en, value: x.area, qid: x.id })) });
+    items: mixed(set, r).map((x) => ({ de: x.de, en: x.en, value: x.area, qid: x.id, iso: x.iso })) });
 }
 const tops = await peaks();
 const climbers = known.filter((e) => tops.has(e.id)).map((e) => ({ ...e, peak: tops.get(e.id) }));

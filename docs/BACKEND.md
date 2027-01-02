@@ -1553,3 +1553,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Anlass**: Hinweis #35 – die Grafik „Blick ins Innere: das Ohr“ wirkte sehr unrealistisch. Der Betreiber hat „neu zeichnen“ gewählt.
 - **Änderung** (`components/viz/reveal/scenes.tsx`, `ear`): natürliche Ohrmuschel, in beiden Ansichten gleich; außen Haut und Haaransatz; innen Haut, Unterhautgewebe und Knochen, gebogener Gehörgang, schräges Trommelfell, erkennbare Form von Hammer, Amboss und Steigbügel, drei Bogengänge, gewundene Hörschnecke. Der Steigbügel sitzt jetzt am Innenohr, wie es der Text sagt. Die Ohrtrompete führt nach innen statt nach außen.
 - Beschriftungen in `content/visuals.json` an die neue Zeichnung angepasst, Texte unverändert. Keine Datenbank-Änderung.
+
+## 182. Größenvergleiche neu, Grafiken im Feed abwechslungsreicher (2.1.2027)
+
+- **Anlass**: Hinweise #38, #39 und #42 (Flächen- und Bergvergleiche wirken langweilig) und #41 (Grafik „Zinseszins“ kommt viel zu oft).
+- **Größenvergleiche** (`components/anim/Compare.tsx`, vorher in `scenes.tsx`; alle 234): Erst schätzen, alles gleich groß gezeichnet. Dann bekommt eines nach dem anderen seine wahre Größe, das kleinste zuerst, damit die Antwort bis zum Schluss offen bleibt. Zum Schluss liegen die Länder im selben Maßstab übereinander, der niedrigste Berg stapelt sich am höchsten hoch, der kleinste Planet reiht sich über den größten.
+- **Länder als echte Umrisse** statt Quadrate: `public/map/outlines.json` (145 KB, wird erst bei Bedarf geladen), gebaut mit `scripts/build-outlines.mjs` aus Natural Earth 1:50 Mio. (gemeinfrei), flächentreu je Land. Die Größe richtet sich nach der angegebenen Fläche. Krim zur Ukraine, Somaliland zu Somalia, Nordzypern zu Zypern, Marokko bis 27°40′ N. Weit entfernte kleine Teile fehlen in der Zeichnung. Zwei Vergleiche mit den Komoren zeigen weiter Quadrate (gezeichnete und angegebene Fläche passen dort nicht zusammen).
+- `content/compare.json`: ISO-Code je Land ergänzt, Zahlen unverändert.
+- **Grafiken im Feed** (`lib/feed.ts`): Die 23 interaktiven Grafiken kamen immer in der Reihenfolge der Datei, „Zinseszins“ als erste – auf jedem neuen Gerät wieder. Jetzt ist die Reihenfolge bei jedem Besuch neu, und eine gesehene Grafik pausiert 14 Tage (`VISUAL_REST`). Unter „Interaktiv“ bleiben alle erreichbar.
+- Keine Datenbank-Änderung. Tests: `tests/compare.test.ts`, `tests/feed.test.ts`.
