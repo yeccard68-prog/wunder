@@ -1538,3 +1538,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: Murmeltiertag (schon `cu144`), Fluor (schon `ns41`, `t67`, `t226`), Kaurigeld (schon `e59`), Souffleur (schon `b244`, `b277`), Weltraumlift (schon `ws150`).
 - **Stand**: 4.567 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-12.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit b1887d7, live seit 05:12 Uhr (2.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.567 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
+
+## 180. 42 Fragen aus allen 14 Bereichen, dreizehnte Runde (2.1.2027)
+
+- **Was**: neue Wissensfragen, je drei in jedem der 14 Bereiche. Tiere `ti314`–`ti316`: Zwergflusspferd, Zitterrochen, Austernfischer. Natur `eg253`–`eg255`: Kurkuma, Weißdorn, Enzian. Geschichte `hg211`–`hg213`: Katakomben, Mundschenk, Zofe. Kultur `cu244`–`cu246`: Skyr, Bouillabaisse, Pesto und Ratatouille. Kunst `kn291`–`kn293`: Kanzel, Orangerie, Stupa. Musik `mk288`–`mk290`: Heckelphon, Surfmusik, Belcanto. Wirtschaft `e283`–`e285`: Dispositionskredit, Kunstmarkt, Steueroase. Unternehmen `b308`–`b310`: Küchenchef, Hundetrainer, Augenoptiker. Wissenschaft `ns232`–`ns234`: Rhenium, Koevolution, Riechzellen. Technik `t250`–`t252`: Nagelknipser, Raddampfer, Stirnlampe. Weltraum `ws292`–`ws294`: Tethys, Katzenaugennebel, Epsilon Eridani. Mathematik `m264`–`m266`: magischer Würfel, Kombinatorik, Standardabweichung. Sprache `l287`–`l289`: Berbersprachen, Yoruba, Schottisch-Gälisch. Sport `sp302`–`sp304`: Berglauf, Hot-Spot-Kameras im Cricket, Racquetball.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 42 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: der „Blutschweiß“ der Flusspferde (schon `ti61`), die Lohntüte (schon `b192`), Hawk-Eye als eigene Frage (schon `sp93`), Hurling und Shinty (Hurling schon `sp79`).
+- **Stand**: 4.609 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-13.json`, die Datenbank holt sie nach dem Deploy selbst ab.
