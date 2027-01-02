@@ -1512,3 +1512,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: die Milchquote (der Butterberg steht schon in `e208`), die Titanenwurz (schon `eg147`), der Name des Mate-Tees (schon `cu137`).
 - **Stand**: 4.447 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-10.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit 232c2ee, live seit 01:27 Uhr (2.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.447 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
+
+## 177. 60 Fragen aus allen 14 Bereichen, elfte Runde (2.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf bei Tieren, Natur, Geschichte und Kultur, je vier in den anderen zehn Bereichen. Tiere `ti304`–`ti308`: Chinchillas, Gangesgavial, See-Elefanten, Florfliegen, Kampfläufer. Natur `eg243`–`eg247`: Kakaobaum, Queller, Regenbaum, Judasohr, Olivenbaum. Geschichte `hg201`–`hg205`: Vestalinnen, Saturnalien, Chinampas, Schönheitspflästerchen, Morgengabe. Kultur `cu234`–`cu238`: Pelmeni, Konfetti, Melone (Hut), Smoking, Injera. Kunst `kn283`–`kn286`: Seladon, Trulli, Drehbühne, Diatretglas. Musik `mk280`–`mk283`: Potpourri, Nagelgeige, Plattenhüllen, Sarabande. Wirtschaft `e275`–`e278`: Mängelexemplar, Flaschenpfand in Schweden, Wirtschaftswunder, Factory-Outlet-Center. Unternehmen `b300`–`b303`: Kaltmamsell, Geräuschemacher, Besenbinder, Sommerloch. Wissenschaft `ns224`–`ns227`: Astaxanthin, Hafnium, Niob, Rubidium. Technik `t242`–`t245`: Gegensprechanlage, Endoskop, Fertighaus, Spiegelkugel. Weltraum `ws284`–`ws287`: Hoags Objekt, Lunar Reconnaissance Orbiter, Psyche, Quaoar. Mathematik `m256`–`m259`: Hamiltonkreis, Orthodrome, harmonische Reihe, Polarkoordinaten. Sprache `l279`–`l282`: Koptisch, Nordfriesisch, Interlingua, Ladino. Sport `sp294`–`sp297`: Flossenschwimmen, Sitzvolleyball, Agility, Skibob.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: Linearschrift B (schon `hg36`, `l220`, `hg168`), Falschgeld (schon `e110`, `e197`), der Modus (schon `m7`), Tifinagh (schon `l269`).
+- **Stand**: 4.507 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-11.json`, die Datenbank holt sie nach dem Deploy selbst ab.
