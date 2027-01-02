@@ -6279,5 +6279,178 @@
         "detail": "In ancient Rome urine was a raw material for tanners and launderers. Emperor Vespasian taxed the public latrines. He is said to have defended it to his son Titus by holding money from the first takings under his nose and asking whether the smell bothered him."
       }
     }
+  },
+  {
+    "id": "f-plimpton-tripel",
+    "category_id": "math",
+    "area": "numbers",
+    "min_age": 10,
+    "text": "Eine babylonische Tontafel aus dem 18. Jahrhundert v. Chr. listet schon pythagoreische Zahlentripel auf.",
+    "detail": "Die Tafel „Plimpton 322“ stammt aus der Stadt Larsa im heutigen Irak und wird an der Columbia University aufbewahrt. Dass die Zahlen solche Tripel sind, fand Otto Neugebauer 1945 heraus.",
+    "sources": [
+      {
+        "name": "Wikipedia: Plimpton 322",
+        "url": "https://de.wikipedia.org/wiki/Plimpton_322"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-02T12:00:00Z",
+    "translations": {
+      "en": {
+        "text": "A Babylonian clay tablet from the 18th century BC already lists Pythagorean triples.",
+        "detail": "The tablet known as Plimpton 322 comes from the city of Larsa in present-day Iraq and is kept at Columbia University. Otto Neugebauer discovered in 1945 that its numbers are such triples."
+      }
+    }
+  },
+  {
+    "id": "f-volleyball-mintonette",
+    "category_id": "sport",
+    "area": "sport",
+    "min_age": 10,
+    "text": "Volleyball hieß anfangs „Mintonette“.",
+    "detail": "Der Sportlehrer William G. Morgan stellte das Spiel Anfang 1896 vor. Er suchte eine sanfte Alternative zum Basketball, ohne harten Körperkontakt.",
+    "sources": [
+      {
+        "name": "Wikipedia: Volleyball",
+        "url": "https://de.wikipedia.org/wiki/Volleyball"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-02T11:50:00Z",
+    "translations": {
+      "en": {
+        "text": "Volleyball was first called “Mintonette”.",
+        "detail": "The physical education teacher William G. Morgan presented the game in early 1896. He was looking for a gentle alternative to basketball, without rough physical contact."
+      }
+    },
+    "quiz": "truth"
+  },
+  {
+    "id": "f-frisbee-kuchenform",
+    "category_id": "sport",
+    "area": "sport",
+    "min_age": 10,
+    "text": "Der Name „Frisbee“ geht auf eine Kuchenbäckerei zurück.",
+    "detail": "Die „Frisbie Pie Company“ in Bridgeport (USA) verkaufte Torten in runden Formen. In den 1940er Jahren begannen Kinder, mit den weggeworfenen Formen zu spielen.",
+    "sources": [
+      {
+        "name": "Wikipedia: Frisbee",
+        "url": "https://de.wikipedia.org/wiki/Frisbee"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-02T11:40:00Z",
+    "translations": {
+      "en": {
+        "text": "The name “Frisbee” goes back to a pie bakery.",
+        "detail": "The Frisbie Pie Company in Bridgeport, USA, sold pies in round tins. In the 1940s children started playing with the discarded tins."
+      }
+    },
+    "quiz": "truth"
+  },
+  {
+    "id": "f-merkurtag",
+    "category_id": "space",
+    "area": "space",
+    "min_age": 10,
+    "text": "Auf dem Merkur dauert ein Tag von Sonnenaufgang zu Sonnenaufgang so lange wie zwei Merkurjahre.",
+    "detail": "Ein Umlauf um die Sonne dauert knapp 88 Tage. Von einem Sonnenaufgang zum nächsten vergehen dagegen rund 176 Erdentage.",
+    "sources": [
+      {
+        "name": "Wikipedia: Merkur (Planet)",
+        "url": "https://de.wikipedia.org/wiki/Merkur_(Planet)"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-02T11:30:00Z",
+    "translations": {
+      "en": {
+        "text": "On Mercury, a day from one sunrise to the next lasts as long as two Mercury years.",
+        "detail": "One orbit around the Sun takes just under 88 days. From one sunrise to the next, however, about 176 Earth days pass.",
+        "figureSuffix": " Earth days"
+      }
+    },
+    "quiz": "truth",
+    "figure": {
+      "value": 176,
+      "suffix": " Erdentage"
+    }
+  },
+  {
+    "id": "f-uranus-georgsstern",
+    "category_id": "space",
+    "area": "space",
+    "min_age": 10,
+    "text": "Der Uranus sollte nach dem Willen seines Entdeckers „Georgs Stern“ heißen.",
+    "detail": "Wilhelm Herschel wollte damit den englischen König Georg III. ehren. Der Name Uranus, den Bode vorgeschlagen hatte, setzte sich erst gegen 1850 durch.",
+    "sources": [
+      {
+        "name": "Wikipedia: Uranus (Planet)",
+        "url": "https://de.wikipedia.org/wiki/Uranus_(Planet)"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-02T11:20:00Z",
+    "translations": {
+      "en": {
+        "text": "The man who discovered Uranus wanted it to be called “George's Star”.",
+        "detail": "William Herschel meant to honour the English King George III. The name Uranus, suggested by Bode, only became established around 1850."
+      }
+    }
+  },
+  {
+    "id": "f-glueckskeks-japan",
+    "category_id": "culture",
+    "area": "history",
+    "min_age": 10,
+    "text": "Glückskekse stammen ursprünglich nicht aus China, sondern aus Japan.",
+    "detail": "Japanische Texte erwähnen sie schon Jahrzehnte, bevor Einwanderer sie an die amerikanische Westküste brachten. In ihrer heutigen Form tauchten sie dort Anfang des 20. Jahrhunderts auf.",
+    "sources": [
+      {
+        "name": "Wikipedia: Glückskeks",
+        "url": "https://de.wikipedia.org/wiki/Glückskeks"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-02T11:10:00Z",
+    "translations": {
+      "en": {
+        "text": "Fortune cookies originally come from Japan, not China.",
+        "detail": "Japanese writings mention them decades before immigrants brought them to the American West Coast. In their present form they appeared there in the early 20th century.",
+        "myth": "Fortune cookies originally come from China."
+      }
+    },
+    "quiz": "myth",
+    "myth": "Glückskekse stammen ursprünglich aus China."
+  },
+  {
+    "id": "f-pizza-hawaii-kanada",
+    "category_id": "culture",
+    "area": "food",
+    "min_age": 10,
+    "text": "Die Pizza Hawaii wurde nicht auf Hawaii erfunden, sondern in Kanada.",
+    "detail": "Der griechische Gastronom Sam Panopoulos kam 1962 in Chatham in der Provinz Ontario auf die Idee: Schinken, Ananas und Käse auf Tomatensauce.",
+    "sources": [
+      {
+        "name": "Wikipedia: Pizza Hawaii",
+        "url": "https://de.wikipedia.org/wiki/Pizza_Hawaii"
+      }
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "created_at": "2027-01-02T11:00:00Z",
+    "translations": {
+      "en": {
+        "text": "Hawaiian pizza was not invented in Hawaii but in Canada.",
+        "detail": "The Greek restaurateur Sam Panopoulos came up with it in 1962 in Chatham, Ontario: ham, pineapple and cheese on tomato sauce."
+      }
+    },
+    "quiz": "truth"
   }
 ]
