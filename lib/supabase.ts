@@ -2,7 +2,8 @@
 // Without the two public env vars the app runs in clearly labelled demo mode instead.
 import { createClient, type SupabaseClient, type User } from "@supabase/supabase-js";
 import type { AnswerKey, FormatResponse } from "./formats";
-import { buildContent, toItem, type QuestionRow, type VideoRow } from "./content";
+import { toItem, type QuestionRow } from "./content";
+import type { Source, Table } from "./content-sync";
 import type { Item } from "./types";
 import type { ChatList, ChatMessage, ChatReason, ChatPlace } from "./chat";
 import type { BotLevel, DuelAnswerResult, DuelQuestion, DuelSummary, DuelView } from "./duel";
@@ -37,16 +38,34 @@ async function allRows<T>(page: (from: number, to: number) => PromiseLike<{ data
   }
 }
 
-const QUESTION_COLUMNS = "id, kind, category_id, question, options, difficulty, source_name, source_url, verification_status, show_in_feed, created_at, like_count, min_age, max_age, translations, hints, countries, image_url, image_credit, image_source";
-
-/** The hand-made cards and clips – loaded in full at app start. Generated cards come in portions (fetchGenerated). */
-export async function fetchContent() {
-  const [questions, videos] = await Promise.all([
-    allRows<QuestionRow>((from, to) => db().from("questions").select(QUESTION_COLUMNS).eq("status", "published").eq("origin", "editorial").order("created_at", { ascending: false }).order("id").range(from, to)),
-    allRows<VideoRow>((from, to) => db().from("videos").select("id, category_id, title, hook, description, video_url, thumbnail_url, duration_seconds, has_audio, captions, creator_name, sources, published_at, tags, quiz_question_id, verification_status, like_count, min_age, start_seconds, end_seconds, license, translations").eq("status", "published").order("published_at", { ascending: false }).order("id").range(from, to)),
-  ]);
-  return buildContent(questions, videos);
-}
+const COLUMNS: Record<Table, string> = {
+  questions: "id, kind, category_id, question, options, difficulty, source_name, source_url, verification_status, show_in_feed, created_at, like_count, min_age, max_age, translations, hints, countries, image_url, image_credit, image_source, updated_at",
+  videos: "id, category_id, title, hook, description, video_url, thumbnail_url, duration_seconds, has_audio, captions, creator_name, sources, published_at, tags, quiz_question_id, verification_status, like_count, min_age, start_seconds, end_seconds, license, translations, updated_at",
+};
+type Rows = Awaited<ReturnType<Source["page"]>>;
+const published = (table: Table, columns: string, count?: { count: "exact"; head: true }) => {
+  const q = db().from(table).select(columns, count).eq("status", "published");
+  return table === "questions" ? q.eq("origin", "editorial") : q;
+};
+/**
+ * The hand-made cards and clips. The app keeps a copy on the device and asks only for what has changed since
+ * (lib/content-sync.ts). Generated cards come in portions (fetchGenerated).
+ */
+export const contentSource: Source = {
+  columns: `${COLUMNS.questions} | ${COLUMNS.videos}`,
+  async count(table) {
+    const { count, error } = await published(table, "id", { count: "exact", head: true });
+    if (error || count === null) throw error ?? new Error("Failed to fetch");
+    return count;
+  },
+  async page(table, from, size) {
+    const { data, error } = await published(table, COLUMNS[table]).order(table === "questions" ? "created_at" : "published_at", { ascending: false }).order("id").range(from, from + size - 1);
+    if (error) throw error;
+    return (data ?? []) as unknown as Rows;
+  },
+  changed: (table, since) => allRows((from, to) => published(table, COLUMNS[table]).gt("updated_at", since).order("updated_at").order("id").range(from, to)),
+  ids: async (table) => (await allRows<{ id: string }>((from, to) => published(table, "id").order("id").range(from, to))).map((r) => r.id),
+};
 
 /**
  * A random portion of generated cards (e.g. from Wikidata) for the feed: the learner's topics first, cards about their
@@ -59,6 +78,21 @@ export async function fetchGenerated(p: { categories: string[]; region: string |
 }
 
 // ---------- session ----------
+/**
+ * The account this device is signed in to, read at once without asking the server; null: none, not readable, or about
+ * to change because the page was opened with a sign-in link. supabase-js keeps the session in localStorage under this name.
+ */
+export function storedUser(): { id: string; email: string | null; isGuest: boolean } | null {
+  try {
+    if (/[#&]access_token=/.test(window.location.hash)) return null;
+    const raw = url && window.localStorage.getItem(`sb-${new URL(url).hostname.split(".")[0]}-auth-token`);
+    const user = raw ? (JSON.parse(raw) as { user?: User }).user : null;
+    return user?.id ? { id: user.id, email: user.email || null, isGuest: !!user.is_anonymous } : null;
+  } catch {
+    return null;
+  }
+}
+
 /** Returns the signed-in user; creates a guest (anonymous) account on first launch. */
 export async function ensureUser(): Promise<User> {
   const { data, error } = await db().auth.getSession();

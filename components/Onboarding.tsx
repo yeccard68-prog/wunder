@@ -8,6 +8,7 @@ import { OFFERED_AGE_BANDS, ageAllowed } from "@/lib/content";
 import { goalQuestions } from "@/lib/gamification";
 import { LOCALES } from "@/lib/i18n";
 import { nameAllowed } from "@/lib/names";
+import { STAGE } from "@/lib/stage";
 import { useStore, useT } from "@/lib/store";
 import { HEARD_FROM, type AgeBand, type HeardFrom, type Motivation } from "@/lib/types";
 import Account from "./Account";
@@ -132,6 +133,7 @@ export default function Onboarding() {
         ) : (
           <p className="mt-3 text-center text-xs text-muted">{t("Demo-Modus · Beispieldaten, nichts wird übertragen")}</p>
         )}
+        {STAGE === "test" && <p className="mt-1 text-center text-xs font-semibold text-accent">{t("Testumgebung – getrennt von der echten App")}</p>}
         <Sheet open={signIn} onClose={() => setSignIn(false)} title={t("Anmelden")}>
           <div className="pb-2">
             <Account initialMode="signin" />

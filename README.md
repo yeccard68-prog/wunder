@@ -11,14 +11,19 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-- Mit `.env.local` (siehe `.env.example`): **Live-Modus** gegen Supabase.
-- Ohne `.env.local`: **Demo-Modus** mit Beispieldaten, in der App als solcher gekennzeichnet.
+- `npm run dev`: gegen die **Testdatenbank** (öffentliche Werte in `.env.development`), in der App mit „Test“ gekennzeichnet.
+- `npm run dev:demo`: **Demo-Modus** ohne Datenbank, mit Beispieldaten.
+- Eine eigene `.env.local` (siehe `.env.example`) hat Vorrang vor der Testdatenbank und wird normalerweise nicht gebraucht.
+
+Mitarbeiten, Testumgebung und live stellen: **[docs/MITMACHEN.md](docs/MITMACHEN.md)**.
 
 ## Befehle
 
 | Befehl | Zweck |
 |---|---|
-| `npm test` | 27 Tests (Datensatz, Import, XP, Streak, Ranking) |
+| `npm test` | alle Logik-Tests |
+| `npm run test:e2e` | Browser-Tests (Handy und Desktop) |
+| `npm run test-db` | Stand der Testdatenbank |
 | `npm run typecheck` / `npm run build` | TypeScript / Produktions-Build nach `out/` |
 | `npm run content:check` | Inhalte in `content/*.json` prüfen |
 | `npm run content:import [-- --update]` | Import-SQL nach `supabase/seed/content.sql` schreiben |

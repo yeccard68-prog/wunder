@@ -44,9 +44,12 @@ scripts/clips/.tmp/
 
 # keep the template, never the real values
 !.env.example
+# public values of the test environment, read by "npm run dev"
+!.env.development
 
 scripts/clips/.cache/
 out-e2e/
+out-live/
 test-results/
 playwright-report/
 

@@ -56,5 +56,3 @@ export function recentAccuracy(state: UserState, last = 8): number | null {
   if (recent.length < 4) return null;
   return recent.filter((a) => a.correct).length / recent.length;
 }
-
-export const PAUSE_AFTER = 40;

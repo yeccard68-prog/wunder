@@ -12,11 +12,11 @@ Next.js (statischer Export, React, Tailwind)  ── später verpackt mit Capaci
 Supabase: Auth (Gast + E-Mail) · PostgreSQL mit Row Level Security · RPC-Funktionen
 ```
 
-Zwei getrennte Betriebsarten, die nie gemischt werden:
+Zwei getrennte Betriebsarten, die nie gemischt werden. „Live“ gibt es zweimal, mit der echten und mit der Testdatenbank (Abschnitt 183):
 
 | | Live | Demo |
 |---|---|---|
-| Aktiv wenn | `.env.local` enthält URL + Publishable Key | keine Backend-Konfiguration |
+| Aktiv wenn | beim Bauen sind URL + Publishable Key gesetzt | keine Backend-Konfiguration |
 | Inhalte | aus der Datenbank (ohne Lösungen) | `content/*.json` aus dem App-Paket |
 | Antworten prüfen | Server (`submit_answer`) | lokal |
 | Fortschritt | Server; Gerät hält nur eine Kopie | nur `localStorage` |
@@ -1547,6 +1547,7 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: der „Blutschweiß“ der Flusspferde (schon `ti61`), die Lohntüte (schon `b192`), Hawk-Eye als eigene Frage (schon `sp93`), Hurling und Shinty (Hurling schon `sp79`).
 - **Stand**: 4.609 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-13.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit f53a5c3, live seit 05:28 Uhr (2.1.2027). Danach 42 Fragen und 42 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.609 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
 
 ## 181. Das Ohr neu gezeichnet (2.1.2027)
 
@@ -1562,3 +1563,27 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - `content/compare.json`: ISO-Code je Land ergänzt, Zahlen unverändert.
 - **Grafiken im Feed** (`lib/feed.ts`): Die 23 interaktiven Grafiken kamen immer in der Reihenfolge der Datei, „Zinseszins“ als erste – auf jedem neuen Gerät wieder. Jetzt ist die Reihenfolge bei jedem Besuch neu, und eine gesehene Grafik pausiert 14 Tage (`VISUAL_REST`). Unter „Interaktiv“ bleiben alle erreichbar.
 - Keine Datenbank-Änderung. Tests: `tests/compare.test.ts`, `tests/feed.test.ts`.
+
+## 183. Testumgebung und zweiter Entwickler (2.1.2027)
+
+- **Aufbau**: Live = Zweig `main`, Datenbank `wunder`. Test = Zweig `test`, Datenbank `wunder-test` (ID `jqwjehcwfmrjvzhzkbnb`, Frankfurt, kostenlos), eigenes Vercel-Projekt `wunder-test`. Ablauf für alle: `docs/MITMACHEN.md`, Regeln für Claude: `CLAUDE.md`.
+- **Warum nicht `umbau` als Testzweig**: Die täglichen Routinen schieben `umbau` vollständig nach `main`. Ungeprüftes wäre am nächsten Morgen live. `umbau` bleibt deshalb immer gleich `main`.
+- **Testdatenbank** (`supabase/test-environment/sync.sql`, nur dort, der Anfang der Datei bricht in der Live-Datenbank ab): fragt alle fünf Minuten GitHub nach dem neuesten Stand von `test`, wendet neue Migrationen an, lädt geänderte Inhalte und prüft danach Zugriffs- und Punkteregeln. Stand und Fehler: `npm run test-db`. Keine echten Nutzerdaten.
+- **Abgleich beim Anlegen**: Spalten, Regeln, Trigger, Rechte, Bedingungen und Indizes gleich wie live; vier Funktionen unterscheiden sich nur in Kommentaren; 78 von 78 Prüfungen bestanden.
+- **Trennung**: Die Sicherheitsregeln der Seiten (`vercel.json`) erlauben jeder Seite nur ihre eigene Datenbank; die Testseite ist für Suchmaschinen gesperrt. `scripts/vercel-ignore.mjs`: Live baut nur `main`, Test nur `test` (Projekt-Einstellung `WUNDER_STAGE=test`). Alles außer der Live-Datenbank trägt ein sichtbares „Test“ (`lib/stage.ts`). Geprüft in `tests/stage.test.ts`.
+- **Live fließt nach Test zurück**: `.github/workflows/test-follows-live.yml` führt jeden neuen Stand von `main` in `test` ein.
+
+## 184. Schneller Start: erst das Gespeicherte, dann Neues (2.1.2027)
+
+- **Vorher** lud jeder Start alle Fragen neu, bevor etwas erschien (rund 1 MB in zehn Abrufen nacheinander).
+- **Jetzt** liegen Inhalte auf dem Gerät (`lib/content-cache.ts`, IndexedDB). Die App zeigt sie sofort und holt im Hintergrund nur Geändertes (`lib/content-sync.ts`): Zeilen mit neuerem Änderungsdatum, mit zehn Minuten Überlappung; stimmt die Anzahl nicht, zusätzlich die Liste der Kennungen, damit Zurückgezogenes verschwindet. Was schon auf dem Bildschirm steht, springt nicht.
+- **Beim ersten Start** kommen die Seiten zu 500 Fragen gleichzeitig: 858 statt 2.863 ms (von einem PC gemessen, nicht auf einem Handy).
+- Antworten bleiben auf dem Server; gespeichert werden nur öffentliche Inhalte. Ohne Netz erscheint der Hinweis sofort. Abmelden und Kontolöschung räumen den Kontostand weg.
+- Tests: `tests/start.test.ts`, `e2e/live/start.spec.ts` (gegen ein nachgebautes Backend).
+
+## 185. Zeit im Blick: Info alle 15 Minuten und App-Timer (2.1.2027)
+
+- **Info**: Nach je 15 Minuten Nutzung am Tag ein Blatt mit Minuten, Antworten und Serie; weiter, Pause oder Timer stellen. Nie während eines Spiels oder einer Quizrunde (`lib/busy.ts`), nie über einem anderen Blatt.
+- **App-Timer** (Profil → Einstellungen): 15 bis 120 Minuten am Tag. Restzeit im Kopf, kurze Meldung fünf Minuten vorher, danach ein ganzer Bildschirm: Schluss für heute, 5 oder 15 Minuten mehr, heute ohne Timer.
+- **Gezählt** wird nur, wenn die App sichtbar ist und in den letzten drei Minuten etwas berührt wurde. Alles bleibt auf dem Gerät (`lib/screentime.ts`), nichts geht an den Server; je Gerät zählt es getrennt.
+- Ersetzt die frühere Pausenkarte im Feed. Keine Datenbank-Änderung. Tests: `tests/screentime.test.ts`, `e2e/timer.spec.ts`.

@@ -10,6 +10,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { Button, tint } from "@/components/ui";
+import { useBusy } from "@/lib/busy";
 import { today } from "@/lib/gamification";
 import { gameOfDay, gameState, levelOf, recordResult, resultKey, type Game, type GameId } from "@/lib/games";
 import { useStore, useT } from "@/lib/store";
@@ -66,6 +67,7 @@ export function useRun(game: Game) {
   const [result, setResult] = useState<Result | null>(null);
   const [armed, setArmed] = useState(false); // the result's buttons wait a moment: a tap that ended the game must not start the next
   const running = phase === "countdown" || phase === "play";
+  useBusy(running);
 
   const start = () => {
     setRun(run + 1);

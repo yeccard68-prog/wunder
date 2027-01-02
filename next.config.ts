@@ -4,7 +4,8 @@ import type { NextConfig } from "next";
 // into an Android app (see README "Android / Google Play").
 const nextConfig: NextConfig = {
   output: "export",
-  distDir: process.env.E2E ? "out-e2e" : undefined, // browser tests build the demo variant into their own folder
+  // browser tests build into folders of their own: the demo variant, and ("live") one that talks to a made-up backend
+  distDir: process.env.E2E === "live" ? "out-live" : process.env.E2E ? "out-e2e" : undefined,
   images: { unoptimized: true },
   trailingSlash: true,
   allowedDevOrigins: ["127.0.0.1", "192.168.*.*"], // test on phone via LAN

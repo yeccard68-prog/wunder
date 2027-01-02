@@ -215,6 +215,8 @@ export default function LegalPage() {
           <li>{t("Gruppen und Chat (nur ab 16): Gruppenname, Mitglieder, Ergebnisse der Gruppenrunden und Chatnachrichten mit Zeitpunkt. Andere sehen deinen Anzeigenamen (bei privatem Profil oder unter 16 nicht). Chatnachrichten werden nach 90 Tagen gelöscht; gemeldete Nachrichten prüft die Redaktion.")}</li>
           <li>{t("Nur auf deinem Gerät, nie auf dem Server: was du im Feed wie lange angesehen hast – damit Themen passen und du dieselben Inhalte möglichst spät wieder siehst.")}</li>
           <li>{t("Ergebnisse der Minispiele bleiben nur auf deinem Gerät.")}</li>
+          <li>{t("Nur auf deinem Gerät: wie lange du die App am Tag benutzt und dein App-Timer.")}</li>
+          <li>{t("Eine Kopie der Fragen und Clip-Beschreibungen auf deinem Gerät, damit die App sofort startet. Sie enthält nichts über dich.")}</li>
           <li>{t("Sprachreise: welche Lektionen du geschafft hast und wann welches Wort wiederkommt, damit du auf jedem Gerät weiterlernen kannst. Was du eintippst, wird nicht gespeichert. Vorgelesen wird mit der Stimme deines Geräts, ohne Übertragung.")}</li>
           <li>{t("Nutzungsstatistik nur, wenn du sie im Profil einschaltest. Erfasst wird, welcher Inhalt geöffnet oder abgeschlossen wurde, kein freier Text, kein Standort, keine Gerätedaten.")}</li>
           <li>{showsAffiliate(state.ageBand) ? t("Keine Werbe-Tracker, kein Verkauf von Daten. Einzige Werbung sind gekennzeichnete Affiliate-Links bei den Büchern (siehe unten).") : t("Keine Werbung, keine Werbe-Tracker, kein Verkauf von Daten.")}</li>

@@ -9,7 +9,9 @@ import { liveStreak } from "@/lib/gamification";
 import { setAnalytics } from "@/lib/analytics";
 import { reportReady, setupNative } from "@/lib/native";
 import { isChild } from "@/lib/content";
+import { STAGE } from "@/lib/stage";
 import Onboarding from "./Onboarding";
+import ScreenTimeWatch, { TimerChip, TimerSheet } from "./ScreenTime";
 import { ageAllowed } from "@/lib/content";
 import { Button, Skeleton, Wordmark } from "./ui";
 
@@ -42,6 +44,7 @@ export default function Shell({ children }: { children: ReactNode }) {
   const t = useT();
   const { toasts, ready, state, status, error, retry, stale, auth } = useStore();
   const online = useOnline();
+  const [timer, setTimer] = useState(false);
   // usage events only with consent, only with a real account, never for children
   useEffect(() => {
     if (ready) reportReady(state.onboarded ? "app" : "onboarding");
@@ -79,8 +82,16 @@ export default function Shell({ children }: { children: ReactNode }) {
   return (
     <div className={`mx-auto flex max-w-md flex-col ${feed ? "h-dvh" : "min-h-dvh"}`}>
       {!immersive && <header className="sticky top-0 z-20 flex items-center justify-between bg-bg/85 px-5 pb-2.5 pt-[max(env(safe-area-inset-top),14px)] backdrop-blur-md">
-        <Wordmark className="text-2xl" />
-        <div className="flex items-center gap-2 text-sm font-semibold">
+        <span className="relative">
+          <Wordmark className="text-2xl" />
+          {STAGE === "test" && (
+            <span data-testid="stage" title={t("Testumgebung – getrennt von der echten App")} className="absolute left-0 top-full -mt-1 rounded-full bg-accent px-1.5 text-[9px] font-bold uppercase leading-[14px] tracking-wide text-white">
+              Test
+            </span>
+          )}
+        </span>
+        <div className="flex items-center gap-2 whitespace-nowrap text-sm font-semibold">
+          {ready && <TimerChip onOpen={() => setTimer(true)} />}
           <span className="tnum flex h-8 items-center gap-1 rounded-full bg-surface px-2.5 shadow-sm" title={t("Streak")}>
             <Flame size={15} className="text-accent" fill="currentColor" /> {liveStreak(state)}
           </span>
@@ -132,6 +143,9 @@ export default function Shell({ children }: { children: ReactNode }) {
           })}
         </ul>
       </nav>
+      {/* out here: inside the header a sheet could not cover the screen */}
+      {ready && <ScreenTimeWatch />}
+      <TimerSheet open={timer} onClose={() => setTimer(false)} />
     </div>
   );
 }

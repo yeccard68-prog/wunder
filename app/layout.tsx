@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { BRAND } from "@/lib/brand";
 import { Fraunces, Geist } from "next/font/google";
 import "./globals.css";
+import { STAGE } from "@/lib/stage";
 import { StoreProvider } from "@/lib/store";
 import Shell from "@/components/Shell";
 
@@ -9,7 +10,8 @@ const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", dis
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
 
 export const metadata: Metadata = {
-  title: `${BRAND.name} – ${BRAND.tagline}`,
+  title: `${STAGE === "test" ? "TEST · " : ""}${BRAND.name} – ${BRAND.tagline}`,
+  ...(STAGE === "live" ? {} : { robots: { index: false, follow: false } }), // the test site is not meant for search engines
   description: "Entdecke Wissen in Sekunden: kurze Fakten, schnelle Quizfragen, Challenges mit Freunden.",
   manifest: "/manifest.json",
   icons: { icon: "/icon.svg", apple: "/icon.svg" },

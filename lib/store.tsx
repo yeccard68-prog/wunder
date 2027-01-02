@@ -3,7 +3,10 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { evaluate, type FormatResponse } from "./formats";
 import type { AgeBand, AnswerContext, AnswerRecord, AnswerResult, Item, LogEntry, UserState } from "./types";
-import { forAudience, type Clip, type Content } from "./content";
+import { blank, fromServer, fromStats, noChanges, restored } from "./account-state";
+import { buildContent, forAudience, type Clip, type Content } from "./content";
+import { readCache, writeCache } from "./content-cache";
+import { syncContent, usable, type Stored } from "./content-sync";
 import { detectLocale, translate } from "./i18n";
 import { LANGUAGE_COUNTS, XP, applyActivity, dueAt, isDue, levelInfo, newAchievements, today, weekKey, BOX_MS } from "./gamification";
 import * as api from "./supabase";
@@ -12,6 +15,7 @@ import { mergeBookState } from "./books";
 import { mergeLanguages } from "./languages";
 import { setApprovals } from "./reviews";
 import { recordView, type EntryKind } from "./engagement";
+import { forgetTime } from "./screentime";
 import { recordSeen, SEEN_MIN_SECONDS } from "./seen";
 import { withSubtopics } from "./categories";
 
@@ -22,35 +26,12 @@ const STATE_KEY = `wunder.${MODE}.state.v3`;
 /** Generated cards kept on the device at most (older portions make room for new ones). */
 const GENERATED_MAX = 600;
 const AGE_OF: Record<AgeBand, number> = { "6-9": 6, "10-12": 10, "13-15": 13, "16+": 16 };
-const CONTENT_KEY = "wunder.live.content.v1";
-
-const blank = (): UserState => ({
-  onboarded: false,
-  username: "",
-  interests: [],
-  goalMinutes: 5,
-  motivation: "discover",
-  ageBand: null,
-  xp: 0,
-  week: { key: weekKey(), xp: 0 },
-  answers: {},
-  clipStats: {},
-  comments: {},
-  books: { read: [], saved: [] },
-  likes: [],
-  saves: [],
-  hidden: [],
-  reported: [],
-  blocked: [],
-  following: [],
-  daily: { date: "", count: 0 },
-  streak: { current: 0, best: 0, lastDate: null },
-  dailyChallenge: { date: "", score: null },
-  challenges: [],
-  achievements: [],
-  log: [],
-  settings: { theme: "system", privateProfile: false, muted: true, captions: true, locale: "de" },
-});
+/** The copy of the public content on this device (lib/content-cache.ts). */
+const CONTENT_KEY = "live.content";
+/** Where it lay until January 2027 – cleared, because it took up most of what localStorage holds. */
+const OLD_CONTENT_KEY = "wunder.live.content.v1";
+/** Back in the app after this long: ask for news again. */
+const REFRESH_AFTER_MS = 30 * 60_000;
 
 function load<T>(key: string): T | null {
   try {
@@ -66,42 +47,6 @@ function save(key: string, value: unknown) {
   } catch {
     /* storage blocked – keep working in memory */
   }
-}
-
-/** Server stats → the matching fields of the local state. */
-const fromStats = (st: api.ServerStats): Partial<UserState> => ({
-  xp: st.xp,
-  week: { key: st.week_start, xp: st.week_xp },
-  streak: { current: st.streak_current, best: st.streak_best, lastDate: st.streak_last_date },
-  daily: { date: st.today, count: st.today_answered },
-  dailyChallenge: { date: st.challenge_date ?? "", score: st.challenge_score },
-});
-
-/** Full restore from the server. Device-only preferences (theme, sound, demo community) are kept. */
-function fromServer(local: UserState, s: api.ServerState): UserState {
-  const answers: Record<string, AnswerRecord> = {};
-  for (const p of s.progress)
-    answers[p.question_id] = { correct: p.last_correct, at: p.updated_at, categoryId: p.category_id, difficulty: p.difficulty, box: p.review_box, due: p.review_due, reviews: p.successful_reviews, correctIndex: p.correct_index, explanation: p.explanation };
-  const all = [...s.question_reactions.map((r) => ({ id: r.question_id, ...r })), ...s.video_progress.map((v) => ({ id: v.video_id, ...v }))];
-  const ids = (flag: "liked" | "saved" | "hidden" | "reported") => all.filter((r) => r[flag]).map((r) => r.id);
-  return {
-    ...local,
-    ...fromStats(s.stats),
-    onboarded: s.profile.onboarded,
-    username: s.profile.display_name,
-    interests: s.profile.interests,
-    goalMinutes: s.profile.goal_minutes,
-    motivation: (s.profile.motivation as UserState["motivation"]) ?? "discover",
-    ageBand: s.profile.age_band,
-    // a brand-new guest keeps the language detected on the device until onboarding saves it
-    settings: { ...local.settings, privateProfile: s.profile.is_private, locale: s.profile.onboarded ? s.profile.locale : local.settings.locale },
-    answers,
-    likes: ids("liked"),
-    saves: ids("saved"),
-    hidden: ids("hidden"),
-    reported: ids("reported"),
-    clipStats: Object.fromEntries(s.video_progress.map((v) => [v.video_id, { plays: v.plays, completed: v.completions }])),
-  };
 }
 
 const message = (e: unknown) => {
@@ -126,6 +71,7 @@ export interface AuthInfo {
 export type Launch = { mode: "review" } | { mode: "challenge"; opponentId: string };
 
 interface Store {
+  /** "ready" as soon as there is something to show – the copy on this device comes first, the server's news follow. */
   status: "loading" | "ready" | "error";
   ready: boolean;
   error: string | null;
@@ -172,7 +118,9 @@ interface Store {
 export const Ctx = createContext<Store | null>(null); // exported for tests that render a component with a given state
 
 export function StoreProvider({ children }: { children: ReactNode }) {
-  const [status, setStatus] = useState<Store["status"]>("loading");
+  // the learner's state and the content arrive separately: the onboarding needs only the first, the app both
+  const [session, setSession] = useState<Store["status"]>("loading");
+  const [loaded, setLoaded] = useState<Store["status"]>("loading");
   const [error, setError] = useState<string | null>(null);
   const [stale, setStale] = useState(false);
   const [auth, setAuth] = useState<AuthInfo>({ mode: MODE, userId: null, email: null, isGuest: true });
@@ -182,8 +130,19 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<UserState>(blank);
   const [toasts, setToasts] = useState<Toast[]>([]);
   const [launch, setLaunch] = useState<Launch | null>(null);
+  const status: Store["status"] = session !== "ready" ? session : state.onboarded ? loaded : "ready";
   const ref = useRef(state);
   const authRef = useRef(auth);
+  const sessionRef = useRef(session);
+  sessionRef.current = session;
+  const stored = useRef<Stored | null>(null); // the content as it lies on the device
+  const changes = useRef(noChanges()); // what the learner did since the app was opened (lib/account-state.ts)
+  const asked = useRef(0); // when the server was last asked for news
+  const staleRef = useRef(stale);
+  staleRef.current = stale;
+  // whose book ideas and languages here have been joined with the server's since the start. Not before that are they
+  // written back: what another device has added would be lost.
+  const joined = useRef<{ books: string | null; languages: string | null }>({ books: null, languages: null });
   // what this user sees: their language, their age level
   const { items, clips } = useMemo(() => forAudience({ ...content, items: [...content.items, ...generated] }, state.settings.locale, state.ageBand), [content, generated, state.settings.locale, state.ageBand]);
   const clipsRef = useRef(content.clips);
@@ -235,14 +194,85 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   // ---------- startup ----------
   const booting = useRef<Promise<void> | null>(null);
-  /** Never run two startups at once – a second guest account would be created. */
-  const boot = useCallback((): Promise<void> => {
-    booting.current ??= start().finally(() => (booting.current = null));
+  const again = useRef(false);
+  /** Never run two startups at once – a second guest account would be created. `onceMore`: if one is running, another follows. */
+  const boot = useCallback((onceMore = false): Promise<void> => {
+    if (booting.current) again.current ||= onceMore;
+    booting.current ??= start().finally(() => {
+      booting.current = null;
+      if (again.current) {
+        again.current = false;
+        void boot();
+      }
+    });
     return booting.current;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  const retry = useCallback(() => void boot(true), [boot]);
+  /** Signed out, or everything deleted: an empty state until the next learner is known. */
+  const forget = useCallback(() => {
+    sessionRef.current = "loading";
+    setSession("loading");
+    authRef.current = { mode: MODE, userId: null, email: null, isGuest: true };
+    setAuth(authRef.current);
+    changes.current = noChanges();
+    ref.current = blank();
+    setState(ref.current);
+  }, []);
+
+  const showContent = useCallback((s: Stored) => {
+    stored.current = s;
+    setApprovals(s.approvals ?? []); // which books, animations and visualisations an editor has approved (in exactly this version)
+    setContent(buildContent(s.questions, s.videos));
+    setLoaded("ready");
+  }, []);
+  /** News of the public content. What is on screen stays as it is when there are none. */
+  const refreshContent = useCallback(async () => {
+    const before = stored.current;
+    const [next, approvals] = await Promise.all([
+      syncContent(api.contentSource, before),
+      api.fetchApprovals().catch(() => before?.approvals ?? []), // not reachable: everything simply shows its own status
+    ]);
+    if (!next.changed && JSON.stringify(approvals) === JSON.stringify(before?.approvals ?? [])) return;
+    const s: Stored = { ...next.stored, approvals };
+    showContent(s);
+    setTimeout(() => void writeCache(CONTENT_KEY, s), 300); // after the screen has been drawn
+  }, [showContent]);
+
+  /** The learner's account and everything the server keeps for it. */
+  const refreshAccount = useCallback(async () => {
+    const user = await api.ensureUser();
+    const shown = sessionRef.current === "ready" && authRef.current.userId === user.id; // their state is on screen already
+    if (!shown) forget();
+    authRef.current = { mode: "live", userId: user.id, email: user.email || null, isGuest: !!user.is_anonymous };
+    setAuth(authRef.current);
+    const cached = load<{ userId: string; state: UserState }>(STATE_KEY);
+    const mine = cached?.userId === user.id ? restored(cached.state) : { ...blank(), settings: { ...blank().settings, locale: detectLocale() } };
+    const since = Date.now();
+    // the server's state; the book ideas and languages are joined with what this device knows, which needs no order
+    const [server, books, languages] = await Promise.all([
+      api.fetchMyState(today(), (shown ? ref.current : mine).settings.locale),
+      api.fetchBookState(user.id).catch((e) => void console.warn("Sync fehlgeschlagen:", message(e))),
+      api.fetchLanguageState(user.id).catch((e) => void console.warn("Sync fehlgeschlagen:", message(e))),
+    ]);
+    if (authRef.current.userId !== user.id) return; // signed out in the meantime: the next start is on its way
+    commit((s) => {
+      const next = fromServer(shown ? s : mine, server, since, changes.current);
+      if (books !== undefined) next.books = mergeBookState(next.books, books);
+      if (languages || (languages !== undefined && next.languages)) next.languages = mergeLanguages(next.languages, languages);
+      return next;
+    }, { silent: true });
+    setSession("ready");
+    if (books !== undefined) joined.current.books = user.id;
+    if (languages !== undefined) joined.current.languages = user.id;
+    const now = ref.current;
+    if (books !== undefined && JSON.stringify(now.books) !== JSON.stringify(mergeBookState(books, null))) sync((uid) => api.saveBookState(uid, now.books));
+    if (languages !== undefined && now.languages && JSON.stringify(now.languages) !== JSON.stringify(mergeLanguages(languages, null))) sync((uid) => api.saveLanguageState(uid, now.languages!));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [commit, forget]);
+
   const start = useCallback(async () => {
-    setStatus("loading");
     setError(null);
     if (MODE === "demo") {
       // The answer key exists only in demo builds: with a backend URL the bundler drops this branch, so the
@@ -252,100 +282,90 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         setContent(demoContent());
       }
       const cached = load<{ state: UserState }>(STATE_KEY);
-      if (cached) commit(() => ({ ...blank(), ...cached.state, settings: { ...blank().settings, ...cached.state.settings } }), { silent: true });
+      if (cached) commit(() => restored(cached.state), { silent: true });
       else commit((s) => ({ ...s, settings: { ...s.settings, locale: detectLocale() } }), { silent: true });
-      setStatus("ready");
+      setLoaded("ready");
+      setSession("ready");
       return;
     }
-    // live: content must come from the backend; the device cache is only an offline fallback
-    let content = load<Content>(CONTENT_KEY);
-    let offline = false;
-    try {
-      content = await api.fetchContent();
-      save(CONTENT_KEY, content);
-    } catch (e) {
-      if (!content) {
-        setError(message(e));
-        setStatus("error");
-        return;
-      }
-      offline = true;
-    }
-    setContent(content);
-    // which books, animations and visualisations an editor has approved (in exactly this version)
-    try {
-      setApprovals(await api.fetchApprovals());
-    } catch {
-      /* offline or not yet set up: everything simply shows its own status */
-    }
-    const cached = load<{ userId: string; state: UserState }>(STATE_KEY);
-    try {
-      const user = await api.ensureUser();
-      const info: AuthInfo = { mode: "live", userId: user.id, email: user.email ?? null, isGuest: !!user.is_anonymous };
-      authRef.current = info;
-      setAuth(info);
-      const fresh = blank();
-      const mine = cached?.userId === user.id ? { ...fresh, ...cached.state, settings: { ...fresh.settings, ...cached.state.settings } } : { ...fresh, settings: { ...fresh.settings, locale: detectLocale() } };
-      const server = await api.fetchMyState(today(), mine.settings.locale);
-      commit(() => fromServer(mine, server), { silent: true });
-      // book learning state: join what this device knows with what the account has stored
+    // Live: everything comes from the server. But what this device already has is shown first – the content, and the
+    // state of the learner who is signed in here –, and the server is asked in the background.
+    const copy = () => load<{ userId: string; state: UserState }>(STATE_KEY);
+    const show = (userId: string, state: UserState) => {
+      const user = api.storedUser();
+      authRef.current = { mode: "live", userId, email: user?.email ?? null, isGuest: user?.isGuest ?? true };
+      setAuth(authRef.current);
+      commit(() => restored(state), { silent: true });
+      setSession("ready");
+      sessionRef.current = "ready";
+    };
+    if (!stored.current) {
+      const kept = await readCache<Stored>(CONTENT_KEY);
+      if (usable(kept, api.contentSource.columns)) showContent(kept);
+      else setLoaded("loading");
       try {
-        const stored = await api.fetchBookState(user.id);
-        const merged = mergeBookState(ref.current.books, stored);
-        commit((s) => ({ ...s, books: merged }), { silent: true });
-        if (JSON.stringify(merged) !== JSON.stringify(mergeBookState(stored, null))) await api.saveBookState(user.id, merged);
-      } catch (e) {
-        console.warn("Sync fehlgeschlagen:", message(e));
+        localStorage.removeItem(OLD_CONTENT_KEY);
+      } catch {
+        /* storage blocked */
       }
-      // the same for the languages someone is learning
-      try {
-        const stored = await api.fetchLanguageState(user.id);
-        if (stored || ref.current.languages) {
-          const merged = mergeLanguages(ref.current.languages, stored);
-          commit((s) => ({ ...s, languages: merged }), { silent: true });
-          if (JSON.stringify(merged) !== JSON.stringify(mergeLanguages(stored, null))) await api.saveLanguageState(user.id, merged);
-        }
-      } catch (e) {
-        console.warn("Sync fehlgeschlagen:", message(e));
+    }
+    if (sessionRef.current !== "ready") {
+      const c = copy();
+      if (c?.userId && c.userId === api.storedUser()?.id) show(c.userId, c.state);
+      else setSession("loading");
+    }
+    asked.current = Date.now();
+    const both = [refreshContent(), refreshAccount()];
+    for (const p of both) p.catch(() => setStale(true)); // said at once: the other one may go on trying for a while
+    const [news, account] = await Promise.allSettled(both);
+    const offline = news.status === "rejected" || account.status === "rejected";
+    if (news.status === "rejected" && !stored.current) {
+      setError(message(news.reason));
+      setLoaded("error");
+    }
+    if (account.status === "rejected" && sessionRef.current !== "ready") {
+      // a learner known on this device and no connection: go on with the copy, clearly marked
+      const c = copy();
+      if (c?.userId && /verbindung/i.test(message(account.reason))) show(c.userId, c.state);
+      else {
+        setError(message(account.reason));
+        setSession("error");
       }
-    } catch (e) {
-      // Known user on this device and server unreachable → continue with the cached copy, clearly marked.
-      if (!cached || !/verbindung/i.test(message(e))) {
-        setError(message(e));
-        setStatus("error");
-        return;
-      }
-      setAuth((a) => ({ ...a, userId: cached.userId }));
-      commit(() => ({ ...blank(), ...cached.state }), { silent: true });
-      offline = true;
     }
     setStale(offline);
-    setStatus("ready");
-  }, [commit]);
+  }, [commit, showContent, refreshContent, refreshAccount]);
 
   useEffect(() => {
-    boot();
+    void boot();
     if (!api.supabase) return;
+    // back in the app after a while, or back online: ask for news, quietly
+    const back = () => document.visibilityState === "visible" && Date.now() - asked.current > REFRESH_AFTER_MS && void boot();
+    const online = () => staleRef.current && void boot();
+    document.addEventListener("visibilitychange", back);
+    window.addEventListener("online", online);
     // A different user signed in (email link) or signed out → reload their state.
     const { data } = api.supabase.auth.onAuthStateChange((event, session) => {
       const current = authRef.current;
       if (resetting.current) return; // reset() restarts the app itself
       if (event === "SIGNED_OUT" && current.userId) {
-        ref.current = blank();
-        setState(ref.current);
-        setTimeout(boot, 0);
+        forget();
+        setTimeout(() => boot(true), 0);
       } else if (session && current.userId && session.user.id !== current.userId) {
-        setTimeout(boot, 0);
+        setTimeout(() => boot(true), 0);
       } else if (session && current.userId) {
         setAuth((a) => ({ ...a, email: session.user.email ?? null, isGuest: !!session.user.is_anonymous }));
       }
     });
-    return () => data.subscription.unsubscribe();
-  }, [boot]);
+    return () => {
+      document.removeEventListener("visibilitychange", back);
+      window.removeEventListener("online", online);
+      data.subscription.unsubscribe();
+    };
+  }, [boot, forget]);
 
   useEffect(() => {
-    if (status === "ready") save(STATE_KEY, { userId: auth.userId, state });
-  }, [state, status, auth.userId]);
+    if (session === "ready") save(STATE_KEY, { userId: auth.userId, state });
+  }, [state, session, auth.userId]);
 
   useEffect(() => {
     const t = state.settings.theme;
@@ -353,11 +373,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     else document.documentElement.dataset.theme = t;
   }, [state.settings.theme]);
 
-  /** Background sync for non-score data (likes, saves, watch signals, profile). */
-  const sync = useCallback((fn: (userId: string) => Promise<void>) => {
-    const uid = authRef.current.userId;
+  /** Background sync for non-score data (likes, saves, watch signals). `id`: the card it is about – what is shown here counts until it is saved. */
+  const sync = useCallback((fn: (userId: string) => Promise<void>, id?: string) => {
+    const uid = authRef.current.userId, { marks } = changes.current;
     if (MODE !== "live" || !uid) return;
-    fn(uid).catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
+    if (id) marks.set(id, Infinity);
+    fn(uid).catch((e) => console.warn("Sync fehlgeschlagen:", message(e))).finally(() => id && marks.set(id, Date.now()));
   }, []);
   const isClip = (id: string) => clipsRef.current.some((c) => c.id === id);
 
@@ -369,6 +390,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         try {
           const res = response ? await api.submitResponse(item.id, response, context, today(), ref.current.settings.locale) : await api.submitAnswer(item.id, selected, context, today(), ref.current.settings.locale);
           const rec: AnswerRecord = { correct: res.last_correct, at, categoryId: item.categoryId, difficulty: item.difficulty, box: res.review_box, due: res.review_due, reviews: res.successful_reviews, correctIndex: res.correct_index, explanation: res.explanation };
+          changes.current.answers.set(item.id, (changes.current.stats = Date.now()));
           commit((s) => ({ ...s, ...fromStats(res.stats), answers: { ...s.answers, [item.id]: rec } }));
           return { correct: res.correct, correctIndex: res.correct_index, explanation: res.explanation, xp: res.xp_earned, answer: res.answer };
         } catch (e) {
@@ -424,7 +446,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const on = !ref.current[list].includes(item.id);
       commit((s) => ({ ...s, [list]: on ? [...s[list], item.id] : s[list].filter((x) => x !== item.id) }));
       const flags = list === "likes" ? { liked: on } : { saved: on };
-      sync((uid) => (isClip(item.id) ? api.setVideoProgress(uid, item.id, flags) : api.setQuestionReaction(uid, item.id, flags)));
+      sync((uid) => (isClip(item.id) ? api.setVideoProgress(uid, item.id, flags) : api.setQuestionReaction(uid, item.id, flags)), item.id);
       if (list === "saves") toast(tr(on ? "Gemerkt" : "Entfernt"));
     },
     [commit, sync, toast]
@@ -434,7 +456,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     (item: { id: string }, report = false) => {
       commit((s) => ({ ...s, hidden: [...s.hidden, item.id], reported: report ? [...s.reported, item.id] : s.reported }));
       const flags = report ? { hidden: true, reported: true } : { hidden: true };
-      sync((uid) => (isClip(item.id) ? api.setVideoProgress(uid, item.id, flags) : api.setQuestionReaction(uid, item.id, flags)));
+      sync((uid) => (isClip(item.id) ? api.setVideoProgress(uid, item.id, flags) : api.setQuestionReaction(uid, item.id, flags)), item.id);
       toast(tr(report ? "Danke – wir prüfen den Inhalt" : "Verstanden, weniger davon"));
     },
     [commit, sync, toast]
@@ -447,7 +469,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         return { ...s, clipStats: { ...s.clipStats, [id]: event === "play" ? { ...st, plays: st.plays + 1 } : { ...st, completed: st.completed + 1 } } };
       });
       const st = next.clipStats[id];
-      sync((uid) => api.setVideoProgress(uid, id, { plays: st.plays, completions: st.completed }));
+      sync((uid) => api.setVideoProgress(uid, id, { plays: st.plays, completions: st.completed }), id);
     },
     [commit, sync]
   );
@@ -501,28 +523,34 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         if (bookTimer.current) clearTimeout(bookTimer.current);
         bookTimer.current = setTimeout(() => {
           const uid = authRef.current.userId;
-          if (uid) api.saveBookState(uid, ref.current.books).catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
+          if (uid && joined.current.books === uid) api.saveBookState(uid, ref.current.books).catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
         }, 1200);
       }
       if ("languages" in patch && MODE === "live" && authRef.current.userId) {
         if (languageTimer.current) clearTimeout(languageTimer.current);
         languageTimer.current = setTimeout(() => {
           const uid = authRef.current.userId, mine = ref.current.languages;
-          if (uid && mine) api.saveLanguageState(uid, mine).catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
+          if (uid && mine && joined.current.languages === uid) api.saveLanguageState(uid, mine).catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
         }, 1200);
       }
       if ("username" in patch || "interests" in patch || "onboarded" in patch || "goalMinutes" in patch || "motivation" in patch || "settings" in patch || "ageBand" in patch || "heardFrom" in patch) {
-        const uid = authRef.current.userId;
-        if (MODE === "live" && uid)
+        const uid = authRef.current.userId, mine = changes.current;
+        if (MODE === "live" && uid) {
+          mine.profile = Infinity; // not saved yet: newer than anything the server could say
           api
             .saveProfile(uid, { display_name: next.username || "Neugierig", interests: next.interests, onboarded: next.onboarded, goal_minutes: next.goalMinutes, motivation: next.motivation, is_private: next.settings.privateProfile, locale: next.settings.locale, age_band: next.ageBand, ...(next.heardFrom ? { heard_from: next.heardFrom } : {}) })
             // explanations of answered cards are stored per language → reload them after a language switch
             .then(async () => {
+              mine.profile = Date.now();
               if (next.settings.locale === before || !next.onboarded) return;
-              const server = await api.fetchMyState(today(), next.settings.locale); // quietly, without a loading screen
-              commit((s) => fromServer(s, server), { silent: true });
+              const since = Date.now(), server = await api.fetchMyState(today(), next.settings.locale); // quietly, without a loading screen
+              if (authRef.current.userId === uid) commit((s) => fromServer(s, server, since, mine), { silent: true });
             })
-            .catch((e) => console.warn("Sync fehlgeschlagen:", message(e)));
+            .catch((e) => {
+              mine.profile = Date.now();
+              console.warn("Sync fehlgeschlagen:", message(e));
+            });
+        }
       }
     },
     [commit]
@@ -533,6 +561,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       if (MODE === "live") {
         try {
           const res = await api.languageDone(kind, today());
+          changes.current.stats = Date.now();
           commit((s) => ({ ...s, ...fromStats(res.stats) }));
         } catch (e) {
           console.warn("Sprachreise zählt gerade nicht für Serie und XP:", message(e)); // the words and the lesson are kept all the same
@@ -578,14 +607,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         }
       }
       localStorage.removeItem(STATE_KEY);
-      ref.current = blank();
-      setState(ref.current);
-      if (MODE === "live") setAuth({ mode: "live", userId: null, email: null, isGuest: true });
-      await boot();
+      forgetTime();
+      forget();
+      await boot(true);
     } finally {
       resetting.current = false;
     }
-  }, [boot, toast]);
+  }, [boot, forget, toast]);
 
   const getState = useCallback(() => ref.current, []);
 
@@ -613,7 +641,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   return (
     <Ctx.Provider
-      value={{ status, ready: status === "ready", error, retry: boot, stale, auth, items, clips, state, toasts, launch, setLaunch, getState, toast, answer, toggle, hide, trackClip, trackView, reactFact, addComment, toggleFollow, block, recordChallenge, update, languageDone, share, registerEmail, signInEmail, signOut, reset, loadMore }}
+      value={{ status, ready: status === "ready", error, retry, stale, auth, items, clips, state, toasts, launch, setLaunch, getState, toast, answer, toggle, hide, trackClip, trackView, reactFact, addComment, toggleFollow, block, recordChallenge, update, languageDone, share, registerEmail, signInEmail, signOut, reset, loadMore }}
     >
       {children}
     </Ctx.Provider>

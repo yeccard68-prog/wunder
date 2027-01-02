@@ -7,6 +7,7 @@ import { Bookmark, ChevronRight, Clapperboard, Lock, Settings, Share2, ShieldChe
 
 import Account from "@/components/Account";
 import KnowledgeCard from "@/components/KnowledgeCard";
+import { TimerSetting, TimerSheet } from "@/components/ScreenTime";
 import { Avatar, Bar, Button, Chip, Empty, Ring, Segmented, Sheet, Toggle } from "@/components/ui";
 import { CATEGORIES } from "@/lib/categories";
 import { recallStats } from "@/lib/books";
@@ -31,7 +32,7 @@ function Stat({ label, value }: { label: string; value: string | number }) {
 export default function ProfilePage() {
   const { state, items, clips, update, reset, share, toast } = useStore();
   const t = useT();
-  const [sheet, setSheet] = useState<"settings" | "saved" | null>(null);
+  const [sheet, setSheet] = useState<"settings" | "saved" | "timer" | null>(null);
   const [badge, setBadge] = useState<Achievement | null>(null);
   const upcoming = nextAchievement(state);
   const [confirm, setConfirm] = useState(false);
@@ -216,6 +217,7 @@ export default function ProfilePage() {
         )}
       </Sheet>
 
+      <TimerSheet open={sheet === "timer"} onClose={() => setSheet("settings")} />
       <Sheet open={sheet === "settings"} onClose={() => { setSheet(null); setConfirm(false); }} title={t("Einstellungen")}>
         <div className="space-y-6 pb-2">
           <div>
@@ -245,6 +247,7 @@ export default function ProfilePage() {
             <p className="mb-2 text-sm font-semibold">{t("Tagesziel")}</p>
             <Segmented value={String(state.goalMinutes) as "3" | "5" | "10"} onChange={(v) => update({ goalMinutes: Number(v) as 3 | 5 | 10 })} options={[{ value: "3", label: "3 min" }, { value: "5", label: "5 min" }, { value: "10", label: "10 min" }]} />
           </div>
+          <TimerSetting onOpen={() => setSheet("timer")} />
           <div>
             <p className="mb-2 text-sm font-semibold">{t("Sprache")}</p>
             <Segmented value={state.settings.locale} onChange={(locale) => update({ settings: { ...state.settings, locale } })} options={LOCALES.map((l) => ({ value: l.id as string, label: l.name }))} />

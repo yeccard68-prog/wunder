@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Check, Clock, X } from "lucide-react";
 import { Bar, Button } from "@/components/ui";
+import { useBusy } from "@/lib/busy";
 import { categoryById } from "@/lib/categories";
 import { SECONDS_PER_QUESTION, type DuelAnswerResult, type DuelQuestion } from "@/lib/duel";
 import type { useT } from "@/lib/store";
@@ -81,6 +82,7 @@ export function QuestionRound({ category, questions, start, count, onOpen, onAns
     sendRef.current = send;
   }, [send]);
 
+  useBusy(!!q && !result);
   // the clock: when it runs out, the question counts as not answered
   useEffect(() => {
     if (result || pending || !q) return;

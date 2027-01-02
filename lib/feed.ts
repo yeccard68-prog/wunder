@@ -4,12 +4,11 @@
 //  - by chance, place by place: a format is drawn with odds that only this learner's behaviour moves (how long
 //    they stay, how often they swipe away) – no format has a fixed place;
 //  - within a format, new before seen before done; topics the learner lingers on are preferred, never three of
-//    the same topic in a row;
-//  - after a long time in the feed, once, a friendly suggestion to take a break.
+//    the same topic in a row.
 import type { Animation } from "./animations";
 import type { Insight } from "./books";
 import type { Clip } from "./content";
-import { formatEngagement, PAUSE_AFTER, topicEngagement, type EntryKind } from "./engagement";
+import { formatEngagement, topicEngagement, type EntryKind } from "./engagement";
 import { rng } from "./gamification";
 import type { DayEvent } from "./days";
 import type { Fact } from "./facts";
@@ -39,14 +38,13 @@ export type FeedEntry =
   | { kind: "exercise"; exercise: Exercise }
   | ({ kind: "round" } & Round)
   | { kind: "game"; game: Game }
-  | { kind: "language"; bite: LanguageBite }
-  | { kind: "pause"; id: string };
+  | { kind: "language"; bite: LanguageBite };
 
 export const entryId = (e: FeedEntry) =>
-  e.kind === "item" ? e.item.id : e.kind === "clip" ? e.clip.id : e.kind === "animation" ? e.animation.id : e.kind === "visual" ? e.visual.id : e.kind === "fact" ? e.fact.id : e.kind === "series" ? e.id : e.kind === "day" ? e.event.id : e.kind === "study" ? e.study.id : e.kind === "puzzle" ? e.puzzle.id : e.kind === "exercise" ? e.exercise.id : e.kind === "round" ? e.id : e.kind === "game" ? gameEntryId(e.game) : e.kind === "language" ? e.bite.id : e.kind === "pause" ? e.id : e.idea.id;
+  e.kind === "item" ? e.item.id : e.kind === "clip" ? e.clip.id : e.kind === "animation" ? e.animation.id : e.kind === "visual" ? e.visual.id : e.kind === "fact" ? e.fact.id : e.kind === "series" ? e.id : e.kind === "day" ? e.event.id : e.kind === "study" ? e.study.id : e.kind === "puzzle" ? e.puzzle.id : e.kind === "exercise" ? e.exercise.id : e.kind === "round" ? e.id : e.kind === "game" ? gameEntryId(e.game) : e.kind === "language" ? e.bite.id : e.idea.id;
 /** Every content id an entry shows (a series shows three facts, a round five questions) – all of them count as seen. */
 export const entryContentIds = (e: FeedEntry) => (e.kind === "series" ? e.facts.map((f) => f.id) : e.kind === "round" ? e.items.map((i) => i.id) : [entryId(e)]);
-/** Topic of an entry (for the signals and for spreading topics). Minigames, languages and the pause have none. */
+/** Topic of an entry (for the signals and for spreading topics). Minigames and languages have none. */
 export const entryTopic = (e: FeedEntry) =>
   e.kind === "item" ? e.item.categoryId : e.kind === "clip" ? e.clip.categoryId : e.kind === "animation" ? e.animation.categoryId : e.kind === "visual" ? e.visual.categoryId : e.kind === "fact" ? e.fact.categoryId : e.kind === "series" ? e.facts[0].categoryId : e.kind === "round" ? e.items[0].categoryId : e.kind === "day" ? e.event.categoryId : e.kind === "study" ? e.study.categoryId : e.kind === "puzzle" || e.kind === "exercise" ? "math" : e.kind === "insight" ? e.book.topicId : "";
 export const asEntries = (ranked: Ranked[]): FeedEntry[] => ranked.map((r) => ({ kind: "item", ...r }));
@@ -139,7 +137,5 @@ export function mixFeed(ranked: Ranked[], clips: Clip[], animations: Animation[]
     }
     out.push(q.splice(chosen.i, 1)[0]);
   }
-  // once, after a long time: a suggestion to pause (learning sticks better with breaks)
-  if (out.length > PAUSE_AFTER + 5) out.splice(PAUSE_AFTER, 0, { kind: "pause", id: "pause" });
   return out;
 }

@@ -187,26 +187,12 @@ export function AnimationCard({ animation, compact }: { animation: Animation; co
   );
 }
 
-/** Once, after a long time in the feed: a friendly suggestion to take a break – not a wall, just a hint. */
-function PauseCard() {
-  const { state } = useStore();
-  const t = useT();
-  return (
-    <article className="card p-6 text-center" data-testid="pause-card">
-      <p className="text-4xl" aria-hidden>☕</p>
-      <p className="mt-3 font-display text-2xl font-semibold">{t("Zeit für eine kurze Pause?")}</p>
-      <p className="mt-2 text-[15px] leading-relaxed text-muted">{t("Du bist schon eine Weile dabei – heute {n} Antworten. Pausen helfen dem Gehirn, Neues zu behalten. Weiter geht es jederzeit mit einem Wisch.", { n: state.daily.count })}</p>
-    </article>
-  );
-}
-
 function Entry({ entry, fill }: { entry: FeedEntry; fill?: boolean }) {
   const t = useT();
   if (entry.kind === "fact") return <FactCard fact={entry.fact} />;
   if (entry.kind === "series") return <SeriesCard area={entry.area} facts={entry.facts} />;
   if (entry.kind === "day") return <DayCard event={entry.event} />;
   if (entry.kind === "study") return <StudyCard study={entry.study} />;
-  if (entry.kind === "pause") return <PauseCard />;
   if (entry.kind === "puzzle") return <PuzzleCard puzzle={entry.puzzle} />;
   if (entry.kind === "exercise") return <ExerciseCard exercise={entry.exercise} />;
   if (entry.kind === "round") return <RoundCard round={entry} />;
@@ -225,10 +211,10 @@ function Tracked({ entry, root, className, children }: { entry: FeedEntry; root:
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
     const el = ref.current;
-    if (!el || entry.kind === "pause") return;
+    if (!el) return;
     let since = 0;
     const leave = () => {
-      if (since) trackView(entryTopic(entry), entry.kind as Exclude<FeedEntry["kind"], "pause">, (performance.now() - since) / 1000, entryContentIds(entry));
+      if (since) trackView(entryTopic(entry), entry.kind, (performance.now() - since) / 1000, entryContentIds(entry));
       since = 0;
     };
     const obs = new IntersectionObserver(([e]) => (e.isIntersecting ? (since = performance.now()) : leave()), { root: root.current, threshold: 0.6 });

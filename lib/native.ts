@@ -16,6 +16,13 @@ export function reportReady(screen: string) {
 /** Where a link in an e-mail should send the learner back to. */
 export const linkOrigin = () => (isNative() ? WEB_ORIGIN : window.location.origin);
 
+/** "Done for today": Android sends the app to the background; elsewhere no app or page may close itself. */
+export async function leaveApp() {
+  if (Capacitor.getPlatform() !== "android") return;
+  const { App } = await import("@capacitor/app");
+  await App.minimizeApp();
+}
+
 /**
  * Android's back button: first close an open sheet (it listens for Escape), then go back in the
  * app's own history, and on the first screen send the app to the background like other apps do.

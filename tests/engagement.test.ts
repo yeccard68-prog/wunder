@@ -104,7 +104,7 @@ test("facts: complete in both languages, sourced, valid area and topic, no dupli
   assert.equal(factsFor("en", "16+").find((f) => f.id === "f-krake-herzen")!.text, "An octopus has three hearts.");
 });
 
-test("the feed: facts between the cards, topics spread, one pause", () => {
+test("the feed: facts between the cards, topics spread", () => {
   const content = demoContent();
   const { items, clips } = forAudience(content, "de", "16+");
   const state = blank({ facts: { wow: ["f-wombat"], known: [] } });
@@ -114,7 +114,6 @@ test("the feed: facts between the cards, topics spread, one pause", () => {
   // by chance, so not at a fixed place – but practically always within the first 40 (fact odds ~18 % per place)
   assert.ok(feed.slice(0, 40).some((e) => e.kind === "fact" || e.kind === "series"));
   assert.ok(feed.some((e) => e.kind === "series"), "theme series of three facts");
-  assert.equal(feed.filter((e) => e.kind === "pause").length, 1);
-  const cards = feed.filter((e) => e.kind !== "pause").map(entryTopic);
+  const cards = feed.map(entryTopic);
   for (let i = 2; i < 60; i++) assert.ok(!(cards[i] === cards[i - 1] && cards[i] === cards[i - 2]), `three ${cards[i]} in a row at ${i}`);
 });

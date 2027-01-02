@@ -1,0 +1,25 @@
+# Whatever goes live – daily facts, corrections – is merged into the branch `test` as well, so that the test environment is
+# always "live plus what is being tried out". A conflict stops here with a red mark and has to be merged by hand
+# (docs/MITMACHEN.md, "Wenn etwas hakt").
+name: Test follows live
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: test-follows-live
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: test
+          fetch-depth: 0
+          filter: blob:none
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit origin/main || { echo "::error::main und test widersprechen sich – bitte von Hand zusammenführen."; exit 1; }
+          git push origin test
