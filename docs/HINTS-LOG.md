@@ -2,6 +2,7 @@
 
 Neueste zuerst. Jede Zeile: Datum · Hinweis-ID · Inhalt · Grund · Ergebnis · was geändert wurde. Ablauf: `docs/HINTS-ROUTINE.md`.
 
+- 2027-01-02 · #35 · Grafik „Blick ins Innere: das Ohr“ (v-ohr-innen) · unklar: Bild sehr unrealistisch · behoben (Entscheidung des Betreibers im Chat: neu zeichnen; keine Mail mehr nötig) · Außen- und Innenansicht neu gezeichnet, der Steigbügel sitzt jetzt am Innenohr (BACKEND.md §181). Texte unverändert.
 - 2027-01-02 · #40 · Studie „Torricellis Quecksilbersäule“ (s-torricelli) · Fehler: Röhre im Bild unten falsch · behoben · In der Zeichnung war das Rohr unten geschlossen und das Becken oben zu; beides ist jetzt offen, wie im Text beschrieben (scripts/content/study-drawings.mjs). Texte unverändert.
 - 2027-01-02 · #39 · Vergleich „Berge“ (cmp-peak-Q668) · Idee: Grafik schöner und interessanter gestalten · bleibt · als Idee in docs/STAND.md notiert.
 - 2027-01-02 · #37 · Clip „Gutenberg“ (v-person-gutenberg) · Fehler: Zeitleiste schon vor dem Start zu sehen · behoben · Änderung vom 1.1. ist live geprüft, Hinweis in der Datenbank abgeschlossen.

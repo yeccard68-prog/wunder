@@ -351,39 +351,103 @@ const cell: Scene = {
   ),
 };
 
-// ---------- the ear, cut through from the side of the head: outer, middle and inner ear (not to scale) ----------
-const PINNA = "M108,128 C70,110 30,140 30,200 C30,262 66,300 104,296 C96,276 92,258 98,240 L110,214 L110,186 C100,170 98,148 108,128 Z";
+// ---------- the ear, cut through from the front: outer, middle and inner ear (redrawn 2.1.2027, hint #35; not to scale) ----------
+const PINNA = "M116,112 C108,78 74,60 46,76 C18,92 10,134 20,174 C27,202 42,218 47,244 C51,268 54,300 76,305 C98,309 109,288 112,258 Z";
+const HEAD = "M128,0 C114,40 110,80 112,122 L112,262 C114,300 126,350 158,400 L400,400 L400,0 Z";
+/** The outer ear with its folds; the same in both pictures, so the line can pass over it without a jump. */
+const pinna = (id: string) => (
+  <>
+    <defs>
+      <linearGradient id={`${id}-pinna`} x1="0" y1="0" x2="1" y2="0.6"><stop offset="0" stopColor="#f0c3a2" /><stop offset="1" stopColor="#d99a75" /></linearGradient>
+      <radialGradient id={`${id}-concha`} cx="0.75" cy="0.45" r="0.8"><stop offset="0" stopColor="#8c523a" /><stop offset="0.55" stopColor="#bd7d5c" /><stop offset="1" stopColor="#d99a75" /></radialGradient>
+    </defs>
+    <path d={PINNA} fill={`url(#${id}-pinna)`} stroke="#a9694a" strokeWidth="2.5" strokeLinejoin="round" />
+    {/* the groove inside the rolled rim, the fork of the inner ridge, the hollow in front of the canal */}
+    <path d="M108,118 C100,92 74,78 54,90 C32,104 26,138 35,170 C41,192 53,204 57,222 C50,196 47,176 48,154 C49,122 64,102 82,106 C94,109 102,116 108,124 Z" fill="#c4855f" />
+    <path d="M62,138 C68,120 84,118 98,130 C86,128 74,132 66,146 Z" fill="#c98b66" />
+    <path d="M114,160 C96,150 72,156 64,178 C57,200 66,226 84,236 C96,241 108,234 114,222 Z" fill={`url(#${id}-concha)`} />
+    <path d="M70,178 C82,172 96,172 110,176" stroke="#e0a683" strokeWidth="5" fill="none" strokeLinecap="round" />
+    <path d="M29,128 C31,108 42,92 58,84" stroke="#fbe0cc" strokeWidth="4" fill="none" strokeLinecap="round" opacity="0.8" />
+    <path d="M66,262 C66,280 70,292 80,296" stroke="#fbe0cc" strokeWidth="4" fill="none" strokeLinecap="round" opacity="0.6" />
+  </>
+);
+/** The cochlea: a tube that winds inwards two and a half times and gets narrower; it starts at the stirrup's footplate. */
+const COCHLEA = (() => {
+  const outer: string[] = [], inner: string[] = [];
+  const N = 90, cx = 328, cy = 224;
+  for (let i = 0; i <= N; i++) {
+    const k = i / N, a = -1.95 + k * 2.5 * 2 * Math.PI, r = 36 - 30 * k, w = 7 - 3.4 * k;
+    outer.push(`${(cx + (r + w) * Math.cos(a)).toFixed(1)},${(cy + (r + w) * Math.sin(a)).toFixed(1)}`);
+    inner.push(`${(cx + (r - w) * Math.cos(a)).toFixed(1)},${(cy + (r - w) * Math.sin(a)).toFixed(1)}`);
+  }
+  return `M276,191 L${outer.join(" L")} L${inner.reverse().join(" L")} L276,213 Z`;
+})();
+/** One semicircular canal: a dark edge, the tube, a light streak. */
+const canal = (d: string) => (
+  <>
+    <path d={d} stroke="#3f7fa8" strokeWidth="11" fill="none" strokeLinecap="round" />
+    <path d={d} stroke="#7cc0e6" strokeWidth="7.5" fill="none" strokeLinecap="round" />
+    <path d={d} stroke="#d3edfb" strokeWidth="1.8" fill="none" strokeLinecap="round" opacity="0.8" />
+  </>
+);
+const PORES = [[150, 60, 9, 5], [182, 92, 7, 5], [214, 52, 10, 6], [246, 96, 6, 4], [268, 46, 8, 5], [330, 60, 9, 5], [372, 92, 7, 5], [366, 40, 6, 4], [176, 128, 6, 4], [186, 262, 8, 5], [168, 300, 7, 5], [206, 304, 9, 6], [196, 350, 8, 5], [234, 372, 7, 4], [352, 330, 9, 6], [338, 376, 7, 5], [384, 362, 6, 4], [378, 136, 6, 4], [300, 30, 6, 4]];
 const ear: Scene = {
-  outside: () => (
+  outside: (id) => (
     <>
-      <rect x="100" y="40" width="300" height="320" rx="18" fill="#e8b996" />
-      <path d="M100,40 L400,40 L400,92 C320,104 210,96 100,108 Z" fill="#5a4636" />
-      <path d={PINNA} fill="#e3a982" stroke="#b97a56" strokeWidth="3" />
-      <path d="M90,150 C60,160 52,210 70,250 C78,268 90,276 96,262" stroke="#b97a56" strokeWidth="3" fill="none" />
-      <ellipse cx="106" cy="200" rx="5" ry="10" fill="#7a4a34" />
+      <defs>
+        <linearGradient id={`${id}-skin`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#d9a07c" /><stop offset="0.3" stopColor="#ecbd9b" /><stop offset="1" stopColor="#f0c6a6" /></linearGradient>
+        <linearGradient id={`${id}-hair`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3d2c22" /><stop offset="1" stopColor="#6a4c39" /></linearGradient>
+      </defs>
+      <path d={HEAD} fill={`url(#${id}-skin)`} />
+      <path d="M118,300 C150,330 210,352 290,356 C330,358 370,352 400,340 L400,400 L158,400 C140,370 124,336 118,300 Z" fill="#c98f6c" opacity="0.45" />
+      <path d="M128,0 C114,40 110,80 112,122 L114,150 C122,178 130,196 142,206 C150,184 152,158 168,136 C210,104 300,104 400,62 L400,0 Z" fill={`url(#${id}-hair)`} />
+      {["M140,8 C128,60 124,110 136,180", "M168,4 C150,50 142,96 146,160", "M214,4 C186,40 166,80 158,132", "M270,4 C240,40 210,72 186,116", "M330,4 C300,40 268,70 238,102", "M386,6 C360,38 332,62 300,88"].map((d) => (
+        <path key={d} d={d} stroke="#96715a" strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.7" />
+      ))}
+      {pinna(id)}
     </>
   ),
-  inside: () => (
+  inside: (id) => (
     <>
-      {/* skin and the bone of the skull around the hearing organs */}
-      <rect x="100" y="40" width="300" height="320" rx="18" fill="#efe3cc" />
-      <rect x="100" y="40" width="34" height="320" fill="#e8b996" />
-      <path d={PINNA} fill="#e3a982" stroke="#b97a56" strokeWidth="3" />
-      {/* outer ear canal up to the eardrum */}
-      <path d="M100,190 L196,182 L196,214 L100,210 Z" fill="#f6d9c8" stroke="#c99a7e" strokeWidth="2" />
-      <ellipse cx="200" cy="198" rx="4" ry="22" fill="#f2b8a0" stroke="#c46a4e" strokeWidth="2" />
-      {/* middle ear: the air-filled cavity with hammer, anvil and stirrup; the Eustachian tube down to the throat */}
-      <path d="M204,168 L268,168 L272,232 L206,232 Z" fill="#fbf3e6" stroke="#d9c7a6" strokeWidth="2" />
-      <path d="M206,190 L222,180 L230,186 L218,200 Z" fill="#c9a24a" />
-      <path d="M228,180 L248,176 L252,192 L236,200 Z" fill="#c9a24a" />
-      <path d="M250,190 L268,186 L270,206 L252,204 M254,196 L266,196" stroke="#c9a24a" strokeWidth="3" fill="none" />
-      <path d="M228,232 C220,268 206,300 186,340" stroke="#d9c7a6" strokeWidth="12" fill="none" strokeLinecap="round" />
-      {/* inner ear: the cochlea, the semicircular canals of the balance organ, the nerve to the brain */}
-      <path d="M310,214 m-30,0 a30,30 0 1,1 60,0 a24,24 0 1,1 -48,0 a18,18 0 1,1 36,0 a12,12 0 1,1 -24,0 a6,6 0 1,1 12,0" stroke="#e98a5c" strokeWidth="7" fill="none" />
-      <path d="M278,186 C266,150 290,124 312,138 C330,150 318,176 300,180" stroke="#7cc4f0" strokeWidth="6" fill="none" />
-      <path d="M290,180 C300,140 344,140 346,166 C348,186 324,190 306,182" stroke="#7cc4f0" strokeWidth="6" fill="none" />
-      <path d="M298,170 C300,150 326,150 326,168" stroke="#7cc4f0" strokeWidth="5" fill="none" />
-      <path d="M338,214 C360,212 380,206 400,206" stroke="#ffd24a" strokeWidth="7" fill="none" />
+      <defs>
+        <linearGradient id={`${id}-bone`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#f3e8cf" /><stop offset="1" stopColor="#dccba6" /></linearGradient>
+        <linearGradient id={`${id}-canal`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#8c523a" /><stop offset="1" stopColor="#5d3427" /></linearGradient>
+        <linearGradient id={`${id}-cochlea`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#f6b184" /><stop offset="1" stopColor="#d9703f" /></linearGradient>
+        <linearGradient id={`${id}-ossicle`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fffaf0" /><stop offset="1" stopColor="#d8c394" /></linearGradient>
+        <clipPath id={`${id}-head`}><path d={HEAD} /></clipPath>
+      </defs>
+      {/* skin, the soft tissue under it, the temporal bone with its pores */}
+      <path d={HEAD} fill="#e3aa86" />
+      <g clipPath={`url(#${id}-head)`}>
+        <path d="M140,0 C124,44 120,84 122,122 L122,262 C124,300 136,350 170,400 L400,400 L400,0 Z" fill="#f0cf9a" />
+        <path d="M152,0 C140,50 146,90 140,130 C138,150 146,166 146,178 L146,222 C146,250 152,290 168,330 C178,356 190,380 200,400 L400,400 L400,0 Z" fill={`url(#${id}-bone)`} stroke="#bfa877" strokeWidth="2" />
+        {PORES.map(([x, y, rx, ry]) => <ellipse key={`${x}-${y}`} cx={x} cy={y} rx={rx} ry={ry} fill="#c9b483" opacity="0.55" transform={`rotate(${(x * 7) % 90} ${x} ${y})`} />)}
+      </g>
+      {pinna(id)}
+      {/* the ear canal, slightly bent, closed by the slanting eardrum */}
+      <path d="M92,178 C112,172 130,186 152,184 C170,182 184,176 197,174 L209,222 C190,220 174,222 154,222 C130,222 112,226 92,216 C84,204 84,190 92,178 Z" fill={`url(#${id}-canal)`} stroke="#c98a6a" strokeWidth="4" strokeLinejoin="round" />
+      {/* the middle ear, a hollow full of air; the Eustachian tube leads down and inwards to the throat */}
+      <path d="M198,172 C200,150 206,130 224,126 C244,122 264,132 266,152 C267,166 274,178 274,190 L274,214 C274,226 268,232 265,240 C272,272 290,306 314,340 C326,356 338,374 346,404 L318,404 C314,380 306,366 300,356 C270,314 252,278 243,242 C226,242 214,236 210,224 Z" fill="#8a5646" stroke="#d9a08a" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M197,172 C206,186 211,204 210,225" stroke="#9c4b3a" strokeWidth="7" fill="none" strokeLinecap="round" />
+      <path d="M197,172 C206,186 211,204 210,225" stroke="#f3b6a2" strokeWidth="4" fill="none" strokeLinecap="round" />
+      {/* hammer (its handle lies on the eardrum), anvil, stirrup (its footplate sits on the inner ear) */}
+      <g fill={`url(#${id}-ossicle)`} stroke="#8d7544" strokeWidth="1.6" strokeLinejoin="round">
+        <path d="M236,140 C246,136 258,142 257,152 C256,160 251,165 250,174 C249,184 251,192 252,199 L245,201 C242,190 241,178 239,168 C234,164 231,158 231,150 Z" />
+        <path d="M222,138 C232,137 237,146 233,155 C230,161 225,164 223,170 C219,182 215,194 211,206 L206,203 C208,190 212,178 214,168 C210,160 209,142 222,138 Z" />
+        <path fillRule="evenodd" d="M245,198 C252,195 262,190 270,188 L270,216 C262,213 252,207 245,204 Z M252,201 L266,195 L266,209 Z" />
+        <rect x="269" y="185" width="5.5" height="34" rx="2.5" />
+      </g>
+      {/* the inner ear: three semicircular canals on the vestibule, the cochlea, the nerve to the brain */}
+      <path d="M326,226 C352,222 364,244 376,262 C384,274 392,280 404,284" stroke="#b98a1e" strokeWidth="17" fill="none" strokeLinecap="round" />
+      <path d="M326,226 C352,222 364,244 376,262 C384,274 392,280 404,284" stroke="#f5cf58" strokeWidth="13" fill="none" strokeLinecap="round" />
+      <path d="M350,229 C364,246 374,270 400,279 M352,224 C368,240 378,266 402,275" stroke="#c99a2a" strokeWidth="1.5" fill="none" />
+      {canal("M304,172 C330,120 376,128 370,154 C366,172 336,176 312,178")}
+      {canal("M288,176 C270,128 288,88 312,92 C334,96 330,140 306,172")}
+      {canal("M292,172 C300,146 346,142 350,160 C352,174 326,182 304,180")}
+      <path d="M278,186 C276,172 288,164 302,166 C316,168 322,180 314,190 C304,198 282,198 278,186 Z" fill="#7cc0e6" stroke="#3f7fa8" strokeWidth="2" />
+      <circle cx="328" cy="224" r="34" fill="#9a4522" />
+      <path d={COCHLEA} fill={`url(#${id}-cochlea)`} stroke="#9a4522" strokeWidth="2" strokeLinejoin="round" />
+      <circle cx="328" cy="224" r="5.5" fill="#e98a5a" />
     </>
   ),
 };

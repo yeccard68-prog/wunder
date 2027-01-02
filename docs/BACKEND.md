@@ -1547,3 +1547,9 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: der „Blutschweiß“ der Flusspferde (schon `ti61`), die Lohntüte (schon `b192`), Hawk-Eye als eigene Frage (schon `sp93`), Hurling und Shinty (Hurling schon `sp79`).
 - **Stand**: 4.609 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-13.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+
+## 181. Das Ohr neu gezeichnet (2.1.2027)
+
+- **Anlass**: Hinweis #35 – die Grafik „Blick ins Innere: das Ohr“ wirkte sehr unrealistisch. Der Betreiber hat „neu zeichnen“ gewählt.
+- **Änderung** (`components/viz/reveal/scenes.tsx`, `ear`): natürliche Ohrmuschel, in beiden Ansichten gleich; außen Haut und Haaransatz; innen Haut, Unterhautgewebe und Knochen, gebogener Gehörgang, schräges Trommelfell, erkennbare Form von Hammer, Amboss und Steigbügel, drei Bogengänge, gewundene Hörschnecke. Der Steigbügel sitzt jetzt am Innenohr, wie es der Text sagt. Die Ohrtrompete führt nach innen statt nach außen.
+- Beschriftungen in `content/visuals.json` an die neue Zeichnung angepasst, Texte unverändert. Keine Datenbank-Änderung.
