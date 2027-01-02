@@ -1521,3 +1521,11 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: Linearschrift B (schon `hg36`, `l220`, `hg168`), Falschgeld (schon `e110`, `e197`), der Modus (schon `m7`), Tifinagh (schon `l269`).
 - **Stand**: 4.507 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-11.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+
+## 178. Startseite wird schneller zusammengestellt (2.1.2027)
+
+- **Anlass**: Beim Öffnen der Startseite ordnet die App alle Inhalte neu (`rankForYou` in `lib/ranking.ts`, dann `mixFeed` in `lib/feed.ts`). Der Aufwand stieg mit der Zahl der Fragen stark an, weil beide für jeden Platz die ganze Liste durchgingen.
+- **Was**: `mixFeed` rechnet die Gewichte von Formaten und Themen nur noch einmal aus und sieht sich nur so viele Kandidaten an, wie es braucht. `rankForYou` mischt die Entdeckungen in einem Durchgang ein.
+- **Ergebnis**: gleiche Reihenfolge wie vorher, für 36 Lernstände und 106.939 Einträge Platz für Platz verglichen. Gemessen auf dem Entwicklungsrechner mit 4.216 Inhalten: `rankForYou` 210–278 ms → 47–70 ms, `mixFeed` 1.275–1.758 ms → 31–43 ms (beides unter Last). Auf einem echten Handy nicht gemessen.
+- **Prüfung**: alle 261 Logiktests; die Browsertests rund um den Feed auf Handy- und Bildschirmgröße. Von 44 bestanden 43, einer wird regulär übersprungen; 9 davon erst beim Wiederholen, weil der Rechner beim ersten Lauf stark gebremst war und die Zeitgrenze riss.
+- **Nicht geändert**: Beim Start holt die App weiterhin alle Fragen in mehreren Anfragen nacheinander (`fetchContent` in `lib/supabase.ts`). Das wäre der nächste Schritt für einen schnelleren Start.

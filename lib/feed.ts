@@ -93,8 +93,15 @@ export function mixFeed(ranked: Ranked[], clips: Clip[], animations: Animation[]
     game: games.map((game): FeedEntry => ({ kind: "game", game })), // already ordered (lib/games.ts, feedGames)
     language: bites.map((bite): FeedEntry => ({ kind: "language", bite })), // none without a language (lib/languages.ts, languageBites)
   };
-  const odds = (kind: keyof typeof START_ODDS) => START_ODDS[kind] * MOVE ** formatEngagement(state, kind === "fact" ? "fact" : kind);
-  const topicOdds = (e: FeedEntry) => TOPIC_MOVE ** topicEngagement(state, entryTopic(e));
+  // The behaviour does not change while the feed is put together: work out each format's and each topic's odds once.
+  const odds = Object.fromEntries((Object.keys(queues) as (keyof typeof START_ODDS)[]).map((k) => [k, START_ODDS[k] * MOVE ** formatEngagement(state, k)])) as Record<keyof typeof START_ODDS, number>;
+  const byTopic = new Map<string, number>();
+  const topicOdds = (e: FeedEntry) => {
+    const topic = entryTopic(e);
+    let w = byTopic.get(topic);
+    if (w === undefined) byTopic.set(topic, (w = TOPIC_MOVE ** topicEngagement(state, topic)));
+    return w;
+  };
   const out: FeedEntry[] = [];
   for (;;) {
     // never a third entry of the same topic in a row: formats with only that topic left sit this place out
@@ -105,17 +112,20 @@ export function mixFeed(ranked: Ranked[], clips: Clip[], animations: Animation[]
     const free = all.filter((k) => queues[k].some((e) => entryTopic(e) !== blocked));
     const kinds = free.length ? free : all;
     // draw a format
-    const weights = kinds.map(odds);
+    const weights = kinds.map((k) => odds[k]);
     let x = r() * weights.reduce((a, b) => a + b, 0);
     const kind = kinds[weights.findIndex((w) => (x -= w) < 0)] ?? kinds[kinds.length - 1];
     // within it: cards and facts (long lists) pick one of the next few by the learner's topic odds; the other
     // formats keep their order, so what is done stays at the back
     const q = queues[kind];
-    const open = q.map((e, i) => ({ e, i })).filter(({ e }) => entryTopic(e) !== blocked);
+    const choice = kind === "item" || kind === "fact" ? 4 : 1;
+    // look at no more of them than needed – there are thousands of cards, and this runs once for every place
+    const open: { e: FeedEntry; i: number }[] = [];
+    for (let i = 0; i < q.length && open.length < choice; i++) if (entryTopic(q[i]) !== blocked) open.push({ e: q[i], i });
     if (!open.length) open.push({ e: q[0], i: 0 }); // nothing else left in this format
     let chosen = open[0];
-    if (kind === "item" || kind === "fact") {
-      const pick = open.slice(0, 4).map((p) => ({ ...p, w: topicOdds(p.e) }));
+    if (choice > 1) {
+      const pick = open.map((p) => ({ ...p, w: topicOdds(p.e) }));
       let y = r() * pick.reduce((sum, p) => sum + p.w, 0);
       chosen = pick.find((p) => (y -= p.w) < 0) ?? pick[0];
     }

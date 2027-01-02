@@ -103,8 +103,8 @@ export function rankForYou(items: Item[], state: UserState, opts: { region?: str
 /** Weaves `extra` into `main` at random places: each place takes the next of `extra` with probability `share`. */
 function mixAtRandom(main: Ranked[], extra: Ranked[], share: number, r: () => number): Ranked[] {
   const out: Ranked[] = [];
-  const a = [...main], b = [...extra];
-  while (a.length || b.length) out.push((b.length && (!a.length || r() < share) ? b : a).shift()!);
+  let a = 0, b = 0;
+  while (a < main.length || b < extra.length) out.push(b < extra.length && (a >= main.length || r() < share) ? extra[b++] : main[a++]);
   return out;
 }
 
@@ -114,16 +114,14 @@ function withDiscoveries(ranked: Ranked[], state: UserState, r: () => number): R
   const chosen = new Set(withSubtopics(state.interests));
   const isNew = (x: Ranked) => !chosen.has(x.item.categoryId) && unexplored(state, x.item.categoryId) && !state.answers[x.item.id];
   const rest = ranked.filter((x) => !isNew(x));
-  // one topic at a time: the next discovery comes from a topic not yet offered
-  const pool = ranked.filter(isNew);
-  const order: Ranked[] = [];
+  // one topic at a time: first the best card of every new topic, then the others in their order
   const offered = new Set<string>();
-  while (pool.length) {
-    const i = Math.max(0, pool.findIndex((x) => !offered.has(x.item.categoryId)));
-    const [x] = pool.splice(i, 1);
+  const first: Ranked[] = [], later: Ranked[] = [];
+  for (const x of ranked.filter(isNew)) {
+    (offered.has(x.item.categoryId) ? later : first).push(x);
     offered.add(x.item.categoryId);
-    order.push({ ...x, reason: "Etwas Neues für dich", vars: undefined });
   }
+  const order = [...first, ...later].map((x): Ranked => ({ ...x, reason: "Etwas Neues für dich", vars: undefined }));
   // the first few places belong to the learner's own topics
   return [...rest.slice(0, 3), ...mixAtRandom(rest.slice(3), order, 1 / DISCOVER_EVERY, r)];
 }
