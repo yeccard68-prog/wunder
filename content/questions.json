@@ -182408,5 +182408,2465 @@
         "explanation": "Contact with the old home on the Iberian Peninsula broke off. So it became a language of its own. Some words are still pronounced as in old Spanish. Influences from Hebrew, Turkish and Greek were added."
       }
     }
+  },
+  {
+    "id": "ti309",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Eine Kuh muht. Welchen Laut macht der Yak, ein Rind aus Zentralasien?",
+    "options": [
+      "Er grunzt",
+      "Er bellt",
+      "Er wiehert",
+      "Er pfeift"
+    ],
+    "correct_index": 0,
+    "explanation": "Deshalb nennt man ihn auch „Tibetischer Grunzochse“. Sogar im wissenschaftlichen Namen des Hausyaks steckt das lateinische Wort für „grunzend“. Yaks tragen bis heute Lasten und Reiter.",
+    "difficulty": 1,
+    "tags": [
+      "Rinder",
+      "Tierlaute",
+      "Asien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Yak",
+    "source_url": "https://de.wikipedia.org/wiki/Yak",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A cow moos. What sound does the yak make, a kind of cattle from Central Asia?",
+        "options": [
+          "It grunts",
+          "It barks",
+          "It neighs",
+          "It whistles"
+        ],
+        "explanation": "That is why Germans also call it the ‘Tibetan grunting ox’. Even the domestic yak’s scientific name contains the Latin word for ‘grunting’. Yaks still carry loads and riders today."
+      }
+    }
+  },
+  {
+    "id": "ti310",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Riesenhai ist der zweitgrößte Fisch der Erde und frisst winziges Plankton. Wie kommt er daran?",
+    "options": [
+      "Er leckt es von den Felsen",
+      "Er saugt das Wasser ein",
+      "Er schwimmt mit offenem Maul hindurch",
+      "Er gräbt es aus dem Sand"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Wasser strömt dabei durch seine Kiemen. Der noch größere Walhai macht es anders: Er saugt das Wasser ein. Riesenhaie können bis zu zehn Meter lang werden.",
+    "difficulty": 2,
+    "tags": [
+      "Haie",
+      "Plankton",
+      "Meer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Riesenhai",
+    "source_url": "https://de.wikipedia.org/wiki/Riesenhai",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The basking shark is the second-largest fish on Earth and eats tiny plankton. How does it get it?",
+        "options": [
+          "It licks it off the rocks",
+          "It sucks the water in",
+          "It swims through it with its mouth open",
+          "It digs it out of the sand"
+        ],
+        "explanation": "The water flows through its gills as it goes. The even larger whale shark does it differently: it sucks the water in. Basking sharks can grow up to ten metres long."
+      }
+    }
+  },
+  {
+    "id": "ti311",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Fischadler frisst fast nur Fische. Was kann er mit seiner äußeren Zehe?",
+    "options": [
+      "Mit ihr Löcher graben",
+      "Sie ganz einziehen",
+      "Mit ihr Fische betäuben",
+      "Sie nach hinten drehen"
+    ],
+    "correct_index": 3,
+    "explanation": "Unter den Zehen sitzen außerdem viele kleine, spitze Schuppen. Seine Krallen sind sehr lang und stark gekrümmt. Meist fängt er kleine bis mittelgroße Fische.",
+    "difficulty": 2,
+    "tags": [
+      "Greifvögel",
+      "Fische",
+      "Körperbau"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fischadler",
+    "source_url": "https://de.wikipedia.org/wiki/Fischadler",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The osprey eats almost nothing but fish. What can it do with its outer toe?",
+        "options": [
+          "Dig holes with it",
+          "Pull it in completely",
+          "Stun fish with it",
+          "Turn it backwards"
+        ],
+        "explanation": "There are also many small, pointed scales under its toes. Its claws are very long and strongly curved. It mostly catches small to medium-sized fish."
+      }
+    }
+  },
+  {
+    "id": "ti312",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Kattas sind Lemuren aus Madagaskar. Womit tragen die Männchen ihre „Stinkkämpfe“ aus?",
+    "options": [
+      "Mit duftenden Schwänzen",
+      "Mit faulen Früchten",
+      "Mit schlechtem Atem",
+      "Mit nassem Fell"
+    ],
+    "correct_index": 0,
+    "explanation": "Sie tränken den geringelten Schwanz mit einem Sekret aus Drüsen am Arm und wedeln damit in Richtung der Gegner. So klären sie die Rangordnung. Morgens nehmen Kattas gern ein Sonnenbad.",
+    "difficulty": 2,
+    "tags": [
+      "Lemuren",
+      "Geruch",
+      "Madagaskar"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Katta",
+    "source_url": "https://de.wikipedia.org/wiki/Katta",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Ring-tailed lemurs come from Madagascar. What do the males use in their ‘stink fights’?",
+        "options": [
+          "Scented tails",
+          "Rotten fruit",
+          "Bad breath",
+          "Wet fur"
+        ],
+        "explanation": "They soak their ringed tails with a secretion from glands on their arms and wave them towards their rivals. That is how they settle who ranks higher. In the morning these lemurs like to sunbathe."
+      }
+    }
+  },
+  {
+    "id": "ti313",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Vikunjas leben wild in den Anden. In Peru treibt man sie alle zwei Jahre in Pferche. Wozu?",
+    "options": [
+      "Um sie zu melken",
+      "Um sie zu scheren",
+      "Um ihnen Lasten aufzuladen",
+      "Um auf ihnen zu reiten"
+    ],
+    "correct_index": 1,
+    "explanation": "Ihre Wolle ist noch feiner als Kaschmirwolle. Zur Zeit der Inka gab es etwa 1,5 Millionen Vikunjas, 1965 waren nur noch 6.000 übrig.",
+    "difficulty": 2,
+    "tags": [
+      "Anden",
+      "Wolle",
+      "Kamele"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vikunja",
+    "source_url": "https://de.wikipedia.org/wiki/Vikunja",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Vicuñas live wild in the Andes. In Peru people herd them into pens every two years. What for?",
+        "options": [
+          "To milk them",
+          "To shear them",
+          "To load goods onto them",
+          "To ride them"
+        ],
+        "explanation": "Their wool is even finer than cashmere. In Inca times there were about 1.5 million vicuñas; by 1965 only 6,000 were left."
+      }
+    }
+  },
+  {
+    "id": "eg248",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Der Sonnentau ist eine fleischfressende Pflanze. Wie fängt er Insekten?",
+    "options": [
+      "Mit zuschnappenden Blättern",
+      "Mit klebrigen Tropfen",
+      "Mit einem Krug voll Wasser",
+      "Mit giftigen Stacheln"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Tropfen schimmern und enthalten Zucker, das lockt Insekten an. Bleibt eines kleben, neigen sich die Härchen daneben zur Beute hin. So gedeiht die Pflanze auch auf sehr nährstoffarmen Böden.",
+    "difficulty": 1,
+    "tags": [
+      "Pflanzen",
+      "Insekten",
+      "Moor"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sonnentau",
+    "source_url": "https://de.wikipedia.org/wiki/Sonnentau",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The sundew is a carnivorous plant. How does it catch insects?",
+        "options": [
+          "With snapping leaves",
+          "With sticky droplets",
+          "With a jug full of water",
+          "With poisonous spines"
+        ],
+        "explanation": "The droplets shimmer and contain sugar, which attracts insects. When one gets stuck, the little hairs next to it bend towards the prey. That lets the plant thrive even on very poor soil."
+      }
+    }
+  },
+  {
+    "id": "eg249",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Riesenseerosen blühen nur nachts. Was passiert mit Käfern, die in der ersten Nacht in die Blüte krabbeln?",
+    "options": [
+      "Sie ertrinken im Nektar",
+      "Sie werden von der Pflanze verdaut",
+      "Sie sind bis zur nächsten Nacht gefangen",
+      "Sie schlafen darin den ganzen Winter"
+    ],
+    "correct_index": 2,
+    "explanation": "Am Tag bleibt die Blüte geschlossen. In der zweiten Nacht kommen die Käfer frei, und so bestäuben sie die Pflanze. Die Blüte ist in der ersten Nacht weiß, in der zweiten dunkel purpurrot.",
+    "difficulty": 2,
+    "tags": [
+      "Blüten",
+      "Käfer",
+      "Bestäubung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Victoria (Gattung)",
+    "source_url": "https://de.wikipedia.org/wiki/Victoria (Gattung)",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Giant water lilies bloom only at night. What happens to beetles that crawl into the flower on the first night?",
+        "options": [
+          "They drown in the nectar",
+          "The plant digests them",
+          "They are trapped until the next night",
+          "They sleep in it all winter"
+        ],
+        "explanation": "During the day the flower stays closed. On the second night the beetles are set free, and that is how they pollinate the plant. The flower is white on the first night and dark purple-red on the second."
+      }
+    }
+  },
+  {
+    "id": "eg250",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Das Mineral Malachit heißt wohl nach der Malve, einer Pflanze. Was haben beide gemeinsam?",
+    "options": [
+      "Das kräftige Grün",
+      "Den süßen Duft",
+      "Die weichen Haare",
+      "Die runden Samen"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Farbe des Steins soll an die Blätter der Malve erinnern. Malachit kommt nur in Grün vor, von hell bis dunkel. Schon die alten Ägypter schnitzten daraus Amulette und Skarabäen.",
+    "difficulty": 2,
+    "tags": [
+      "Minerale",
+      "Farben",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Malachit",
+    "source_url": "https://de.wikipedia.org/wiki/Malachit",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The mineral malachite is probably named after the mallow, a plant. What do the two have in common?",
+        "options": [
+          "The strong green colour",
+          "The sweet scent",
+          "The soft hairs",
+          "The round seeds"
+        ],
+        "explanation": "The stone’s colour is said to recall the leaves of the mallow. Malachite only comes in green, from light to dark. The ancient Egyptians were already carving amulets and scarabs from it."
+      }
+    }
+  },
+  {
+    "id": "eg251",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Welcher Strauch wird häufig „Zitrone des Nordens“ genannt?",
+    "options": [
+      "Der Holunder",
+      "Der Sanddorn",
+      "Der Wacholder",
+      "Die Haselnuss"
+    ],
+    "correct_index": 1,
+    "explanation": "Seine Früchte enthalten bekanntlich viel Vitamin C. Man macht daraus zum Beispiel Getränke. Der Strauch wächst oft am Meer auf Dünen, aber auch in Steppen.",
+    "difficulty": 2,
+    "tags": [
+      "Sträucher",
+      "Früchte",
+      "Küste"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sanddorn",
+    "source_url": "https://de.wikipedia.org/wiki/Sanddorn",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which shrub do Germans often call the ‘lemon of the north’?",
+        "options": [
+          "Elder",
+          "Sea buckthorn",
+          "Juniper",
+          "Hazel"
+        ],
+        "explanation": "Its berries are known for being rich in vitamin C. They are made into drinks, for example. The shrub often grows by the sea on dunes, but also in steppes."
+      }
+    }
+  },
+  {
+    "id": "eg252",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Welcher Baum ist das Wahrzeichen des Libanon?",
+    "options": [
+      "Der Ölbaum",
+      "Die Dattelpalme",
+      "Die Zeder",
+      "Die Birke"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Libanon-Zeder wächst entlang der türkischen Mittelmeerküste bis in den Libanon. Zedern sind Nadelbäume und gehören zu den Kieferngewächsen.",
+    "difficulty": 2,
+    "tags": [
+      "Bäume",
+      "Libanon",
+      "Symbole"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zedern",
+    "source_url": "https://de.wikipedia.org/wiki/Zedern",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which tree is the emblem of Lebanon?",
+        "options": [
+          "The olive tree",
+          "The date palm",
+          "The cedar",
+          "The birch"
+        ],
+        "explanation": "The Lebanon cedar grows along Turkey’s Mediterranean coast and as far as Lebanon. Cedars are conifers and belong to the pine family."
+      }
+    }
+  },
+  {
+    "id": "hg206",
+    "kind": "question",
+    "category_id": "history",
+    "question": "1662 fuhr in Paris der erste Pferdeomnibus der Welt. Wer hatte ihn angeregt?",
+    "options": [
+      "Der Komponist Jean-Baptiste Lully",
+      "Der Dichter Molière",
+      "Der Mathematiker Blaise Pascal",
+      "Der Gärtner André Le Nôtre"
+    ],
+    "correct_index": 2,
+    "explanation": "Nach wenigen Jahren war schon wieder Schluss. Den ersten regulären Linienverkehr mit Pferdewagen gab es ab 1730 in Österreich.",
+    "difficulty": 2,
+    "tags": [
+      "Verkehr",
+      "Paris",
+      "Erfindungen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pferdeomnibus",
+    "source_url": "https://de.wikipedia.org/wiki/Pferdeomnibus",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1662 the world’s first horse-drawn bus ran in Paris. Who had suggested it?",
+        "options": [
+          "The composer Jean-Baptiste Lully",
+          "The playwright Molière",
+          "The mathematician Blaise Pascal",
+          "The gardener André Le Nôtre"
+        ],
+        "explanation": "After a few years it was already over. The first regular scheduled service with horse-drawn coaches ran in Austria from 1730."
+      }
+    }
+  },
+  {
+    "id": "hg207",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im altägyptischen Brettspiel Senet gab es ein Glücksfeld namens „Frosch“. Was durfte man dort?",
+    "options": [
+      "Das Spiel sofort beenden",
+      "Eine Figur des Gegners nehmen",
+      "Über alle Figuren springen",
+      "Den nächsten Wurf doppelt zählen"
+    ],
+    "correct_index": 3,
+    "explanation": "Auf dem Feld „Überschwemmung“ verlor man dagegen seine Figur. Das Brett hatte dreißig Felder. Sogar im Grab des Tutanchamun fand man Senet-Spiele.",
+    "difficulty": 2,
+    "tags": [
+      "Ägypten",
+      "Spiele",
+      "Antike"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Senet",
+    "source_url": "https://de.wikipedia.org/wiki/Senet",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The ancient Egyptian board game senet had a lucky square called ‘frog’. What were you allowed to do there?",
+        "options": [
+          "End the game at once",
+          "Take one of your opponent’s pieces",
+          "Jump over all the pieces",
+          "Count your next throw double"
+        ],
+        "explanation": "On the ‘flood’ square, by contrast, you lost your piece. The board had thirty squares. Senet sets were even found in the tomb of Tutankhamun."
+      }
+    }
+  },
+  {
+    "id": "hg208",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im alten Rom fragte man vor wichtigen Vorhaben einen Augur, was die Götter wollten. Worauf achtete er?",
+    "options": [
+      "Auf Flug und Schreie der Vögel",
+      "Auf das Flackern der Kerzen",
+      "Auf die Träume der Kinder",
+      "Auf die Form der Wolken"
+    ],
+    "correct_index": 0,
+    "explanation": "Diese Deutung hieß „Auspizien“, nach dem lateinischen Wort für Vogelschau. Bis heute nennt man das wissende Lächeln eines Eingeweihten „Augurenlächeln“.",
+    "difficulty": 2,
+    "tags": [
+      "Rom",
+      "Religion",
+      "Vögel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Augur",
+    "source_url": "https://de.wikipedia.org/wiki/Augur",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In ancient Rome, people asked an augur what the gods wanted before important plans. What did he watch?",
+        "options": [
+          "The flight and cries of birds",
+          "The flickering of candles",
+          "The dreams of children",
+          "The shapes of clouds"
+        ],
+        "explanation": "This kind of reading was called ‘auspices’, from the Latin word for watching birds. In German, the knowing smile of an insider is still called an ‘augur’s smile’."
+      }
+    }
+  },
+  {
+    "id": "hg209",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Junge Adlige gingen früher auf die „Grand Tour“. Was war das?",
+    "options": [
+      "Ein Radrennen in Frankreich",
+      "Eine Reise durch Europa",
+      "Eine Runde durch alle Theater",
+      "Ein Umzug für den König"
+    ],
+    "correct_index": 1,
+    "explanation": "Sie führte durch Mitteleuropa, Frankreich, Italien und Spanien, manchmal sogar ins Heilige Land. Seit der Renaissance gehörte sie für Söhne des Adels fest dazu, später auch für reiche Bürger.",
+    "difficulty": 2,
+    "tags": [
+      "Reisen",
+      "Adel",
+      "Bildung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Grand Tour",
+    "source_url": "https://de.wikipedia.org/wiki/Grand Tour",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Young noblemen used to go on the ‘Grand Tour’. What was it?",
+        "options": [
+          "A cycling race in France",
+          "A journey through Europe",
+          "A round of all the theatres",
+          "A parade for the king"
+        ],
+        "explanation": "It led through Central Europe, France, Italy and Spain, sometimes even to the Holy Land. From the Renaissance on it was a must for sons of the nobility, and later for wealthy citizens too."
+      }
+    }
+  },
+  {
+    "id": "hg210",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Viele Fürsten hatten früher eine Menagerie. Was gab es dort zu sehen?",
+    "options": [
+      "Steine vom Mond",
+      "Alte Uhren",
+      "Gemälde der Ahnen",
+      "Lebende Tiere"
+    ],
+    "correct_index": 3,
+    "explanation": "Menagerien waren die Vorläufer der Zoos, die sich erst im 19. Jahrhundert entwickelten. Später hießen auch Tierschauen so, die durchs Land zogen und auf Jahrmärkten Halt machten.",
+    "difficulty": 1,
+    "tags": [
+      "Tiere",
+      "Hof",
+      "Zoo"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Menagerie",
+    "source_url": "https://de.wikipedia.org/wiki/Menagerie",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many princes used to have a menagerie. What could you see there?",
+        "options": [
+          "Rocks from the Moon",
+          "Old clocks",
+          "Paintings of ancestors",
+          "Live animals"
+        ],
+        "explanation": "Menageries were the forerunners of zoos, which only developed in the 19th century. Later the name was also used for animal shows that toured the country and stopped at fairs."
+      }
+    }
+  },
+  {
+    "id": "cu239",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Dim Sum sind kleine Gerichte aus China, oft gedämpft oder frittiert. Was bedeutet der Name ungefähr?",
+    "options": [
+      "Zehn kleine Körbe",
+      "Ein voller Bauch",
+      "Heißer Dampf",
+      "Das Herz berühren"
+    ],
+    "correct_index": 3,
+    "explanation": "Gemeint sind kleine Leckerbissen, die das Herz berühren. Es gibt sie mit Fleisch, Meeresfrüchten, Gemüse oder Reis. Man isst sie meist zum Frühstück oder Mittagessen, mancherorts auch zum Tee am Nachmittag.",
+    "difficulty": 2,
+    "tags": [
+      "China",
+      "Essen",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dim Sum",
+    "source_url": "https://de.wikipedia.org/wiki/Dim Sum",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Dim sum are small dishes from China, often steamed or fried. What does the name roughly mean?",
+        "options": [
+          "Ten little baskets",
+          "A full belly",
+          "Hot steam",
+          "To touch the heart"
+        ],
+        "explanation": "It refers to small treats that touch the heart. They come with meat, seafood, vegetables or rice. People mostly eat them for breakfast or lunch, and in some places with afternoon tea as well."
+      }
+    }
+  },
+  {
+    "id": "cu240",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Labskaus aßen früher vor allem Seeleute. Warum wurde das Pökelfleisch dafür so fein zerhackt?",
+    "options": [
+      "Es brauchte weniger Platz",
+      "Viele hatten kranke Zähne",
+      "Die Töpfe waren zu klein",
+      "Messer waren an Bord verboten"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Krankheit Skorbut hatte ihre Zähne geschädigt, feste Nahrung konnten sie oft nicht mehr kauen. Heute ist Labskaus ein Kartoffelgericht mit Rindfleisch und Roter Bete.",
+    "difficulty": 2,
+    "tags": [
+      "Essen",
+      "Seefahrt",
+      "Norddeutschland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Labskaus",
+    "source_url": "https://de.wikipedia.org/wiki/Labskaus",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Lobscouse used to be food for sailors above all. Why was the salted meat for it chopped so finely?",
+        "options": [
+          "It took up less space",
+          "Many had bad teeth",
+          "The pots were too small",
+          "Knives were banned on board"
+        ],
+        "explanation": "The disease scurvy had damaged their teeth, and they often could no longer chew solid food. In northern Germany today the dish is made of potatoes, beef and beetroot."
+      }
+    }
+  },
+  {
+    "id": "cu241",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Für japanische Mochi schlägt man gedämpften Klebreis mit einem großen Holzstößel. Was macht dabei der Helfer?",
+    "options": [
+      "Er gießt heiße Soße darüber",
+      "Er zählt laut die Schläge mit",
+      "Er wendet den Reis nach jedem Schlag",
+      "Er singt ein Lied für den Reis"
+    ],
+    "correct_index": 2,
+    "explanation": "Mochi sind Reiskuchen, die man vor allem zu Neujahr isst. Von Hand geschlagen wird heute fast nur noch auf Volksfesten und bei Vorführungen.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Essen",
+      "Neujahr"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mochi",
+    "source_url": "https://de.wikipedia.org/wiki/Mochi",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "For Japanese mochi, steamed sticky rice is pounded with a large wooden pestle. What does the helper do?",
+        "options": [
+          "Pours hot sauce over it",
+          "Counts the blows out loud",
+          "Turns the rice after every blow",
+          "Sings a song to the rice"
+        ],
+        "explanation": "Mochi are rice cakes that are mainly eaten at New Year. Today they are hardly ever pounded by hand except at festivals and demonstrations."
+      }
+    }
+  },
+  {
+    "id": "cu242",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Im 19. Jahrhundert versteckte man Hosenträger unter der Weste. Warum?",
+    "options": [
+      "Sie gehörten dem Schneider",
+      "Sie waren streng verboten",
+      "Sie färbten schnell ab",
+      "Sie galten als Unterwäsche"
+    ],
+    "correct_index": 3,
+    "explanation": "Man trug sie damals in X-Form. Nur bei Trachtenhosen waren sie immer ein sichtbares Schmuckstück. 1819 stellte Thomas Hancock elastische Hosenträger mit Gummi her.",
+    "difficulty": 2,
+    "tags": [
+      "Kleidung",
+      "Mode",
+      "Alltag"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hosenträger",
+    "source_url": "https://de.wikipedia.org/wiki/Hosenträger",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century people hid their braces under the waistcoat. Why?",
+        "options": [
+          "They belonged to the tailor",
+          "They were strictly forbidden",
+          "Their colour rubbed off quickly",
+          "They were considered underwear"
+        ],
+        "explanation": "Back then they were worn in an X shape. Only on traditional costume trousers were they always a visible ornament. In 1819 Thomas Hancock made elastic braces with rubber."
+      }
+    }
+  },
+  {
+    "id": "cu243",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Espadrilles heißen vermutlich nach dem Material, aus dem ihre Sohle ursprünglich war. Was war das?",
+    "options": [
+      "Ein Steppengras",
+      "Die Rinde der Korkeiche",
+      "Das Leder von Ziegen",
+      "Getrockneter Seetang"
+    ],
+    "correct_index": 0,
+    "explanation": "Gemeint ist Espartogras, auf Katalanisch „Espart“. Das Wort für die Schuhe stammt aus dem Provenzalischen. Entstanden sind sie vielleicht auf Mallorca.",
+    "difficulty": 2,
+    "tags": [
+      "Schuhe",
+      "Mittelmeer",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Espadrilles",
+    "source_url": "https://de.wikipedia.org/wiki/Espadrilles",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Espadrilles are probably named after the material their soles were originally made of. What was it?",
+        "options": [
+          "A steppe grass",
+          "The bark of the cork oak",
+          "The leather of goats",
+          "Dried seaweed"
+        ],
+        "explanation": "It was esparto grass, ‘espart’ in Catalan. The word for the shoes comes from Provençal. They may have originated on Majorca."
+      }
+    }
+  },
+  {
+    "id": "kn287",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Vor japanischen Schreinen stehen oft rote Tore, die Torii. Was bedeuten die Schriftzeichen ihres Namens?",
+    "options": [
+      "Sonnenfenster",
+      "Drachenmaul",
+      "Himmelsleiter",
+      "Vogelsitz"
+    ],
+    "correct_index": 3,
+    "explanation": "Woher der Name wirklich kommt, ist aber nicht klar. Die Tore sind oft zinnoberrot lackiert. Sie zeigen: Hier beginnt ein heiliger Ort.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Architektur",
+      "Religion"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Torii",
+    "source_url": "https://de.wikipedia.org/wiki/Torii",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Red gates called torii often stand in front of Japanese shrines. What do the characters in their name mean?",
+        "options": [
+          "Sun window",
+          "Dragon’s mouth",
+          "Ladder to heaven",
+          "Bird perch"
+        ],
+        "explanation": "Where the name really comes from is not clear, though. The gates are often painted vermilion. They show that a sacred place begins here."
+      }
+    }
+  },
+  {
+    "id": "kn288",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Viele altägyptische Gräber sind niedrige Bauten mit schrägen Wänden. Sie heißen „Mastaba“, nach einem arabischen Wort. Wofür?",
+    "options": [
+      "Für eine Steinbank",
+      "Für ein Schiff",
+      "Für einen Spiegel",
+      "Für eine Treppe"
+    ],
+    "correct_index": 0,
+    "explanation": "Genau daran erinnert ihre Form. In der Geometrie heißt so ein Körper Pyramidenstumpf: unten rechteckig, recht niedrig und mit schrägen Seiten.",
+    "difficulty": 2,
+    "tags": [
+      "Ägypten",
+      "Architektur",
+      "Gräber"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mastaba",
+    "source_url": "https://de.wikipedia.org/wiki/Mastaba",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many ancient Egyptian tombs are low buildings with sloping walls. They are called ‘mastaba’, after an Arabic word. For what?",
+        "options": [
+          "A stone bench",
+          "A ship",
+          "A mirror",
+          "A staircase"
+        ],
+        "explanation": "That is just what their shape recalls. In geometry such a body is called a truncated pyramid: rectangular at the base, fairly low and with sloping sides."
+      }
+    }
+  },
+  {
+    "id": "kn289",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In vielen Kuppeln islamischer Bauten sitzen dicht an dicht kleine Nischen, die Muqarnas. Woran erinnern sie?",
+    "options": [
+      "An ein Spinnennetz",
+      "An eine Tropfsteinhöhle",
+      "An eine Blumenwiese",
+      "An ein Schneckenhaus"
+    ],
+    "correct_index": 1,
+    "explanation": "Darum nennt man sie auch Stalaktiten-Dekoration. Es sieht aus, als würden sie die Kuppel tragen. In Wahrheit sind sie Schmuck, oft aus Stuck auf einem Gerüst aus Holz.",
+    "difficulty": 2,
+    "tags": [
+      "Islamische Kunst",
+      "Architektur",
+      "Kuppeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Muqarnas",
+    "source_url": "https://de.wikipedia.org/wiki/Muqarnas",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In many domes of Islamic buildings there are small niches packed closely together, called muqarnas. What do they recall?",
+        "options": [
+          "A spider’s web",
+          "A dripstone cave",
+          "A flower meadow",
+          "A snail shell"
+        ],
+        "explanation": "That is why they are also called stalactite decoration. It looks as if they were holding up the dome. In fact they are ornament, often made of stucco on a wooden framework."
+      }
+    }
+  },
+  {
+    "id": "kn290",
+    "kind": "question",
+    "category_id": "art",
+    "question": "„Meine Frau und meine Schwiegermutter“ ist ein berühmtes Bild. Was ist daran besonders?",
+    "options": [
+      "Es ist nur im Spiegel zu erkennen",
+      "Es besteht aus einer einzigen Linie",
+      "Es zeigt auf dem Kopf einen Elefanten",
+      "Man sieht mal eine junge, mal eine alte Frau"
+    ],
+    "correct_index": 3,
+    "explanation": "Solche Bilder heißen Kippfiguren. Das Bild bleibt gleich, nur unser Blick springt um. Auch der Necker-Würfel gehört dazu: Mal liegt das eine Quadrat vorn, mal das andere.",
+    "difficulty": 2,
+    "tags": [
+      "Optische Täuschung",
+      "Wahrnehmung",
+      "Bilder"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kippfigur",
+    "source_url": "https://de.wikipedia.org/wiki/Kippfigur",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘My Wife and My Mother-in-Law’ is a famous picture. What is special about it?",
+        "options": [
+          "It can only be recognised in a mirror",
+          "It is made of a single line",
+          "Upside down it shows an elephant",
+          "You see either a young woman or an old one"
+        ],
+        "explanation": "Pictures like this are called reversible figures. The picture stays the same, only our perception flips. The Necker cube is another one: now one square is in front, now the other."
+      }
+    }
+  },
+  {
+    "id": "mk284",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Das Rhythmusinstrument Güiro ist hohl und hat viele Kerben. Wie spielt man es?",
+    "options": [
+      "Man bläst in ein Loch",
+      "Man reibt mit einem Stäbchen darüber",
+      "Man zupft an den Kerben",
+      "Man schüttelt es wie eine Rassel"
+    ],
+    "correct_index": 1,
+    "explanation": "Ursprünglich war das Instrument eine ausgehöhlte Kalebasse, also ein Kürbis. Heute ist es meist aus Holz. Man hört es in einigen Musikstilen Mittelamerikas.",
+    "difficulty": 2,
+    "tags": [
+      "Instrumente",
+      "Rhythmus",
+      "Mittelamerika"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Güiro",
+    "source_url": "https://de.wikipedia.org/wiki/Güiro",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The güiro, a rhythm instrument, is hollow and has many notches. How is it played?",
+        "options": [
+          "You blow into a hole",
+          "You rub a small stick across it",
+          "You pluck the notches",
+          "You shake it like a rattle"
+        ],
+        "explanation": "Originally the instrument was a hollowed-out calabash, a kind of gourd. Today it is usually made of wood. You can hear it in some Central American styles of music."
+      }
+    }
+  },
+  {
+    "id": "mk285",
+    "kind": "question",
+    "category_id": "music",
+    "question": "„Tin Whistle“ heißt auf Deutsch „Blechpfeife“. Warum passt der Name oft gar nicht?",
+    "options": [
+      "Sie klingen wie eine Trommel",
+      "Sie haben gar keine Löcher",
+      "Viele sind aus Messing und Kunststoff",
+      "Man spielt sie mit einem Bogen"
+    ],
+    "correct_index": 2,
+    "explanation": "Die einfache Flöte mit sechs Löchern stammt von den Britischen Inseln. Es gibt aber weiterhin auch Flöten aus gerolltem Blech.",
+    "difficulty": 2,
+    "tags": [
+      "Flöten",
+      "Instrumente",
+      "Irland"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tin Whistle",
+    "source_url": "https://de.wikipedia.org/wiki/Tin Whistle",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A tin whistle sounds as if it were made of tin. Why does the name often not fit at all?",
+        "options": [
+          "They sound like a drum",
+          "They have no holes at all",
+          "Many are made of brass and plastic",
+          "They are played with a bow"
+        ],
+        "explanation": "The simple flute with six holes comes from the British Isles. But there are still flutes made of rolled tinplate too."
+      }
+    }
+  },
+  {
+    "id": "mk286",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was macht das Jodeln aus?",
+    "options": [
+      "Der Text reimt sich rückwärts",
+      "Alle singen immer denselben Ton",
+      "Man singt mit geschlossenem Mund",
+      "Die Stimme wechselt ständig ins Falsett"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Stimme springt dabei zwischen der normalen Lage und dem hohen Falsett hin und her. Hohe Stimmen waren schon in der Spätantike beliebt.",
+    "difficulty": 2,
+    "tags": [
+      "Gesang",
+      "Alpen",
+      "Stimme"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Falsett",
+    "source_url": "https://de.wikipedia.org/wiki/Falsett",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What makes yodelling special?",
+        "options": [
+          "The words rhyme backwards",
+          "Everyone always sings the same note",
+          "You sing with your mouth closed",
+          "The voice keeps switching into falsetto"
+        ],
+        "explanation": "The voice jumps back and forth between its normal range and high falsetto. High voices were already popular in late antiquity."
+      }
+    }
+  },
+  {
+    "id": "mk287",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Westdeutsche Rockmusik der 1970er-Jahre heißt oft „Krautrock“. Was bedeutet „Kraut“ dabei?",
+    "options": [
+      "Ein englisches Wort für Deutsche",
+      "Ein Gemüsefeld als Bühne",
+      "Der Name einer Plattenfirma",
+      "Ein Dorf mit einem Festival"
+    ],
+    "correct_index": 0,
+    "explanation": "Wer den Begriff zuerst benutzte, lässt sich nicht mehr klären. Die Bands verbanden amerikanische Einflüsse mit experimenteller und elektronischer Musik aus Europa.",
+    "difficulty": 2,
+    "tags": [
+      "Rockmusik",
+      "Deutschland",
+      "Siebzigerjahre"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Krautrock",
+    "source_url": "https://de.wikipedia.org/wiki/Krautrock",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "West German rock music of the 1970s is often called ‘krautrock’. What does ‘kraut’ mean here?",
+        "options": [
+          "An English word for Germans",
+          "A vegetable field used as a stage",
+          "The name of a record company",
+          "A village with a festival"
+        ],
+        "explanation": "Who first used the term can no longer be established. The bands combined American influences with experimental and electronic music from Europe."
+      }
+    }
+  },
+  {
+    "id": "e279",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Viele Jahreswagen kommen von Leuten, die beim Autohersteller arbeiten. Warum haben gerade sie so oft fast neue Autos?",
+    "options": [
+      "Sie bauen sich ihr Auto selbst",
+      "Sie müssen nach einem Jahr kündigen",
+      "Sie bekommen Neuwagen mit viel Rabatt",
+      "Sie dürfen nur kurze Strecken fahren"
+    ],
+    "correct_index": 2,
+    "explanation": "Alle 12 Monate dürfen viele Mitarbeiter einen Wagen günstig kaufen. Den alten verkaufen sie weiter. Der Käufer zahlt dann nicht mehr den vollen Preis für ein fast neues Auto.",
+    "difficulty": 2,
+    "tags": [
+      "Autos",
+      "Rabatt",
+      "Gebrauchtwagen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Jahreswagen",
+    "source_url": "https://de.wikipedia.org/wiki/Jahreswagen",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany, many ‘one-year cars’ come from people who work for the car maker. Why do they so often have nearly new cars?",
+        "options": [
+          "They build their car themselves",
+          "They have to quit after a year",
+          "They get new cars at a big discount",
+          "They may only drive short distances"
+        ],
+        "explanation": "Every 12 months many employees may buy a car cheaply. They sell the old one on. The buyer then no longer pays the full price for an almost new car."
+      }
+    }
+  },
+  {
+    "id": "e280",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Drei Geschwister erben in Deutschland gemeinsam ein Haus. Wer muss in der Regel zustimmen, wenn es verkauft werden soll?",
+    "options": [
+      "Alle drei",
+      "Nur das älteste Kind",
+      "Mindestens eines der drei",
+      "Nur der Bürgermeister"
+    ],
+    "correct_index": 0,
+    "explanation": "Das Erbe gehört ihnen zunächst gemeinsam, einzelne Dinge daraus kann keiner allein verkaufen. Seinen ganzen Erbteil darf aber jeder abgeben. Der Käufer wird dann Mitglied der Erbengemeinschaft.",
+    "difficulty": 2,
+    "tags": [
+      "Erbe",
+      "Recht",
+      "Familie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Erbengemeinschaft",
+    "source_url": "https://de.wikipedia.org/wiki/Erbengemeinschaft",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany, three siblings inherit a house together. Who usually has to agree if it is to be sold?",
+        "options": [
+          "All three",
+          "Only the eldest child",
+          "At least one of the three",
+          "Only the mayor"
+        ],
+        "explanation": "At first the estate belongs to them jointly, and none of them can sell single things from it alone. But each may give up their whole share. The buyer then joins the community of heirs."
+      }
+    }
+  },
+  {
+    "id": "e281",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Bei einer Staffelmiete steht schon im Vertrag, wann die Miete steigt. Wie muss die Erhöhung in Deutschland angegeben sein?",
+    "options": [
+      "In Prozent",
+      "Als Geldbetrag",
+      "In Quadratmetern",
+      "Als Teil des Lohns"
+    ],
+    "correct_index": 1,
+    "explanation": "Statt der Erhöhung darf auch die jeweilige neue Miete dort stehen. Eine Angabe in Prozent ist unzulässig. Erlaubt ist die Staffelmiete in Deutschland erst seit 1983.",
+    "difficulty": 2,
+    "tags": [
+      "Miete",
+      "Verträge",
+      "Wohnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Staffelmiete",
+    "source_url": "https://de.wikipedia.org/wiki/Staffelmiete",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "With a stepped rent, the contract already says when the rent goes up. How must the increase be stated in Germany?",
+        "options": [
+          "As a percentage",
+          "As a sum of money",
+          "In square metres",
+          "As a share of wages"
+        ],
+        "explanation": "Instead of the increase, the new rent for each step may be stated. A percentage is not allowed. Stepped rents have only been legal in Germany since 1983."
+      }
+    }
+  },
+  {
+    "id": "e282",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "1972 floss sehr viel Geld in die Schweiz. Womit wollte das Land den Zufluss bremsen?",
+    "options": [
+      "Mit einer zweiten Währung",
+      "Mit höheren Zinsen für alle",
+      "Mit Negativzinsen auf neue Guthaben",
+      "Mit kürzeren Öffnungszeiten"
+    ],
+    "correct_index": 2,
+    "explanation": "Wer neues Geld auf die Bank brachte, bekam nichts dazu, sondern musste 2 Prozent je Quartal zahlen. Mit Unterbrechungen galt das bis 1979.",
+    "difficulty": 3,
+    "tags": [
+      "Zinsen",
+      "Schweiz",
+      "Banken"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Negativzins",
+    "source_url": "https://de.wikipedia.org/wiki/Negativzins",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1972 a great deal of money flowed into Switzerland. How did the country try to slow this down?",
+        "options": [
+          "With a second currency",
+          "With higher interest for everyone",
+          "With negative interest on new deposits",
+          "With shorter opening hours"
+        ],
+        "explanation": "Anyone who brought new money to the bank got nothing extra, but had to pay 2 per cent per quarter. With interruptions, this applied until 1979."
+      }
+    }
+  },
+  {
+    "id": "b304",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Nachts steht in manchen Hotels ein Nachtportier am Empfang. Ab wie vielen Sternen gibt es ihn in der Regel?",
+    "options": [
+      "Ab vier Sternen",
+      "Ab einem Stern",
+      "Ab zwei Sternen",
+      "Ab sieben Sternen"
+    ],
+    "correct_index": 0,
+    "explanation": "Er empfängt späte Gäste, nimmt Anrufe entgegen und vertritt die Direktion. Sein Dienst geht meist von 22 bis 6 Uhr.",
+    "difficulty": 2,
+    "tags": [
+      "Hotel",
+      "Berufe",
+      "Nachtarbeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nachtportier",
+    "source_url": "https://de.wikipedia.org/wiki/Nachtportier",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In some hotels a night porter is at reception after dark. From how many stars up do hotels usually have one?",
+        "options": [
+          "From four stars",
+          "From one star",
+          "From two stars",
+          "From seven stars"
+        ],
+        "explanation": "He or she welcomes late guests, takes phone calls and stands in for the management. The shift usually runs from 10 p.m. to 6 a.m."
+      }
+    }
+  },
+  {
+    "id": "b305",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Ein Kunde sucht ein seltenes Buch, das es nicht mehr neu gibt. Wie hilft ihm ein Antiquar?",
+    "options": [
+      "Er druckt das Buch heimlich nach",
+      "Er fragt per Suchmeldung bei Kollegen",
+      "Er schreibt es aus dem Kopf auf",
+      "Er leiht es in der Bücherei und verkauft es"
+    ],
+    "correct_index": 1,
+    "explanation": "Antiquare handeln mit gebrauchten, vergriffenen und seltenen Büchern, manche auch mit Landkarten und Handschriften. In Deutschland ist das ein Schwerpunkt in der Ausbildung zum Buchhändler.",
+    "difficulty": 2,
+    "tags": [
+      "Bücher",
+      "Berufe",
+      "Handel"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Antiquar",
+    "source_url": "https://de.wikipedia.org/wiki/Antiquar",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A customer is looking for a rare book that is no longer sold new. How does an antiquarian bookseller help?",
+        "options": [
+          "By secretly reprinting the book",
+          "By sending a search request to colleagues",
+          "By writing it down from memory",
+          "By borrowing it from the library and selling it"
+        ],
+        "explanation": "Antiquarian booksellers deal in used, out-of-print and rare books, some also in maps and manuscripts. In Germany this is a special field within the training for booksellers."
+      }
+    }
+  },
+  {
+    "id": "b306",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Auf dem Bau sagt man „Statiker“. Wie heißt dieser Beruf eigentlich?",
+    "options": [
+      "Gerüstbauer",
+      "Baustoffprüfer",
+      "Tragwerksplaner",
+      "Landvermesser"
+    ],
+    "correct_index": 2,
+    "explanation": "Er entwirft das, was ein Gebäude trägt. Meist erstellt er auch den Nachweis, dass der Bau sicher steht. Dafür muss er wissen, welche Lasten auf ihn wirken.",
+    "difficulty": 2,
+    "tags": [
+      "Bauen",
+      "Berufe",
+      "Statik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tragwerksplaner",
+    "source_url": "https://de.wikipedia.org/wiki/Tragwerksplaner",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On German building sites people say ‘Statiker’. What is the proper name of this job?",
+        "options": [
+          "Scaffolder",
+          "Materials tester",
+          "Structural engineer",
+          "Land surveyor"
+        ],
+        "explanation": "This person designs what holds a building up, and usually also provides the proof that it will stand safely. For that they must know which loads act on it."
+      }
+    }
+  },
+  {
+    "id": "b307",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Ein Werk arbeitet in „kontinuierlicher Schichtarbeit“. Was heißt das?",
+    "options": [
+      "Jeder Tag ist etwas kürzer",
+      "Alle fangen zur selben Zeit an",
+      "Es wird nur vormittags gearbeitet",
+      "Die Arbeit läuft rund um die Uhr"
+    ],
+    "correct_index": 3,
+    "explanation": "Dazu gehört auch eine Nachtschicht. Ruht die Arbeit am Wochenende, nennt man das „teilkontinuierlich“. In Krankenhäusern heißt der nächtliche Teil Nachtdienst.",
+    "difficulty": 2,
+    "tags": [
+      "Arbeitszeit",
+      "Fabrik",
+      "Nachtarbeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schichtarbeit",
+    "source_url": "https://de.wikipedia.org/wiki/Schichtarbeit",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A factory runs ‘continuous shift work’. What does that mean?",
+        "options": [
+          "Each day is a little shorter",
+          "Everyone starts at the same time",
+          "People only work in the morning",
+          "Work goes on around the clock"
+        ],
+        "explanation": "That includes a night shift too. If work stops at the weekend, it is called ‘semi-continuous’. In hospitals in Germany the night part is called night duty."
+      }
+    }
+  },
+  {
+    "id": "ns228",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Das Metall Molybdän heißt nach dem griechischen Wort für Blei, ist aber gar keins. Wie kam es dazu?",
+    "options": [
+      "Man hielt sein Erz lange für Bleierz",
+      "Man fand es nur in alten Bleirohren",
+      "Ein Händler vertauschte zwei Fässer",
+      "Sein Entdecker konnte kein Griechisch"
+    ],
+    "correct_index": 0,
+    "explanation": "Erst 1778 bestätigte Carl Wilhelm Scheele, dass darin ein eigenes Element steckt. Molybdän braucht man zum Beispiel für Glühlampen und in der Halbleiterindustrie.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Elemente",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Molybdän",
+    "source_url": "https://de.wikipedia.org/wiki/Molybdän",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The metal molybdenum is named after the Greek word for lead, but it isn’t lead at all. How did that happen?",
+        "options": [
+          "Its ore was long taken for lead ore",
+          "It was only found in old lead pipes",
+          "A merchant mixed up two barrels",
+          "Its discoverer knew no Greek"
+        ],
+        "explanation": "Only in 1778 did Carl Wilhelm Scheele confirm that it contains an element of its own. Molybdenum is used, for example, in light bulbs and in the semiconductor industry."
+      }
+    }
+  },
+  {
+    "id": "ns229",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Der Name des Elements Thallium kommt vom griechischen Wort für „grüner Zweig“. Was war daran grün?",
+    "options": [
+      "Das Metall selbst",
+      "Eine Linie in seinem Licht",
+      "Der Wald am Fundort",
+      "Der Kittel des Entdeckers"
+    ],
+    "correct_index": 1,
+    "explanation": "William Crookes untersuchte Rückstände in einer Flamme und sah im Spektrum eine leuchtend grüne Linie, die zu keinem bekannten Element passte. Unabhängig von ihm entdeckte auch Claude-Auguste Lamy das Element.",
+    "difficulty": 3,
+    "tags": [
+      "Chemie",
+      "Elemente",
+      "Spektrum"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Thallium",
+    "source_url": "https://de.wikipedia.org/wiki/Thallium",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The name of the element thallium comes from the Greek word for ‘green twig’. What was green about it?",
+        "options": [
+          "The metal itself",
+          "A line in its light",
+          "The forest where it was found",
+          "The discoverer’s coat"
+        ],
+        "explanation": "William Crookes examined residues in a flame and saw a bright green line in the spectrum that matched no known element. Claude-Auguste Lamy discovered the element independently of him."
+      }
+    }
+  },
+  {
+    "id": "ns230",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Mehrere Mars-Rover hatten das radioaktive Element Curium dabei. Wozu?",
+    "options": [
+      "Um Sand in Wasser zu verwandeln",
+      "Um nachts den Weg zu beleuchten",
+      "Um die Räder zu schmieren",
+      "Um Gestein chemisch zu untersuchen"
+    ],
+    "correct_index": 3,
+    "explanation": "Curium diente als Strahlenquelle in einem Messgerät der Rover Sojourner, Spirit und Opportunity. Benannt ist das Element nach Marie und Pierre Curie, die die Radioaktivität erforschten.",
+    "difficulty": 3,
+    "tags": [
+      "Chemie",
+      "Mars",
+      "Radioaktivität"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Curium",
+    "source_url": "https://de.wikipedia.org/wiki/Curium",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Several Mars rovers carried the radioactive element curium. What for?",
+        "options": [
+          "To turn sand into water",
+          "To light the way at night",
+          "To grease the wheels",
+          "To analyse rocks chemically"
+        ],
+        "explanation": "Curium served as a radiation source in an instrument on the rovers Sojourner, Spirit and Opportunity. The element is named after Marie and Pierre Curie, who studied radioactivity."
+      }
+    }
+  },
+  {
+    "id": "ns231",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Bei „Citizen Science“ forschen Laien mit. Was zählen sie in einem Projekt in den USA schon seit 1900?",
+    "options": [
+      "Vögel",
+      "Wolken",
+      "Sternschnuppen",
+      "Regenwürmer"
+    ],
+    "correct_index": 0,
+    "explanation": "Es heißt Christmas Bird Count und läuft länger als alle anderen. In anderen Projekten tüfteln Laien am Computer an der Form von Eiweißen oder helfen, Pulsare zu entdecken.",
+    "difficulty": 2,
+    "tags": [
+      "Forschung",
+      "Vögel",
+      "Mitmachen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Citizen Science",
+    "source_url": "https://de.wikipedia.org/wiki/Citizen Science",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In ‘citizen science’, amateurs help with research. What have they been counting in a US project since 1900?",
+        "options": [
+          "Birds",
+          "Clouds",
+          "Shooting stars",
+          "Earthworms"
+        ],
+        "explanation": "It is called the Christmas Bird Count and has been running longer than any other. In other projects amateurs puzzle over the shapes of proteins on a computer or help to discover pulsars."
+      }
+    }
+  },
+  {
+    "id": "t246",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Schon um 1800 erfand ein Franzose einen Wäschetrockner. Was trieb ihn an?",
+    "options": [
+      "Ein Hund im Laufrad",
+      "Eine Dampfmaschine",
+      "Ein Windrad",
+      "Menschliche Muskelkraft"
+    ],
+    "correct_index": 3,
+    "explanation": "Man musste ihn von Hand betreiben. Der erste elektrische Trockner kam zu Beginn des 20. Jahrhunderts auf den Markt. Ein Glasfenster bekam das Gerät erst in den 1940er-Jahren.",
+    "difficulty": 2,
+    "tags": [
+      "Haushalt",
+      "Erfindungen",
+      "Wäsche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wäschetrockner",
+    "source_url": "https://de.wikipedia.org/wiki/Wäschetrockner",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A Frenchman invented a clothes dryer as early as about 1800. What powered it?",
+        "options": [
+          "A dog in a treadmill",
+          "A steam engine",
+          "A wind wheel",
+          "Human muscle"
+        ],
+        "explanation": "It had to be worked by hand. The first electric dryer came onto the market at the beginning of the 20th century. The machine only got a glass window in the 1940s."
+      }
+    }
+  },
+  {
+    "id": "t247",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Am Ende eines Gleises steht oft ein Prellbock. Wie schont er einen Zug, der dagegenrollt?",
+    "options": [
+      "Er schluckt die Energie des Aufpralls",
+      "Er zieht den Zug mit Magneten an",
+      "Er stellt rechtzeitig eine Weiche",
+      "Er pustet Luft gegen den Zug"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Zug soll möglichst heil bleiben. Der Prellbock selbst kann dabei verbogen oder sogar zerstört werden. Ohne ihn könnte der Zug über das Ende des Gleises hinausrollen.",
+    "difficulty": 2,
+    "tags": [
+      "Eisenbahn",
+      "Sicherheit",
+      "Energie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Prellbock",
+    "source_url": "https://de.wikipedia.org/wiki/Prellbock",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A buffer stop often stands at the end of a track. How does it protect a train that rolls into it?",
+        "options": [
+          "It absorbs the energy of the impact",
+          "It attracts the train with magnets",
+          "It switches the points in time",
+          "It blows air at the train"
+        ],
+        "explanation": "The train should stay as undamaged as possible. The buffer stop itself may be bent or even destroyed. Without it, the train could roll past the end of the track."
+      }
+    }
+  },
+  {
+    "id": "t248",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Im Auto quietscht der Keilriemen laut. Was kann das verraten?",
+    "options": [
+      "Er ist frisch gewaschen",
+      "Er sitzt zu locker",
+      "Er dreht sich rückwärts",
+      "Er ist aus Holz"
+    ],
+    "correct_index": 1,
+    "explanation": "Reißt der Riemen während der Fahrt, können Lichtmaschine und Motorkühlung ausfallen, und das Lenken wird schwer. Keilriemen bestehen aus Kautschuk, ihr Querschnitt ist ein Trapez.",
+    "difficulty": 2,
+    "tags": [
+      "Autos",
+      "Motor",
+      "Geräusche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Keilriemen",
+    "source_url": "https://de.wikipedia.org/wiki/Keilriemen",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The V-belt in a car is squealing loudly. What can that be a sign of?",
+        "options": [
+          "It has just been washed",
+          "It is too loose",
+          "It is turning backwards",
+          "It is made of wood"
+        ],
+        "explanation": "If the belt breaks while driving, the alternator and the engine cooling can fail and steering becomes hard. V-belts are made of rubber, and their cross-section is a trapezium."
+      }
+    }
+  },
+  {
+    "id": "t249",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Manche Karten mit Magnetstreifen sollte man nicht neben einen Magneten legen. Warum?",
+    "options": [
+      "Ihre Schrift läuft aus",
+      "Sie laden sich elektrisch auf",
+      "Ihre Daten können gelöscht werden",
+      "Sie werden langsam kleiner"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Streifen ist mit einem magnetischen Metalloxid überzogen, darin stecken die Daten. Bei einer stärkeren Sorte ist versehentliches Löschen nahezu ausgeschlossen.",
+    "difficulty": 2,
+    "tags": [
+      "Magnetismus",
+      "Daten",
+      "Karten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Magnetstreifen",
+    "source_url": "https://de.wikipedia.org/wiki/Magnetstreifen",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some cards with a magnetic stripe should not be put next to a magnet. Why?",
+        "options": [
+          "Their print starts to run",
+          "They become electrically charged",
+          "Their data can be erased",
+          "They slowly shrink"
+        ],
+        "explanation": "The stripe is coated with a magnetic metal oxide, which holds the data. With a stronger type, erasing it by accident is almost impossible."
+      }
+    }
+  },
+  {
+    "id": "ws288",
+    "kind": "question",
+    "category_id": "space",
+    "question": "In der Deichsel des Großen Wagens stehen zwei Sterne eng beieinander: Mizar und Alkor. Was sah man in ihnen?",
+    "options": [
+      "Topf und Deckel",
+      "Hund und Hase",
+      "König und Krone",
+      "Pferd und Reiter"
+    ],
+    "correct_index": 3,
+    "explanation": "Mizar ist das Pferd, der schwächere Alkor das „Reiterlein“. Bei dunklem Himmel erkennt man beide mit bloßem Auge. Früher soll das Paar sogar als Sehtest gedient haben.",
+    "difficulty": 1,
+    "tags": [
+      "Sterne",
+      "Großer Wagen",
+      "Sehen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mizar",
+    "source_url": "https://de.wikipedia.org/wiki/Mizar",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the handle of the Plough, two stars stand close together: Mizar and Alcor. What did people see in them?",
+        "options": [
+          "A pot and a lid",
+          "A dog and a hare",
+          "A king and a crown",
+          "A horse and its rider"
+        ],
+        "explanation": "Mizar is the horse and the fainter Alcor the ‘little rider’. In a dark sky you can make out both with the naked eye. In the past the pair is even said to have served as an eye test."
+      }
+    }
+  },
+  {
+    "id": "ws289",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Mond Larissa sinkt auf seiner Bahn dem Planeten Neptun entgegen. Was könnte einmal aus ihm werden?",
+    "options": [
+      "Ein Ring um Neptun",
+      "Ein neuer Planet",
+      "Ein Mond der Erde",
+      "Ein Stern"
+    ],
+    "correct_index": 0,
+    "explanation": "Starke Gezeitenkräfte könnten ihn zerreißen. Oder er stürzt in Neptuns Gashülle und verglüht. Seinen Namen hat er von einer Nymphe aus der griechischen Sage.",
+    "difficulty": 2,
+    "tags": [
+      "Monde",
+      "Neptun",
+      "Ringe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Larissa (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Larissa (Mond)",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The moon Larissa is sinking towards the planet Neptune as it orbits. What might it turn into one day?",
+        "options": [
+          "A ring around Neptune",
+          "A new planet",
+          "A moon of the Earth",
+          "A star"
+        ],
+        "explanation": "Strong tidal forces could tear it apart. Or it will plunge into Neptune’s gas envelope and burn up. It is named after a nymph from Greek myth."
+      }
+    }
+  },
+  {
+    "id": "ws290",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Verschmelzen zwei Neutronensterne, kann es zu einer „Kilonova“ kommen. Wofür steht hier das „Kilo“?",
+    "options": [
+      "Für einen Abstand von einem Kilometer",
+      "Für ein Gewicht von einem Kilogramm",
+      "Für rund tausendmal so viel Energie wie bei einer Nova",
+      "Für eine Dauer von tausend Jahren"
+    ],
+    "correct_index": 2,
+    "explanation": "Eine gewöhnliche Supernova leuchtet allerdings noch heller. Das Licht der Kilonova entsteht durch den radioaktiven Zerfall von Elementen.",
+    "difficulty": 3,
+    "tags": [
+      "Sterne",
+      "Energie",
+      "Neutronensterne"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kilonova",
+    "source_url": "https://de.wikipedia.org/wiki/Kilonova",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "When two neutron stars merge, a ‘kilonova’ can occur. What does the ‘kilo’ stand for here?",
+        "options": [
+          "For a distance of one kilometre",
+          "For a weight of one kilogram",
+          "For about a thousand times the energy of a nova",
+          "For a duration of a thousand years"
+        ],
+        "explanation": "An ordinary supernova shines even brighter, though. The light of a kilonova comes from the radioactive decay of elements."
+      }
+    }
+  },
+  {
+    "id": "ws291",
+    "kind": "question",
+    "category_id": "space",
+    "question": "2003 verbreitete sich zu einem Foto des Helixnebels ein falsches Gerücht im Internet. Welches?",
+    "options": [
+      "Der Nebel sei aus Zucker",
+      "Der Nebel rase auf die Erde zu",
+      "Das Foto sei am Nordpol entstanden",
+      "So etwas sehe man nur alle 3000 Jahre"
+    ],
+    "correct_index": 3,
+    "explanation": "Das Bild stammte vom Weltraumteleskop Hubble. Der Nebel liegt etwa 650 Lichtjahre entfernt im Sternbild Wassermann. Man nennt ihn auch „Auge Gottes“.",
+    "difficulty": 2,
+    "tags": [
+      "Nebel",
+      "Internet",
+      "Gerüchte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Helixnebel",
+    "source_url": "https://de.wikipedia.org/wiki/Helixnebel",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 2003 a false rumour about a photo of the Helix Nebula spread on the internet. Which one?",
+        "options": [
+          "That the nebula was made of sugar",
+          "That the nebula was racing towards Earth",
+          "That the photo was taken at the North Pole",
+          "That you only see such a thing every 3000 years"
+        ],
+        "explanation": "The picture came from the Hubble Space Telescope. The nebula is about 650 light years away in the constellation Aquarius. It is also called the ‘Eye of God’."
+      }
+    }
+  },
+  {
+    "id": "m260",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Im Oktalsystem gibt es nur die Ziffern 0 bis 7. Wie schreibt man dort das Ergebnis von 7 + 1?",
+    "options": [
+      "8",
+      "10",
+      "17",
+      "70"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Ziffer 8 fehlt dort. Also rückt man eine Stelle weiter, so wie wir nach der 9. Für Computer ist das praktisch: Jede Oktalziffer entspricht genau drei Bit.",
+    "difficulty": 2,
+    "tags": [
+      "Zahlensysteme",
+      "Computer",
+      "Rechnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Oktalsystem",
+    "source_url": "https://de.wikipedia.org/wiki/Oktalsystem",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The octal system only has the digits 0 to 7. How do you write the result of 7 + 1 in it?",
+        "options": [
+          "8",
+          "10",
+          "17",
+          "70"
+        ],
+        "explanation": "There is no digit 8. So you move on to the next place, just as we do after 9. That is handy for computers: each octal digit corresponds to exactly three bits."
+      }
+    }
+  },
+  {
+    "id": "m261",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Der Betrag einer Zahl ist ihr Abstand zur Null. Welchen Betrag hat −7?",
+    "options": [
+      "−7",
+      "0",
+      "7",
+      "14"
+    ],
+    "correct_index": 2,
+    "explanation": "Von −7 bis zur Null sind es sieben Schritte. Man lässt also einfach das Vorzeichen weg. Ein Betrag ist deshalb nie negativ.",
+    "difficulty": 1,
+    "tags": [
+      "Zahlen",
+      "Betrag",
+      "Rechnen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Betragsfunktion",
+    "source_url": "https://de.wikipedia.org/wiki/Betragsfunktion",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The absolute value of a number is its distance from zero. What is the absolute value of −7?",
+        "options": [
+          "−7",
+          "0",
+          "7",
+          "14"
+        ],
+        "explanation": "From −7 to zero it is seven steps. So you simply drop the sign. That is why an absolute value is never negative."
+      }
+    }
+  },
+  {
+    "id": "m262",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Winkel misst man in Grad oder in Radiant. Wie viel Radiant hat ein voller Kreis?",
+    "options": [
+      "π",
+      "2π",
+      "4π",
+      "360"
+    ],
+    "correct_index": 1,
+    "explanation": "Dieses Maß gibt einen Winkel durch die Länge des Kreisbogens an, bei einem Kreis mit dem Radius 1. Dessen ganzer Umfang ist 2π. Ein halber Kreis hat also π Radiant.",
+    "difficulty": 3,
+    "tags": [
+      "Winkel",
+      "Kreis",
+      "Einheiten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Radiant (Einheit)",
+    "source_url": "https://de.wikipedia.org/wiki/Radiant (Einheit)",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Angles are measured in degrees or in radians. How many radians are there in a full circle?",
+        "options": [
+          "π",
+          "2π",
+          "4π",
+          "360"
+        ],
+        "explanation": "This unit expresses an angle by the length of the arc on a circle with radius 1. Its whole circumference is 2π. So half a circle has π radians."
+      }
+    }
+  },
+  {
+    "id": "m263",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Der Satz des Ptolemäus gilt für Vierecke, deren Ecken auf einem Kreis liegen. Welcher berühmte Satz folgt daraus, wenn das Viereck ein Rechteck ist?",
+    "options": [
+      "Der Satz des Thales",
+      "Der Satz des Pythagoras",
+      "Der Strahlensatz",
+      "Der Kosinussatz"
+    ],
+    "correct_index": 1,
+    "explanation": "Ptolemäus sagt: Multipliziert man die beiden Diagonalen, kommt dasselbe heraus wie bei der Summe der Produkte gegenüberliegender Seiten. Im Rechteck wird daraus a² + b² = c².",
+    "difficulty": 3,
+    "tags": [
+      "Geometrie",
+      "Kreis",
+      "Beweise"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Satz von Ptolemäus",
+    "source_url": "https://de.wikipedia.org/wiki/Satz von Ptolemäus",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Ptolemy’s theorem applies to quadrilaterals whose corners lie on a circle. Which famous theorem follows if the quadrilateral is a rectangle?",
+        "options": [
+          "Thales’ theorem",
+          "Pythagoras’ theorem",
+          "The intercept theorem",
+          "The law of cosines"
+        ],
+        "explanation": "Ptolemy says: multiplying the two diagonals gives the same as adding the products of opposite sides. In a rectangle this becomes a² + b² = c²."
+      }
+    }
+  },
+  {
+    "id": "l283",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Livisch sprach man in Dörfern an der Küste Lettlands. Mit welcher Sprache ist es am nächsten verwandt?",
+    "options": [
+      "Mit Estnisch",
+      "Mit Lettisch",
+      "Mit Litauisch",
+      "Mit Polnisch"
+    ],
+    "correct_index": 0,
+    "explanation": "Es gehört zu den finno-ugrischen Sprachen, Lettisch dagegen nicht. Weil die Liven lange unter Letten lebten, kamen trotzdem etwa 2000 lettische Wörter in ihre Sprache.",
+    "difficulty": 3,
+    "tags": [
+      "Sprachfamilien",
+      "Lettland",
+      "Ostsee"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Livische Sprache",
+    "source_url": "https://de.wikipedia.org/wiki/Livische Sprache",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Livonian was spoken in villages on the coast of Latvia. Which language is its closest relative?",
+        "options": [
+          "Estonian",
+          "Latvian",
+          "Lithuanian",
+          "Polish"
+        ],
+        "explanation": "It is one of the Finno-Ugric languages, while Latvian is not. Because the Livonians lived among Latvians for so long, about 2000 Latvian words still entered their language."
+      }
+    }
+  },
+  {
+    "id": "l284",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Romani wird von Sinti und Roma in vielen Ländern Europas gesprochen. Woher stammt die Sprache?",
+    "options": [
+      "Aus Ägypten",
+      "Aus Indien",
+      "Aus Rumänien",
+      "Aus Spanien"
+    ],
+    "correct_index": 1,
+    "explanation": "Sie ist mit Sanskrit verwandt. Auf dem langen Weg nach Europa kamen Wörter aus dem Persischen, Armenischen und Griechischen dazu. In Deutschland und Österreich ist sie als Minderheitensprache anerkannt.",
+    "difficulty": 2,
+    "tags": [
+      "Sprachgeschichte",
+      "Indien",
+      "Minderheiten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Romani",
+    "source_url": "https://de.wikipedia.org/wiki/Romani",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Romani is spoken by Sinti and Roma in many European countries. Where does the language come from?",
+        "options": [
+          "Egypt",
+          "India",
+          "Romania",
+          "Spain"
+        ],
+        "explanation": "It is related to Sanskrit. On the long way to Europe it took in words from Persian, Armenian and Greek. In Germany and Austria it is a recognised minority language."
+      }
+    }
+  },
+  {
+    "id": "l285",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Laotisch spricht man in Laos und im Nordosten Thailands. Was ist in Thailand anders?",
+    "options": [
+      "Man spricht es nur im Flüsterton",
+      "Man liest es von unten nach oben",
+      "Man schreibt es in einer anderen Schrift",
+      "Man benutzt dort keine Verben"
+    ],
+    "correct_index": 2,
+    "explanation": "In Laos benutzt man die laotische Schrift, in Thailand die thailändische, falls man es dort überhaupt schreibt. Dort heißt die Sprache Isan. Die Trennung hat eher politische Gründe.",
+    "difficulty": 2,
+    "tags": [
+      "Schrift",
+      "Laos",
+      "Thailand"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Laotische Sprache",
+    "source_url": "https://de.wikipedia.org/wiki/Laotische Sprache",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Lao is spoken in Laos and in the north-east of Thailand. What is different in Thailand?",
+        "options": [
+          "It is only spoken in a whisper",
+          "It is read from bottom to top",
+          "It is written in a different script",
+          "No verbs are used there"
+        ],
+        "explanation": "In Laos people use the Lao script, in Thailand the Thai one, if it is written there at all. There the language is called Isan. The distinction is more a matter of politics."
+      }
+    }
+  },
+  {
+    "id": "l286",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Das Wort „Fehdehandschuh“ klingt nach Ritterzeit. Wann entstand es wirklich?",
+    "options": [
+      "Im 14. Jahrhundert",
+      "Im 8. Jahrhundert",
+      "Im 11. Jahrhundert",
+      "Im 18. Jahrhundert"
+    ],
+    "correct_index": 3,
+    "explanation": "Ritter warfen sich zwar schon im Mittelalter Handschuhe vor die Füße, das Wort dafür ist aber viel jünger. Wer heute jemandem den Fehdehandschuh hinwirft, fordert ihn heraus.",
+    "difficulty": 3,
+    "tags": [
+      "Redensarten",
+      "Ritter",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fehdehandschuh",
+    "source_url": "https://de.wikipedia.org/wiki/Fehdehandschuh",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The German word ‘Fehdehandschuh’, the gauntlet you throw down, sounds like the age of knights. When did it really arise?",
+        "options": [
+          "In the 14th century",
+          "In the 8th century",
+          "In the 11th century",
+          "In the 18th century"
+        ],
+        "explanation": "Knights did throw down gloves in the Middle Ages, but the German word for it is much younger. Anyone who throws down the gauntlet today is challenging someone."
+      }
+    }
+  },
+  {
+    "id": "sp298",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Broomball spielt man auf dem Eis, fast wie Eishockey. Was tragen die Spieler an den Füßen?",
+    "options": [
+      "Schlittschuhe",
+      "Rutschfeste Schuhe",
+      "Kurze Skier",
+      "Rollschuhe"
+    ],
+    "correct_index": 1,
+    "explanation": "„Broom“ ist das englische Wort für Besen. Wahrscheinlich gingen im frühen 19. Jahrhundert in Kanada einige Damen mit Besen und Ball aufs Eis. Gespielt wird mit fünf Feldspielern und einem Torwart.",
+    "difficulty": 1,
+    "tags": [
+      "Eissport",
+      "Kanada",
+      "Mannschaftssport"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Broomball",
+    "source_url": "https://de.wikipedia.org/wiki/Broomball",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Broomball is played on ice, almost like ice hockey. What do the players wear on their feet?",
+        "options": [
+          "Ice skates",
+          "Non-slip shoes",
+          "Short skis",
+          "Roller skates"
+        ],
+        "explanation": "The sport is named after the broom. Probably some ladies in Canada went onto the ice with brooms and a ball in the early 19th century. Each team has five outfield players and a goalkeeper."
+      }
+    }
+  },
+  {
+    "id": "sp299",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Einradhockey fahren alle auf einem Einrad. Womit wird gespielt?",
+    "options": [
+      "Mit Federball und Netz",
+      "Mit Besen und Luftballon",
+      "Mit Eishockeyschläger und Tennisball",
+      "Mit Hammer und Holzkugel"
+    ],
+    "correct_index": 2,
+    "explanation": "Jedes Team hat vier Feldspieler und einen Torwart. Jung und Alt, Mädchen und Jungen können zusammen spielen. Kommt der Schläger in das Einrad eines Gegners, ist das ein Foul.",
+    "difficulty": 1,
+    "tags": [
+      "Einrad",
+      "Hockey",
+      "Ballsport"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Einradhockey",
+    "source_url": "https://de.wikipedia.org/wiki/Einradhockey",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In unicycle hockey everyone rides a unicycle. What is it played with?",
+        "options": [
+          "A shuttlecock and a net",
+          "A broom and a balloon",
+          "An ice hockey stick and a tennis ball",
+          "A hammer and a wooden ball"
+        ],
+        "explanation": "Each team has four outfield players and a goalkeeper. Young and old, girls and boys can play together. If your stick gets into an opponent’s unicycle, that is a foul."
+      }
+    }
+  },
+  {
+    "id": "sp300",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Wer im Winter draußen schwimmt, macht Winterschwimmen. Ab wann heißt es Eisschwimmen?",
+    "options": [
+      "Wenn man keinen Badeanzug trägt",
+      "Wenn die Luft kälter als 4 Grad ist",
+      "Wenn es beim Schwimmen schneit",
+      "Wenn das Wasser kälter als 4 Grad ist"
+    ],
+    "correct_index": 3,
+    "explanation": "Viele nutzen dafür Kanäle oder Flüsse, weil sie nicht so schnell zufrieren. Beim Eisbaden hackt man dagegen ein Loch ins Eis und steigt zum Beispiel über eine Leiter ins Wasser.",
+    "difficulty": 2,
+    "tags": [
+      "Schwimmen",
+      "Winter",
+      "Temperatur"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Winterbaden",
+    "source_url": "https://de.wikipedia.org/wiki/Winterbaden",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Swimming outdoors in winter is called winter swimming. When does it become ice swimming?",
+        "options": [
+          "When you wear no swimsuit",
+          "When the air is colder than 4 degrees",
+          "When it snows while you swim",
+          "When the water is colder than 4 degrees"
+        ],
+        "explanation": "Many people use canals or rivers for it because they do not freeze over so quickly. For ice bathing, by contrast, a hole is cut in the ice and you climb into the water by a ladder, for example."
+      }
+    }
+  },
+  {
+    "id": "sp301",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Früher gab es Eiskunstlauf nur im Winter. Wie übten die Läufer im Sommer?",
+    "options": [
+      "Auf Rollschuhen",
+      "Auf Stelzen",
+      "Auf Seife",
+      "Auf einem Trampolin"
+    ],
+    "correct_index": 0,
+    "explanation": "So diente der Rollkunstlauf als Ersatz für das Training auf dem Eis. Beide Sportarten ähneln sich sehr. Auch im Rollkunstlauf gibt es Weltmeisterschaften.",
+    "difficulty": 1,
+    "tags": [
+      "Rollschuhe",
+      "Training",
+      "Sommer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rollkunstlauf",
+    "source_url": "https://de.wikipedia.org/wiki/Rollkunstlauf",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Figure skating used to be possible only in winter. How did the skaters practise in summer?",
+        "options": [
+          "On roller skates",
+          "On stilts",
+          "On soap",
+          "On a trampoline"
+        ],
+        "explanation": "So artistic roller skating served as a substitute for training on ice. The two sports are very similar. There are world championships in artistic roller skating too."
+      }
+    }
   }
 ]

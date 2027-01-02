@@ -1521,6 +1521,7 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: Linearschrift B (schon `hg36`, `l220`, `hg168`), Falschgeld (schon `e110`, `e197`), der Modus (schon `m7`), Tifinagh (schon `l269`).
 - **Stand**: 4.507 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-11.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit 11e179d, zusammen mit a97a4d6 (Abschnitt 178) live seit 04:53 Uhr (2.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.507 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
 
 ## 178. Startseite wird schneller zusammengestellt (2.1.2027)
 
@@ -1529,3 +1530,11 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Ergebnis**: gleiche Reihenfolge wie vorher, für 36 Lernstände und 106.939 Einträge Platz für Platz verglichen. Gemessen auf dem Entwicklungsrechner mit 4.216 Inhalten: `rankForYou` 210–278 ms → 47–70 ms, `mixFeed` 1.275–1.758 ms → 31–43 ms (beides unter Last). Auf einem echten Handy nicht gemessen.
 - **Prüfung**: alle 261 Logiktests; die Browsertests rund um den Feed auf Handy- und Bildschirmgröße. Von 44 bestanden 43, einer wird regulär übersprungen; 9 davon erst beim Wiederholen, weil der Rechner beim ersten Lauf stark gebremst war und die Zeitgrenze riss.
 - **Nicht geändert**: Beim Start holt die App weiterhin alle Fragen in mehreren Anfragen nacheinander (`fetchContent` in `lib/supabase.ts`). Das wäre der nächste Schritt für einen schnelleren Start.
+
+## 179. 60 Fragen aus allen 14 Bereichen, zwölfte Runde (2.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf bei Tieren, Natur, Geschichte und Kultur, je vier in den anderen zehn Bereichen. Tiere `ti309`–`ti313`: Yak, Riesenhai, Fischadler, Katta, Vikunja. Natur `eg248`–`eg252`: Sonnentau, Riesenseerosen, Malachit, Sanddorn, Zeder. Geschichte `hg206`–`hg210`: Pferdeomnibus, Senet, Augur, Grand Tour, Menagerie. Kultur `cu239`–`cu243`: Dim Sum, Labskaus, Mochi, Hosenträger, Espadrilles. Kunst `kn287`–`kn290`: Torii, Mastaba, Muqarnas, Kippfiguren. Musik `mk284`–`mk287`: Güiro, Tin Whistle, Jodeln, Krautrock. Wirtschaft `e279`–`e282`: Jahreswagen, Erbengemeinschaft, Staffelmiete, Negativzinsen. Unternehmen `b304`–`b307`: Nachtportier, Antiquar, Tragwerksplaner, Schichtarbeit. Wissenschaft `ns228`–`ns231`: Molybdän, Thallium, Curium, Citizen Science. Technik `t246`–`t249`: Wäschetrockner, Prellbock, Keilriemen, Magnetstreifen. Weltraum `ws288`–`ws291`: Mizar und Alkor, Larissa, Kilonova, Helixnebel. Mathematik `m260`–`m263`: Oktalsystem, Betrag, Radiant, Satz des Ptolemäus. Sprache `l283`–`l286`: Livisch, Romani, Laotisch, Fehdehandschuh. Sport `sp298`–`sp301`: Broomball, Einradhockey, Eisschwimmen, Rollkunstlauf.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: Murmeltiertag (schon `cu144`), Fluor (schon `ns41`, `t67`, `t226`), Kaurigeld (schon `e59`), Souffleur (schon `b244`, `b277`), Weltraumlift (schon `ws150`).
+- **Stand**: 4.567 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-12.json`, die Datenbank holt sie nach dem Deploy selbst ab.
