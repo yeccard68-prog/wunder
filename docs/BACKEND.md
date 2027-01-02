@@ -1503,3 +1503,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: der Kammerjäger (schon `b253`), die Taucherglocke (schon `ti139`), das Rätsel SEND + MORE = MONEY (schon `m203`).
 - **Stand**: 4.387 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-9.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit 8b4f5a4, live seit 01:11 Uhr (2.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.387 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
+
+## 176. 60 Fragen aus allen 14 Bereichen, zehnte Runde (2.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf bei Tieren, Natur, Geschichte und Kunst, je vier in den anderen zehn Bereichen. Tiere `ti299`–`ti303`: Neunaugen, Dornteufel, Thermometerhuhn, Portugiesische Galeere, Vampirfledermäuse. Natur `eg238`–`eg242`: Hexenei, Gänseblümchen, Artischocke, Irrlicht, Leberwurstbaum. Geschichte `hg196`–`hg200`: Toga, Goldhüte, Circus Maximus, Teotihuacan, Mesa Verde. Kunst `kn278`–`kn282`: Tympanon, Krypta, Art brut, Ophelia, Stabkirchen. Musik `mk276`–`mk279`: Koloratur, Ondes Martenot, Spitzentanz, Rockabilly. Wirtschaft `e271`–`e274`: Südseeblase, Erbbaurecht, Briefkastenfirma, Automatenrestaurant. Unternehmen `b296`–`b299`: Komparse, Tankwart, Handschuhmacher, Polsterer. Wissenschaft `ns220`–`ns223`: Spontanzeugung, Richterskala, Beryllium, Phrenologie. Technik `t238`–`t241`: Hydrant, Rollator, Videotext, Blindenstock. Weltraum `ws280`–`ws283`: Proteus, Ariel, Daphnis, Lutetia. Mathematik `m252`–`m255`: Asymptote, Schmetterlingssatz, Vektor, Palindromzahlen. Sprache `l275`–`l278`: Kornisch, mongolische Schrift, Saterfriesisch, Bislama. Sport `sp290`–`sp293`: Zorbing, Trabrennen, Skiballett, Kickboxen. Kultur `cu230`–`cu233`: Nougat, Borschtsch, Chapeau Claque, Drei-Jahres-Miso.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: die Milchquote (der Butterberg steht schon in `e208`), die Titanenwurz (schon `eg147`), der Name des Mate-Tees (schon `cu137`).
+- **Stand**: 4.447 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-10.json`, die Datenbank holt sie nach dem Deploy selbst ab.

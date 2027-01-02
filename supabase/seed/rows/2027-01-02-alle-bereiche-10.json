@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "ti299",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Neunaugen haben nur zwei Augen, wie andere Tiere auch. Was sieht an ihren Seiten aus wie weitere Augen?",
+    "options": [
+      "Eine Reihe kleiner Saugnäpfe",
+      "Helle Punkte auf den Schuppen",
+      "Kiemenspalten und die Nasenöffnung",
+      "Die Ansätze der Flossen"
+    ],
+    "correct_index": 2,
+    "explanation": "Von der Seite zählte man neun: ein Auge, sieben Kiemenspalten und die Nasenöffnung. Kiefer haben Neunaugen nicht. Ihr rundes Maul ist mit Hornzähnen besetzt und dient als Saugmaul.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Meer",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Neunaugen",
+    "source_url": "https://de.wikipedia.org/wiki/Neunaugen",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Lampreys have only two eyes, like other animals. Yet their German name means ‘nine-eyes’. What looks like extra eyes on their sides?",
+        "options": [
+          "A row of small suckers",
+          "Pale spots on the scales",
+          "Gill slits and the nostril",
+          "The bases of the fins"
+        ],
+        "explanation": "Seen from the side, people counted nine: one eye, seven gill slits and the nostril. Lampreys have no jaws. Their round mouth is lined with horny teeth and works as a sucker."
+      }
+    }
+  },
+  {
+    "id": "ti300",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Dornteufel ist eine kleine, stachlige Echse aus Australien. Wie kommt er in der Wüste an Wasser?",
+    "options": [
+      "Er folgt den Kängurus zur Tränke",
+      "Er gräbt mit den Stacheln Brunnen",
+      "Er kaut wasserreiche Kakteen",
+      "Rillen in der Haut leiten es zum Maul"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Rillen sind mikroskopisch fein. Regen und Nebel wandern darin durch Kapillarkräfte zum Maul. Sein Essen sind nur Ameisen: Er stellt sich neben eine Ameisenstraße und leckt sie mit der Zunge auf.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Wüste",
+      "Australien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dornteufel",
+    "source_url": "https://de.wikipedia.org/wiki/Dornteufel",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The thorny devil is a small, spiny lizard from Australia. How does it get water in the desert?",
+        "options": [
+          "It follows kangaroos to water holes",
+          "It digs wells with its spines",
+          "It chews juicy cacti",
+          "Grooves in its skin lead it to the mouth"
+        ],
+        "explanation": "The grooves are microscopically fine. Rain and fog travel along them to the mouth by capillary action. It eats nothing but ants: it stands beside an ant trail and licks them up with its tongue."
+      }
+    }
+  },
+  {
+    "id": "ti301",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Das Thermometerhuhn lässt seine Eier in einem Hügel aus Pflanzen und Sand ausbrüten. Womit prüft der Hahn, ob es darin warm genug ist?",
+    "options": [
+      "Mit dem Schnabel",
+      "Mit den Fußsohlen",
+      "Mit dem nackten Hals",
+      "Mit den Schwanzfedern"
+    ],
+    "correct_index": 0,
+    "explanation": "Im Schnabelbereich sitzt ein Sinnesorgan dafür. Der Hahn misst monatelang jeden Tag und legt Pflanzen nach oder nimmt welche weg. Innen sind es etwa 33 Grad. Die Küken arbeiten sich selbst nach außen und sind sofort selbständig.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Vögel",
+      "Australien"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Thermometerhuhn",
+    "source_url": "https://de.wikipedia.org/wiki/Thermometerhuhn",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The malleefowl has its eggs incubated in a mound of plants and sand. What does the male use to check whether it is warm enough inside?",
+        "options": [
+          "Its beak",
+          "The soles of its feet",
+          "Its bare neck",
+          "Its tail feathers"
+        ],
+        "explanation": "A sense organ for this sits in the beak area. For months the male checks every day and adds plant material or takes some away. Inside it is about 33 degrees. The chicks work their own way out and are independent at once."
+      }
+    }
+  },
+  {
+    "id": "ti302",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Die Portugiesische Galeere treibt auf dem Meer und sieht aus wie eine Qualle. Was ist sie wirklich?",
+    "options": [
+      "Ein junger Tintenfisch",
+      "Eine ganze Kolonie von Polypen",
+      "Eine schwimmende Alge",
+      "Ein Krebs mit Gasblase"
+    ],
+    "correct_index": 1,
+    "explanation": "Viele Polypen schließen sich zusammen und teilen sich die Arbeit: Manche nehmen Nahrung auf, andere sorgen für Nachwuchs oder bilden Fangfäden. Allein könnten sie nicht mehr leben. Die Tentakel werden bis zu 50 Meter lang und verursachen bei Menschen meist starke Schmerzen.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Meer",
+      "Zusammenleben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Portugiesische Galeere",
+    "source_url": "https://de.wikipedia.org/wiki/Portugiesische Galeere",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Portuguese man o’ war drifts on the sea and looks like a jellyfish. What is it really?",
+        "options": [
+          "A young squid",
+          "A whole colony of polyps",
+          "A floating alga",
+          "A crab with a gas bubble"
+        ],
+        "explanation": "Many polyps join together and share the work: some take in food, others see to reproduction or form the fishing threads. On their own they could no longer live. The tentacles grow up to 50 metres long and usually cause people severe pain."
+      }
+    }
+  },
+  {
+    "id": "ti303",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Vampirfledermäuse leben nur von Blut. Was macht ein satter Gemeiner Vampir oft für ein Familienmitglied, das nichts gefunden hat?",
+    "options": [
+      "Er bringt ihm gefangene Insekten",
+      "Er zeigt ihm den Weg zur Beute",
+      "Er würgt Blut hoch und gibt es ab",
+      "Er wärmt es mit den Flügeln"
+    ],
+    "correct_index": 2,
+    "explanation": "Diese Fledermäuse leben in Gruppen von bis zu 100 Tieren und pflegen sich auch gegenseitig das Fell. Anders als viele andere Fledermäuse können sie außerdem auf dem Boden laufen und hüpfen.",
+    "difficulty": 2,
+    "tags": [
+      "Tiere",
+      "Fledermäuse",
+      "Zusammenleben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vampirfledermäuse",
+    "source_url": "https://de.wikipedia.org/wiki/Vampirfledermäuse",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Vampire bats live on blood alone. What does a well-fed common vampire bat often do for a family member that has found nothing?",
+        "options": [
+          "It brings it insects it has caught",
+          "It shows it the way to the prey",
+          "It brings blood back up and shares it",
+          "It warms it with its wings"
+        ],
+        "explanation": "These bats live in groups of up to 100 animals and also groom each other’s fur. Unlike many other bats, they can walk and hop on the ground as well."
+      }
+    }
+  },
+  {
+    "id": "eg238",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Im Wald steckt ein „Hexenei“ im Boden, rund und etwa fünf Zentimeter groß. Was wächst daraus?",
+    "options": [
+      "Ein Farn mit langen Wedeln",
+      "Eine Orchidee ohne Blätter",
+      "Ein Pilz, der nach Aas riecht",
+      "Eine Lilie, die nachts blüht"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Hexenei ist die junge Stinkmorchel. Ihr Stiel wird etwa 20 Zentimeter lang. Der stinkende Schleim auf dem Hut lockt Fliegen an. Sie nehmen ihn in wenigen Stunden vollständig auf und verbreiten so die Sporen.",
+    "difficulty": 2,
+    "tags": [
+      "Pilze",
+      "Wald",
+      "Natur"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gemeine Stinkmorchel",
+    "source_url": "https://de.wikipedia.org/wiki/Gemeine Stinkmorchel",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the forest a ‘witch’s egg’ sits in the ground, round and about five centimetres across. What grows out of it?",
+        "options": [
+          "A fern with long fronds",
+          "An orchid without leaves",
+          "A fungus that smells of carrion",
+          "A lily that flowers at night"
+        ],
+        "explanation": "The witch’s egg is the young stinkhorn. Its stem grows to about 20 centimetres. The stinking slime on the cap attracts flies. Within a few hours they take it all up and so spread the spores."
+      }
+    }
+  },
+  {
+    "id": "eg239",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Ein Gänseblümchen sieht aus wie eine einzige Blüte. Wie viele Blüten sind es in Wirklichkeit?",
+    "options": [
+      "Ungefähr zwanzig",
+      "Genau eine",
+      "Zwei: eine gelbe und eine weiße",
+      "Mehr als hundert"
+    ],
+    "correct_index": 3,
+    "explanation": "In der Mitte stehen 75 bis 125 winzige gelbe Röhrenblüten. Auch die weißen „Blütenblätter“ am Rand sind eigene Blüten, die Zungenblüten. So ist es für Korbblütler typisch.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Blumen",
+      "Natur"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gänseblümchen",
+    "source_url": "https://de.wikipedia.org/wiki/Gänseblümchen",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A daisy looks like a single flower. How many flowers is it really?",
+        "options": [
+          "About twenty",
+          "Exactly one",
+          "Two: one yellow and one white",
+          "More than a hundred"
+        ],
+        "explanation": "In the middle there are 75 to 125 tiny yellow tube-shaped flowers. Even the white ‘petals’ around the edge are flowers of their own, called ray florets. This is typical of the daisy family."
+      }
+    }
+  },
+  {
+    "id": "eg240",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Welchen Teil der Artischocke isst man?",
+    "options": [
+      "Die Wurzelknolle",
+      "Die Blütenknospe",
+      "Den jungen Stängel",
+      "Die reife Frucht"
+    ],
+    "correct_index": 1,
+    "explanation": "Sie gilt als Blütengemüse und gehört zu den Korbblütlern, wie das Gänseblümchen. Zur selben Art zählt auch Cardy. Das ist aber ein Blattgemüse.",
+    "difficulty": 1,
+    "tags": [
+      "Pflanzen",
+      "Gemüse",
+      "Essen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Artischocke",
+    "source_url": "https://de.wikipedia.org/wiki/Artischocke",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which part of the artichoke do people eat?",
+        "options": [
+          "The root tuber",
+          "The flower bud",
+          "The young stem",
+          "The ripe fruit"
+        ],
+        "explanation": "It counts as a flower vegetable and belongs to the daisy family, like the daisy itself. Cardoon is part of the same species, but it is a leaf vegetable."
+      }
+    }
+  },
+  {
+    "id": "eg241",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Über Sümpfen und Mooren wollen Menschen immer wieder seltsame Lichter gesehen haben. Wofür hielt man solche Irrlichter im Volksglauben oft?",
+    "options": [
+      "Für die Augen von Eulen",
+      "Für Laternen von Schmugglern",
+      "Für Seelen unglücklich Verstorbener",
+      "Für gefallene Sterne"
+    ],
+    "correct_index": 2,
+    "explanation": "Andere glaubten an das Werk böser Wesen. Einem Irrlicht zu folgen, sollte Unglück bringen. Die Naturwissenschaft kennt keine solchen Wesen. In der Natur gibt es aber Lebewesen und Gase, die ähnliche Lichter erzeugen können.",
+    "difficulty": 2,
+    "tags": [
+      "Moor",
+      "Volksglaube",
+      "Licht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Irrlicht",
+    "source_url": "https://de.wikipedia.org/wiki/Irrlicht",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Again and again people claim to have seen strange lights over swamps and bogs. What did folk belief often take these will-o’-the-wisps for?",
+        "options": [
+          "The eyes of owls",
+          "Lanterns carried by smugglers",
+          "Souls of the unhappy dead",
+          "Fallen stars"
+        ],
+        "explanation": "Others believed they were the work of evil beings. Following a will-o’-the-wisp was said to bring bad luck. Science knows no such beings. But in nature there are living things and gases that can produce similar lights."
+      }
+    }
+  },
+  {
+    "id": "eg242",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Am Leberwurstbaum hängen an langen Stielen Früchte, die wie dicke Würste aussehen. Wie schwer werden sie?",
+    "options": [
+      "Bis zu 50 Kilogramm",
+      "Bis zu 120 Gramm",
+      "Bis zu 1 Kilogramm",
+      "Bis zu 12 Kilogramm"
+    ],
+    "correct_index": 3,
+    "explanation": "Lang werden die harten Früchte 40 bis 100 Zentimeter. Elefanten, Giraffen und Paviane fressen sie trotzdem gern. Die Blüten öffnen sich nachts und werden von Fledermäusen bestäubt.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Bäume",
+      "Afrika"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Leberwurstbaum",
+    "source_url": "https://de.wikipedia.org/wiki/Leberwurstbaum",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The sausage tree carries fruits on long stalks that look like thick sausages. How heavy do they get?",
+        "options": [
+          "Up to 50 kilograms",
+          "Up to 120 grams",
+          "Up to 1 kilogram",
+          "Up to 12 kilograms"
+        ],
+        "explanation": "The hard fruits grow 40 to 100 centimetres long. Elephants, giraffes and baboons like to eat them all the same. The flowers open at night and are pollinated by bats."
+      }
+    }
+  },
+  {
+    "id": "hg196",
+    "kind": "question",
+    "category_id": "history",
+    "question": "In den Saum einer römischen Toga nähte man manchmal Bleikugeln ein. Wozu?",
+    "options": [
+      "Damit der Stoff nicht verrutschte",
+      "Als Notgroschen für Reisen",
+      "Als Erkennungszeichen für Ärzte",
+      "Um damit Diebe abzuwehren"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Toga hielt ohne Knoten, Bänder oder Nadeln. Sie war ein einziges Stück Stoff, zur Kaiserzeit etwa 6 Meter lang, das nur um den Körper gelegt wurde. Wer sie trug, konnte sich deshalb nur gemessen bewegen.",
+    "difficulty": 2,
+    "tags": [
+      "Antike",
+      "Rom",
+      "Kleidung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Toga",
+    "source_url": "https://de.wikipedia.org/wiki/Toga",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Lead balls were sometimes sewn into the hem of a Roman toga. Why?",
+        "options": [
+          "To stop the cloth from slipping",
+          "As emergency money for journeys",
+          "As a sign worn by doctors",
+          "To fight off thieves with them"
+        ],
+        "explanation": "The toga held without knots, ties or pins. It was a single piece of cloth, about 6 metres long in imperial times, that was simply draped around the body. Anyone wearing it could therefore only move at a measured pace."
+      }
+    }
+  },
+  {
+    "id": "hg197",
+    "kind": "question",
+    "category_id": "history",
+    "question": "In Deutschland und Frankreich fand man große Kegel aus dünnem Goldblech. Sie stammen aus der Bronzezeit. Wofür hält man sie heute?",
+    "options": [
+      "Für Deckel von Weinkrügen",
+      "Für Hüte aus dem Kult",
+      "Für Spitzen von Zeltstangen",
+      "Für Trichter zum Goldwaschen"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Goldblech war der Schmuck einer hohen Kopfbedeckung mit Krempe. Ihr Inneres bestand vermutlich aus organischem Material. Vier solche Goldhüte sind bekannt. Manche Fachleute lesen ihre Muster auch als Kalender.",
+    "difficulty": 2,
+    "tags": [
+      "Bronzezeit",
+      "Gold",
+      "Archäologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Goldhut",
+    "source_url": "https://de.wikipedia.org/wiki/Goldhut",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Large cones of thin sheet gold were found in Germany and France. They date from the Bronze Age. What are they thought to be today?",
+        "options": [
+          "Lids of wine jugs",
+          "Hats used in rituals",
+          "Tips of tent poles",
+          "Funnels for panning gold"
+        ],
+        "explanation": "The sheet gold decorated a tall head covering with a brim. The inside was probably made of organic material. Four such golden hats are known. Some experts also read their patterns as a calendar."
+      }
+    }
+  },
+  {
+    "id": "hg198",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Beim Wagenrennen im Circus Maximus in Rom fuhr man meist sieben Runden. Woran konnte das Publikum sehen, wie viele schon geschafft waren?",
+    "options": [
+      "An gelöschten Fackeln",
+      "An gehissten Fahnen",
+      "An abgesenkten Holzeiern",
+      "An umgedrehten Sanduhren"
+    ],
+    "correct_index": 2,
+    "explanation": "In der Mitte der Bahn stand ein Gestell mit sieben Eiern, die sich absenken ließen. Später ersetzte man sie durch sieben Delphine aus Marmor. Auch die Fahrer konnten so den Stand ablesen.",
+    "difficulty": 2,
+    "tags": [
+      "Antike",
+      "Rom",
+      "Wettkampf"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Circus Maximus",
+    "source_url": "https://de.wikipedia.org/wiki/Circus Maximus",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Chariot races in the Circus Maximus in Rome usually went over seven laps. How could the crowd see how many had been completed?",
+        "options": [
+          "By torches put out",
+          "By raised flags",
+          "By lowered wooden eggs",
+          "By turned hourglasses"
+        ],
+        "explanation": "In the middle of the track stood a frame with seven eggs that could be lowered. Later they were replaced by seven marble dolphins. The drivers could read the score from them too."
+      }
+    }
+  },
+  {
+    "id": "hg199",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im 14. Jahrhundert kamen die Azteken ins Hochland von Mexiko und stießen auf die große Stadt Teotihuacan. Wer lebte dort?",
+    "options": [
+      "Ein Volk aus Peru",
+      "Die letzten Maya",
+      "Siedler aus Spanien",
+      "Schon lange niemand mehr"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Stadt war seit Jahrhunderten eine verlassene Ruine. In ihrer besten Zeit hatte sie vermutlich um die 100.000 Einwohner und gehörte zu den größten der Welt. Für die Azteken war sie ein mythischer Ort. Ihr Name bedeutet etwa „Wo man zu einem Gott wird“.",
+    "difficulty": 2,
+    "tags": [
+      "Azteken",
+      "Mexiko",
+      "Archäologie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Teotihuacán",
+    "source_url": "https://de.wikipedia.org/wiki/Teotihuacán",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 14th century the Aztecs arrived in the highlands of Mexico and came upon the great city of Teotihuacan. Who lived there?",
+        "options": [
+          "A people from Peru",
+          "The last of the Maya",
+          "Settlers from Spain",
+          "Nobody, and not for a long time"
+        ],
+        "explanation": "The city had been an abandoned ruin for centuries. At its height it probably had around 100,000 inhabitants and was one of the largest in the world. To the Aztecs it was a mythical place. Its name means something like ‘where one becomes a god’."
+      }
+    }
+  },
+  {
+    "id": "hg200",
+    "kind": "question",
+    "category_id": "history",
+    "question": "1888 stießen zwei Cowboys in Colorado auf verlassene Häuser unter hohen Felsdächern. Wonach hatten sie eigentlich gesucht?",
+    "options": [
+      "Nach verirrten Rindern",
+      "Nach einer Goldader",
+      "Nach einem Weg für die Eisenbahn",
+      "Nach entflohenen Gefangenen"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Häuser liegen in Mesa Verde. Gebaut hatten sie die Anasazi, lange vor Kolumbus. Seit 1906 schützt dort ein Nationalpark rund 4000 archäologische Stätten.",
+    "difficulty": 2,
+    "tags": [
+      "USA",
+      "Archäologie",
+      "Entdeckung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mesa-Verde-Nationalpark",
+    "source_url": "https://de.wikipedia.org/wiki/Mesa-Verde-Nationalpark",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1888 two cowboys in Colorado came upon abandoned houses beneath high rock overhangs. What had they actually been looking for?",
+        "options": [
+          "Stray cattle",
+          "A vein of gold",
+          "A route for the railway",
+          "Escaped prisoners"
+        ],
+        "explanation": "The houses are in Mesa Verde. They were built by the Anasazi, long before Columbus. Since 1906 a national park has protected around 4,000 archaeological sites there."
+      }
+    }
+  },
+  {
+    "id": "kn278",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Über dem Portal vieler alter Kirchen sitzt ein halbrundes Feld voller Steinfiguren. Wie heißt es?",
+    "options": [
+      "Triforium",
+      "Tympanon",
+      "Tabernakel",
+      "Triptychon"
+    ],
+    "correct_index": 1,
+    "explanation": "An romanischen und gotischen Kirchen war es der wichtigste Platz für Bauschmuck. Oft zeigt es Christus oder das Jüngste Gericht. Das griechische Wort meinte ursprünglich eine Handtrommel.",
+    "difficulty": 3,
+    "tags": [
+      "Architektur",
+      "Kirche",
+      "Mittelalter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tympanon (Architektur)",
+    "source_url": "https://de.wikipedia.org/wiki/Tympanon (Architektur)",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Above the portal of many old churches there is a semicircular field full of stone figures. What is it called?",
+        "options": [
+          "Triforium",
+          "Tympanum",
+          "Tabernacle",
+          "Triptych"
+        ],
+        "explanation": "On Romanesque and Gothic churches it was the most important place for sculpted decoration. It often shows Christ or the Last Judgement. The Greek word originally meant a hand drum."
+      }
+    }
+  },
+  {
+    "id": "kn279",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wo findet man in einer alten Kirche die Krypta?",
+    "options": [
+      "Hinter der Orgel",
+      "Oben im Glockenturm",
+      "Unter dem Altarraum",
+      "Neben dem Eingang"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Wort kommt aus dem Griechischen und bedeutet so viel wie verborgener Gang, Gewölbe oder Gruft. In der Regel dienten Krypten für Gräber von Heiligen. Am Anfang lagen dort die Reliquien eines Märtyrers.",
+    "difficulty": 2,
+    "tags": [
+      "Architektur",
+      "Kirche",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Krypta",
+    "source_url": "https://de.wikipedia.org/wiki/Krypta",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Where in an old church do you find the crypt?",
+        "options": [
+          "Behind the organ",
+          "Up in the bell tower",
+          "Beneath the chancel",
+          "Next to the entrance"
+        ],
+        "explanation": "The word comes from Greek and means something like hidden passage, vault or tomb. Crypts usually held the graves of saints. In the beginning the relics of a martyr lay there."
+      }
+    }
+  },
+  {
+    "id": "kn280",
+    "kind": "question",
+    "category_id": "art",
+    "question": "„Art brut“ heißt übersetzt „rohe Kunst“. Wessen Werke sind damit gemeint?",
+    "options": [
+      "Die von Laien ohne Kunststudium",
+      "Die der Maler der Steinzeit",
+      "Die von Bildhauern ohne Werkzeug",
+      "Die von Köchen und Bäckern"
+    ],
+    "correct_index": 0,
+    "explanation": "Dazu zählt man Werke von Kindern, von Menschen mit einer psychischen Erkrankung und von Menschen am Rand der Gesellschaft. Den Begriff prägte der französische Maler Jean Dubuffet. Im Englischen sagt man eher „Outsider Art“.",
+    "difficulty": 3,
+    "tags": [
+      "Malerei",
+      "Kunststil",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Art brut",
+    "source_url": "https://de.wikipedia.org/wiki/Art brut",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "‘Art brut’ translates as ‘raw art’. Whose works does it refer to?",
+        "options": [
+          "Those of lay people who never studied art",
+          "Those of Stone Age painters",
+          "Those of sculptors without tools",
+          "Those of cooks and bakers"
+        ],
+        "explanation": "It includes works by children, by people with a mental illness and by people on the margins of society. The term goes back to the French painter Jean Dubuffet. In English people tend to say ‘outsider art’."
+      }
+    }
+  },
+  {
+    "id": "kn281",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Auf dem Bild „Ophelia“ von John Everett Millais treibt eine Frau im Wasser. Wo lag sein Modell dafür stundenlang?",
+    "options": [
+      "In einem Teich bei London",
+      "In einer Badewanne",
+      "In der Themse",
+      "In einem Brunnen"
+    ],
+    "correct_index": 1,
+    "explanation": "Elizabeth Siddal trug dabei ein leichtes Kleid und bekam eine gefährliche Lungenentzündung. Millais gehörte zu den Präraffaeliten, einer 1848 in London gegründeten Künstlergruppe. Die Natur malten sie äußerst genau, oft im Freien.",
+    "difficulty": 2,
+    "tags": [
+      "Malerei",
+      "England",
+      "Modell"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Präraffaeliten",
+    "source_url": "https://de.wikipedia.org/wiki/Präraffaeliten",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the painting ‘Ophelia’ by John Everett Millais a woman drifts in the water. Where did his model lie for hours to pose for it?",
+        "options": [
+          "In a pond near London",
+          "In a bathtub",
+          "In the Thames",
+          "In a fountain"
+        ],
+        "explanation": "Elizabeth Siddal wore a light dress and came down with dangerous pneumonia. Millais was one of the Pre-Raphaelites, a group of artists founded in London in 1848. They painted nature in extreme detail, often outdoors."
+      }
+    }
+  },
+  {
+    "id": "kn282",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In Norwegen stehen noch hölzerne Stabkirchen aus dem Mittelalter. Was ist mit den „Stäben“ gemeint?",
+    "options": [
+      "Die Gitter vor den Fenstern",
+      "Die Hirtenstäbe der Bischöfe",
+      "Die Masten, die das Dach tragen",
+      "Die Kerzen am Altar"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Masten stehen senkrecht, auf ihnen ruht die ganze Dachkonstruktion. Anfang des 19. Jahrhunderts gab es noch rund hundert solcher Kirchen. Heute sind es in Norwegen 33; davon gelten 28 als echt.",
+    "difficulty": 2,
+    "tags": [
+      "Architektur",
+      "Norwegen",
+      "Mittelalter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Stabkirche",
+    "source_url": "https://de.wikipedia.org/wiki/Stabkirche",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Wooden stave churches from the Middle Ages still stand in Norway. What are the ‘staves’?",
+        "options": [
+          "The bars on the windows",
+          "The crooks of the bishops",
+          "The posts that carry the roof",
+          "The candles on the altar"
+        ],
+        "explanation": "The posts stand upright and the whole roof structure rests on them. At the beginning of the 19th century there were still around a hundred such churches. Today Norway has 33, of which 28 count as authentic."
+      }
+    }
+  },
+  {
+    "id": "mk276",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die Königin der Nacht in Mozarts „Zauberflöte“ ist für ihre Koloraturen berühmt. Was ist das?",
+    "options": [
+      "Schnelle Folgen kurzer Töne",
+      "Lange, ganz leise Töne",
+      "Gesprochene Sätze ohne Musik",
+      "Sehr tiefe Töne im Chor"
+    ],
+    "correct_index": 0,
+    "explanation": "Dabei fallen mehrere Töne auf einen einzigen Vokal. Man kann sie gebunden singen oder kurz getrennt. Das Wort kommt vom lateinischen „color“, das heißt Farbe oder Färbung.",
+    "difficulty": 2,
+    "tags": [
+      "Oper",
+      "Gesang",
+      "Mozart"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Koloratur",
+    "source_url": "https://de.wikipedia.org/wiki/Koloratur",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Queen of the Night in Mozart’s ‘Magic Flute’ is famous for her coloratura. What is that?",
+        "options": [
+          "Fast runs of short notes",
+          "Long, very soft notes",
+          "Spoken lines without music",
+          "Very low notes sung by a choir"
+        ],
+        "explanation": "Several notes fall on a single vowel. They can be sung smoothly joined or short and separate. The word comes from the Latin ‘color’, meaning colour or colouring."
+      }
+    }
+  },
+  {
+    "id": "mk277",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Auf den Ondes Martenot, einem elektronischen Instrument von 1928, kann man die Töne stufenlos gleiten lassen. Womit?",
+    "options": [
+      "Mit einem Bogen aus Rosshaar",
+      "Mit einem Ring auf einem Draht",
+      "Mit einem Schlauch im Mund",
+      "Mit einem Pedal aus Holz"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Draht verläuft parallel zur Tastatur. Die linke Hand steuert Dynamik und Klangfarbe. Vorgestellt wurde das Instrument in Paris als „ondes musicales“, musikalische Wellen. Auch Olivier Messiaen hat dafür komponiert.",
+    "difficulty": 3,
+    "tags": [
+      "Instrumente",
+      "Elektronik",
+      "Frankreich"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ondes Martenot",
+    "source_url": "https://de.wikipedia.org/wiki/Ondes Martenot",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "On the ondes Martenot, an electronic instrument from 1928, you can make the notes glide smoothly. What with?",
+        "options": [
+          "A bow of horsehair",
+          "A ring on a wire",
+          "A tube in the mouth",
+          "A wooden pedal"
+        ],
+        "explanation": "The wire runs parallel to the keyboard. The left hand controls dynamics and tone colour. The instrument was presented in Paris as ‘ondes musicales’, musical waves. Olivier Messiaen is among those who composed for it."
+      }
+    }
+  },
+  {
+    "id": "mk278",
+    "kind": "question",
+    "category_id": "music",
+    "question": "1832 tanzte Marie Taglioni die Titelrolle im Ballett „La Sylphide“. Was war daran besonders?",
+    "options": [
+      "Sie sang beim Tanzen selbst",
+      "Sie tanzte mit verbundenen Augen",
+      "Sie tanzte auf den Zehenspitzen",
+      "Sie tanzte auf einem Seil"
+    ],
+    "correct_index": 2,
+    "explanation": "Auf sie führt man den modernen Spitzentanz zurück. Er hat das Ballett des 19. Jahrhunderts stark verändert. Die Technik reifte aber erst nach und nach: Zeitungen schrieben damals auch von Tänzerinnen, die „von der Spitze gefallen“ seien.",
+    "difficulty": 2,
+    "tags": [
+      "Ballett",
+      "Tanz",
+      "Theater"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spitzentanz",
+    "source_url": "https://de.wikipedia.org/wiki/Spitzentanz",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1832 Marie Taglioni danced the title role in the ballet ‘La Sylphide’. What was special about it?",
+        "options": [
+          "She sang while dancing",
+          "She danced blindfolded",
+          "She danced on the tips of her toes",
+          "She danced on a rope"
+        ],
+        "explanation": "Modern pointe dancing is traced back to her. It changed 19th-century ballet profoundly. But the technique matured only gradually: newspapers of the time also wrote of dancers who had ‘fallen off their pointes’."
+      }
+    }
+  },
+  {
+    "id": "mk279",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Der Name „Rockabilly“ für die Musik setzte sich nur langsam durch. Warum mochten ihn viele Musiker nicht?",
+    "options": [
+      "Man konnte ihn nicht reimen",
+      "Er klang nach einer Krankheit",
+      "Er gehörte schon einer Tanzschule",
+      "Er klang nach Hinterwäldlern"
+    ],
+    "correct_index": 3,
+    "explanation": "Er erinnerte an „Hillbilly“, also etwa Landei. Die Musiker wollten aber auch überregional Erfolg haben. Einem breiten Publikum bekannt wurde das Wort erst beim Rockabilly-Revival Anfang der 1980er Jahre.",
+    "difficulty": 2,
+    "tags": [
+      "Rockmusik",
+      "USA",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rockabilly",
+    "source_url": "https://de.wikipedia.org/wiki/Rockabilly",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The name ‘rockabilly’ for the music caught on only slowly. Why did many musicians dislike it?",
+        "options": [
+          "Nothing rhymed with it",
+          "It sounded like an illness",
+          "A dance school already owned it",
+          "It sounded like backwoods folk"
+        ],
+        "explanation": "It recalled ‘hillbilly’, roughly a country bumpkin. But the musicians wanted success beyond their own region. The word became known to a wide audience only with the rockabilly revival in the early 1980s."
+      }
+    }
+  },
+  {
+    "id": "e271",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "1720 platzte in Großbritannien die Südseeblase, eine große Spekulation mit Aktien. Welcher berühmte Forscher verlor dabei 20.000 Pfund?",
+    "options": [
+      "Johannes Kepler",
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Michael Faraday"
+    ],
+    "correct_index": 2,
+    "explanation": "Es ging um die South Sea Company, deren neues Geschäft märchenhafte Gewinne versprach. Newton soll danach gesagt haben, er könne die Bewegung eines Körpers messen, aber nicht die menschliche Dummheit.",
+    "difficulty": 2,
+    "tags": [
+      "Börse",
+      "Spekulation",
+      "Newton"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Südseeblase",
+    "source_url": "https://de.wikipedia.org/wiki/Südseeblase",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1720 the South Sea Bubble burst in Great Britain, a huge speculation in shares. Which famous scientist lost 20,000 pounds in it?",
+        "options": [
+          "Johannes Kepler",
+          "Galileo Galilei",
+          "Isaac Newton",
+          "Michael Faraday"
+        ],
+        "explanation": "It was about the South Sea Company, whose new business promised fabulous profits. Newton is said to have remarked afterwards that he could measure the motion of a body but not human folly."
+      }
+    }
+  },
+  {
+    "id": "e272",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Wer ein Erbbaurecht hat, darf auf einem fremden Grundstück ein Haus bauen. Was bekommt der Eigentümer des Bodens meist dafür?",
+    "options": [
+      "Ein Zimmer im Haus",
+      "Die Hälfte des Hauses",
+      "Jedes Jahr einen Teil der Ernte",
+      "Regelmäßig einen Zins"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Laufzeit ist frei verhandelbar, üblich sind 99 Jahre. Das Recht selbst kann man auch weiterverkaufen.",
+    "difficulty": 2,
+    "tags": [
+      "Wohnen",
+      "Grundstück",
+      "Recht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Erbbaurecht",
+    "source_url": "https://de.wikipedia.org/wiki/Erbbaurecht",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Under a German heritable building right you may build a house on land that belongs to someone else. What does the owner of the land usually get in return?",
+        "options": [
+          "A room in the house",
+          "Half of the house",
+          "A share of the harvest each year",
+          "A regular ground rent"
+        ],
+        "explanation": "The term can be freely negotiated; 99 years is common. The right itself can also be sold on."
+      }
+    }
+  },
+  {
+    "id": "e273",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Eine Briefkastenfirma ist ganz offiziell in ein Firmenregister eingetragen. Was fehlt ihr trotzdem?",
+    "options": [
+      "Ein echter Geschäftsbetrieb",
+      "Ein eigener Name",
+      "Eine Adresse für die Post",
+      "Ein Tag der Gründung"
+    ],
+    "correct_index": 0,
+    "explanation": "Rechtlich gibt es das Unternehmen, tatsächlich wird dort nicht gearbeitet. Es dient nur den Zwecken einer Person im Hintergrund, die nach außen nicht in Erscheinung tritt.",
+    "difficulty": 2,
+    "tags": [
+      "Unternehmen",
+      "Steuern",
+      "Recht"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Briefkastengesellschaft",
+    "source_url": "https://de.wikipedia.org/wiki/Briefkastengesellschaft",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A letterbox company is quite officially entered in a company register. What is it missing all the same?",
+        "options": [
+          "Any real business activity",
+          "A name of its own",
+          "An address for the post",
+          "A date of foundation"
+        ],
+        "explanation": "Legally the company exists, but no business is actually done there. It only serves the purposes of someone in the background who does not appear in public."
+      }
+    }
+  },
+  {
+    "id": "e274",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "1896 eröffnete in Berlin ein Restaurant ganz ohne Kellner. Wie kamen die Gäste an ihr Essen?",
+    "options": [
+      "Sie kochten es selbst am Tisch",
+      "Sie warfen Münzen in Automaten",
+      "Ein Fließband brachte es",
+      "Sie bestellten es per Rohrpost"
+    ],
+    "correct_index": 1,
+    "explanation": "Speisen und Getränke standen in Verkaufsautomaten bereit. Mit Bedienung hatte man keinen Kontakt. Schon 1897 gab es auch in einem Vergnügungspark in Wien ein Automatenbuffet.",
+    "difficulty": 2,
+    "tags": [
+      "Gastronomie",
+      "Automaten",
+      "Berlin"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schnellrestaurant",
+    "source_url": "https://de.wikipedia.org/wiki/Schnellrestaurant",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1896 a restaurant with no waiters at all opened in Berlin. How did the guests get their food?",
+        "options": [
+          "They cooked it at their table",
+          "They put coins into machines",
+          "A conveyor belt brought it",
+          "They ordered it by pneumatic tube"
+        ],
+        "explanation": "Food and drinks were kept ready in vending machines. There was no contact with serving staff. By 1897 an amusement park in Vienna had an automat buffet too."
+      }
+    }
+  },
+  {
+    "id": "b296",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Komparsen füllen im Film den Hintergrund einer Szene. Wofür werden sie manchmal auch ganz ohne Film gebucht?",
+    "options": [
+      "Als jubelndes Publikum",
+      "Als Testesser für Köche",
+      "Als Zeugen vor Gericht",
+      "Als Lotsen im Hafen"
+    ],
+    "correct_index": 0,
+    "explanation": "Manche spielen auch Fotografen am Roten Teppich. Zum Verlauf einer Filmhandlung tragen Komparsen nicht wesentlich bei. Deshalb nennt man sie „lebende Requisiten“.",
+    "difficulty": 2,
+    "tags": [
+      "Film",
+      "Beruf",
+      "Werbung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Komparse",
+    "source_url": "https://de.wikipedia.org/wiki/Komparse",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Extras fill the background of a scene in a film. What are they sometimes hired for with no film involved at all?",
+        "options": [
+          "To be a cheering crowd",
+          "To taste food for chefs",
+          "To be witnesses in court",
+          "To be pilots in a harbour"
+        ],
+        "explanation": "Some also play photographers on the red carpet. Extras do not contribute much to the plot of a film. That is why they are called ‘living props’."
+      }
+    }
+  },
+  {
+    "id": "b297",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Früher füllte an der Tankstelle ein Tankwart den Tank. Was machte er meist gleich mit?",
+    "options": [
+      "Sitze saugen und Fußmatten waschen",
+      "Scheiben putzen und Öl prüfen",
+      "Das Auto fotografieren",
+      "Die Strafzettel bezahlen"
+    ],
+    "correct_index": 1,
+    "explanation": "Auch nach dem Reifendruck und der Beleuchtung sah er. 1970 eröffnete in Hamburg die erste reine Selbstbedienungstankstelle Deutschlands. Seitdem gerät der alte Service in Vergessenheit.",
+    "difficulty": 1,
+    "tags": [
+      "Beruf",
+      "Auto",
+      "Service"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Tankstelle",
+    "source_url": "https://de.wikipedia.org/wiki/Tankstelle",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the past a petrol station attendant filled the tank for you. What did they usually do as well?",
+        "options": [
+          "Vacuum the seats and wash the mats",
+          "Clean the windscreen and check the oil",
+          "Take a photo of the car",
+          "Pay the parking tickets"
+        ],
+        "explanation": "They also looked after the tyre pressure and the lights. In 1970 the first purely self-service petrol station in Germany opened in Hamburg. Since then the old service has been falling into oblivion."
+      }
+    }
+  },
+  {
+    "id": "b298",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Zur Herstellung von Handschuhen gehören in Deutschland zwei Meisterberufe. Der eine näht. Was macht der andere?",
+    "options": [
+      "Er misst die Hände aus",
+      "Er züchtet die Schafe",
+      "Er dehnt das Leder",
+      "Er färbt das Garn"
+    ],
+    "correct_index": 2,
+    "explanation": "Inzwischen gibt es Lederhandschuhe, mit denen man ein Smartphone bedienen kann. Das wird beim Gerben erreicht oder durch dünne Stellen an den Fingerspitzen.",
+    "difficulty": 2,
+    "tags": [
+      "Handwerk",
+      "Beruf",
+      "Kleidung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Handschuhmacher",
+    "source_url": "https://de.wikipedia.org/wiki/Handschuhmacher",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Germany two master trades are involved in making gloves. One does the sewing. What does the other do?",
+        "options": [
+          "Measures the hands",
+          "Breeds the sheep",
+          "Stretches the leather",
+          "Dyes the thread"
+        ],
+        "explanation": "There are now leather gloves with which you can use a smartphone. This is achieved during tanning or with thin spots at the fingertips."
+      }
+    }
+  },
+  {
+    "id": "b299",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Lange vor dem Schaumstoff machten Polsterer Sitze weich und bequem. Womit füllten sie die Polster?",
+    "options": [
+      "Mit Blättern und Moos",
+      "Mit Sand und Kies",
+      "Mit Papier und Wachs",
+      "Mit Stroh, Seegras und Rosshaar"
+    ],
+    "correct_index": 3,
+    "explanation": "Ganz am Anfang nagelte man nur Leder auf einen Holzrahmen. Aus dem Beruf des Stuhlmachers, der das Holzgestell baute, wurde später der Polsterer.",
+    "difficulty": 2,
+    "tags": [
+      "Handwerk",
+      "Möbel",
+      "Beruf"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Polstern",
+    "source_url": "https://de.wikipedia.org/wiki/Polstern",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Long before foam, upholsterers made seats soft and comfortable. What did they fill the padding with?",
+        "options": [
+          "Leaves and moss",
+          "Sand and gravel",
+          "Paper and wax",
+          "Straw, seagrass and horsehair"
+        ],
+        "explanation": "At the very beginning people simply nailed leather onto a wooden frame. The trade of the chair maker, who built the wooden frame, later gave rise to the upholsterer."
+      }
+    }
+  },
+  {
+    "id": "ns220",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Früher glaubten Gelehrte, Mäuse könnten von selbst entstehen. Was stopfte Johan Baptista van Helmont dafür in ein Gefäß mit Weizen?",
+    "options": [
+      "Ein schmutziges Hemd",
+      "Einen alten Käse",
+      "Ein Büschel Katzenhaare",
+      "Eine Handvoll Erde"
+    ],
+    "correct_index": 0,
+    "explanation": "Nach etwa drei Wochen sollte sich der Weizen in Mäuse verwandeln. Solche Ideen nennt man Spontanzeugung. 1668 zeigte der Arzt Francesco Redi, dass auch Maden nicht einfach in faulem Fleisch entstehen.",
+    "difficulty": 2,
+    "tags": [
+      "Experiment",
+      "Irrtum",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spontanzeugung",
+    "source_url": "https://de.wikipedia.org/wiki/Spontanzeugung",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Scholars used to believe that mice could arise all by themselves. What did Johan Baptista van Helmont stuff into a vessel of wheat to make this happen?",
+        "options": [
+          "A dirty shirt",
+          "An old cheese",
+          "A tuft of cat hair",
+          "A handful of soil"
+        ],
+        "explanation": "After about three weeks the wheat was supposed to turn into mice. Such ideas are called spontaneous generation. In 1668 the physician Francesco Redi showed that maggots do not simply arise in rotting meat either."
+      }
+    }
+  },
+  {
+    "id": "ns221",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Die Richterskala ist nach oben offen. Trotzdem gilt ein Erdbeben der Stärke 9,5 oder mehr als fast unmöglich. Warum?",
+    "options": [
+      "Die Messgeräte gehen vorher kaputt",
+      "Gestein kann nicht so viel Energie speichern",
+      "Das Meer dämpft jedes starke Beben",
+      "Die Erde dreht sich dafür zu langsam"
+    ],
+    "correct_index": 1,
+    "explanation": "Das Gestein entlädt sich, bevor diese Stärke erreicht ist. Entwickelt haben die Skala Charles Francis Richter und Beno Gutenberg 1935 in Kalifornien. Mit „nach oben offen“ grenzt man sie von anderen Erdbebenskalen ab.",
+    "difficulty": 3,
+    "tags": [
+      "Erdbeben",
+      "Geologie",
+      "Messen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Richterskala",
+    "source_url": "https://de.wikipedia.org/wiki/Richterskala",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The Richter scale has no upper limit. Yet an earthquake of magnitude 9.5 or more is considered almost impossible. Why?",
+        "options": [
+          "The instruments would break first",
+          "Rock cannot store that much energy",
+          "The sea dampens every strong quake",
+          "The Earth turns too slowly for it"
+        ],
+        "explanation": "The rock releases its energy before that magnitude is reached. The scale was developed by Charles Francis Richter and Beno Gutenberg in California in 1935. The phrase ‘open-ended’ sets it apart from other earthquake scales."
+      }
+    }
+  },
+  {
+    "id": "ns222",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Das Metall Beryllium nannte man zuerst Glucine. Worauf spielte dieser Name an?",
+    "options": [
+      "Auf den Ort der Entdeckung",
+      "Auf seinen starken Glanz",
+      "Auf süß schmeckende Verbindungen",
+      "Auf den Namen des Entdeckers"
+    ],
+    "correct_index": 2,
+    "explanation": "Entdeckt wurde es 1798 im Edelstein Beryll, nach dem es heute heißt. Kosten darf man es auf keinen Fall: Beryllium ist außergewöhnlich giftig.",
+    "difficulty": 3,
+    "tags": [
+      "Chemie",
+      "Elemente",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Beryllium",
+    "source_url": "https://de.wikipedia.org/wiki/Beryllium",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The metal beryllium was first called glucine. What did that name refer to?",
+        "options": [
+          "The place where it was found",
+          "Its bright shine",
+          "Compounds that tasted sweet",
+          "The name of its discoverer"
+        ],
+        "explanation": "It was discovered in 1798 in the gemstone beryl, which gives it its present name. You must never taste it: beryllium is exceptionally poisonous."
+      }
+    }
+  },
+  {
+    "id": "ns223",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Die Phrenologie behauptete im 19. Jahrhundert, sie könne den Charakter eines Menschen erkennen. Woran?",
+    "options": [
+      "An der Farbe der Augen",
+      "An den Linien der Hand",
+      "An der Länge der Nase",
+      "An der Form des Schädels"
+    ],
+    "correct_index": 3,
+    "explanation": "Sie ging auf den Arzt Franz Joseph Gall zurück. Jede Eigenschaft sollte einen eigenen Platz im Gehirn haben, und die Form des Kopfes sollte sie verraten. Belege dafür gab es praktisch nicht. Heute gilt die Lehre weitgehend als Pseudowissenschaft.",
+    "difficulty": 2,
+    "tags": [
+      "Irrtum",
+      "Gehirn",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Phrenologie",
+    "source_url": "https://de.wikipedia.org/wiki/Phrenologie",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the 19th century phrenology claimed it could tell a person’s character. From what?",
+        "options": [
+          "The colour of the eyes",
+          "The lines of the hand",
+          "The length of the nose",
+          "The shape of the skull"
+        ],
+        "explanation": "It went back to the physician Franz Joseph Gall. Each trait was supposed to have its own place in the brain, and the shape of the head was supposed to reveal it. There was practically no evidence for this. Today it is largely regarded as a pseudoscience."
+      }
+    }
+  },
+  {
+    "id": "t238",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Bevor es Hydranten gab, standen mancherorts Fässer mit Löschwasser bereit. Welcher Pferdebesitzer bekam bei einem Brand eine Prämie?",
+    "options": [
+      "Wer seinen Stall als Lager gab",
+      "Wer das ruhigste Pferd hatte",
+      "Wer mit dem Wagen zuerst dort war",
+      "Wer die meisten Eimer besaß"
+    ],
+    "correct_index": 2,
+    "explanation": "Er fuhr die vollen Fässer zum Feuer. Um 1850 stellte man in Wien die ersten Hydranten auf. Sie hießen damals noch „Feuerwechsel“.",
+    "difficulty": 2,
+    "tags": [
+      "Feuerwehr",
+      "Stadt",
+      "Wasser"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hydrant",
+    "source_url": "https://de.wikipedia.org/wiki/Hydrant",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Before there were hydrants, some towns kept barrels of water ready for fires. Which horse owner received a bonus when a fire broke out?",
+        "options": [
+          "Whoever lent their stable for storage",
+          "Whoever had the calmest horse",
+          "Whoever got there first with a cart",
+          "Whoever owned the most buckets"
+        ],
+        "explanation": "They drove the full barrels to the fire. Around 1850 the first hydrants were set up in Vienna. At that time they were still called ‘Feuerwechsel’."
+      }
+    }
+  },
+  {
+    "id": "t239",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "1978 erfand die Schwedin Aina Wifalk den Rollator in seiner modernen Form. Was brachte sie darauf?",
+    "options": [
+      "Sie wollte Einkäufe schieben",
+      "Sie verkaufte Kinderwagen",
+      "Sie arbeitete an einem Flughafen",
+      "Sie konnte selbst schlecht gehen"
+    ],
+    "correct_index": 3,
+    "explanation": "Wegen einer Kinderlähmung war sie gehbehindert. Sie nahm einen Gehbock mit vier Rollen und fügte Handbremsen und eine Sitzfläche zum Ausruhen hinzu. Mit den größeren Rädern konnte man auch draußen unterwegs sein.",
+    "difficulty": 2,
+    "tags": [
+      "Erfindung",
+      "Alltag",
+      "Schweden"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Rollator",
+    "source_url": "https://de.wikipedia.org/wiki/Rollator",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1978 the Swede Aina Wifalk invented the rollator in its modern form. What gave her the idea?",
+        "options": [
+          "She wanted to push her shopping",
+          "She sold prams",
+          "She worked at an airport",
+          "She had trouble walking herself"
+        ],
+        "explanation": "She had a walking disability caused by polio. She took a walking frame with four wheels and added hand brakes and a seat for resting. With the larger wheels people could get about outdoors too."
+      }
+    }
+  },
+  {
+    "id": "t240",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Der Videotext reiste beim alten, analogen Fernsehen unsichtbar im Bildsignal mit. Wo war dort Platz für ihn?",
+    "options": [
+      "In den dunklen Stellen des Bildes",
+      "In Zeilen, die kein Bild zeigen",
+      "In der Pause nach jeder Sendung",
+      "In den leisen Stellen des Tons"
+    ],
+    "correct_index": 1,
+    "explanation": "Nur 576 Zeilen trugen das Bild. Der Rest hieß Austastlücke: In dieser Zeit machte sich der Fernseher für das nächste Bild bereit. Eine Seite bot Platz für 25 Zeilen mit je 40 Zeichen.",
+    "difficulty": 3,
+    "tags": [
+      "Fernsehen",
+      "Medien",
+      "Signal"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Teletext",
+    "source_url": "https://de.wikipedia.org/wiki/Teletext",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the old analogue television days, teletext travelled invisibly within the picture signal. Where was there room for it?",
+        "options": [
+          "In the dark parts of the picture",
+          "In lines that show no picture",
+          "In the break after each programme",
+          "In the quiet parts of the sound"
+        ],
+        "explanation": "Only 576 lines carried the picture. The rest was called the blanking interval: during that time the set got ready for the next picture. One page had room for 25 lines of 40 characters each."
+      }
+    }
+  },
+  {
+    "id": "t241",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "1931 schlug Guilly d’Herbemont in Paris weiße Stöcke für blinde Menschen vor. Wovon ließ sie sich anregen?",
+    "options": [
+      "Von Skistöcken aus Norwegen",
+      "Von den Taktstöcken der Dirigenten",
+      "Von den Signalstöcken der Polizei",
+      "Von Spazierstöcken reicher Leute"
+    ],
+    "correct_index": 2,
+    "explanation": "Mit solchen weißen Stöcken regelte die Pariser Polizei den Verkehr. Im selben Jahr bezahlte sie 5.000 Blindenstöcke aus eigener Tasche. Fast zur gleichen Zeit kam die Idee auch in Amerika auf.",
+    "difficulty": 2,
+    "tags": [
+      "Erfindung",
+      "Verkehr",
+      "Paris"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Langstock",
+    "source_url": "https://de.wikipedia.org/wiki/Langstock",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1931 Guilly d’Herbemont suggested white canes for blind people in Paris. What inspired her?",
+        "options": [
+          "Ski poles from Norway",
+          "The batons of conductors",
+          "The signal batons of the police",
+          "The walking sticks of rich people"
+        ],
+        "explanation": "The Paris police used white batons like these to direct the traffic. In the same year she paid for 5,000 canes out of her own pocket. At almost the same time the idea came up in America too."
+      }
+    }
+  },
+  {
+    "id": "ws280",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Neptunmond Proteus ist groß, aber er ist keine Kugel. Woran liegt das?",
+    "options": [
+      "Er besteht nur aus Gas",
+      "Neptun hat ihn zerdrückt",
+      "Er dreht sich viel zu schnell",
+      "Seine Schwerkraft ist zu schwach"
+    ],
+    "correct_index": 3,
+    "explanation": "Er gilt als der größte Mond im Sonnensystem, der nicht kugelförmig ist. Viel größer dürfte er nicht sein, sonst würde ihn die eigene Schwerkraft rund machen. Entdeckt wurde er 1989 auf Bildern der Raumsonde Voyager 2.",
+    "difficulty": 2,
+    "tags": [
+      "Neptun",
+      "Monde",
+      "Schwerkraft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Proteus (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Proteus (Mond)",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Neptune’s moon Proteus is large, yet it is not a sphere. Why is that?",
+        "options": [
+          "It is made only of gas",
+          "Neptune has crushed it",
+          "It spins far too fast",
+          "Its gravity is too weak"
+        ],
+        "explanation": "It is regarded as the largest moon in the solar system that is not spherical. It could not be much larger, or its own gravity would make it round. It was discovered in 1989 in pictures from the space probe Voyager 2."
+      }
+    }
+  },
+  {
+    "id": "ws281",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Die meisten Monde des Uranus heißen nach Figuren von William Shakespeare. Woher stammt der Name des Mondes Ariel?",
+    "options": [
+      "Aus einem Gedicht von Alexander Pope",
+      "Aus Shakespeares Stück „Der Sturm“",
+      "Aus einer griechischen Sage",
+      "Vom Schiff seines Entdeckers"
+    ],
+    "correct_index": 0,
+    "explanation": "In Popes „Der Lockenraub“ ist Ariel eine Sylphe. Viele denken fälschlich an den Luftgeist aus „Der Sturm“, der genauso heißt. Auch die Monde Umbriel und Belinda sind nicht nach Shakespeare benannt.",
+    "difficulty": 3,
+    "tags": [
+      "Uranus",
+      "Monde",
+      "Literatur"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ariel (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Ariel (Mond)",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Most of the moons of Uranus are named after characters by William Shakespeare. Where does the name of the moon Ariel come from?",
+        "options": [
+          "A poem by Alexander Pope",
+          "Shakespeare’s play ‘The Tempest’",
+          "A Greek legend",
+          "The ship of its discoverer"
+        ],
+        "explanation": "In Pope’s ‘The Rape of the Lock’ Ariel is a sylph. Many people wrongly think of the spirit of the same name in ‘The Tempest’. The moons Umbriel and Belinda are not named after Shakespeare characters either."
+      }
+    }
+  },
+  {
+    "id": "ws282",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der kleine Saturnmond Daphnis kreist in einer Lücke der Ringe. Was verriet ihn schon vor seiner Entdeckung im Jahr 2005?",
+    "options": [
+      "Ein Schatten auf dem Saturn",
+      "Wellen am Rand der Lücke",
+      "Ein heller Schweif aus Eis",
+      "Ein Rauschen im Funk"
+    ],
+    "correct_index": 1,
+    "explanation": "Seine Schwerkraft bringt die Ringe durcheinander und erzeugt ein Wellenmuster. Forscher sagten deshalb dort einen Mond voraus. Auf Bildern der Raumsonde Cassini fand man ihn dann.",
+    "difficulty": 3,
+    "tags": [
+      "Saturn",
+      "Monde",
+      "Raumsonde"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Daphnis (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Daphnis (Mond)",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Saturn’s small moon Daphnis orbits in a gap in the rings. What gave it away even before it was discovered in 2005?",
+        "options": [
+          "A shadow on Saturn",
+          "Waves at the edge of the gap",
+          "A bright tail of ice",
+          "A hiss on the radio"
+        ],
+        "explanation": "Its gravity disturbs the rings and creates a pattern of waves. Researchers therefore predicted a moon there. It was then found in pictures from the space probe Cassini."
+      }
+    }
+  },
+  {
+    "id": "ws283",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Hermann Goldschmidt entdeckte 1852 in Paris den Asteroiden Lutetia und später noch viele weitere. Was war er von Beruf?",
+    "options": [
+      "Bäcker",
+      "Uhrmacher",
+      "Maler",
+      "Kutscher"
+    ],
+    "correct_index": 2,
+    "explanation": "Insgesamt fand er 14 Asteroiden, einige davon vom Fenster seiner Dachkammer über einem Café aus. Lutetia ist der antike Name der Stadt Paris.",
+    "difficulty": 2,
+    "tags": [
+      "Asteroiden",
+      "Paris",
+      "Entdeckung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (21) Lutetia",
+    "source_url": "https://de.wikipedia.org/wiki/(21) Lutetia",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1852 Hermann Goldschmidt discovered the asteroid Lutetia in Paris, and later many more. What was his profession?",
+        "options": [
+          "Baker",
+          "Watchmaker",
+          "Painter",
+          "Coachman"
+        ],
+        "explanation": "He found 14 asteroids in all, some of them from his attic window above a café. Lutetia is the ancient name of the city of Paris."
+      }
+    }
+  },
+  {
+    "id": "m252",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Eine Kurve kommt einer Geraden im Unendlichen immer näher. Wie heißt so eine Gerade?",
+    "options": [
+      "Tangente",
+      "Asymptote",
+      "Sekante",
+      "Diagonale"
+    ],
+    "correct_index": 1,
+    "explanation": "Oft hört man, die Kurve dürfe ihre Asymptote nie schneiden. Das stimmt nur für einen Teil der Funktionen. Manche schneiden sie sogar mehrmals, bevor sie sich ihr annähern.",
+    "difficulty": 3,
+    "tags": [
+      "Geometrie",
+      "Funktionen",
+      "Unendlichkeit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Asymptote",
+    "source_url": "https://de.wikipedia.org/wiki/Asymptote",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 16,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A curve gets closer and closer to a straight line towards infinity. What is such a line called?",
+        "options": [
+          "Tangent",
+          "Asymptote",
+          "Secant",
+          "Diagonal"
+        ],
+        "explanation": "People often say that the curve may never cross its asymptote. That is true only for some functions. Others even cross it several times before they approach it."
+      }
+    }
+  },
+  {
+    "id": "m253",
+    "kind": "question",
+    "category_id": "math",
+    "question": "In der Geometrie gibt es den „Schmetterlingssatz“. Wie kam er zu seinem Namen?",
+    "options": [
+      "Er berechnet den Flug von Faltern",
+      "Sein Entdecker sammelte Falter",
+      "Seine Zeichnung sieht so aus",
+      "Er stand zuerst in einem Tierbuch"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Lehrsatz handelt von Sehnen in einem Kreis. Zwei davon kreuzen sich genau in der Mitte einer dritten. Verbindet man ihre Enden, entsteht eine Figur wie ein Falter mit zwei Flügeln.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Kreis",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Schmetterlingssatz",
+    "source_url": "https://de.wikipedia.org/wiki/Schmetterlingssatz",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In geometry there is a ‘butterfly theorem’. How did it get its name?",
+        "options": [
+          "It calculates how butterflies fly",
+          "Its discoverer collected butterflies",
+          "Its drawing looks like one",
+          "It first appeared in a book on animals"
+        ],
+        "explanation": "The theorem is about chords in a circle. Two of them cross exactly at the midpoint of a third. If you join their ends, you get a figure like a butterfly with two wings."
+      }
+    }
+  },
+  {
+    "id": "m254",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Einen Vektor zeichnet man als Pfeil. Was legt ihn fest, außer seiner Länge?",
+    "options": [
+      "Seine Breite",
+      "Sein Startpunkt",
+      "Seine Farbe",
+      "Seine Richtung"
+    ],
+    "correct_index": 3,
+    "explanation": "Wo der Pfeil liegt, ist dagegen egal: Gleich lange, parallele Pfeile, die in dieselbe Richtung zeigen, stehen für denselben Vektor. In der Physik beschreibt man so Größen, die einen Betrag und eine Richtung haben.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Pfeile",
+      "Physik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vektor",
+    "source_url": "https://de.wikipedia.org/wiki/Vektor",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A vector is drawn as an arrow. What defines it, apart from its length?",
+        "options": [
+          "Its width",
+          "Its starting point",
+          "Its colour",
+          "Its direction"
+        ],
+        "explanation": "Where the arrow lies does not matter: parallel arrows of equal length that point the same way stand for the same vector. Physics uses them for quantities that have a magnitude and a direction."
+      }
+    }
+  },
+  {
+    "id": "m255",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Die Zahl 242 bleibt gleich, wenn man sie rückwärts liest. Wie viele dreistellige Zahlen mit dieser Eigenschaft gibt es?",
+    "options": [
+      "9",
+      "90",
+      "99",
+      "900"
+    ],
+    "correct_index": 1,
+    "explanation": "Für die erste Ziffer gibt es neun Möglichkeiten, für die mittlere zehn. Die letzte liegt dann fest: Neun mal zehn ist 90. Solche Zahlen heißen Palindromzahlen. Haben sie eine gerade Zahl von Stellen, sind sie immer durch 11 teilbar.",
+    "difficulty": 2,
+    "tags": [
+      "Zahlen",
+      "Zählen",
+      "Muster"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zahlenpalindrom",
+    "source_url": "https://de.wikipedia.org/wiki/Zahlenpalindrom",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The number 242 stays the same when you read it backwards. How many three-digit numbers have this property?",
+        "options": [
+          "9",
+          "90",
+          "99",
+          "900"
+        ],
+        "explanation": "There are nine choices for the first digit and ten for the middle one. The last one is then fixed: nine times ten is 90. Such numbers are called palindromic numbers. If they have an even number of digits, they can always be divided by 11."
+      }
+    }
+  },
+  {
+    "id": "l275",
+    "kind": "question",
+    "category_id": "language",
+    "question": "1777 starb in Cornwall Dolly Pentreath, die letzte bekannte Muttersprachlerin des alten Kornisch. Was geschah später mit der Sprache?",
+    "options": [
+      "Man benutzte sie nur für Landkarten",
+      "Man vergaß sie völlig",
+      "Man verbot sie per Gesetz",
+      "Man belebte sie wieder"
+    ],
+    "correct_index": 3,
+    "explanation": "Im 20. Jahrhundert begannen Menschen, Kornisch wieder zu sprechen. Es ist eine keltische Sprache und nah mit dem Walisischen und dem Bretonischen verwandt.",
+    "difficulty": 2,
+    "tags": [
+      "Keltisch",
+      "England",
+      "Sprachen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kornische Sprache",
+    "source_url": "https://de.wikipedia.org/wiki/Kornische Sprache",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In 1777 Dolly Pentreath died in Cornwall, the last known native speaker of traditional Cornish. What happened to the language later?",
+        "options": [
+          "It was used only for maps",
+          "It was forgotten completely",
+          "It was banned by law",
+          "It was revived"
+        ],
+        "explanation": "In the 20th century people began to speak Cornish again. It is a Celtic language closely related to Welsh and Breton."
+      }
+    }
+  },
+  {
+    "id": "l276",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Die alte mongolische Schrift schreibt man von oben nach unten. Was unterscheidet sie von allen anderen senkrechten Schriften?",
+    "options": [
+      "Die Spalten laufen nach rechts",
+      "Die Spalten laufen nach links",
+      "Sie hat keine Buchstaben",
+      "Jede Spalte beginnt unten neu"
+    ],
+    "correct_index": 0,
+    "explanation": "Die erste Spalte steht also links. Bei den anderen senkrechten Schriften beginnt man rechts. Das Alphabet entstand 1208 nach dem Vorbild der Uiguren. In der Mongolei gibt es daneben die kyrillische Schrift.",
+    "difficulty": 3,
+    "tags": [
+      "Schrift",
+      "Mongolei",
+      "Alphabet"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Mongolische Schrift",
+    "source_url": "https://de.wikipedia.org/wiki/Mongolische Schrift",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The old Mongolian script is written from top to bottom. What sets it apart from all other vertical scripts?",
+        "options": [
+          "Its columns run to the right",
+          "Its columns run to the left",
+          "It has no letters",
+          "Every column starts again at the bottom"
+        ],
+        "explanation": "So the first column stands on the left. In the other vertical scripts you begin on the right. The alphabet was created in 1208 on the model of the Uyghur one. In Mongolia the Cyrillic script is used alongside it."
+      }
+    }
+  },
+  {
+    "id": "l277",
+    "kind": "question",
+    "category_id": "language",
+    "question": "In der Gemeinde Saterland sprechen manche Menschen noch Saterfriesisch. Was schützte die kleine Sprache jahrhundertelang?",
+    "options": [
+      "Ein Gesetz des Kaisers",
+      "Moore rund um die Dörfer",
+      "Eine Mauer mit Toren",
+      "Ein eigener Radiosender"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Dörfer lagen wie eine Insel auf einem Sandrücken. Bis ins 19. Jahrhundert kam man fast nur mit dem Boot dorthin. Das Saterland gilt als eine der kleinsten Sprachinseln Europas.",
+    "difficulty": 2,
+    "tags": [
+      "Friesisch",
+      "Moor",
+      "Sprachen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Saterfriesische Sprache",
+    "source_url": "https://de.wikipedia.org/wiki/Saterfriesische Sprache",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the municipality of Saterland in Germany some people still speak Saterland Frisian. What protected this small language for centuries?",
+        "options": [
+          "A law made by the emperor",
+          "Bogs all around the villages",
+          "A wall with gates",
+          "A radio station of its own"
+        ],
+        "explanation": "The villages lay like an island on a ridge of sand. Until the 19th century people could reach them almost only by boat. Saterland is regarded as one of the smallest language islands in Europe."
+      }
+    }
+  },
+  {
+    "id": "l278",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Bislama ist eine Amtssprache im Inselstaat Vanuatu. Welches Tier steckt in ihrem Namen?",
+    "options": [
+      "Der Papagei",
+      "Die Schildkröte",
+      "Die Seegurke",
+      "Der Hai"
+    ],
+    "correct_index": 2,
+    "explanation": "Auf Französisch heißt sie „bêche-de-mer“. Im 19. Jahrhundert erntete und trocknete man auf den Inseln sehr viele Seegurken. Die Arbeiter sprachen dabei ein vereinfachtes Englisch, aus dem später Bislama wurde.",
+    "difficulty": 2,
+    "tags": [
+      "Südsee",
+      "Wortherkunft",
+      "Sprachen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bislama",
+    "source_url": "https://de.wikipedia.org/wiki/Bislama",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Bislama is an official language of the island state of Vanuatu. Which animal is hidden in its name?",
+        "options": [
+          "The parrot",
+          "The turtle",
+          "The sea cucumber",
+          "The shark"
+        ],
+        "explanation": "In French it is called ‘bêche-de-mer’. In the 19th century huge numbers of sea cucumbers were gathered and dried on the islands. The workers spoke a simplified English, which later became Bislama."
+      }
+    }
+  },
+  {
+    "id": "sp290",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Zorbing rollt man in einer durchsichtigen Doppelkugel einen Hang hinunter. Was brachte die Erfinder aus Neuseeland auf die Idee?",
+    "options": [
+      "Ein Hamster im Laufrad",
+      "Da Vincis Mensch im Kreis",
+      "Eine große Seifenblase",
+      "Ein rollendes Käserad"
+    ],
+    "correct_index": 1,
+    "explanation": "Die innere Kugel ist etwa 1,90 Meter groß, die äußere 3,20 Meter. Manchmal rollt man auch auf einer flachen Strecke.",
+    "difficulty": 2,
+    "tags": [
+      "Freizeit",
+      "Neuseeland",
+      "Erfindung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zorbing",
+    "source_url": "https://de.wikipedia.org/wiki/Zorbing",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In zorbing you roll down a slope inside a see-through double ball. What gave the inventors from New Zealand the idea?",
+        "options": [
+          "A hamster in its wheel",
+          "Da Vinci’s man in a circle",
+          "A large soap bubble",
+          "A rolling wheel of cheese"
+        ],
+        "explanation": "The inner ball is about 1.90 metres across, the outer one 3.20 metres. Sometimes people roll on flat ground too."
+      }
+    }
+  },
+  {
+    "id": "sp291",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Was passiert beim Trabrennen, wenn ein Pferd in den Galopp fällt?",
+    "options": [
+      "Es muss zurück zum Start",
+      "Es bekommt Bonuspunkte",
+      "Es wird disqualifiziert",
+      "Es darf einmal überholen"
+    ],
+    "correct_index": 2,
+    "explanation": "Auch andere unreine Gangarten wie der Dreischlag werden geahndet. Dabei sind drei Beine zur selben Zeit in der Luft oder auf dem Boden. Auf Schnee ziehen die Pferde statt des Wagens einen Schlitten.",
+    "difficulty": 1,
+    "tags": [
+      "Pferde",
+      "Regeln",
+      "Rennen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Trabrennsport",
+    "source_url": "https://de.wikipedia.org/wiki/Trabrennsport",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens in harness racing when a trotting horse breaks into a gallop?",
+        "options": [
+          "It has to go back to the start",
+          "It gets bonus points",
+          "It is disqualified",
+          "It may overtake once"
+        ],
+        "explanation": "Other faulty gaits such as the three-beat are penalised too. In that one, three legs are in the air or on the ground at the same time. On snow the horses pull a sleigh instead of the cart."
+      }
+    }
+  },
+  {
+    "id": "sp292",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Freestyle-Skiing gab es früher eine Disziplin mit tanzartigen Figuren zu eigener Musik. Wie hieß sie?",
+    "options": [
+      "Skipolka",
+      "Schneewalzer",
+      "Pistenoper",
+      "Skiballett"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Kür dauerte zweieinhalb Minuten und lief auf einer glatten, leicht geneigten Piste. Fünf Preisrichter vergaben Punkte, ähnlich wie beim Eiskunstlauf. Dazu gehörten auch Überschläge über die Skistöcke.",
+    "difficulty": 2,
+    "tags": [
+      "Wintersport",
+      "Ski",
+      "Tanz"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Freestyle-Skiing",
+    "source_url": "https://de.wikipedia.org/wiki/Freestyle-Skiing",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Freestyle skiing used to have a discipline with dance-like figures set to the athlete’s own music. What was it called?",
+        "options": [
+          "Ski polka",
+          "Snow waltz",
+          "Piste opera",
+          "Ski ballet"
+        ],
+        "explanation": "The routine lasted two and a half minutes on a smooth, gently sloping piste. Five judges awarded points, much as in figure skating. It also included somersaults over the ski poles."
+      }
+    }
+  },
+  {
+    "id": "sp293",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Kickboxen gibt es als Wettkampf seit 1974. Unter welchem Namen trat man damals an?",
+    "options": [
+      "All Style Karate",
+      "Freistil-Judo",
+      "Fußboxen",
+      "Ring-Taekwondo"
+    ],
+    "correct_index": 0,
+    "explanation": "Kampfkünste wie Taekwondo, Karate und Kung-Fu sollten sich nach einheitlichen Regeln messen können. Dazu kam das klassische Boxen mit den Fäusten. Schutzausrüstung ist Pflicht.",
+    "difficulty": 2,
+    "tags": [
+      "Kampfsport",
+      "Regeln",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kickboxen",
+    "source_url": "https://de.wikipedia.org/wiki/Kickboxen",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Kickboxing has existed as a competition since 1974. Under what name did people compete at the time?",
+        "options": [
+          "All Style Karate",
+          "Freestyle judo",
+          "Foot boxing",
+          "Ring taekwondo"
+        ],
+        "explanation": "Martial arts such as taekwondo, karate and kung fu were to be able to compete under uniform rules. Classic boxing with the fists was added. Protective gear is compulsory."
+      }
+    }
+  },
+  {
+    "id": "cu230",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Es gibt dunklen Nougat und weißen Nougat. Was verbindet die beiden?",
+    "options": [
+      "Das Backen im Ofen",
+      "Das Kakaopulver",
+      "Fast nur der Name",
+      "Die Herkunft aus der Schweiz"
+    ],
+    "correct_index": 2,
+    "explanation": "Die beiden Süßigkeiten sind nicht miteinander verwandt. Im dunklen Nougat steckt Kakao, im weißen nicht. Das Wort geht auf die okzitanische Bezeichnung für „Nuss“ zurück.",
+    "difficulty": 2,
+    "tags": [
+      "Süßigkeiten",
+      "Essen",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nougat",
+    "source_url": "https://de.wikipedia.org/wiki/Nougat",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In German there is dark nougat and white nougat. What do the two have in common?",
+        "options": [
+          "Baking in the oven",
+          "The cocoa powder",
+          "Little more than the name",
+          "Their origin in Switzerland"
+        ],
+        "explanation": "The two sweets are not related to each other. Dark nougat contains cocoa, white nougat does not. The word goes back to the Occitan term for ‘nut’."
+      }
+    }
+  },
+  {
+    "id": "cu231",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Borschtsch kocht man heute mit Roter Bete. Nach welcher anderen Pflanze heißt die Suppe höchstwahrscheinlich?",
+    "options": [
+      "Nach dem Löwenzahn",
+      "Nach der Brennnessel",
+      "Nach dem Sauerampfer",
+      "Nach dem Wiesen-Bärenklau"
+    ],
+    "correct_index": 3,
+    "explanation": "Im Mittelalter waren seine Sprossen und jungen Blätter ein fester Bestandteil der Suppe. Heute gehören fast immer Fleisch, Rote Bete und Weißkohl hinein.",
+    "difficulty": 3,
+    "tags": [
+      "Suppe",
+      "Osteuropa",
+      "Wortherkunft"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Borschtsch",
+    "source_url": "https://de.wikipedia.org/wiki/Borschtsch",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Today borscht is made with beetroot. Which other plant is the soup most probably named after?",
+        "options": [
+          "Dandelion",
+          "Stinging nettle",
+          "Sorrel",
+          "Common hogweed"
+        ],
+        "explanation": "In the Middle Ages its shoots and young leaves were a regular part of the soup. Today meat, beetroot and white cabbage almost always go in."
+      }
+    }
+  },
+  {
+    "id": "cu232",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was kann ein Chapeau Claque, ein gewöhnlicher Zylinderhut aber nicht?",
+    "options": [
+      "Sich flach zusammenfalten lassen",
+      "Bei Regen größer werden",
+      "Laute Töne erzeugen",
+      "Auf dem Wasser schwimmen"
+    ],
+    "correct_index": 0,
+    "explanation": "Eine Mechanik klappt die Röhre ein. Danach ist der Hut nur noch so hoch wie seine Krempe. Ein englischer Hutmacher soll 1797 als Erster einen Zylinder aus Seide getragen haben und dafür bestraft worden sein.",
+    "difficulty": 2,
+    "tags": [
+      "Kleidung",
+      "Mode",
+      "Hüte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zylinder (Hut)",
+    "source_url": "https://de.wikipedia.org/wiki/Zylinder (Hut)",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What can a chapeau claque do that an ordinary top hat cannot?",
+        "options": [
+          "Fold flat",
+          "Grow bigger in the rain",
+          "Make loud noises",
+          "Float on water"
+        ],
+        "explanation": "A mechanism collapses the tube. After that the hat is only as high as its brim. An English hatter is said to have been the first to wear a silk top hat, in 1797, and to have been punished for it."
+      }
+    }
+  },
+  {
+    "id": "cu233",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "In Japan gibt es „Drei-Jahres-Miso“. Die Paste reift aber höchstens 24 Monate. Wie kommt der Name zustande?",
+    "options": [
+      "Man isst sie erst drei Jahre später",
+      "Jedes angebrochene Jahr zählt mit",
+      "Drei Sorten Bohnen sind darin",
+      "Ein Fass reicht für drei Jahre"
+    ],
+    "correct_index": 1,
+    "explanation": "Reift die Paste 16 bis 24 Monate, kann sie drei Kalenderjahre berühren. Diese Sorte besteht nur aus Sojabohnen, die mit dem Schimmelpilz Kōji vergoren werden, und aus Salz.",
+    "difficulty": 3,
+    "tags": [
+      "Japan",
+      "Essen",
+      "Kalender"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Miso",
+    "source_url": "https://de.wikipedia.org/wiki/Miso",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Japan there is ‘three-year miso’. Yet the paste matures for 24 months at most. How does the name come about?",
+        "options": [
+          "You eat it only three years later",
+          "Every year begun counts as one",
+          "It contains three kinds of beans",
+          "One barrel lasts three years"
+        ],
+        "explanation": "If the paste matures for 16 to 24 months, it can touch three calendar years. This type consists only of soya beans fermented with the mould koji, and salt."
+      }
+    }
+  }
+]
