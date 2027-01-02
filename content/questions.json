@@ -175028,5 +175028,2465 @@
         "explanation": "A single ticket let visitors into all the participating venues and also covered buses and trains. By now there are nights like this in more than 120 cities."
       }
     }
+  },
+  {
+    "id": "ti295",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Manche Papageifische hüllen sich nachts zum Schlafen ein. Woraus besteht die Hülle?",
+    "options": [
+      "aus Sand",
+      "aus Seetang",
+      "aus Schleim",
+      "aus Korallenstücken"
+    ],
+    "correct_index": 2,
+    "explanation": "Den Kokon scheidet der Fisch selbst aus. Vorne und hinten ist er offen, damit das Wasser hindurchfließen kann. Der Schleim hält blutsaugende Meeresasseln ab. Andere Arten schlafen lieber in Spalten.",
+    "difficulty": 1,
+    "tags": [
+      "Papageifische",
+      "Schlaf",
+      "Meer"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Papageifische",
+    "source_url": "https://de.wikipedia.org/wiki/Papageifische",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Some parrotfish wrap themselves up at night to sleep. What is the wrapping made of?",
+        "options": [
+          "sand",
+          "seaweed",
+          "slime",
+          "bits of coral"
+        ],
+        "explanation": "The fish produces the cocoon itself. It is open at the front and the back so that water can flow through. The slime keeps blood-sucking sea lice away. Other species prefer to sleep in crevices."
+      }
+    }
+  },
+  {
+    "id": "ti296",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Wie wehren sich manche Krötenechsen im äußersten Notfall, zum Beispiel gegen Hunde?",
+    "options": [
+      "Sie wechseln blitzschnell die Farbe",
+      "Sie werfen den Schwanz ab",
+      "Sie spucken giftigen Speichel",
+      "Sie verspritzen Blut aus ihren Augen"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Echse lässt feine Blutgefäße am Rand der Augen platzen. Mit Muskelkraft kann sie das Blut 1,5 Meter weit spritzen. Das hilft nur bei Angreifern, denen Geruch oder Geschmack des Blutes zuwider ist.",
+    "difficulty": 2,
+    "tags": [
+      "Echsen",
+      "Verteidigung",
+      "Blut"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Krötenechsen",
+    "source_url": "https://de.wikipedia.org/wiki/Krötenechsen",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How do some horned lizards defend themselves as a last resort, for example against dogs?",
+        "options": [
+          "They change colour in a flash",
+          "They shed their tail",
+          "They spit poisonous saliva",
+          "They squirt blood from their eyes"
+        ],
+        "explanation": "The lizard makes fine blood vessels at the edge of its eyes burst. Using its muscles it can squirt the blood 1.5 metres. This only helps against attackers that are put off by the smell or taste of the blood."
+      }
+    }
+  },
+  {
+    "id": "ti297",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Totenkopfschwärmer ist ein großer Nachtfalter. Was holt er sich aus Bienenstöcken?",
+    "options": [
+      "Honig",
+      "Wachs",
+      "Bienenlarven",
+      "Wasser"
+    ],
+    "correct_index": 0,
+    "explanation": "Der Falter dringt in die Stöcke ein und trinkt dort Honig. Außerdem kann er pfeifende Geräusche erzeugen. Seinen Namen hat er von der Zeichnung auf seinem Körper, die an einen Totenkopf erinnert.",
+    "difficulty": 2,
+    "tags": [
+      "Nachtfalter",
+      "Bienen",
+      "Honig"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Totenkopfschwärmer",
+    "source_url": "https://de.wikipedia.org/wiki/Totenkopfschwärmer",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The death’s-head hawkmoth is a large moth. What does it take from beehives?",
+        "options": [
+          "honey",
+          "wax",
+          "bee larvae",
+          "water"
+        ],
+        "explanation": "The moth gets into the hives and drinks honey there. It can also make whistling sounds. It owes its name to the pattern on its body, which looks like a skull."
+      }
+    }
+  },
+  {
+    "id": "ti298",
+    "kind": "question",
+    "category_id": "animals",
+    "question": "Der Sekretär ist ein langbeiniger Greifvogel der afrikanischen Savanne. Wie tötet er seine Beute?",
+    "options": [
+      "mit Gift",
+      "mit Fußtritten",
+      "durch Erwürgen",
+      "durch Fallenlassen aus großer Höhe"
+    ],
+    "correct_index": 1,
+    "explanation": "Greifen kann er mit seinen Füßen nicht, dafür kräftig zutreten. So erlegt er sogar giftige Schlangen. Sein Name kommt möglicherweise von den Federn am Hinterkopf: Sie sehen aus wie hinter das Ohr gesteckte Federkiele.",
+    "difficulty": 2,
+    "tags": [
+      "Greifvögel",
+      "Savanne",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sekretär (Vogel)",
+    "source_url": "https://de.wikipedia.org/wiki/Sekretär (Vogel)",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The secretary bird is a long-legged bird of prey of the African savannah. How does it kill its prey?",
+        "options": [
+          "with venom",
+          "by kicking it",
+          "by strangling it",
+          "by dropping it from a great height"
+        ],
+        "explanation": "It cannot grip with its feet, but it can kick hard. This is how it even hunts venomous snakes. Its name may come from the feathers on the back of its head: they look like quill pens tucked behind an ear."
+      }
+    }
+  },
+  {
+    "id": "eg233",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Auch im Nebel kann eine Art Regenbogen entstehen. Wie sieht er aus?",
+    "options": [
+      "viel bunter und schmaler",
+      "weiß und etwa doppelt so breit",
+      "dunkelrot und sehr dünn",
+      "schwarz mit hellem Rand"
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Nebelbogen sind die Wassertröpfchen besonders fein. Deshalb wird das Sonnenlicht nicht in einzelne Farben gebrochen. Sehen kann man ihn mit der Sonne im Rücken, wenn sie auf eine Nebelwand scheint.",
+    "difficulty": 2,
+    "tags": [
+      "Nebel",
+      "Regenbogen",
+      "Wetter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Nebelbogen",
+    "source_url": "https://de.wikipedia.org/wiki/Nebelbogen",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A kind of rainbow can form in fog too. What does it look like?",
+        "options": [
+          "much more colourful and narrower",
+          "white and about twice as wide",
+          "dark red and very thin",
+          "black with a bright edge"
+        ],
+        "explanation": "In a fog bow the water droplets are especially fine. That is why the sunlight is not split into separate colours. You can see one with the sun at your back when it shines onto a wall of fog."
+      }
+    }
+  },
+  {
+    "id": "eg234",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Die Lithops-Pflanzen aus dem südlichen Afrika erkennt man kaum. Womit verwechselt man sie leicht?",
+    "options": [
+      "mit Vogeleiern",
+      "mit Schnecken",
+      "mit Steinen",
+      "mit alten Knochen"
+    ],
+    "correct_index": 2,
+    "explanation": "Sie wachsen zwischen Steinen und sehen ihnen sehr ähnlich. Man nennt sie deshalb auch „Lebende Steine“. Jede Pflanze besteht vor allem aus zwei dicken Blättern, die miteinander verwachsen sind.",
+    "difficulty": 1,
+    "tags": [
+      "Pflanzen",
+      "Afrika",
+      "Tarnung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lithops",
+    "source_url": "https://de.wikipedia.org/wiki/Lithops",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 6,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Lithops plants from southern Africa are hard to spot. What are they easily mistaken for?",
+        "options": [
+          "birds’ eggs",
+          "snails",
+          "stones",
+          "old bones"
+        ],
+        "explanation": "They grow among stones and look very much like them. That is why they are also called ‘living stones’. Each plant mainly consists of two thick leaves that have grown together."
+      }
+    }
+  },
+  {
+    "id": "eg235",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Der Wasserschlauch ist eine fleischfressende Wasserpflanze. Wie fängt er winzige Tiere?",
+    "options": [
+      "Er lähmt sie mit Stromstößen",
+      "Er klebt sie mit Schleim fest",
+      "Er wickelt sie in Ranken ein",
+      "Er saugt sie in kleine Blasen ein"
+    ],
+    "correct_index": 3,
+    "explanation": "In den Blasen herrscht Unterdruck. Berührt ein Wasserfloh die feinen Borsten am Eingang, öffnet sich eine Klappe, und das Wasser reißt ihn mit hinein. Das Auf und Zu dauert weniger als zwei Millisekunden.",
+    "difficulty": 2,
+    "tags": [
+      "Pflanzen",
+      "Wasser",
+      "Fallen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wasserschläuche",
+    "source_url": "https://de.wikipedia.org/wiki/Wasserschläuche",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The bladderwort is a carnivorous water plant. How does it catch tiny animals?",
+        "options": [
+          "It stuns them with electric shocks",
+          "It glues them down with slime",
+          "It wraps them in tendrils",
+          "It sucks them into small bladders"
+        ],
+        "explanation": "The pressure inside the bladders is low. If a water flea touches the fine bristles at the entrance, a flap opens and the water sweeps it inside. Opening and closing takes less than two milliseconds."
+      }
+    }
+  },
+  {
+    "id": "eg236",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "In der Tiefsee stehen Berge mit ganz flachem Gipfel, die Guyots. Was hat ihre Spitze abgetragen?",
+    "options": [
+      "die Meeresbrandung",
+      "ein Gletscher",
+      "die Strömung am Meeresboden",
+      "ein Meteorit"
+    ],
+    "correct_index": 0,
+    "explanation": "Guyots waren einst Vulkane, von denen viele über das Meer hinausragten. Die Wellen trugen die Spitze ab. Gleichzeitig kühlte der Meeresboden aus, zog sich zusammen und sank mitsamt dem Berg in die Tiefe.",
+    "difficulty": 3,
+    "tags": [
+      "Tiefsee",
+      "Vulkane",
+      "Erosion"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Guyot",
+    "source_url": "https://de.wikipedia.org/wiki/Guyot",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the deep sea there are mountains with completely flat tops called guyots. What wore away their peaks?",
+        "options": [
+          "the ocean surf",
+          "a glacier",
+          "currents on the sea floor",
+          "a meteorite"
+        ],
+        "explanation": "Guyots were once volcanoes, and many of them rose above the sea. The waves wore the peak away. At the same time the sea floor cooled, contracted and sank into the depths along with the mountain."
+      }
+    }
+  },
+  {
+    "id": "eg237",
+    "kind": "question",
+    "category_id": "earth",
+    "question": "Von welchem Baum stammt der Akazienhonig, den Imker in Nordeuropa anbieten?",
+    "options": [
+      "von der Akazie",
+      "von der Robinie",
+      "von der Linde",
+      "von der Kastanie"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Robinie kommt aus Nordamerika und wird im Volksmund oft „Akazie“ genannt. Nahe verwandt sind die beiden nicht. Echte Akazien gedeihen im Klima Mitteleuropas nur ausnahmsweise.",
+    "difficulty": 2,
+    "tags": [
+      "Bäume",
+      "Honig",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Akazien",
+    "source_url": "https://de.wikipedia.org/wiki/Akazien",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which tree does the acacia honey sold by beekeepers in northern Europe come from?",
+        "options": [
+          "the acacia",
+          "the black locust",
+          "the lime tree",
+          "the chestnut"
+        ],
+        "explanation": "The black locust comes from North America and is often popularly called ‘acacia’. The two are not closely related. True acacias only rarely thrive in the climate of Central Europe."
+      }
+    }
+  },
+  {
+    "id": "hg191",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Die Tempel von Abu Simbel in Ägypten stehen heute höher als früher. Warum hat man sie versetzt?",
+    "options": [
+      "Eine Autobahn sollte dort gebaut werden",
+      "Ein Erdbeben hatte sie beschädigt",
+      "Der Wüstensand drohte sie zu verschütten",
+      "Ein Stausee hätte sie überflutet"
+    ],
+    "correct_index": 3,
+    "explanation": "In den 1960er-Jahren wurde das Niltal geflutet. Man brachte die uralten Tempel vorher auf höheres Gelände. Heute stehen sie auf einer Insel im Nassersee und sind über einen Damm zu erreichen.",
+    "difficulty": 2,
+    "tags": [
+      "Ägypten",
+      "Tempel",
+      "Stausee"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Abu Simbel",
+    "source_url": "https://de.wikipedia.org/wiki/Abu Simbel",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The temples of Abu Simbel in Egypt stand on higher ground today than they used to. Why were they moved?",
+        "options": [
+          "A motorway was to be built there",
+          "An earthquake had damaged them",
+          "Desert sand threatened to bury them",
+          "A reservoir would have flooded them"
+        ],
+        "explanation": "In the 1960s the Nile valley was flooded. The ancient temples were moved to higher ground beforehand. Today they stand on an island in Lake Nasser and can be reached by a causeway."
+      }
+    }
+  },
+  {
+    "id": "hg192",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Viele Universitäten hatten früher einen Karzer. Was war das?",
+    "options": [
+      "eine Arrestzelle für Studenten",
+      "ein Speisesaal für Professoren",
+      "ein Raum für verbotene Bücher",
+      "ein Garten mit Heilpflanzen"
+    ],
+    "correct_index": 0,
+    "explanation": "Hier saß ein, wer zum Beispiel die Ruhe gestört hatte. Im 19. Jahrhundert schreckte das kaum noch ab: Es galt als Ehrensache, wenigstens einmal im Karzer gewesen zu sein. Im frühen 20. Jahrhundert war damit Schluss.",
+    "difficulty": 2,
+    "tags": [
+      "Universität",
+      "Strafe",
+      "Studenten"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Karzer",
+    "source_url": "https://de.wikipedia.org/wiki/Karzer",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many German universities used to have a ‘Karzer’. What was it?",
+        "options": [
+          "a detention cell for students",
+          "a dining hall for professors",
+          "a room for forbidden books",
+          "a garden of medicinal plants"
+        ],
+        "explanation": "Anyone who had disturbed the peace, for example, was locked up here. In the 19th century this hardly put anyone off: it was a point of honour to have been in the Karzer at least once. In the early 20th century it came to an end."
+      }
+    }
+  },
+  {
+    "id": "hg193",
+    "kind": "question",
+    "category_id": "history",
+    "question": "In altägyptischen Gräbern stehen oft vier besondere Krüge, die Kanopen. Was war darin?",
+    "options": [
+      "die Asche der Toten",
+      "die Eingeweide der Toten",
+      "Wein für die Reise ins Jenseits",
+      "Korn für das nächste Leben"
+    ],
+    "correct_index": 1,
+    "explanation": "Magen, Leber, Lunge und Gedärme wurden getrennt vom Körper bestattet. Jedes dieser Organe hatte seinen eigenen Schutzgott: Den für den Magen stellte man später als Schakal dar, den für das Gedärm als Falken.",
+    "difficulty": 2,
+    "tags": [
+      "Ägypten",
+      "Mumien",
+      "Gräber"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kanope",
+    "source_url": "https://de.wikipedia.org/wiki/Kanope",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Ancient Egyptian tombs often contain four special jars, the canopic jars. What was inside them?",
+        "options": [
+          "the ashes of the dead",
+          "the entrails of the dead",
+          "wine for the journey to the afterlife",
+          "grain for the next life"
+        ],
+        "explanation": "The stomach, liver, lungs and intestines were buried separately from the body. Each of these organs had a protective god of its own: the one for the stomach was later shown as a jackal, the one for the intestines as a falcon."
+      }
+    }
+  },
+  {
+    "id": "hg194",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Im Kalender der Französischen Revolution dauerte eine „Woche“ nicht sieben Tage. Wie viele waren es?",
+    "options": [
+      "acht",
+      "fünf",
+      "zehn",
+      "zwölf"
+    ],
+    "correct_index": 2,
+    "explanation": "Jeder Monat hatte 30 Tage, aufgeteilt in drei Dekaden. Beliebt war das nicht: Statt alle sieben gab es nur noch alle zehn Tage einen Ruhetag. Anfang 1806 kehrte Frankreich zum alten Kalender zurück.",
+    "difficulty": 2,
+    "tags": [
+      "Kalender",
+      "Frankreich",
+      "Woche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Französischer Revolutionskalender",
+    "source_url": "https://de.wikipedia.org/wiki/Französischer Revolutionskalender",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the calendar of the French Revolution a ‘week’ did not last seven days. How many were there?",
+        "options": [
+          "eight",
+          "five",
+          "ten",
+          "twelve"
+        ],
+        "explanation": "Every month had 30 days, divided into three ‘décades’. It was not popular: there was a day of rest only every ten days instead of every seven. At the beginning of 1806 France returned to the old calendar."
+      }
+    }
+  },
+  {
+    "id": "hg195",
+    "kind": "question",
+    "category_id": "history",
+    "question": "Wofür sind die Olmeken, eine sehr alte Kultur an der Golfküste Mexikos, am bekanntesten?",
+    "options": [
+      "für Brücken aus Eisen",
+      "für schwimmende Städte",
+      "für Gewänder aus Seide",
+      "für riesige Kopfskulpturen"
+    ],
+    "correct_index": 3,
+    "explanation": "Die Kultur ist von etwa 1500 bis um 400 v. Chr. nachweisbar. Wie sich die Menschen selbst nannten, weiß niemand. Der Name Olmeken stammt aus der Sprache Nahuatl und bedeutet „Leute aus dem Kautschukland“.",
+    "difficulty": 3,
+    "tags": [
+      "Mexiko",
+      "Skulpturen",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Olmeken",
+    "source_url": "https://de.wikipedia.org/wiki/Olmeken",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What are the Olmecs, a very old culture on Mexico’s Gulf coast, best known for?",
+        "options": [
+          "bridges made of iron",
+          "floating cities",
+          "robes made of silk",
+          "giant sculpted heads"
+        ],
+        "explanation": "The culture can be traced from about 1500 to around 400 BC. Nobody knows what the people called themselves. The name Olmec comes from the Nahuatl language and means ‘people from the land of rubber’."
+      }
+    }
+  },
+  {
+    "id": "kn273",
+    "kind": "question",
+    "category_id": "art",
+    "question": "In englischen Landschaftsgärten ersetzt ein versteckter Graben den Zaun. Wie heißt er?",
+    "options": [
+      "Ha-Ha",
+      "Oh-Oh",
+      "Hoppla",
+      "Juchhe"
+    ],
+    "correct_index": 0,
+    "explanation": "Aus der Ferne bemerkt man ihn nicht, und wer plötzlich davorsteht, ruft überrascht „Ha-ha!“. Der Graben hält Tiere und ungebetene Besucher fern, ohne den Blick in die Landschaft zu verstellen.",
+    "difficulty": 2,
+    "tags": [
+      "Gärten",
+      "England",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ha-Ha",
+    "source_url": "https://de.wikipedia.org/wiki/Ha-Ha",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In English landscape gardens a hidden ditch takes the place of a fence. What is it called?",
+        "options": [
+          "ha-ha",
+          "oh-oh",
+          "whoops",
+          "yippee"
+        ],
+        "explanation": "You do not notice it from a distance, and anyone who suddenly stands in front of it calls out ‘Ha-ha!’ in surprise. The ditch keeps out animals and uninvited visitors without blocking the view of the landscape."
+      }
+    }
+  },
+  {
+    "id": "kn274",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Wozu schlägt beim Filmdreh vor einer Aufnahme jemand die Klappe zu?",
+    "options": [
+      "damit alle am Drehort still sind",
+      "damit Bild und Ton später zusammenpassen",
+      "damit die Kamera anspringt",
+      "damit das Licht angeht"
+    ],
+    "correct_index": 1,
+    "explanation": "Bild und Ton werden oft mit getrennten Geräten aufgenommen. Beim Schnitt schiebt man das Schlaggeräusch genau auf das Bild, in dem die Klappe zu ist. Die Beschriftung verrät, um welche Aufnahme es sich handelt.",
+    "difficulty": 1,
+    "tags": [
+      "Film",
+      "Ton",
+      "Technik"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Filmklappe",
+    "source_url": "https://de.wikipedia.org/wiki/Filmklappe",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why does someone snap the clapperboard shut before a take on a film set?",
+        "options": [
+          "so that everyone on set is quiet",
+          "so that picture and sound match later",
+          "so that the camera starts",
+          "so that the lights come on"
+        ],
+        "explanation": "Picture and sound are often recorded with separate devices. During editing, the sound of the clap is lined up exactly with the picture in which the board is closed. The writing on it tells you which take it is."
+      }
+    }
+  },
+  {
+    "id": "kn275",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Eine Balustrade ist ein Geländer aus kleinen, bauchigen Säulen. Nach welcher Frucht ist sie benannt?",
+    "options": [
+      "nach der Birne",
+      "nach der Feige",
+      "nach dem Granatapfel",
+      "nach der Olive"
+    ],
+    "correct_index": 2,
+    "explanation": "Das altgriechische Wort dahinter bezeichnete die Blüte des wilden Granatapfelbaums. An die unreife Frucht erinnert auch die Form der klassischen Säulchen: Sie schwellen an und werden nach oben schmaler.",
+    "difficulty": 3,
+    "tags": [
+      "Architektur",
+      "Wörter",
+      "Früchte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Balustrade",
+    "source_url": "https://de.wikipedia.org/wiki/Balustrade",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A balustrade is a railing made of small, bulging columns. Which fruit is it named after?",
+        "options": [
+          "the pear",
+          "the fig",
+          "the pomegranate",
+          "the olive"
+        ],
+        "explanation": "The ancient Greek word behind it meant the flower of the wild pomegranate tree. The shape of the classic little columns is also reminiscent of the unripe fruit: they swell and then taper towards the top."
+      }
+    }
+  },
+  {
+    "id": "kn276",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Woher kommt die glänzende Glasur auf den typischen grau-blauen Steinzeugkrügen?",
+    "options": [
+      "aus Lack, der nach dem Brennen trocknet",
+      "aus Wachs, das man einreibt",
+      "aus Glasstaub auf dem nassen Ton",
+      "aus Salz, das in den heißen Ofen kommt"
+    ],
+    "correct_index": 3,
+    "explanation": "Bei größter Hitze zerfällt das Steinsalz schlagartig. Das Natrium darin verbindet sich mit dem Quarz im Ton zu einer festen Schicht. So werden die Gefäße wasserdicht und sogar beständig gegen Säuren.",
+    "difficulty": 2,
+    "tags": [
+      "Keramik",
+      "Salz",
+      "Handwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Salzglasur",
+    "source_url": "https://de.wikipedia.org/wiki/Salzglasur",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Where does the shiny glaze on typical grey and blue stoneware jugs come from?",
+        "options": [
+          "from varnish that dries after firing",
+          "from wax that is rubbed in",
+          "from glass dust on the wet clay",
+          "from salt put into the hot kiln"
+        ],
+        "explanation": "At the highest heat the rock salt breaks down at once. The sodium in it combines with the quartz in the clay to form a solid layer. This makes the vessels waterproof and even resistant to acids."
+      }
+    }
+  },
+  {
+    "id": "kn277",
+    "kind": "question",
+    "category_id": "art",
+    "question": "Beim Holzstich gelingen viel feinere Linien als beim älteren Holzschnitt. Was ist am Holz anders?",
+    "options": [
+      "Es ist quer zur Faser geschnitten",
+      "Es wird vorher gekocht",
+      "Es ist mit Kupfer überzogen",
+      "Es stammt aus gepressten Spänen"
+    ],
+    "correct_index": 0,
+    "explanation": "Hartes Holz, quer aufgeschnitten, lässt sich mit Sticheln fast wie Metall bearbeiten. So entstehen feine Abstufungen von Hell und Dunkel. Entwickelt hat das Verfahren der Engländer Thomas Bewick gegen Ende des 18. Jahrhunderts.",
+    "difficulty": 3,
+    "tags": [
+      "Druck",
+      "Holz",
+      "Bilder"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Holzstich",
+    "source_url": "https://de.wikipedia.org/wiki/Holzstich",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Wood engraving allows much finer lines than the older woodcut. What is different about the wood?",
+        "options": [
+          "It is cut across the grain",
+          "It is boiled beforehand",
+          "It is coated with copper",
+          "It is made of pressed shavings"
+        ],
+        "explanation": "Hard wood cut across the grain can be worked with burins almost like metal. This creates fine gradations of light and dark. The technique was developed by the Englishman Thomas Bewick towards the end of the 18th century."
+      }
+    }
+  },
+  {
+    "id": "mk271",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Gagaku heißt die alte höfische Musik am japanischen Kaiserhaus. Was bedeutet das Wort?",
+    "options": [
+      "Musik der Ahnen",
+      "stille Musik",
+      "Musik des Windes",
+      "elegante Musik"
+    ],
+    "correct_index": 3,
+    "explanation": "Gagaku wird dort seit dem 7. Jahrhundert gespielt und stammt ursprünglich aus China. Zu dem Stil gehören Kammermusik, Chöre und ganze Orchester. Seit 2009 zählt er zum immateriellen Kulturerbe der UNESCO.",
+    "difficulty": 3,
+    "tags": [
+      "Japan",
+      "Hofmusik",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gagaku",
+    "source_url": "https://de.wikipedia.org/wiki/Gagaku",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Gagaku is the ancient court music of the Japanese imperial household. What does the word mean?",
+        "options": [
+          "music of the ancestors",
+          "silent music",
+          "music of the wind",
+          "elegant music"
+        ],
+        "explanation": "Gagaku has been played there since the 7th century and originally comes from China. The style includes chamber music, choirs and whole orchestras. Since 2009 it has been on UNESCO’s list of intangible cultural heritage."
+      }
+    }
+  },
+  {
+    "id": "mk272",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Die Bachata stammt aus der Dominikanischen Republik. Wie erging es ihr dort in den 1970er-Jahren?",
+    "options": [
+      "Sie galt als vulgär und lief kaum im Radio",
+      "Sie wurde zur Nationalhymne",
+      "Sie durfte nur in Kirchen erklingen",
+      "Sie war Pflichtfach an den Schulen"
+    ],
+    "correct_index": 0,
+    "explanation": "Man hielt sie für Musik der Armen und verband sie mit Kriminalität. Erst um 1990 änderte sich das. Seit 2019 gehören die Musik und der dazugehörige Tanz zum immateriellen Kulturerbe der UNESCO.",
+    "difficulty": 2,
+    "tags": [
+      "Karibik",
+      "Tanz",
+      "Radio"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bachata",
+    "source_url": "https://de.wikipedia.org/wiki/Bachata",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Bachata comes from the Dominican Republic. How was it treated there in the 1970s?",
+        "options": [
+          "It was considered vulgar and was hardly played on the radio",
+          "It became the national anthem",
+          "It was only allowed in churches",
+          "It was a compulsory subject in schools"
+        ],
+        "explanation": "It was seen as music of the poor and was associated with crime. This only changed around 1990. Since 2019 the music and the dance that goes with it have been part of UNESCO’s intangible cultural heritage."
+      }
+    }
+  },
+  {
+    "id": "mk273",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Aus welchem Land stammt die Cumbia, eine Musik und zugleich ein Paartanz?",
+    "options": [
+      "aus Kuba",
+      "aus Kolumbien",
+      "aus Brasilien",
+      "aus Spanien"
+    ],
+    "correct_index": 1,
+    "explanation": "In der Cumbia treffen Rhythmen aus Afrika auf spanisch beeinflusste Melodien. Der Name geht auf cumbé zurück, einen afrikanischen Kreistanz. Anfangs spielten nur Trommler und eine Flöte.",
+    "difficulty": 2,
+    "tags": [
+      "Kolumbien",
+      "Tanz",
+      "Rhythmus"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cumbia",
+    "source_url": "https://de.wikipedia.org/wiki/Cumbia",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which country does cumbia, both a kind of music and a couple dance, come from?",
+        "options": [
+          "Cuba",
+          "Colombia",
+          "Brazil",
+          "Spain"
+        ],
+        "explanation": "In cumbia, rhythms from Africa meet melodies with a Spanish influence. The name goes back to cumbé, an African circle dance. At first only drummers and a flute played."
+      }
+    }
+  },
+  {
+    "id": "mk274",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was geht beim alten Clavichord, aber bei keinem Klavier?",
+    "options": [
+      "ohne Saiten musizieren",
+      "einen Ton spielen, der nie verklingt",
+      "einen Ton nach dem Anschlag noch verändern",
+      "mit den Füßen die Lautstärke regeln"
+    ],
+    "correct_index": 2,
+    "explanation": "Drückt man die Taste mal stärker, mal schwächer, bebt der Ton wie beim Vibrato einer Geige. Das nennt man „Bebung“. Dafür ist das Instrument sehr leise – deutlich leiser als ein Cembalo.",
+    "difficulty": 3,
+    "tags": [
+      "Instrumente",
+      "Tasten",
+      "Klang"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Clavichord",
+    "source_url": "https://de.wikipedia.org/wiki/Clavichord",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What can you do on an old clavichord but not on any piano?",
+        "options": [
+          "make music without strings",
+          "play a note that never fades",
+          "change a note after it has been struck",
+          "control the volume with your feet"
+        ],
+        "explanation": "If you press the key harder and then more gently, the note trembles like the vibrato of a violin. This is called ‘Bebung’. In return the instrument is very quiet – much quieter than a harpsichord."
+      }
+    }
+  },
+  {
+    "id": "mk275",
+    "kind": "question",
+    "category_id": "music",
+    "question": "Was ist am Zwiefachen so knifflig, einem Volkstanz, den man vor allem in Bayern kennt?",
+    "options": [
+      "Er wird immer schneller",
+      "Man tanzt ihn rückwärts",
+      "Man tanzt ihn ganz ohne Musik",
+      "Der Takt wechselt mitten in der Melodie"
+    ],
+    "correct_index": 3,
+    "explanation": "Die meisten Zwiefachen setzen sich aus Walzer und Zweischritt zusammen. In der nördlichen Oberpfalz heißt der Tanz auch „Tratzerter“, weil er für die Tänzer so schwierig ist.",
+    "difficulty": 2,
+    "tags": [
+      "Bayern",
+      "Volkstanz",
+      "Takt"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Zwiefacher",
+    "source_url": "https://de.wikipedia.org/wiki/Zwiefacher",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What makes the Zwiefacher, a folk dance found mainly in Bavaria, so tricky?",
+        "options": [
+          "It gets faster and faster",
+          "It is danced backwards",
+          "It is danced without any music",
+          "The metre changes in the middle of the tune"
+        ],
+        "explanation": "Most of these dances are made up of waltz steps and two-steps. In the northern Upper Palatinate the dance is also called ‘Tratzerter’, roughly ‘teaser’, because it is so difficult for the dancers."
+      }
+    }
+  },
+  {
+    "id": "e267",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Die erste Pauschalreise gab es 1841 in England. Womit fuhren die 570 Arbeiter?",
+    "options": [
+      "mit Pferdekutschen",
+      "mit der Eisenbahn",
+      "mit einem Dampfschiff",
+      "mit dem Fahrrad"
+    ],
+    "correct_index": 1,
+    "explanation": "Ein Prediger organisierte den Ausflug von Leicester nach Loughborough. Fahrt und Verpflegung kosteten zusammen einen festen Preis. 1861 ging es dann mit Bahn und Schiff schon bis nach Paris.",
+    "difficulty": 2,
+    "tags": [
+      "Reisen",
+      "England",
+      "Eisenbahn"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Pauschalreise",
+    "source_url": "https://de.wikipedia.org/wiki/Pauschalreise",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "The first package tour took place in England in 1841. How did the 570 workers travel?",
+        "options": [
+          "by horse-drawn carriage",
+          "by train",
+          "by steamship",
+          "by bicycle"
+        ],
+        "explanation": "A preacher organised the outing from Leicester to Loughborough. The journey and the meals were covered by one fixed price. In 1861 the tours went as far as Paris by rail and ship."
+      }
+    }
+  },
+  {
+    "id": "e268",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "In welchem Ort mussten Gäste schon im Jahr 1507 eine Kurtaxe bezahlen?",
+    "options": [
+      "in Davos",
+      "in Bad Ischl",
+      "in Baden-Baden",
+      "auf Helgoland"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Stadt besaß schon seit 1306 das Baderecht für ihre Thermalquellen. Kurtaxe zahlt man meist pro Person und Übernachtung an die Gemeinde. Mit dem Tourismus verbreitete sie sich im 19. Jahrhundert in vielen Orten.",
+    "difficulty": 2,
+    "tags": [
+      "Urlaub",
+      "Steuern",
+      "Kurort"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ortstaxe",
+    "source_url": "https://de.wikipedia.org/wiki/Ortstaxe",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In which town did guests already have to pay a visitor’s tax in 1507?",
+        "options": [
+          "Davos",
+          "Bad Ischl",
+          "Baden-Baden",
+          "Heligoland"
+        ],
+        "explanation": "The town had held bathing rights for its hot springs since 1306. A visitor’s tax is usually paid to the local authority per person and night. As tourism grew in the 19th century, it spread to many places."
+      }
+    }
+  },
+  {
+    "id": "e269",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Woran erkennt man einen Kettenbrief am sichersten?",
+    "options": [
+      "Er kommt aus dem Ausland",
+      "Er ist mit der Hand geschrieben",
+      "Er ist länger als eine Seite",
+      "Man soll ihn an mehrere Leute weiterschicken"
+    ],
+    "correct_index": 3,
+    "explanation": "Meist lockt er mit Versprechungen, rührenden Geschichten oder Drohungen. Nachweisbar sind solche Briefe mindestens seit Ende des 19. Jahrhunderts. Heute verbreiten sie zum Beispiel falsche Viruswarnungen.",
+    "difficulty": 1,
+    "tags": [
+      "Briefe",
+      "Internet",
+      "Betrug"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Kettenbrief",
+    "source_url": "https://de.wikipedia.org/wiki/Kettenbrief",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the surest sign that a message is a chain letter?",
+        "options": [
+          "It comes from abroad",
+          "It is written by hand",
+          "It is longer than one page",
+          "You are asked to pass it on to several people"
+        ],
+        "explanation": "It usually tempts people with promises, touching stories or threats. Such letters can be traced back at least to the end of the 19th century. Today they spread false virus warnings, for example."
+      }
+    }
+  },
+  {
+    "id": "e270",
+    "kind": "question",
+    "category_id": "economy",
+    "question": "Eine Verkäuferin bekommt Provision. Was heißt das?",
+    "options": [
+      "Sie darf die Ware zurückgeben",
+      "Sie verdient je nach Verkaufserfolg",
+      "Sie bekommt jeden Monat gleich viel",
+      "Sie zahlt keine Steuern"
+    ],
+    "correct_index": 1,
+    "explanation": "Eine Provision ist ein Lohn, der vom Erfolg abhängt. Das Wort geht auf lateinisch providere zurück, „sorgen für“. Wird den Kunden verschwiegen, dass sie die Provision bezahlen, spricht man von einer verdeckten Provision.",
+    "difficulty": 2,
+    "tags": [
+      "Lohn",
+      "Verkauf",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Provision",
+    "source_url": "https://de.wikipedia.org/wiki/Provision",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A saleswoman is paid on commission. What does that mean?",
+        "options": [
+          "She may return the goods",
+          "Her pay depends on how much she sells",
+          "She gets the same amount every month",
+          "She pays no taxes"
+        ],
+        "explanation": "A commission is pay that depends on success. The German word ‘Provision’ goes back to Latin providere, ‘to provide for’. If customers are not told that they are paying the commission, it is called a hidden commission."
+      }
+    }
+  },
+  {
+    "id": "b292",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Viele junge Leute gehen als Au-pair ins Ausland. Was bedeutet „au pair“ wörtlich?",
+    "options": [
+      "zum gleichen Wert",
+      "auf Reisen",
+      "als Gast",
+      "mit Kindern"
+    ],
+    "correct_index": 0,
+    "explanation": "Gemeint ist ein Tausch: Man hilft einer Gastfamilie und bekommt dafür Essen, Unterkunft und Taschengeld. Schon im 19. Jahrhundert lebten junge Engländerinnen in Frankreich, um Französisch zu lernen.",
+    "difficulty": 2,
+    "tags": [
+      "Ausland",
+      "Familie",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Au-pair",
+    "source_url": "https://de.wikipedia.org/wiki/Au-pair",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Many young people go abroad as au pairs. What does ‘au pair’ literally mean?",
+        "options": [
+          "at equal value",
+          "on a journey",
+          "as a guest",
+          "with children"
+        ],
+        "explanation": "It refers to an exchange: you help a host family and get food, a place to stay and pocket money in return. Young Englishwomen were already living in France in the 19th century to learn French."
+      }
+    }
+  },
+  {
+    "id": "b293",
+    "kind": "question",
+    "category_id": "business",
+    "question": "In der Schweiz gibt es den Beruf „Plättlileger“. Was macht man da?",
+    "options": [
+      "Brötchen belegen",
+      "Fliesen verlegen",
+      "Schallplatten auflegen",
+      "Hemden bügeln"
+    ],
+    "correct_index": 1,
+    "explanation": "In Deutschland heißt der Beruf Fliesen-, Platten- und Mosaikleger. Auch in der Schweiz gibt es noch andere Namen: „Platteleger“ zum Beispiel oder, auf Italienisch, „piastrellista“.",
+    "difficulty": 1,
+    "tags": [
+      "Berufe",
+      "Schweiz",
+      "Handwerk"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fliesenleger",
+    "source_url": "https://de.wikipedia.org/wiki/Fliesenleger",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In Switzerland there is a job called ‘Plättlileger’, roughly ‘layer of little plates’. What do you do in it?",
+        "options": [
+          "fill bread rolls",
+          "lay tiles",
+          "play vinyl records",
+          "iron shirts"
+        ],
+        "explanation": "In Germany the job is called ‘Fliesen-, Platten- und Mosaikleger’. Switzerland has other names for it too: ‘Platteleger’, for example, or ‘piastrellista’ in Italian."
+      }
+    }
+  },
+  {
+    "id": "b294",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Beschäftigte können einen Betrieb auch ohne Streik fast lahmlegen. Wie?",
+    "options": [
+      "Sie tauschen heimlich ihre Namen",
+      "Sie arbeiten doppelt so schnell",
+      "Sie halten jede Vorschrift übergenau ein",
+      "Sie verzichten auf ihren Lohn"
+    ],
+    "correct_index": 2,
+    "explanation": "„Dienst nach Vorschrift“ heißt diese Form des Protests. Alle Anweisungen werden peinlich genau befolgt, niemand nutzt mehr den kurzen Dienstweg – und schon stockt alles. Zuerst gab es das in der öffentlichen Verwaltung.",
+    "difficulty": 2,
+    "tags": [
+      "Arbeit",
+      "Protest",
+      "Regeln"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Dienst nach Vorschrift",
+    "source_url": "https://de.wikipedia.org/wiki/Dienst nach Vorschrift",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Employees can almost bring a business to a standstill even without a strike. How?",
+        "options": [
+          "They secretly swap names",
+          "They work twice as fast",
+          "They follow every rule to the letter",
+          "They go without their pay"
+        ],
+        "explanation": "This form of protest is called ‘work-to-rule’. Every instruction is followed with painstaking care and nobody takes shortcuts any more – and soon everything gets stuck. It first appeared in public administration."
+      }
+    }
+  },
+  {
+    "id": "b295",
+    "kind": "question",
+    "category_id": "business",
+    "question": "Wer Gästen eine Stadt zeigt, trägt in Teilen Deutschlands einen besonderen Titel. Welchen?",
+    "options": [
+      "Pflasterkundler",
+      "Straßenflüsterer",
+      "Turmzeiger",
+      "Stadtbilderklärer"
+    ],
+    "correct_index": 3,
+    "explanation": "Anderswo sagt man Stadtführer, Gästeführer oder Fremdenführer. Eine Reiseleiterin macht etwas anderes: Sie reist mit der Gruppe an und betreut sie während der ganzen Reise.",
+    "difficulty": 2,
+    "tags": [
+      "Berufe",
+      "Tourismus",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Fremdenführer",
+    "source_url": "https://de.wikipedia.org/wiki/Fremdenführer",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In parts of Germany, someone who shows visitors around a town has a special title. Which one?",
+        "options": [
+          "Pflasterkundler (‘cobblestone scholar’)",
+          "Straßenflüsterer (‘street whisperer’)",
+          "Turmzeiger (‘tower pointer’)",
+          "Stadtbilderklärer (‘explainer of the townscape’)"
+        ],
+        "explanation": "Elsewhere people simply say town guide or tourist guide. A tour manager does something different: they arrive with the group and look after it during the whole trip."
+      }
+    }
+  },
+  {
+    "id": "t234",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Warum hört man mit einem alten, analogen Babyfon manchmal das Nachbarskind?",
+    "options": [
+      "Sein Mikrofon ist besonders stark",
+      "Es nutzt das Stromnetz des Hauses",
+      "Es funkt unverschlüsselt auf wenigen Kanälen",
+      "Es hängt an der Telefonleitung"
+    ],
+    "correct_index": 2,
+    "explanation": "Wenige Kanäle heißt: Oft funken zwei Geräte auf demselben. Und weil nichts verschlüsselt ist, kann jeder mithören. Digitale Babyfone mit der Technik schnurloser Telefone sind dagegen weitgehend abhörsicher.",
+    "difficulty": 2,
+    "tags": [
+      "Funk",
+      "Haushalt",
+      "Sicherheit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Babyfon",
+    "source_url": "https://de.wikipedia.org/wiki/Babyfon",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why can an old analogue baby monitor sometimes pick up the neighbours’ child?",
+        "options": [
+          "Its microphone is especially powerful",
+          "It uses the house’s mains wiring",
+          "It transmits unencrypted on just a few channels",
+          "It is connected to the telephone line"
+        ],
+        "explanation": "With only a few channels, two devices often transmit on the same one. And because nothing is encrypted, anyone can listen in. Digital baby monitors that use the technology of cordless phones, by contrast, are largely secure."
+      }
+    }
+  },
+  {
+    "id": "t235",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Beim Bau welches Werks arbeiteten zum ersten Mal Bohrhämmer, die mit Druckluft liefen?",
+    "options": [
+      "der Golden Gate Bridge",
+      "des Eiffelturms",
+      "des Suezkanals",
+      "des Mont-Cenis-Tunnels"
+    ],
+    "correct_index": 3,
+    "explanation": "Der Tunnel entstand von 1857 bis 1870. Die Maschine hatte der Ingenieur Germain Sommeiller entwickelt. Mehrere Hämmer bohrten nebeneinander, montiert auf einem Gestell auf Schienen. Vorher schlug man die Löcher von Hand.",
+    "difficulty": 3,
+    "tags": [
+      "Tunnel",
+      "Druckluft",
+      "Erfindung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Drucklufthammer",
+    "source_url": "https://de.wikipedia.org/wiki/Drucklufthammer",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Rock drills powered by compressed air were used for the first time in building which structure?",
+        "options": [
+          "the Golden Gate Bridge",
+          "the Eiffel Tower",
+          "the Suez Canal",
+          "the Mont Cenis Tunnel"
+        ],
+        "explanation": "The tunnel was built between 1857 and 1870. The machine had been developed by the engineer Germain Sommeiller. Several hammers drilled side by side, mounted on a frame that ran on rails. Before that, the holes were made by hand."
+      }
+    }
+  },
+  {
+    "id": "t236",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Durch einen guten Türspion überblickt man fast den ganzen Hausflur. Was macht das möglich?",
+    "options": [
+      "eine Weitwinkellinse",
+      "ein kleiner Spiegel vor der Tür",
+      "ein Vergrößerungsglas",
+      "eine winzige Kamera"
+    ],
+    "correct_index": 0,
+    "explanation": "Solche Linsen erfassen bis zu 200 Grad, also mehr als einen Halbkreis. Außerdem erschweren sie es, von außen hineinzusehen. Türspione stecken auch in Zugängen zu Tresoren und in den Türen von Gefängniszellen.",
+    "difficulty": 1,
+    "tags": [
+      "Linsen",
+      "Haushalt",
+      "Sicherheit"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Türspion",
+    "source_url": "https://de.wikipedia.org/wiki/Türspion",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A good door viewer lets you see almost the whole hallway. What makes this possible?",
+        "options": [
+          "a wide-angle lens",
+          "a small mirror outside the door",
+          "a magnifying glass",
+          "a tiny camera"
+        ],
+        "explanation": "Such lenses cover up to 200 degrees, which is more than a semicircle. They also make it harder to look in from outside. Door viewers are also found at entrances to vaults and in the doors of prison cells."
+      }
+    }
+  },
+  {
+    "id": "t237",
+    "kind": "question",
+    "category_id": "technology",
+    "question": "Warum müssen sich die beiden Antriebsräder eines Autos verschieden schnell drehen können?",
+    "options": [
+      "weil ein Rad immer größer ist",
+      "weil das äußere Rad in der Kurve weiter rollen muss",
+      "weil so weniger Lärm entsteht",
+      "weil sonst die Hupe nicht funktioniert"
+    ],
+    "correct_index": 1,
+    "explanation": "Möglich macht das ein Ausgleichsgetriebe, das Differential. Säßen beide Räder fest auf einer starren Achse, würde das Auto in engen Kurven hoppeln. Einfache Go-Karts kommen trotzdem ohne aus.",
+    "difficulty": 2,
+    "tags": [
+      "Auto",
+      "Räder",
+      "Getriebe"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Differentialgetriebe",
+    "source_url": "https://de.wikipedia.org/wiki/Differentialgetriebe",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why do a car’s two drive wheels have to be able to turn at different speeds?",
+        "options": [
+          "because one wheel is always bigger",
+          "because the outer wheel has to travel further in a bend",
+          "because it makes less noise",
+          "because otherwise the horn would not work"
+        ],
+        "explanation": "This is made possible by a special gear, the differential. If both wheels sat firmly on a rigid axle, the car would hop in tight bends. Simple go-karts manage without one all the same."
+      }
+    }
+  },
+  {
+    "id": "ws276",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was entdeckten Forscher 2013 rund um den kleinen Himmelskörper Chariklo?",
+    "options": [
+      "einen künstlichen Satelliten",
+      "eine Wolke aus Gold",
+      "zwei Ringe",
+      "einen Schweif aus Feuer"
+    ],
+    "correct_index": 2,
+    "explanation": "Chariklo war der erste Asteroid, bei dem man Ringe fand. Sie enthalten Wassereis und Silikate. Warum sie stabil bleiben, ist noch unbekannt – vielleicht hält ein winziger Mond sie zusammen.",
+    "difficulty": 2,
+    "tags": [
+      "Asteroiden",
+      "Ringe",
+      "Entdeckung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: (10199) Chariklo",
+    "source_url": "https://de.wikipedia.org/wiki/(10199) Chariklo",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did researchers discover around the small celestial body Chariklo in 2013?",
+        "options": [
+          "an artificial satellite",
+          "a cloud of gold",
+          "two rings",
+          "a tail of fire"
+        ],
+        "explanation": "Chariklo was the first asteroid found to have rings. They contain water ice and silicates. Why they remain stable is still unknown – perhaps a tiny moon holds them together."
+      }
+    }
+  },
+  {
+    "id": "ws277",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Der Jupitermond Amalthea ist rot. Worauf führen Forscher die Farbe zurück?",
+    "options": [
+      "auf einen Zusammenstoß mit dem Mars",
+      "auf rote Algen im Eis",
+      "auf das Licht der untergehenden Sonne",
+      "auf Vulkanausbrüche des Nachbarmonds Io"
+    ],
+    "correct_index": 3,
+    "explanation": "Genauer gesagt auf Ausbrüche des Vulkans Tupan Patera. Amalthea selbst wurde 1892 entdeckt. Er ist der größte Jupitermond, der keine Kugelform hat.",
+    "difficulty": 2,
+    "tags": [
+      "Jupiter",
+      "Monde",
+      "Vulkane"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Amalthea (Mond)",
+    "source_url": "https://de.wikipedia.org/wiki/Amalthea (Mond)",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Jupiter’s moon Amalthea is red. What do researchers think gives it this colour?",
+        "options": [
+          "a collision with Mars",
+          "red algae in the ice",
+          "the light of the setting sun",
+          "volcanic eruptions on the neighbouring moon Io"
+        ],
+        "explanation": "To be precise, eruptions of the volcano Tupan Patera. Amalthea itself was discovered in 1892. It is the largest of Jupiter’s moons that is not spherical."
+      }
+    }
+  },
+  {
+    "id": "ws278",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was gelang Astronomen 1972 bei der Röntgenquelle Cygnus X-1 im Sternbild Schwan?",
+    "options": [
+      "der erste Nachweis eines Schwarzen Lochs in der Milchstraße",
+      "das erste Foto eines fremden Planeten",
+      "der erste Funkkontakt mit einer Raumsonde",
+      "die erste Landung auf einem Asteroiden"
+    ],
+    "correct_index": 0,
+    "explanation": "Ein Riesenstern und das Schwarze Loch umkreisen einander, und dabei strömt Materie von dem Stern ins Loch. Das X im Namen steht für X-ray, das englische Wort für Röntgenstrahlung.",
+    "difficulty": 3,
+    "tags": [
+      "Schwarze Löcher",
+      "Milchstraße",
+      "Röntgen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Cygnus X-1",
+    "source_url": "https://de.wikipedia.org/wiki/Cygnus X-1",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What did astronomers achieve in 1972 with the X-ray source Cygnus X-1 in the constellation of the Swan?",
+        "options": [
+          "the first proof of a black hole in the Milky Way",
+          "the first photo of a planet around another star",
+          "the first radio contact with a space probe",
+          "the first landing on an asteroid"
+        ],
+        "explanation": "A giant star and the black hole orbit each other, and matter flows from the star into the hole. The X in the name stands for X-ray."
+      }
+    }
+  },
+  {
+    "id": "ws279",
+    "kind": "question",
+    "category_id": "space",
+    "question": "Was bedeutet der Name des hellen, rötlichen Sterns Antares?",
+    "options": [
+      "Feuerauge",
+      "Gegenmars",
+      "Abendrubin",
+      "Königsstern"
+    ],
+    "correct_index": 1,
+    "explanation": "Der Name setzt sich aus den griechischen Wörtern für „gegen“ und „Ares“ zusammen. Ares ist der Gott, den die Römer Mars nannten. Stern und Planet haben eine ähnliche Farbe und sind leicht zu verwechseln.",
+    "difficulty": 2,
+    "tags": [
+      "Sterne",
+      "Mars",
+      "Namen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Antares",
+    "source_url": "https://de.wikipedia.org/wiki/Antares",
+    "created_at": "2026-12-15T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What does the name of the bright, reddish star Antares mean?",
+        "options": [
+          "eye of fire",
+          "rival of Mars",
+          "evening ruby",
+          "king’s star"
+        ],
+        "explanation": "The name is made up of the Greek words for ‘against’ and ‘Ares’. Ares is the god whom the Romans called Mars. The star and the planet have a similar colour and are easily confused."
+      }
+    }
+  },
+  {
+    "id": "ns216",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Welcher Stoff trägt zum typischen Geruch von altem Papier bei?",
+    "options": [
+      "Menthol",
+      "Zimtöl",
+      "Kampfer",
+      "Vanillin"
+    ],
+    "correct_index": 3,
+    "explanation": "Es ist derselbe Stoff, der auch Vanille ihr Aroma gibt. Er steckt im Lignin, einem Bestandteil des Holzes. Heute stellt man Vanillin auch künstlich her, zum Teil eben aus Lignin.",
+    "difficulty": 2,
+    "tags": [
+      "Gerüche",
+      "Papier",
+      "Chemie"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vanillin",
+    "source_url": "https://de.wikipedia.org/wiki/Vanillin",
+    "created_at": "2026-12-14T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which substance contributes to the typical smell of old paper?",
+        "options": [
+          "menthol",
+          "cinnamon oil",
+          "camphor",
+          "vanillin"
+        ],
+        "explanation": "It is the same substance that gives vanilla its flavour. It is found in lignin, a component of wood. Today vanillin is also made artificially, partly from that very lignin."
+      }
+    }
+  },
+  {
+    "id": "ns217",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Wie gewann der englische Naturforscher John Ray 1671 als Erster Ameisensäure?",
+    "options": [
+      "Er destillierte eine Menge Ameisen",
+      "Er presste Brennnesseln aus",
+      "Er verbrannte Bienenwachs",
+      "Er ließ Milch sauer werden"
+    ],
+    "correct_index": 0,
+    "explanation": "Schon im frühen 15. Jahrhundert war aufgefallen, dass manche Ameisen eine saure Flüssigkeit absondern. Heute braucht man die Tiere nicht mehr: 1855 fand ein Chemiker eine Herstellung aus Kohlenstoffmonoxid.",
+    "difficulty": 2,
+    "tags": [
+      "Chemie",
+      "Ameisen",
+      "Entdeckung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Ameisensäure",
+    "source_url": "https://de.wikipedia.org/wiki/Ameisensäure",
+    "created_at": "2026-12-13T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "How did the English naturalist John Ray become the first to isolate formic acid in 1671?",
+        "options": [
+          "He distilled a large number of ants",
+          "He pressed stinging nettles",
+          "He burned beeswax",
+          "He let milk go sour"
+        ],
+        "explanation": "As early as the beginning of the 15th century people had noticed that some ants give off an acidic liquid. Today the animals are no longer needed: in 1855 a chemist found a way to make it from carbon monoxide."
+      }
+    }
+  },
+  {
+    "id": "ns218",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Verbiegt man ein Stück Zinn oder Indium, hört man ein Geräusch. Wie nennt man es?",
+    "options": [
+      "Metallseufzer",
+      "Zinngeschrei",
+      "Blechhusten",
+      "Kristallgesang"
+    ],
+    "correct_index": 1,
+    "explanation": "Diese Besonderheit haben die beiden Metalle gemeinsam. Indium ist nach einer indigoblauen Linie in seinem Spektrum benannt: An ihr bemerkten seine Entdecker, dass sie ein neues Element vor sich hatten.",
+    "difficulty": 2,
+    "tags": [
+      "Metalle",
+      "Geräusche",
+      "Elemente"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Indium",
+    "source_url": "https://de.wikipedia.org/wiki/Indium",
+    "created_at": "2027-01-02T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "If you bend a piece of tin or indium, you hear a noise. What is it called in German?",
+        "options": [
+          "Metallseufzer (‘metal sigh’)",
+          "Zinngeschrei (‘tin cry’)",
+          "Blechhusten (‘sheet metal cough’)",
+          "Kristallgesang (‘crystal song’)"
+        ],
+        "explanation": "The two metals have this peculiarity in common. Indium is named after an indigo-blue line in its spectrum: this is how its discoverers realised that they had found a new element."
+      }
+    }
+  },
+  {
+    "id": "ns219",
+    "kind": "question",
+    "category_id": "science",
+    "question": "Warum bekam das Element Lanthan einen Namen, der „verborgen sein“ bedeutet?",
+    "options": [
+      "Seine Entdeckung wurde geheim gehalten",
+      "Es kommt nur in der Tiefsee vor",
+      "Es hatte sich im Element Cer versteckt",
+      "Es ist völlig durchsichtig"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Chemiker Carl Gustav Mosander vermutete, dass seine Cer-Verbindungen ein Gemisch waren. 1838 gelang es ihm, das zweite Element abzutrennen. Den griechischen Namen schlug sein Kollege Berzelius vor.",
+    "difficulty": 3,
+    "tags": [
+      "Elemente",
+      "Namen",
+      "Entdeckung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Lanthan",
+    "source_url": "https://de.wikipedia.org/wiki/Lanthan",
+    "created_at": "2027-01-01T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Why was the element lanthanum given a name that means ‘to lie hidden’?",
+        "options": [
+          "Its discovery was kept secret",
+          "It only occurs in the deep sea",
+          "It had been hiding in the element cerium",
+          "It is completely transparent"
+        ],
+        "explanation": "The chemist Carl Gustav Mosander suspected that his cerium compounds were a mixture. In 1838 he managed to separate the second element. The Greek name was suggested by his colleague Berzelius."
+      }
+    }
+  },
+  {
+    "id": "m248",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Archimedes beschrieb eine Gruppe besonderer Körper, doch seine Schrift ist verloren. Woher weiß man trotzdem davon?",
+    "options": [
+      "Ein späterer Mathematiker fasste sie zusammen",
+      "Sie waren in seinen Grabstein gemeißelt",
+      "Man fand seine Modelle in einem Schiffswrack",
+      "Ein Schüler malte sie auf eine Vase"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Zusammenfassung stammt von Pappos aus dem 4. Jahrhundert n. Chr. Je nach Zählweise gibt es 13 oder 15 archimedische Körper. Ihre Flächen sind regelmäßige Vielecke, und jede Ecke gleicht genau der anderen.",
+    "difficulty": 3,
+    "tags": [
+      "Geometrie",
+      "Körper",
+      "Antike"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Archimedischer Körper",
+    "source_url": "https://de.wikipedia.org/wiki/Archimedischer Körper",
+    "created_at": "2026-12-31T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Archimedes described a group of special solids, but his text is lost. How do we know about it anyway?",
+        "options": [
+          "A later mathematician summarised it",
+          "They were carved on his gravestone",
+          "His models were found in a shipwreck",
+          "A pupil painted them on a vase"
+        ],
+        "explanation": "The summary was written by Pappus in the 4th century AD. Depending on how you count, there are 13 or 15 Archimedean solids. Their faces are regular polygons, and every corner is exactly like the others."
+      }
+    }
+  },
+  {
+    "id": "m249",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Alle Städte sollen ans Netz, mit möglichst wenig Kabel. Was berechnet man dafür?",
+    "options": [
+      "einen goldenen Schnitt",
+      "einen minimalen Spannbaum",
+      "eine Primfaktorzerlegung",
+      "einen größten gemeinsamen Teiler"
+    ],
+    "correct_index": 1,
+    "explanation": "Ein Spannbaum verbindet alle Punkte eines Netzes miteinander, ohne dass irgendwo ein Kreis entsteht. Unter allen möglichen sucht man den billigsten. Das hilft zum Beispiel beim Bau von Telefon- und Stromnetzen.",
+    "difficulty": 3,
+    "tags": [
+      "Graphen",
+      "Netze",
+      "Optimierung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Spannbaum",
+    "source_url": "https://de.wikipedia.org/wiki/Spannbaum",
+    "created_at": "2026-12-30T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "All the towns are to be connected using as little cable as possible. What do you calculate for this?",
+        "options": [
+          "a golden section",
+          "a minimum spanning tree",
+          "a prime factorisation",
+          "a greatest common divisor"
+        ],
+        "explanation": "A spanning tree connects all the points of a network without creating a loop anywhere. Among all the possible ones you look for the cheapest. This helps, for example, when building telephone networks and power grids."
+      }
+    }
+  },
+  {
+    "id": "m250",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Ein Dreieck, ein Sechseck, ein Hunderteck: Was ist bei allen dreien gleich groß?",
+    "options": [
+      "der größte Innenwinkel",
+      "die Summe der Innenwinkel",
+      "die Zahl der Diagonalen",
+      "die Summe der Außenwinkel"
+    ],
+    "correct_index": 3,
+    "explanation": "Sie beträgt immer 360 Grad, egal wie viele Ecken die Figur hat. An jeder Ecke ergänzen sich Innen- und Außenwinkel zu 180 Grad. Im Dreieck ist ein Außenwinkel so groß wie die beiden gegenüberliegenden Innenwinkel zusammen.",
+    "difficulty": 2,
+    "tags": [
+      "Geometrie",
+      "Winkel",
+      "Vielecke"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Außenwinkel",
+    "source_url": "https://de.wikipedia.org/wiki/Außenwinkel",
+    "created_at": "2026-12-29T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A triangle, a hexagon, a polygon with a hundred sides: what is the same size in all three?",
+        "options": [
+          "the largest interior angle",
+          "the sum of the interior angles",
+          "the number of diagonals",
+          "the sum of the exterior angles"
+        ],
+        "explanation": "It is always 360 degrees, no matter how many corners the shape has. At each corner the interior and exterior angles add up to 180 degrees. In a triangle, an exterior angle equals the two opposite interior angles combined."
+      }
+    }
+  },
+  {
+    "id": "m251",
+    "kind": "question",
+    "category_id": "math",
+    "question": "Was ist in der Mathematik ein Axiom?",
+    "options": [
+      "ein Satz, den man ohne Beweis voraussetzt",
+      "ein Satz, der schon widerlegt ist",
+      "eine Zahl ohne Nachkommastellen",
+      "ein Werkzeug zum Zeichnen von Kreisen"
+    ],
+    "correct_index": 0,
+    "explanation": "Irgendwo muss jede Theorie anfangen: Axiome sind ihre Grundsätze, aus denen alles andere hergeleitet wird. Im Idealfall sind sie unabhängig, keines folgt also aus den anderen. Das Wort kommt aus dem Altgriechischen.",
+    "difficulty": 2,
+    "tags": [
+      "Beweise",
+      "Logik",
+      "Wörter"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Axiom",
+    "source_url": "https://de.wikipedia.org/wiki/Axiom",
+    "created_at": "2026-12-28T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is an axiom in mathematics?",
+        "options": [
+          "a statement that is assumed without proof",
+          "a statement that has already been disproved",
+          "a number without decimal places",
+          "a tool for drawing circles"
+        ],
+        "explanation": "Every theory has to start somewhere: axioms are its basic principles, from which everything else is derived. Ideally they are independent, so that none follows from the others. The word comes from ancient Greek."
+      }
+    }
+  },
+  {
+    "id": "l271",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Was ist an Navajo ungewöhnlich, einer Sprache im Südwesten der USA?",
+    "options": [
+      "Es hat nur Wörter mit einer Silbe",
+      "Es kennt keine Fragen",
+      "Es wird nur gepfiffen",
+      "Es hat sehr viele Verben, aber kaum Substantive"
+    ],
+    "correct_index": 3,
+    "explanation": "Viele Dinge, die man im Deutschen mit einem Substantiv benennt, drückt Navajo mit einem Verb aus. Auch eine eigene Wortart für Adjektive gibt es nicht: Diese Aufgabe übernehmen ebenfalls Verben.",
+    "difficulty": 3,
+    "tags": [
+      "USA",
+      "Grammatik",
+      "Verben"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Navajo (Sprache)",
+    "source_url": "https://de.wikipedia.org/wiki/Navajo (Sprache)",
+    "created_at": "2026-12-27T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is unusual about Navajo, a language of the southwestern USA?",
+        "options": [
+          "It only has words of one syllable",
+          "It has no questions",
+          "It is only whistled",
+          "It has a great many verbs but hardly any nouns"
+        ],
+        "explanation": "Many things that English names with a noun are expressed with a verb in Navajo. There is no separate word class for adjectives either: verbs do that job as well."
+      }
+    }
+  },
+  {
+    "id": "l272",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Was unterscheidet Khmer, die Sprache Kambodschas, von den Nachbarsprachen Thai und Laotisch?",
+    "options": [
+      "Die Tonhöhe ändert die Wortbedeutung nicht",
+      "Es hat keine eigene Schrift",
+      "Es besteht nur aus Vokalen",
+      "Es wird von unten nach oben geschrieben"
+    ],
+    "correct_index": 0,
+    "explanation": "Thai und Laotisch sind Tonsprachen, Khmer nicht. Geschrieben wird es mit einer eigenen Schrift, die von indischen Schriften abstammt. Ihre frühesten Zeugnisse stammen aus dem 6. bis 7. Jahrhundert.",
+    "difficulty": 3,
+    "tags": [
+      "Kambodscha",
+      "Aussprache",
+      "Schrift"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Khmer (Sprache)",
+    "source_url": "https://de.wikipedia.org/wiki/Khmer (Sprache)",
+    "created_at": "2026-12-26T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What sets Khmer, the language of Cambodia, apart from the neighbouring languages Thai and Lao?",
+        "options": [
+          "Pitch does not change the meaning of words",
+          "It has no script of its own",
+          "It consists only of vowels",
+          "It is written from bottom to top"
+        ],
+        "explanation": "Thai and Lao are tonal languages, Khmer is not. It is written in a script of its own that descends from Indian scripts. The earliest examples of it date from the 6th to 7th century."
+      }
+    }
+  },
+  {
+    "id": "l273",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Was ist das älteste erhaltene Schriftzeugnis der albanischen Sprache?",
+    "options": [
+      "ein Kochrezept",
+      "eine Taufformel",
+      "ein Liebesbrief",
+      "ein Kaufvertrag"
+    ],
+    "correct_index": 1,
+    "explanation": "Ein Erzbischof schrieb den kurzen Satz 1462 in einem Brief nieder. Wenige Jahrzehnte später hielt der Pilger Arnold von Harff unterwegs eine kleine Wortliste auf Albanisch und Deutsch fest.",
+    "difficulty": 3,
+    "tags": [
+      "Albanien",
+      "Schrift",
+      "Geschichte"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Albanische Sprache",
+    "source_url": "https://de.wikipedia.org/wiki/Albanische Sprache",
+    "created_at": "2026-12-25T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What is the oldest surviving written record of the Albanian language?",
+        "options": [
+          "a recipe",
+          "a baptismal formula",
+          "a love letter",
+          "a contract of sale"
+        ],
+        "explanation": "An archbishop wrote the short sentence down in a letter in 1462. A few decades later the pilgrim Arnold von Harff recorded a small Albanian-German word list on his travels."
+      }
+    }
+  },
+  {
+    "id": "l274",
+    "kind": "question",
+    "category_id": "language",
+    "question": "Hausa wird von rund 80 Millionen Menschen gesprochen. Wo ist es eine wichtige Handelssprache?",
+    "options": [
+      "in Zentralasien",
+      "auf den Philippinen",
+      "in Westafrika",
+      "in den Anden"
+    ],
+    "correct_index": 2,
+    "explanation": "Im Niger ist Hausa Amtssprache, und in Nigeria lernen es Kinder in der Grundschule. Geschrieben wird es auch mit arabischen Buchstaben. Sogar die Deutsche Welle und die BBC senden in dieser Sprache.",
+    "difficulty": 2,
+    "tags": [
+      "Afrika",
+      "Handel",
+      "Sprachen"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Hausa (Sprache)",
+    "source_url": "https://de.wikipedia.org/wiki/Hausa (Sprache)",
+    "created_at": "2026-12-24T12:00:00Z",
+    "min_age": 13,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Hausa is spoken by around 80 million people. Where is it an important language of trade?",
+        "options": [
+          "in Central Asia",
+          "in the Philippines",
+          "in West Africa",
+          "in the Andes"
+        ],
+        "explanation": "In Niger, Hausa is an official language, and in Nigeria children learn it at primary school. It is also written in Arabic letters. Even Deutsche Welle and the BBC broadcast in this language."
+      }
+    }
+  },
+  {
+    "id": "sp286",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Beim Sandboarding fährt man auf einem Brett Dünen hinunter. Womit reibt man die Unterseite ein?",
+    "options": [
+      "mit Wachs",
+      "mit Sonnencreme",
+      "mit Wasser",
+      "mit Klebstoff"
+    ],
+    "correct_index": 0,
+    "explanation": "Gewachst gleitet das Brett im Sand besser; üblich ist Paraffin. Die Weltmeisterschaft fand von 1990 bis 2007 sogar in Deutschland statt: am rund 120 Meter hohen Monte Kaolino in der Oberpfalz.",
+    "difficulty": 1,
+    "tags": [
+      "Sand",
+      "Bretter",
+      "Wüste"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Sandboarding",
+    "source_url": "https://de.wikipedia.org/wiki/Sandboarding",
+    "created_at": "2026-12-23T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In sandboarding you ride a board down sand dunes. What do you rub on the underside?",
+        "options": [
+          "wax",
+          "sun cream",
+          "water",
+          "glue"
+        ],
+        "explanation": "When waxed, the board glides better on sand; paraffin is the usual choice. From 1990 to 2007 the world championship was even held in Germany: on Monte Kaolino, a hill about 120 metres high in the Upper Palatinate."
+      }
+    }
+  },
+  {
+    "id": "sp287",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Ein Duathlon besteht aus zwei Sportarten, aber drei Abschnitten. Was macht man zweimal?",
+    "options": [
+      "Radfahren",
+      "Laufen",
+      "Schwimmen",
+      "Rudern"
+    ],
+    "correct_index": 1,
+    "explanation": "Man läuft, steigt aufs Rad und läuft dann noch einmal. Geschwommen wird gar nicht – trotzdem kümmern sich meist die Triathlonverbände um diesen Sport. Beim Crossduathlon geht es ins Gelände.",
+    "difficulty": 1,
+    "tags": [
+      "Ausdauer",
+      "Laufen",
+      "Radfahren"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Duathlon",
+    "source_url": "https://de.wikipedia.org/wiki/Duathlon",
+    "created_at": "2026-12-22T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "A duathlon consists of two sports but three sections. What do you do twice?",
+        "options": [
+          "cycle",
+          "run",
+          "swim",
+          "row"
+        ],
+        "explanation": "You run, get on your bike and then run again. There is no swimming at all – yet it is usually the triathlon associations that look after this sport. There is also an off-road version, the cross duathlon."
+      }
+    }
+  },
+  {
+    "id": "sp288",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Welche drei Prüfungen gehören beim Reiten zur „Vielseitigkeit“?",
+    "options": [
+      "Polo, Ponyreiten und Springen",
+      "Trab, Galopp und Kutschfahren",
+      "Dressur, Geländeritt und Springen",
+      "Voltigieren, Dressur und Pferderennen"
+    ],
+    "correct_index": 2,
+    "explanation": "Ein und dasselbe Pferd muss also ganz Verschiedenes können. Auf Englisch heißt die Disziplin „Eventing“, und auch in Deutschland hört man diesen Namen. International sagt man auf Französisch „Concours Complet“.",
+    "difficulty": 2,
+    "tags": [
+      "Pferde",
+      "Reiten",
+      "Mehrkampf"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Vielseitigkeitsreiten",
+    "source_url": "https://de.wikipedia.org/wiki/Vielseitigkeitsreiten",
+    "created_at": "2026-12-21T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which three tests make up ‘eventing’ in equestrian sport?",
+        "options": [
+          "polo, pony riding and jumping",
+          "trot, gallop and carriage driving",
+          "dressage, cross-country and show jumping",
+          "vaulting, dressage and horse racing"
+        ],
+        "explanation": "So one and the same horse has to be good at very different things. In German the discipline is called ‘Vielseitigkeit’, which means ‘versatility’. Internationally it is known by the French name ‘Concours Complet’."
+      }
+    }
+  },
+  {
+    "id": "sp289",
+    "kind": "question",
+    "category_id": "sport",
+    "question": "Was macht man beim Canyoning?",
+    "options": [
+      "Man klettert auf Hochhäuser",
+      "Man fährt mit dem Rad durch die Wüste",
+      "Man surft auf einem Fluss gegen den Strom",
+      "Man steigt durch eine Schlucht hinab"
+    ],
+    "correct_index": 3,
+    "explanation": "Man seilt sich ab, klettert, springt, rutscht und schwimmt – manchmal muss man sogar tauchen. Auf Deutsch sagt man auch „Schluchteln“. Ende der 1990er-Jahre setzte sich der Sport in Spanien und Südfrankreich durch.",
+    "difficulty": 1,
+    "tags": [
+      "Schlucht",
+      "Wasser",
+      "Klettern"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Canyoning",
+    "source_url": "https://de.wikipedia.org/wiki/Canyoning",
+    "created_at": "2026-12-20T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What do you do when you go canyoning?",
+        "options": [
+          "You climb skyscrapers",
+          "You cycle through the desert",
+          "You surf upstream on a river",
+          "You make your way down a gorge"
+        ],
+        "explanation": "You abseil, climb, jump, slide and swim – sometimes you even have to dive. In German it is also called ‘Schluchteln’, roughly ‘gorging’. The sport became established in Spain and southern France at the end of the 1990s."
+      }
+    }
+  },
+  {
+    "id": "cu226",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Womit rieb man in Japan früher oft die scharfe Wasabi-Wurzel?",
+    "options": [
+      "mit Baumrinde",
+      "mit Haifischhaut",
+      "mit Lavagestein",
+      "mit Muschelschalen"
+    ],
+    "correct_index": 1,
+    "explanation": "In der Haut sitzen winzige Zähnchen. Heute nimmt man meist Reiben aus Metall. Frisch gerieben verliert Wasabi schon nach einer halben Stunde seine Würzkraft. In Europa bekommt man fast immer Ersatz aus Meerrettich.",
+    "difficulty": 2,
+    "tags": [
+      "Japan",
+      "Gewürze",
+      "Küche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Wasabi",
+    "source_url": "https://de.wikipedia.org/wiki/Wasabi",
+    "created_at": "2026-12-19T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What was often used in Japan in the past to grate the hot wasabi root?",
+        "options": [
+          "tree bark",
+          "sharkskin",
+          "lava stone",
+          "seashells"
+        ],
+        "explanation": "The skin is covered with tiny teeth. Today metal graters are usually used. Freshly grated wasabi loses its flavour after only half an hour. In Europe what you get is almost always a substitute made from horseradish."
+      }
+    }
+  },
+  {
+    "id": "cu227",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Was passiert mit einem Bagel, bevor er in den Ofen kommt?",
+    "options": [
+      "Er wird eingefroren",
+      "Er wird in Öl frittiert",
+      "Er wird kurz in Wasser gekocht",
+      "Er wird mit Zucker glasiert"
+    ],
+    "correct_index": 2,
+    "explanation": "Dabei verkleistert die Stärke, und beim Backen entsteht die harte, glänzende Kruste. Das Loch in der Mitte verkürzt das Kochen. Zum ersten Mal erwähnt werden Bagel 1610 in jüdischen Quellen aus Krakau.",
+    "difficulty": 1,
+    "tags": [
+      "Gebäck",
+      "Krakau",
+      "Küche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Bagel",
+    "source_url": "https://de.wikipedia.org/wiki/Bagel",
+    "created_at": "2026-12-18T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "What happens to a bagel before it goes into the oven?",
+        "options": [
+          "It is frozen",
+          "It is deep-fried in oil",
+          "It is briefly boiled in water",
+          "It is glazed with sugar"
+        ],
+        "explanation": "This gelatinises the starch, and baking then produces the hard, shiny crust. The hole in the middle shortens the boiling. Bagels are first mentioned in Jewish sources from Kraków in 1610."
+      }
+    }
+  },
+  {
+    "id": "cu228",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Im späten Mittelalter nähte man Strümpfe zu einer Art Strumpfhose zusammen. Wer trug sie zuerst?",
+    "options": [
+      "kleine Mädchen",
+      "Nonnen",
+      "Bäuerinnen",
+      "wohlhabende Männer"
+    ],
+    "correct_index": 3,
+    "explanation": "Zuvor befestigten Männer einzelne „Beinlinge“ am Gürtel. Im 14. Jahrhundert wurden ihre Röcke immer kürzer und die Strümpfe deshalb immer länger. Die Beine der neuen Hose hatten oft verschiedene Farben.",
+    "difficulty": 2,
+    "tags": [
+      "Mode",
+      "Mittelalter",
+      "Kleidung"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Strumpfhose",
+    "source_url": "https://de.wikipedia.org/wiki/Strumpfhose",
+    "created_at": "2026-12-17T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "In the late Middle Ages stockings were sewn together into a kind of tights. Who wore them first?",
+        "options": [
+          "little girls",
+          "nuns",
+          "peasant women",
+          "wealthy men"
+        ],
+        "explanation": "Before that, men fastened separate leggings to their belts. In the 14th century their tunics became shorter and shorter, and so the stockings became longer and longer. The legs of the new garment were often of different colours."
+      }
+    }
+  },
+  {
+    "id": "cu229",
+    "kind": "question",
+    "category_id": "culture",
+    "question": "Welche Zutat, die heute typisch ist, fehlte der Gazpacho ursprünglich?",
+    "options": [
+      "Tomaten",
+      "Knoblauch",
+      "Brot",
+      "Olivenöl"
+    ],
+    "correct_index": 0,
+    "explanation": "Die kalte Suppe aus Südspanien geht auf die Römer zurück und war weiß: Hinein kamen Brot, Gurken, Knoblauch, Öl und Essig. Bis ins 18. Jahrhundert enthielt sie keine Tomaten, denn die kamen erst aus Amerika.",
+    "difficulty": 2,
+    "tags": [
+      "Spanien",
+      "Suppen",
+      "Küche"
+    ],
+    "verification_status": "ai_checked",
+    "status": "published",
+    "show_in_feed": true,
+    "demo_popularity": 0,
+    "source_name": "Wikipedia: Gazpacho",
+    "source_url": "https://de.wikipedia.org/wiki/Gazpacho",
+    "created_at": "2026-12-16T12:00:00Z",
+    "min_age": 10,
+    "max_age": null,
+    "translations": {
+      "en": {
+        "question": "Which ingredient that is typical today was originally missing from gazpacho?",
+        "options": [
+          "tomatoes",
+          "garlic",
+          "bread",
+          "olive oil"
+        ],
+        "explanation": "The cold soup from southern Spain goes back to the Romans and was white: it contained bread, cucumber, garlic, oil and vinegar. Until the 18th century there were no tomatoes in it, because they only came from America."
+      }
+    }
   }
 ]

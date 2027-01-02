@@ -1494,3 +1494,12 @@ Anlass: Die „Rätsel des Tages“ waren jeden Tag dieselben drei Arten (Sudoku
 - **Bewusst weggelassen**: der Regenstab (schon `mk246`), Unterwasser-Rugby (schon `sp90`), Steinstoßen (schon `sp186`), der Daumen des Pandas (schon `ti5`).
 - **Stand**: 4.327 veröffentlichte Fragen.
 - **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-01-alle-bereiche-8.json`, die Datenbank holt sie nach dem Deploy selbst ab.
+- **Betrieb**: Commit e24bb63, live seit 23:59 Uhr (1.1.2027). Danach 60 Fragen und 60 Antworten geladen; Prüfsumme in der Datenbank gleich wie im Repository; 4.327 veröffentlicht und ohne Anmeldung lesbar; Sicherheitstest bestanden.
+
+## 175. 60 Fragen aus allen 14 Bereichen, neunte Runde (2.1.2027)
+
+- **Was**: neue Wissensfragen, je fünf in Natur, Geschichte, Kunst und Musik, je vier in den anderen zehn Bereichen. Tiere `ti295`–`ti298`: Papageifische, Krötenechsen, Totenkopfschwärmer, Sekretär. Natur `eg233`–`eg237`: Nebelbogen, Lebende Steine, Wasserschlauch, Guyot, Akazie und Robinie. Geschichte `hg191`–`hg195`: Abu Simbel, Karzer, Kanopen, Revolutionskalender, Olmeken. Kunst `kn273`–`kn277`: Ha-Ha, Filmklappe, Balustrade, Salzglasur, Holzstich. Musik `mk271`–`mk275`: Gagaku, Bachata, Cumbia, Clavichord, Zwiefacher. Wirtschaft `e267`–`e270`: Pauschalreise, Kurtaxe, Kettenbrief, Provision. Unternehmen `b292`–`b295`: Au-pair, Fliesenleger, Dienst nach Vorschrift, Stadtführer. Wissenschaft `ns216`–`ns219`: Vanillin, Ameisensäure, Zinngeschrei, Lanthan. Technik `t234`–`t237`: Babyfon, Presslufthammer, Türspion, Differential. Weltraum `ws276`–`ws279`: Chariklo, Amalthea, Cygnus X-1, Antares. Mathe `m248`–`m251`: archimedische Körper, Spannbaum, Außenwinkel, Axiom. Sprache `l271`–`l274`: Navajo, Khmer, Albanisch, Hausa. Sport `sp286`–`sp289`: Sandboarding, Duathlon, Vielseitigkeitsreiten, Canyoning. Kultur `cu226`–`cu229`: Wasabi, Bagel, Strumpfhose, Gazpacho.
+- **Prüfung**: Jede Frage hat wörtliche Belege aus der deutschen Wikipedia, alle 60 von `verify-evidence.mjs` bestätigt; `duplicates.mjs` findet keine Nähe zu bestehenden Inhalten (unverändert 34 Paare).
+- **Bewusst weggelassen**: der Kammerjäger (schon `b253`), die Taucherglocke (schon `ti139`), das Rätsel SEND + MORE = MONEY (schon `m203`).
+- **Stand**: 4.387 veröffentlichte Fragen.
+- **Datenbank**: neue Zeilen in `supabase/seed/rows/2027-01-02-alle-bereiche-9.json`, die Datenbank holt sie nach dem Deploy selbst ab.
